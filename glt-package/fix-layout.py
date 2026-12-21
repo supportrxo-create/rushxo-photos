@@ -65,9 +65,7 @@ waltham-forest wandsworth westminster city-of-london'''.split())
 for path in glob.glob(ROOT + '/*-transfers.html'):
     s = open(path, encoding='utf-8', errors='ignore').read()
     # only pages we generated from the barnet shell
-    if 'Barnet' not in s and 'ALL JOURNEYS' not in s and 'eurostar-transfers' not in path:
-        continue
-    if 'ALL JOURNEYS' not in s and 'eurostar-transfers' not in path:
+    if 'barnet-to-heathrow.webp' not in s and 'eurostar-transfers' not in path:
         continue
     slug = os.path.basename(path)[:-len('-transfers.html')]
     disp = slug.replace('-', ' ')
