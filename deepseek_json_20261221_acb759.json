@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "waterloo-to-reading-taxi",
+    "route_description": "From Waterloo, drivers take the A4/M4 west to Reading. The route exits the congestion charge zone via the A4 and stays outside London, using the M4 corridor.",
+    "journey_times": "Off-peak, allow 1 hour 5 minutes to 1 hour 20 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 30 minutes–1 hour 55 minutes, with the M4 around Heathrow particularly slow.",
+    "destination_info": "Reading is a major Berkshire town known for the Reading Festival, Reading Abbey, and the Oracle shopping centre. It's a major commuter and business hub.",
+    "vs_alternatives": "GWR runs direct trains from London Paddington to Reading in about 25–30 minutes, but Waterloo requires a Tube transfer to Paddington — a 1 hour-plus journey. The taxi is door-to-door and avoids the Underground with luggage.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £80–£110.",
+    "local_tip": "The M4 around Heathrow and M25 Junction 15 are the main blackspots — leaving Waterloo before 7am avoids the worst of the Berkshire rush."
+  },
+  {
+    "slug": "st-pancras-to-dover-taxi",
+    "route_description": "From St Pancras, drivers take the A2/M2 to the A2 into Dover. The route exits the congestion charge zone via the A2 and stays south-east of London, using the M2 corridor.",
+    "journey_times": "Off-peak, the drive takes about 1 hour 40 minutes to 2 hours; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 2 hours 20 minutes–2 hours 50 minutes, with the A2 around Dartford particularly slow.",
+    "destination_info": "Dover is a historic port town known for Dover Castle, the White Cliffs of Dover, and the Dover Cruise Terminal. It's a major ferry and cruise port.",
+    "vs_alternatives": "Southeastern runs high-speed trains from London St Pancras to Dover Priory in about 1 hour 10 minutes, making the train a viable alternative. The taxi is better for door-to-door convenience with luggage or for cruise passengers.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £120–£155.",
+    "local_tip": "The A2 around Dartford is the main blackspot — leaving St Pancras before 7am avoids the worst of the Kent rush."
+  },
+  {
+    "slug": "alexandra-palace-to-reading-taxi",
+    "route_description": "From Alexandra Palace, drivers take the A406 North Circular west to the M4, then the M4 west to Reading. The route stays outside the congestion charge zone, using the A406 and M4 corridor.",
+    "journey_times": "Off-peak, allow 1 hour 15 minutes to 1 hour 35 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 55 minutes–2 hours 25 minutes, with the A406 and M4 around Heathrow particularly slow.",
+    "destination_info": "Reading is a major Berkshire town known for the Reading Festival, Reading Abbey, and the Oracle shopping centre. It's a major commuter and business hub.",
+    "vs_alternatives": "GWR runs trains from Reading to London Paddington, but Alexandra Palace requires a Tube transfer to Paddington — a 1 hour 45 minute-plus journey. The taxi is direct and avoids the Underground with luggage.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £95–£125.",
+    "local_tip": "The A406 and M4 around Heathrow are the main blackspots — leaving Alexandra Palace before 7am avoids the worst of the Berkshire rush."
+  },
+  {
+    "slug": "taxi-luggage-capacity-uk",
+    "route_description": "This page covers the various saloon, estate, MPV, and executive vehicle classes available for airport and station transfers across the UK, with details on boot dimensions and passenger limits. It does not relate to a specific driving route; instead it explains how luggage capacity varies by vehicle type on routes such as the M25, M1, and A12.",
+    "journey_times": "Journey times are not applicable to this informational page, though the same fixed-price principle applies: the price is agreed in advance regardless of traffic on the M25 or A1(M).",
+    "destination_info": "This page is a practical guide for travellers choosing the right vehicle for airport and cruise transfers, covering saloon cars (2 large cases), estate cars (3 large cases), MPVs (4–6 passengers with cases), and executive vehicles. It helps passengers avoid the common problem of arriving with more luggage than the car can hold.",
+    "vs_alternatives": "Compared with trains and coaches, a private taxi offers far more luggage flexibility — no overhead rack limits, no struggle with escalators, and no luggage surcharges. For families or cruise passengers with multiple suitcases, a pre-booked MPV or estate car is often simpler and cheaper than multiple train tickets plus excess luggage fees.",
+    "pricing_note": "Luggage capacity is included in the fixed price for all vehicle classes, with saloon car transfers typically ranging from £55–£160 depending on the route.",
+    "local_tip": "Always confirm your luggage count when booking — a saloon car boot typically fits two large suitcases, while an MPV is needed for families with pushchairs or golf bags."
+  }
+]

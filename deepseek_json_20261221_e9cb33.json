@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "tilbury-cruise-terminal-to-sevenoaks-taxi",
+    "route_description": "From Tilbury Cruise Terminal, drivers join the A1089 and A13 before heading south via the M25 (Junction 30/31) and A282 Dartford Crossing, then the A2 and A225 into Sevenoaks. The route avoids the London congestion charge zone entirely, staying east and south of the capital.",
+    "journey_times": "Off-peak, expect around 50–60 minutes; during weekday rush hour (7–9am and 4:30–6:30pm), allow 75–90 minutes, with the Dartford Crossing and A2 often the worst bottlenecks.",
+    "destination_info": "Sevenoaks is a affluent Kent commuter town known for Knole House and its deer park, Sevenoaks School, and the nearby Sevenoaks Wildlife Reserve. Visitors often travel here for the historic town centre, golf courses, and as a base for the Kent Downs.",
+    "vs_alternatives": "There is no direct train from Tilbury Cruise Terminal — passengers must first take a taxi or bus to Tilbury Town station, then change at London Fenchurch Street or West Ham for a Southeastern service to Sevenoaks, making it a 2–3 hour slog with luggage. A direct taxi is far simpler, especially after a cruise disembarkation.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £95–£130.",
+    "local_tip": "Cruise disembarkation mornings (usually 7–9am) cause heavy queues at the Tilbury exit and Dartford Crossing — pre-book a pickup slot 45 minutes after your scheduled arrival time."
+  },
+  {
+    "slug": "ipswich-to-london-bridge-taxi",
+    "route_description": "The route follows the A12 south from Ipswich through Colchester and Chelmsford, then joins the M25 at Junction 28 before taking the A12/A102 into London via the Blackwall Tunnel or A13 to London Bridge. It enters the congestion charge zone once past Tower Bridge.",
+    "journey_times": "Off-peak, the drive takes about 1 hour 45 minutes to 2 hours; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 2 hours 30 minutes–3 hours, particularly on the A12 around Chelmsford and the Blackwall Tunnel approach.",
+    "destination_info": "London Bridge is home to the Shard, Borough Market, HMS Belfast, and London Bridge station — a major transport and dining hub on the south bank. Travellers come for the food markets, riverside walks, and easy access to the City.",
+    "vs_alternatives": "Greater Anglia runs direct trains from Ipswich to London Liverpool Street in about 1 hour 15 minutes, but London Bridge requires a change via the Underground (Circle/Northern lines) or a walk from Liverpool Street. The taxi avoids the Tube transfer with luggage and drops you at the door.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £150–£190.",
+    "local_tip": "The A12 at Chelmsford and the Blackwall Tunnel northbound approach are the main blackspots — leaving Ipswich before 6:30am avoids the worst of the morning build-up."
+  },
+  {
+    "slug": "brentwood-to-twickenham-stadium-taxi",
+    "route_description": "From Brentwood, drivers take the A12 west to the M25 (Junction 28), then the M25 anticlockwise to Junction 15 and the A316 into Twickenham. The route stays outside the congestion charge zone, skirting south-west London via the M3/A316 corridor.",
+    "journey_times": "Off-peak, allow 55–70 minutes; on match days or weekday rush hour (7–9am, 4:30–6:30pm), expect 80–100 minutes, with the A316 and M25 Junction 15 particularly congested.",
+    "destination_info": "Twickenham Stadium is the home of English rugby, hosting Six Nations matches, Premiership finals, and major concerts. Visitors also come for the World Rugby Museum and the surrounding Twickenham town centre.",
+    "vs_alternatives": "There is no direct train from Brentwood to Twickenham — you'd need to take the Elizabeth line or Greater Anglia to Liverpool Street, then the District line to Richmond and a walk or bus. The taxi is dramatically simpler for match days when trains are packed.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £85–£115.",
+    "local_tip": "On rugby match days, the A316 and Whitton Road close to traffic near the stadium — arrange drop-off at the Rosebine car park or Twickenham Green to avoid the final gridlock."
+  },
+  {
+    "slug": "luton-to-sevenoaks-taxi",
+    "route_description": "From Luton Airport, drivers join the M1 south to Junction 6A, then the M25 anticlockwise to Junction 5 and the A21/A225 into Sevenoaks. The route bypasses the congestion charge zone entirely, staying north and east of London.",
+    "journey_times": "Off-peak, the journey takes about 1 hour 20 minutes to 1 hour 40 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can push this to 2–2 hours 20 minutes, especially on the M1 around St Albans and the M25 anti-clockwise.",
+    "destination_info": "Sevenoaks offers Knole House, the Vine Cricket Ground, and a charming high street, making it a popular destination for day trips and weekend breaks in the Kent countryside. It's also a key commuter base for London.",
+    "vs_alternatives": "Thameslink runs direct trains from Luton Airport Parkway to Sevenoaks in about 1 hour 30 minutes, but you must first take the shuttle bus from the terminal to the Parkway station. The taxi eliminates the shuttle and luggage hauling.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £120–£155.",
+    "local_tip": "The M1/M25 interchange (Junction 6A) is a notorious bottleneck — book your pickup at least 30 minutes after landing to avoid the worst of the morning peak."
+  },
+  {
+    "slug": "cambridge-to-eventim-apollo-taxi",
+    "route_description": "From Cambridge, drivers take the M11 south to Junction 4, then the A406 North Circular and A40 into Hammersmith to reach the Eventim Apollo. The route enters the congestion charge zone only if approaching via central London; most drivers stay on the A406 and A4 to avoid it.",
+    "journey_times": "Off-peak, allow 1 hour 30 minutes to 1 hour 50 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can extend this to 2 hours 15 minutes–2 hours 45 minutes, with the M11/M25 Junction 8 and A406 particularly slow.",
+    "destination_info": "The Eventim Apollo (formerly Hammersmith Apollo) is one of London's most iconic live music venues, hosting major touring acts and comedy shows. Hammersmith itself offers the Riverside Studios and a vibrant restaurant scene.",
+    "vs_alternatives": "Great Northern/Thameslink runs trains from Cambridge to King's Cross, but you'd then need the Piccadilly or District line to Hammersmith — a 2-hour-plus journey with changes. The taxi drops you directly at the Apollo's door.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £130–£165.",
+    "local_tip": "For evening gigs, the A4 Hammersmith flyover and Queen Caroline Street get gridlocked around 6–7pm — ask your driver to approach via the A315 and drop off on Beadon Road."
+  },
+  {
+    "slug": "waterloo-to-milton-keynes-taxi",
+    "route_description": "From Waterloo, drivers cross the Thames via Waterloo Bridge or Blackfriars, then take the A40/M40 or A5 north-west to Milton Keynes. The route exits the congestion charge zone quickly; most drivers use the M1 from Junction 1 or the A5 through Edgware.",
+    "journey_times": "Off-peak, the drive takes about 1 hour 15 minutes to 1 hour 35 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 50 minutes–2 hours 15 minutes, especially on the A5 and M1 Junction 14.",
+    "destination_info": "Milton Keynes is known for its grid road system, thecentre:mk shopping centre, and Bletchley Park (the WWII codebreaking site). It's a major business hub and home to the Open University.",
+    "vs_alternatives": "Avanti West Coast and London Northwestern run direct trains from London Euston to Milton Keynes Central in 35–50 minutes, but Waterloo requires a Tube transfer to Euston first. The taxi is door-to-door and avoids the Underground crush.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £110–£145.",
+    "local_tip": "The A5 through Edgware and the M1 Junction 14 (Milton Keynes) are the main delays — leaving Waterloo before 7am or after 7pm avoids the worst of the rush."
+  },
+  {
+    "slug": "liverpool-street-to-hemel-hempstead-taxi",
+    "route_description": "From Liverpool Street, drivers head north via the A10 or A1 to the M25 (Junction 23/25), then the M1 to Junction 8 for Hemel Hempstead. The route exits the congestion charge zone within minutes via Bishopsgate and the A10.",
+    "journey_times": "Off-peak, allow 50–65 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can extend this to 1 hour 15 minutes–1 hour 40 minutes, with the A10 and M25 Junction 25 particularly slow.",
+    "destination_info": "Hemel Hempstead is a Hertfordshire new town with the Old Town's historic high street, the Snow Centre (indoor skiing), and easy access to the Chiltern Hills. It's a popular base for business travellers and families.",
+    "vs_alternatives": "London Northwestern runs direct trains from London Euston to Hemel Hempstead in about 30–40 minutes, but Liverpool Street requires a Tube transfer to Euston. The taxi is simpler with luggage and avoids the Northern line crush.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £75–£100.",
+    "local_tip": "The A10 through Tottenham and the M25 Junction 25 (A10 interchange) are the main blackspots — a pre-7am departure from Liverpool Street avoids the worst of it."
+  },
+  {
+    "slug": "sevenoaks-to-eventim-apollo-taxi",
+    "route_description": "From Sevenoaks, drivers take the A225 to the A21, then the A2/M25 to the A4 into Hammersmith to reach the Eventim Apollo. The route stays outside the congestion charge zone, using the A406 North Circular and A4 to skirt central London.",
+    "journey_times": "Off-peak, the drive takes about 1 hour 10 minutes to 1 hour 30 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can push this to 1 hour 50 minutes–2 hours 15 minutes, especially on the A2 and A4.",
+    "destination_info": "The Eventim Apollo is a legendary Hammersmith music venue hosting major tours and comedy. Hammersmith's riverside and King Street offer dining and shopping before shows.",
+    "vs_alternatives": "Southeastern runs trains from Sevenoaks to London Charing Cross, but Hammersmith requires a District/Piccadilly line transfer — a 1 hour 45 minute-plus journey with changes. The taxi is door-to-door and ideal for late-night gigs.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £105–£140.",
+    "local_tip": "After late gigs, the A4 Hammersmith flyover is clear, but book your return taxi in advance — surge pricing and limited availability are common after sold-out shows."
+  },
+  {
+    "slug": "victoria-to-chelmsford-taxi",
+    "route_description": "From Victoria, drivers take the A202/A13 east through the Blackwall Tunnel, then the A12 to Chelmsford. The route exits the congestion charge zone via Victoria Embankment and the A13, avoiding central London's worst traffic.",
+    "journey_times": "Off-peak, allow 1 hour 10 minutes to 1 hour 30 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 50 minutes–2 hours 20 minutes, with the Blackwall Tunnel and A12 around Romford the main delays.",
+    "destination_info": "Chelmsford is Essex's county town, known for Chelmsford Cathedral, the Hylands Estate, and a growing tech and business scene. It's a popular commuter town with a lively high street.",
+    "vs_alternatives": "Greater Anglia runs direct trains from London Liverpool Street to Chelmsford in about 35–45 minutes, but Victoria requires a Tube transfer to Liverpool Street. The taxi avoids the Central line crush and drops you at the door.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £90–£120.",
+    "local_tip": "The Blackwall Tunnel is the biggest blackspot — northbound is often worse in the morning, so ask your driver to check the A102/A12 traffic before leaving Victoria."
+  },
+  {
+    "slug": "wembley-stadium-to-woking-taxi",
+    "route_description": "From Wembley Stadium, drivers take the A406 North Circular to the M4 (Junction 2/3), then the A322 into Woking. The route stays well outside the congestion charge zone, using the M4 corridor west.",
+    "journey_times": "Off-peak, allow 40–55 minutes; on event days or weekday rush hour (7–9am, 4:30–6:30pm), expect 65–90 minutes, with the A406 and M4 Junction 3 particularly congested.",
+    "destination_info": "Woking is a Surrey commuter town with the Peacocks shopping centre, Woking Palace, and easy access to the Basingstoke Canal. It's a popular stop for business travellers and families heading to the South Coast.",
+    "vs_alternatives": "South Western Railway runs trains from Wembley Central to Woking via Clapham Junction, but it's a 1 hour 15 minute-plus journey with a change. The taxi is faster and direct, especially after stadium events when trains are rammed.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £65–£90.",
+    "local_tip": "After Wembley events, the A406 and M4 Junction 3 are gridlocked — arrange pickup from the Stadium Island car park or walk to Wembley Park station to meet your driver."
+  },
+  {
+    "slug": "luton-to-nottingham-taxi",
+    "route_description": "From Luton Airport, drivers join the M1 north to Junction 24/25, then the A453 into Nottingham. The route stays entirely outside any congestion charge zone and uses the M1 as the primary spine.",
+    "journey_times": "Off-peak, the drive takes about 1 hour 30 minutes to 1 hour 50 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can extend this to 2 hours 10 minutes–2 hours 40 minutes, especially on the M1 around Milton Keynes and Nottingham's A453.",
+    "destination_info": "Nottingham is known for Nottingham Castle, the Robin Hood legend, the Lace Market, and two universities. It's a major cultural and sporting city with Trent Bridge cricket ground and the Motorpoint Arena.",
+    "vs_alternatives": "East Midlands Railway runs direct trains from Luton Airport Parkway to Nottingham in about 1 hour 30 minutes, but you must take the shuttle bus from the terminal first. The taxi is door-to-door and avoids the shuttle and luggage hassle.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £130–£165.",
+    "local_tip": "The M1 Junction 24 (Nottingham) and A453 are the main bottlenecks — leaving Luton before 7am or after 7pm avoids the worst of the rush."
+  },
+  {
+    "slug": "gatwick-to-ipswich-taxi",
+    "route_description": "From Gatwick Airport, drivers take the M23 north to the M25 anticlockwise, then the A12 north-east to Ipswich. The route stays entirely outside the congestion charge zone, skirting London via the M25 and A12.",
+    "journey_times": "Off-peak, allow 1 hour 50 minutes to 2 hours 10 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 2 hours 30 minutes–3 hours, with the M25 anti-clockwise and A12 around Chelmsford the main delays.",
+    "destination_info": "Ipswich is Suffolk's county town, known for its waterfront marina, Ipswich Town FC, and Christchurch Park. It's a gateway to the Suffolk coast and Constable Country.",
+    "vs_alternatives": "Greater Anglia runs trains from Gatwick to Ipswich via London Liverpool Street, but it's a 2 hour 30 minute-plus journey with a Tube transfer. The taxi is direct and avoids the London Underground with luggage.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £170–£210.",
+    "local_tip": "The M25 anti-clockwise between Junction 7 and 10 is the main blackspot — a pre-6:30am departure from Gatwick avoids the worst of the morning build-up."
+  },
+  {
+    "slug": "st-albans-to-ovo-arena-wembley-taxi",
+    "route_description": "From St Albans, drivers take the M1 south to Junction 1, then the A406 North Circular to Wembley. The route stays outside the congestion charge zone, using the M1 and A406 corridor.",
+    "journey_times": "Off-peak, allow 40–55 minutes; on event days or weekday rush hour (7–9am, 4:30–6:30pm), expect 65–90 minutes, with the M1 Junction 1 and A406 particularly congested.",
+    "destination_info": "The OVO Arena Wembley (formerly Wembley Arena) hosts major concerts, comedy shows, and sporting events. It's adjacent to Wembley Stadium and the London Designer Outlet.",
+    "vs_alternatives": "Thameslink runs trains from St Albans to West Hampstead, but Wembley requires a change to the Jubilee line — a 1 hour-plus journey. The taxi is direct and ideal for event nights when trains are packed.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £55–£80.",
+    "local_tip": "On event nights, the A406 and Wembley Hill Road are gridlocked — arrange drop-off at the Red Parking or walk from Wembley Park station to meet your driver."
+  },
+  {
+    "slug": "maidstone-to-royal-albert-hall-taxi",
+    "route_description": "From Maidstone, drivers take the M20 north to the M25, then the A2/A202 into South Kensington to reach the Royal Albert Hall. The route enters the congestion charge zone once past the A2, as the Hall sits in Kensington.",
+    "journey_times": "Off-peak, the drive takes about 1 hour 10 minutes to 1 hour 30 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 50 minutes–2 hours 20 minutes, with the M20/M25 Junction 3 and A2 particularly slow.",
+    "destination_info": "The Royal Albert Hall is one of the world's most famous concert venues, hosting the Proms, major rock acts, and classical performances. It sits opposite the Albert Memorial and Kensington Gardens.",
+    "vs_alternatives": "Southeastern runs trains from Maidstone to London Victoria, but the Royal Albert Hall requires a District/Circle line transfer to South Kensington — a 1 hour 45 minute-plus journey. The taxi is door-to-door and ideal for evening performances.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £105–£140.",
+    "local_tip": "The A2 and M20/M25 Junction 3 are the main blackspots — for evening Proms, leave Maidstone by 5pm to avoid the rush and arrive in good time for the queue."
+  },
+  {
+    "slug": "bishops-stortford-to-tottenham-hotspur-stadium-taxi",
+    "route_description": "From Bishop's Stortford, drivers take the M11 south to Junction 4, then the A406 North Circular to Tottenham. The route stays outside the congestion charge zone, using the M11 and A406 corridor.",
+    "journey_times": "Off-peak, allow 45–60 minutes; on match days or weekday rush hour (7–9am, 4:30–6:30pm), expect 70–95 minutes, with the M11 Junction 4 and A406 particularly congested.",
+    "destination_info": "Tottenham Hotspur Stadium is one of the world's most modern football stadiums, hosting Spurs matches, NFL games, and major concerts. It's in North London, near White Hart Lane.",
+    "vs_alternatives": "Greater Anglia runs trains from Bishop's Stortford to Tottenham Hale, but the stadium requires a walk or bus from Seven Sisters. The taxi is direct and ideal for match days when trains are rammed.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £65–£90.",
+    "local_tip": "On match days, the A406 and High Road Tottenham are gridlocked — arrange drop-off at the stadium's West Stand or walk from Tottenham Hale to meet your driver."
+  },
+  {
+    "slug": "eventim-apollo-to-st-albans-taxi",
+    "route_description": "From the Eventim Apollo in Hammersmith, drivers take the A4 west to the M4, then the M25 anticlockwise to Junction 21A and the M1 north to St Albans. The route exits the congestion charge zone via the A4 and stays outside London.",
+    "journey_times": "Off-peak, allow 55–70 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 20 minutes–1 hour 45 minutes, with the A4 and M25 Junction 15 particularly slow.",
+    "destination_info": "St Albans is a historic Hertfordshire city with St Albans Cathedral, Verulamium Park, and a bustling market. It's a popular commuter town with Roman heritage.",
+    "vs_alternatives": "Thameslink runs trains from London St Pancras to St Albans, but Hammersmith requires a Tube transfer to King's Cross — a 1 hour 30 minute-plus journey. The taxi is direct and ideal after late gigs.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £80–£110.",
+    "local_tip": "After late gigs, the A4 Hammersmith flyover is clear, but book your return taxi in advance — surge pricing and limited availability are common after sold-out shows."
+  },
+  {
+    "slug": "harwich-cruise-to-liverpool-taxi",
+    "route_description": "From Harwich Cruise Terminal, drivers take the A120 west to the M11, then the M11/M6 north to Liverpool. The route stays entirely outside any congestion charge zone, using the M11 and M6 as the primary spine.",
+    "journey_times": "Off-peak, the drive takes about 4 hours 15 minutes to 4 hours 45 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 5 hours 15 minutes–5 hours 45 minutes, with the M6 around Birmingham the main delay.",
+    "destination_info": "Liverpool is a vibrant city known for the Beatles, the Albert Dock, Liverpool FC and Everton FC, and a rich maritime heritage. It's a major cultural destination with world-class museums and nightlife.",
+    "vs_alternatives": "There is no direct train from Harwich to Liverpool — you'd need to take a taxi to Manningtree, then a Greater Anglia train to London Liverpool Street, then a Virgin/Avanti train to Liverpool Lime Street, a 4–5 hour journey with changes. The taxi is direct and far simpler with cruise luggage.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £340–£420.",
+    "local_tip": "The M6 around Birmingham (Junction 4–10) is the main blackspot — leaving Harwich early (before 6am) avoids the worst of the Midlands rush."
+  },
+  {
+    "slug": "portsmouth-cruise-to-cambridge-taxi",
+    "route_description": "From Portsmouth Cruise Terminal, drivers take the M275 to the A3(M), then the A3 north to the M25, and the M11 north to Cambridge. The route stays entirely outside the congestion charge zone, using the A3 and M11 corridor.",
+    "journey_times": "Off-peak, the drive takes about 2 hours 30 minutes to 2 hours 50 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 3 hours 15 minutes–3 hours 45 minutes, with the A3 around Guildford and M25 Junction 10 particularly slow.",
+    "destination_info": "Cambridge is world-famous for its university, historic colleges, and the River Cam punting experience. It's a major centre for technology and science, with the Fitzwilliam Museum and King's College Chapel.",
+    "vs_alternatives": "South Western Railway runs trains from Portsmouth Harbour to London Waterloo, then you'd need a Tube transfer to King's Cross for a Great Northern train to Cambridge — a 3 hour 30 minute-plus journey with changes. The taxi is direct and avoids the London Underground with cruise luggage.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £220–£270.",
+    "local_tip": "The A3 around Guildford and M25 Junction 10 (Wisley) are the main blackspots — leaving Portsmouth before 7am avoids the worst of the Surrey rush."
+  },
+  {
+    "slug": "gatwick-to-plymouth-taxi",
+    "route_description": "From Gatwick Airport, drivers take the M23 south to the A23/A27, then the A38 west to Plymouth. The route stays entirely outside any congestion charge zone, using the A27 and A38 as the primary spine.",
+    "journey_times": "Off-peak, the drive takes about 3 hours 45 minutes to 4 hours 15 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 4 hours 30 minutes–5 hours, with the A27 around Brighton and A38 around Exeter the main delays.",
+    "destination_info": "Plymouth is a historic port city known for the Mayflower, Plymouth Hoe, and the National Marine Aquarium. It's a gateway to Cornwall and a major naval base.",
+    "vs_alternatives": "GWR runs trains from Gatwick to Plymouth via Reading, but it's a 4 hour-plus journey with a change at Reading. The taxi is direct and avoids the train transfer with luggage, especially for families.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £320–£400.",
+    "local_tip": "The A27 around Brighton and the A38 around Exeter are the main blackspots — leaving Gatwick before 7am avoids the worst of the South Coast rush."
+  },
+  {
+    "slug": "chelmsford-to-marylebone-taxi",
+    "route_description": "From Chelmsford, drivers take the A12 west to the M25, then the A12/A11 into central London to reach Marylebone. The route enters the congestion charge zone once past the A12, as Marylebone sits in central London.",
+    "journey_times": "Off-peak, allow 1 hour 10 minutes to 1 hour 30 minutes; weekday rush hour (7–9am, 4:30–6:30pm) can stretch this to 1 hour 50 minutes–2 hours 20 minutes, with the A12 around Romford and A11 particularly slow.",
+    "destination_info": "Marylebone is a fashionable central London district known for Marylebone High Street, the Wallace Collection, and Madame Tussauds. It's a major transport hub with Marylebone station.",
+    "vs_alternatives": "Greater Anglia runs direct trains from Chelmsford to London Liverpool Street in 35–45 minutes, but Marylebone requires a Tube transfer to Baker Street — a 1 hour 15 minute-plus journey. The taxi avoids the Central line crush and drops you at the door.",
+    "pricing_note": "A saloon car fixed price for this route typically ranges from £95–£125.",
+    "local_tip": "The A12 around Romford and the A11 are the main blackspots — leaving Chelmsford before 7am avoids the worst of the morning build-up."
+  }
+]
