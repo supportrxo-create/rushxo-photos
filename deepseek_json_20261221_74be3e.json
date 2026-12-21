@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "acton-to-gatwick-taxi",
+    "route_description": "From Acton, drivers head west to the A40 Western Avenue, join the M25 at Junction 16 (Denham) and run anti-clockwise via Junction 12 to the M23 and Gatwick's North or South terminal. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak the drive is 60–75 minutes; weekday rush hour (7–9am, 4:30–6:30pm) allow 90–110 minutes, with the M25 anti-clockwise between Junctions 16 and 12 the main variable.",
+    "destination_info": "Gatwick is the UK's second-busiest airport and easyJet's largest base, with North and South terminals linked by a free 24-hour inter-terminal shuttle. The South Terminal houses the railway station, so train connections sit directly beneath the departures hall.",
+    "vs_alternatives": "There is no direct train from Acton to Gatwick; you would take the Piccadilly or District line to a central terminus and change onto Thameslink or Southern. A taxi is door-to-door and avoids the Underground luggage haul, but costs considerably more than the roughly £25–35 rail fare. Note that London black cabs are notoriously expensive — a 3km metered ride can cost around £20 — so a fixed-price transfer is usually the only way to avoid meter shock.",
+    "pricing_note": "Expect approximately £100–£135 for a saloon car, depending on time of day and M25 conditions.",
+    "local_tip": "For flights before 9am, ask the driver to take the M25 anti-clockwise via Junction 16 rather than the A406/M4 — the North Circular around Hanger Lane routinely adds 20 minutes in the morning peak. If you have spare time before departure, Acton's London Transport Museum Depot opens only three weekends a year (April, July, September) and holds 320,000 objects normally hidden from the public."
+  },
+  {
+    "slug": "acton-to-heathrow-taxi",
+    "route_description": "The most direct route runs west along the A40 Western Avenue to the M4 at Junction 3, then follows the M4 to Junction 4a for Heathrow's terminals. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 25–35 minutes; rush hour can stretch to 45–60 minutes, with the A40 approach to the M4 and the M4 Chiswick flyover the usual blackspots.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, handling around 80 million passengers a year across Terminals 2, 3, 4 and 5. Terminal 5 is BA's dedicated home, while Terminal 2 (the Queen's Terminal) hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Elizabeth Line from Acton Main Line to Heathrow is direct and takes about 25 minutes for roughly £6–12, and the Piccadilly line from Acton Town also runs direct. A taxi wins on luggage and door-to-door convenience but is several times the rail fare. Heathrow's drop-off charge and the sheer size of the terminal complex make a pre-booked fixed price more predictable than a meter.",
+    "pricing_note": "Roughly £45–£70 for a saloon car.",
+    "local_tip": "For Terminal 5, the M4 spur and the drop-off ramp can queue badly before 9am — allow an extra 10 minutes, or route via the M25 clockwise to Junction 14. Acton itself has a surprising food scene worth a detour: the High Street area has one of Britain's strongest Iranian and Afghan concentrations, plus West African chop bars around Church Road."
+  },
+  {
+    "slug": "acton-to-london-city-airport-taxi",
+    "route_description": "Drivers head east via the A40 and A13 through the Royal Docks to London City Airport, avoiding central London and therefore the congestion charge zone. The A1020 and Connaught Road roundabout are the final approach.",
+    "journey_times": "Off-peak is 50–65 minutes; rush hour can exceed 80–90 minutes, especially around the Blackwall Tunnel approach and the A13 Canning Town flyover.",
+    "destination_info": "London City Airport (LCY) is the only airport physically inside London, with a single terminal in the Royal Docks known for short check-in times and a business-traveller focus. Its 1,500m runway limits it to smaller narrow-body jets.",
+    "vs_alternatives": "There is no direct train from Acton to LCY; you would take the District line to Bank and change onto the DLR, or the Elizabeth Line to Canary Wharf and walk. A taxi is simpler with luggage, but the DLR route is roughly £5–8. LCY's compact size means the taxi drop-off is steps from the entrance — a genuine advantage if you are carrying heavy bags.",
+    "pricing_note": "Around £70–£100 for a saloon car.",
+    "local_tip": "LCY enforces a strict drop-off window at the terminal forecourt, and the A13 approach queues at the Connaught Road roundabout — confirm your flight time with the driver and leave a buffer. If you are early, Acton's ActOne cinema — a converted 1898 Passmore Edwards library — is a lovely independent two-screen venue with a bar and a cinema-book room."
+  },
+  {
+    "slug": "acton-to-london-city-taxi",
+    "route_description": "This is a short central London run, typically via the A40 to Marylebone Road or the A4 to the Strand, entering the congestion charge zone. Drivers choose between the two depending on City traffic and road closures.",
+    "journey_times": "Off-peak is 30–40 minutes; weekday rush hour can be 50–70 minutes due to congestion on the A40 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends — a pain point for tourists who arrive on Saturday expecting buzz and find empty streets.",
+    "vs_alternatives": "The Elizabeth Line from Acton Main Line to Liverpool Street is direct and takes about 25 minutes for roughly £7–10 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips. The congestion charge applies 7am–6pm weekdays and 12–6pm weekends, so a weekend daytime taxi into the City carries that extra cost.",
+    "pricing_note": "Roughly £55–£80 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — if you are travelling then, confirm the driver has included it in the fixed price. For a genuinely local Acton experience before you leave, the Acton Market runs three days a week on the High Street, selling everything from West African plantains to Polish pickles."
+  },
+  {
+    "slug": "acton-to-luton-taxi",
+    "route_description": "The route heads north-west via the A40 and M1 (Junction 4 or 5) to Luton, or via the M25 clockwise to the M1 northbound. It stays well outside the congestion charge zone.",
+    "journey_times": "Off-peak is 55–70 minutes; rush hour can be 80–100 minutes, particularly on the M1 northbound between Junctions 4 and 10.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle linking to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Acton to Luton; you would change at Farringdon or King's Cross onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £15–25 rail fare. Luton's DART shuttle adds time and cost to the rail option, which is worth factoring in if you are comparing door-to-door totals.",
+    "pricing_note": "Expect roughly £80–£110 for a saloon car.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Acton has seven railway stations, more than most London districts, which is why locals joke that you are never more than ten minutes from a train — but also why the area feels more functional than pretty."
+  },
+  {
+    "slug": "acton-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A406 North Circular to the M11 northbound, or through the A12, reaching Stansted in Essex. It avoids the congestion charge zone entirely.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 100–120 minutes, especially on the M11 and the A406 around Brent Cross.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Acton to Stansted; you would take the Central line to Liverpool Street and change onto the Stansted Express (roughly £20–25). A taxi is door-to-door but considerably more expensive. Stansted's single terminal makes drop-off straightforward — no inter-terminal shuttle, unlike Gatwick.",
+    "pricing_note": "Roughly £110–£150 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross can add 15–20 minutes in the morning peak — ask the driver to route via the A40/M11 if traffic is heavy. If you are a film fan, Acton's ActOne cinema occupies a former 1898 public library financed by Passmore Edwards — the same philanthropist behind the Bush Theatre's home in Shepherd's Bush."
+  },
+  {
+    "slug": "aldgate-to-gatwick-taxi",
+    "route_description": "From Aldgate, drivers head south via the A1203 and A200 through the Rotherhithe Tunnel or Blackwall Tunnel, then join the A2 and M25 southbound to Gatwick. The route avoids the congestion charge zone once clear of Aldgate, which sits on the zone boundary.",
+    "journey_times": "Off-peak is 65–80 minutes; rush hour can be 100–120 minutes, particularly around the Blackwall Tunnel and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, making it the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Aldgate to Gatwick; you would take the Circle or Metropolitan line to Blackfriars or London Bridge and change onto Thameslink. A taxi avoids the change and luggage haul but costs more than the roughly £20–30 rail fare. Aldgate's location on the edge of the City means you are close to the Tower of London and Tower Bridge, but most other major sights require a Tube ride.",
+    "pricing_note": "Expect roughly £90–£125 for a saloon car.",
+    "local_tip": "The Blackwall Tunnel northbound has height and vehicle restrictions and queues badly — for Gatwick, the Rotherhithe Tunnel route via the A2 is often faster after 7am. Before you leave, Aldgate's Leadenhall Market — a Victorian arcade hidden among the financial towers — is worth a stroll; it is one of the City's most photogenic spots and appeared in the Harry Potter films."
+  },
+  {
+    "slug": "aldgate-to-heathrow-taxi",
+    "route_description": "The route heads west via the A40 or the A4/M4, typically through the City and along the Embankment or Marylebone Road, entering the congestion charge zone. Drivers may use the A406 North Circular to skirt central congestion.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–100 minutes, especially on the A4 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Elizabeth Line from Liverpool Street to Heathrow is direct and takes about 35–40 minutes for roughly £10–13 — usually faster and cheaper than a taxi. A taxi wins mainly for luggage, early or late flights, or door-to-door convenience. Note that Heathrow's terminal drop-off charges apply to private cars, which is already built into fixed-price quotes.",
+    "pricing_note": "Roughly £70–£100 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A4 Cromwell Road and the M4 Chiswick flyover are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable than the M4. If you have time, Aldgate's Old Spitalfields Market has been trading for over 350 years and is a five-minute walk from the station — a far better use of a spare hour than the airport lounge."
+  },
+  {
+    "slug": "aldgate-to-london-city-airport-taxi",
+    "route_description": "This is a short eastbound run via the A1203 and A13 to the Royal Docks, avoiding the congestion charge zone. The A1020 and Connaught Road roundabout form the final approach to the terminal.",
+    "journey_times": "Off-peak is 25–35 minutes; rush hour can be 45–60 minutes, especially on the A13 and around the Blackwall Tunnel approach.",
+    "destination_info": "London City Airport is the smallest London airport and the only one inside London, with a single terminal in the Royal Docks known for quick check-in and a business-traveller focus. Its short runway limits it to smaller narrow-body jets.",
+    "vs_alternatives": "The DLR from Aldgate East or Tower Gateway to London City Airport is direct and takes about 20–25 minutes for roughly £4–6 — usually faster than a taxi. A taxi makes sense mainly for luggage or late-night arrivals. LCY's small size means you can arrive 45–60 minutes before departure on many flights, a genuine time-saver versus Heathrow or Gatwick.",
+    "pricing_note": "Around £35–£55 for a saloon car.",
+    "local_tip": "The A13 Canning Town flyover queues at peak times — the A1020 via Silvertown is often a quicker alternative for the airport. Aldgate's Whitechapel Gallery, a short walk away, has nine exhibition spaces and free admission — a better pre-flight stop than the terminal café."
+  },
+  {
+    "slug": "aldgate-to-london-city-taxi",
+    "route_description": "This is a very short central London run, typically via the A1211 or Bishopsgate into the City, entirely within the congestion charge zone. The route is only about 1–2 miles.",
+    "journey_times": "Off-peak is 10–15 minutes; rush hour can be 25–35 minutes due to City traffic and road closures.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends — a common tourist complaint is arriving on a Saturday to find the Square Mile eerily empty.",
+    "vs_alternatives": "The Circle and Metropolitan lines from Aldgate to Liverpool Street or Bank are direct and take 5–10 minutes for around £2.50–3 — almost always faster than a taxi. A taxi is only worthwhile with heavy luggage or mobility needs. Given London taxi meters start at £4.50 and climb fast, a 1–2 mile cab ride is one of the few cases where the convenience might justify the cost.",
+    "pricing_note": "Roughly £15–£25 for a saloon car, plus the congestion charge where applicable.",
+    "local_tip": "Bishopsgate and Leadenhall Street are frequently closed for construction or events — check before travelling, as diversions can double the journey time. The Hoop & Grapes on Aldgate High Street has been serving drinks for over 400 years and is one of the few buildings to survive the Great Fire of London — a better history lesson than any taxi lecture."
+  },
+  {
+    "slug": "aldgate-to-luton-taxi",
+    "route_description": "The route heads north via the A1 or A10 to the M1 northbound, or via the A406 North Circular to the M1, reaching Luton. It exits the congestion charge zone quickly via the A1 or A10.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–110 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "Thameslink from Farringdon or St Pancras to Luton Airport Parkway is direct and takes about 35–45 minutes for roughly £15–20. A taxi is door-to-door but costs significantly more. The DART shuttle adds a few minutes and a few pounds to the rail option, so the true rail door-to-door time is longer than the train timetable suggests.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car.",
+    "local_tip": "The A1 Holloway Road and Archway can be slow in the morning peak — the A10 via Kingsland Road is often quicker for reaching the M1. Aldgate's Spitalfields City Farm, a small urban farm near the station, is a surprisingly tranquil pocket for a pre-flight wander if you have time to kill."
+  },
+  {
+    "slug": "aldgate-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A12 and M11 northbound to Stansted, or via the A406 North Circular to the M11. It avoids the congestion charge zone when using the A12/A406.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–100 minutes, especially on the M11 and the A12.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "The Stansted Express from Liverpool Street (a short walk or taxi from Aldgate) is direct and takes about 50 minutes for roughly £20–25. A taxi is door-to-door but more expensive. Stansted's single terminal and compact layout make it one of the faster London airports to navigate on arrival.",
+    "pricing_note": "Roughly £95–£130 for a saloon car.",
+    "local_tip": "The A12 at Hackney Wick and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable than the A12. If you are a food lover, Aldgate's Som Saa serves some of London's best Thai food in a lively industrial setting, and Yuu Kitchen does excellent Taiwanese bao — both a short walk from the station."
+  },
+  {
+    "slug": "alexandra-palace-airport-taxi",
+    "route_description": "From Alexandra Palace in north London, drivers head south via the A1 or A10 to the M1 or A406 North Circular, then onward to Heathrow, Gatwick, Luton or Stansted depending on the airport. It stays outside the congestion charge zone for most airport routes.",
+    "journey_times": "Off-peak varies by airport: about 45–60 minutes to Heathrow, 70–90 minutes to Gatwick, 50–70 minutes to Luton and 50–70 minutes to Stansted. Rush hour can add 20–40 minutes.",
+    "destination_info": "Alexandra Palace is a Victorian exhibition and entertainment venue in north London, known for its panoramic views over London and its role as the birthplace of BBC television. It hosts concerts, events and a popular Sunday market. Locals call it 'Ally Pally' — a nickname that signals its place in London's affection rather than its architectural grandeur.",
+    "vs_alternatives": "There is no direct train from Alexandra Palace to any London airport; you would take the Great Northern rail line to Finsbury Park or King's Cross and change. A taxi avoids the changes and luggage haul but costs more than the roughly £10–25 rail fare. The venue's hilltop location means the last stretch is uphill on foot from Alexandra Palace station — worth factoring in with luggage.",
+    "pricing_note": "Expect roughly £60–£90 for Heathrow, £95–£130 for Gatwick, £70–£100 for Luton and £80–£110 for Stansted, saloon car.",
+    "local_tip": "Alexandra Palace Way and the A1 at Muswell Hill can be slow on match or event days — check the venue calendar before booking an airport run. If you are visiting for a show, the annual Alexandra Palace Fireworks Festival is one of London's biggest displays, and the venue's 360-degree skyline views stretch for 25 miles on a clear day."
+  },
+  {
+    "slug": "amersham-to-gatwick-taxi",
+    "route_description": "The route heads south via the A404 and M40 to the M25 clockwise, then anti-clockwise around to Gatwick. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 110–130 minutes, particularly on the M25 anti-clockwise between Junctions 16 and 12.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Amersham to Gatwick; you would take the Metropolitan line to Baker Street and change onto Thameslink. A taxi avoids the change but costs more than the roughly £25–35 rail fare. Amersham is the last stop on the Metropolitan line, which means the Tube journey into central London is long but scenic — one of the few Underground routes that passes through genuine countryside.",
+    "pricing_note": "Roughly £120–£160 for a saloon car.",
+    "local_tip": "The M25 anti-clockwise between Junctions 16 and 12 is a notorious bottleneck — allow an extra 20 minutes if travelling after 7am. Amersham itself is worth a day trip: it is a market town in the Chiltern Hills that locals describe as feeling like the Cotswolds, with cobblestone streets, timber-framed cottages, and filming locations from Four Weddings and a Funeral and Midsomer Murders. A return Tube ticket from Baker Street costs around £10."
+  }
+]
