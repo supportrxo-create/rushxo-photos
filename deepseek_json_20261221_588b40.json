@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "colchester-to-heathrow-taxi",
+    "route_description": "From Colchester in Essex, drivers head south-west via the A12 and M25 clockwise, then the M4 to Heathrow. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 1h 30m–1h 50m; rush hour can be 2h–2h 30m, particularly on the A12 and the M25 clockwise.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is a direct train from Colchester to London Liverpool Street, and from there you can change onto the Elizabeth Line to Heathrow. There is no direct train to Heathrow; a taxi avoids the changes but costs more than the roughly £30–40 rail fare.",
+    "pricing_note": "Roughly £130–£175 for a saloon car.",
+    "local_tip": "The A12 around Chelmsford and the M25 clockwise around Junction 28 (A12) can queue badly — allow an extra 25 minutes. Colchester's castle and the nearby Colchester Zoo are both worth a visit if you have time before departure."
+  },
+  {
+    "slug": "colindale-to-gatwick-taxi",
+    "route_description": "From Colindale in north-west London, drivers head south via the A5 and A406 North Circular to the A40 and A3, then join the M25 southbound to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–130 minutes, particularly on the A406 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Colindale to Gatwick; you would take the Northern line to London Bridge and change onto Thameslink. A taxi avoids the change and luggage haul but costs more than the roughly £25–35 rail fare.",
+    "pricing_note": "Expect roughly £95–£130 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the A3 Tibbet's Corner can queue badly — allow an extra 20 minutes. Colindale's RAF Museum London is free and genuinely good, and the area's transport heritage is worth exploring."
+  },
+  {
+    "slug": "colindale-to-heathrow-taxi",
+    "route_description": "The route heads west via the A5 and A406 North Circular to the A40 and M4, or via the M25 clockwise, reaching Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–65 minutes; rush hour can be 75–100 minutes, especially on the A406 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Colindale to Heathrow; you would take the Northern line to King's Cross and change onto the Piccadilly line, or the Elizabeth Line from nearby. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £60–£90 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the A40 approach to the M4 are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Colindale's RAF Museum London is free and genuinely good."
+  },
+  {
+    "slug": "colindale-to-london-city-taxi",
+    "route_description": "The route heads south-east via the A5 and A40 into the City, entering the congestion charge zone. Drivers choose between the A5 and the A1 depending on City traffic.",
+    "journey_times": "Off-peak is 35–50 minutes; rush hour can be 60–80 minutes due to congestion on the A5 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The Northern line from Colindale to Bank is direct and takes about 30–35 minutes for roughly £3–5 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £45–£70 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Colindale's RAF Museum London is free and genuinely good."
+  },
+  {
+    "slug": "colindale-to-luton-taxi",
+    "route_description": "The route heads north via the A5 and M1 northbound to Luton, or via the A406 North Circular to the M1. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–60 minutes; rush hour can be 70–90 minutes, particularly on the M1 northbound between Junctions 4 and 10.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Colindale to Luton; you would take the Northern line to West Hampstead and change onto Thameslink. A taxi avoids the change but costs more than the roughly £15–25 rail fare.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Colindale's RAF Museum London is free and genuinely good."
+  },
+  {
+    "slug": "colindale-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A406 North Circular and M11 northbound to Stansted, or via the M25 clockwise. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, especially on the A406 and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Colindale to Stansted; you would take the Northern line to Liverpool Street and change onto the Stansted Express. A taxi is door-to-door but more expensive than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £100–£135 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, the M25 clockwise to the M11 is often more reliable. Colindale's RAF Museum London is free and genuinely good."
+  },
+  {
+    "slug": "copper-box-arena-airport-taxi",
+    "route_description": "From the Copper Box Arena in Queen Elizabeth Olympic Park, drivers head south via the A12 and A13 to the Rotherhithe Tunnel or Blackwall Tunnel, then the A2 and M25 southbound to Gatwick, or west via the A12 and A406 to Heathrow. The route stays entirely outside the congestion charge zone for airport routes.",
+    "journey_times": "Off-peak varies by airport: about 45–60 minutes to Heathrow, 70–90 minutes to Gatwick, 50–70 minutes to Luton and 55–75 minutes to Stansted. Rush hour can add 20–40 minutes.",
+    "destination_info": "The Copper Box Arena is a multi-purpose indoor arena in Queen Elizabeth Olympic Park, built for the 2012 London Olympics and now home to London Lions basketball and a range of concerts and events. It's in Stratford, east London, and is one of the legacy venues of the Games.",
+    "vs_alternatives": "There is no direct train from the Copper Box Arena to any London airport; you would take the DLR or Jubilee line from Stratford to central London and change. A taxi avoids the changes and luggage haul but costs more than the roughly £10–25 rail fare.",
+    "pricing_note": "Expect roughly £60–£90 for Heathrow, £95–£130 for Gatwick, £70–£100 for Luton and £80–£110 for Stansted, saloon car.",
+    "local_tip": "Stratford's Westfield shopping centre and the nearby Queen Elizabeth Olympic Park are both worth a visit if you have time before departure. The park's ArcelorMittal Orbit is the UK's tallest sculpture and has a slide attached."
+  },
+  {
+    "slug": "covent-garden-airport-taxi",
+    "route_description": "From Covent Garden in central London, drivers head south via the A4 and A3217 to the A3, then join the M25 southbound to Gatwick, or west via the A4 and M4 to Heathrow. The route enters the congestion charge zone at the start, though it exits via the A3 or A4 quickly.",
+    "journey_times": "Off-peak varies by airport: about 45–65 minutes to Heathrow, 65–85 minutes to Gatwick, 65–85 minutes to Luton and 65–85 minutes to Stansted. Rush hour can add 20–40 minutes.",
+    "destination_info": "Covent Garden is a historic market and entertainment district in central London, known for its Royal Opera House, the London Transport Museum and its street performers. It's one of the West End's busiest tourist areas and a major shopping and dining destination.",
+    "vs_alternatives": "There is no direct train from Covent Garden to any London airport; you would take the Piccadilly line from Covent Garden to Heathrow (direct, ~50 minutes) or change at King's Cross for Luton or Stansted. A taxi avoids the changes and luggage haul but costs more than the roughly £6–20 rail fare.",
+    "pricing_note": "Expect roughly £60–£90 for Heathrow, £85–£120 for Gatwick, £90–£125 for Luton and £95–£130 for Stansted, saloon car, including the congestion charge where applicable.",
+    "local_tip": "Covent Garden's London Transport Museum is a genuinely good pre-flight stop, and the nearby Royal Opera House runs backstage tours. The area's street performers are licensed and worth watching if you have time."
+  },
+  {
+    "slug": "covent-garden-to-gatwick-taxi",
+    "route_description": "From Covent Garden, drivers head south via the A4 and A3217 to the A3, then the M25 anti-clockwise and M23 to Gatwick. The route enters the congestion charge zone at the start, though it exits via the A3 quickly.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly on the A3 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "Thameslink from nearby London Bridge or Blackfriars to Gatwick is direct and takes about 30–40 minutes for roughly £15–20 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A3 around Wandsworth and the M25 Junction 8 (Reigate) can queue badly — allow an extra 20 minutes. Covent Garden's London Transport Museum is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "covent-garden-to-heathrow-taxi",
+    "route_description": "The route heads west via the A4 to the M4 and Heathrow. It enters the congestion charge zone at the start, though it exits via the A4 quickly.",
+    "journey_times": "Off-peak is 45–65 minutes; rush hour can be 75–100 minutes, especially on the A4 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Piccadilly line from Covent Garden runs direct to Heathrow and takes about 50 minutes for roughly £6–8 — usually cheaper and often comparable in time. A taxi wins mainly for luggage, early or late flights, or door-to-door convenience.",
+    "pricing_note": "Roughly £60–£90 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A4 Cromwell Road and the M4 Chiswick flyover are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Covent Garden's London Transport Museum is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "covent-garden-to-london-city-taxi",
+    "route_description": "The route heads east via the A4 to the Strand or the A40 to Marylebone Road, entering the congestion charge zone. Drivers choose between the two depending on City traffic.",
+    "journey_times": "Off-peak is 15–25 minutes; rush hour can be 35–50 minutes due to congestion on the A4 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The Piccadilly line from Covent Garden to Holborn and the Central line to Bank takes about 10–15 minutes for roughly £2.50–3 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £25–£40 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Covent Garden's London Transport Museum is a genuinely good pre-City stop."
+  },
+  {
+    "slug": "covent-garden-to-luton-taxi",
+    "route_description": "The route heads north via the A400 and A41 to the M1 northbound, or via the A406 North Circular to the M1. It exits the congestion charge zone via the A400, though Covent Garden is inside the zone boundary.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "Thameslink from nearby Farringdon to Luton Airport Parkway is direct and takes about 40–50 minutes for roughly £15–20. A taxi is door-to-door but costs significantly more.",
+    "pricing_note": "Roughly £90–£125 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Covent Garden's London Transport Museum is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "covent-garden-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A4 and A406 North Circular to the M11 northbound, or through the A12, reaching Stansted. It exits the congestion charge zone via the A4, though Covent Garden is inside the zone boundary.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, especially on the M11 and the A406.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "The Stansted Express from Liverpool Street (a short Tube ride from Covent Garden) is direct and takes about 50 minutes for roughly £20–25. A taxi is door-to-door but considerably more expensive.",
+    "pricing_note": "Roughly £95–£130 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable. Covent Garden's London Transport Museum is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "coventry-to-luton-taxi",
+    "route_description": "From Coventry in the West Midlands, drivers head south-east via the A45 and M45 to the M1 southbound, reaching Luton. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 1h 10m–1h 30m; rush hour can be 1h 40m–2h 10m, particularly on the M1 southbound between Junctions 21 and 10.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is a direct train from Coventry to London Euston, and from there you can change onto Thameslink to Luton Airport Parkway. There is no direct train to Luton; a taxi avoids the changes but costs more than the roughly £30–40 rail fare.",
+    "pricing_note": "Roughly £110–£150 for a saloon car.",
+    "local_tip": "The M1 around Junction 15 (Northampton) and Junction 10 (Luton) can queue badly — allow an extra 25 minutes if travelling after 3pm on a Friday. Coventry's cathedral and the nearby Coventry Transport Museum are both worth a visit."
+  },
+  {
+    "slug": "craven-cottage-airport-taxi",
+    "route_description": "From Craven Cottage in Fulham, south-west London, drivers head east via the A308 and A3217 to the A3, then join the M25 southbound to Gatwick, or west via the A4 and M4 to Heathrow. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak varies by airport: about 45–65 minutes to Heathrow, 65–85 minutes to Gatwick, 65–85 minutes to Luton and 65–85 minutes to Stansted. Rush hour can add 20–40 minutes.",
+    "destination_info": "Craven Cottage is the home stadium of Fulham FC, a historic football ground on the banks of the Thames in Fulham, south-west London. It has been Fulham's home since 1896 and is one of the oldest football grounds in England.",
+    "vs_alternatives": "There is no direct train from Craven Cottage to any London airport; you would take the District line from Putney Bridge to Earl's Court or Hammersmith and change. A taxi avoids the changes and luggage haul but costs more than the roughly £8–25 rail fare.",
+    "pricing_note": "Expect roughly £60–£90 for Heathrow, £85–£120 for Gatwick, £90–£125 for Luton and £95–£130 for Stansted, saloon car.",
+    "local_tip": "Fulham's Bishop's Park and the nearby Fulham Palace are both worth a visit if you have time before departure. The stadium's Riverside Stand has been redeveloped and now has a rooftop bar with views over the Thames."
+  },
+  {
+    "slug": "cricklewood-to-gatwick-taxi",
+    "route_description": "From Cricklewood in north-west London, drivers head south via the A5 and A406 North Circular to the A40 and A3, then join the M25 southbound to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–130 minutes, particularly on the A406 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "Thameslink from nearby Cricklewood to Gatwick is direct and takes about 55–65 minutes for roughly £15–20 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Expect roughly £95–£130 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the A3 Tibbet's Corner can queue badly — allow an extra 20 minutes. Cricklewood's Gladstone Park and the nearby Brent Reservoir are both worth a visit."
+  },
+  {
+    "slug": "cricklewood-to-heathrow-taxi",
+    "route_description": "The route heads west via the A5 and A406 North Circular to the A40 and M4, or via the M25 clockwise, reaching Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–65 minutes; rush hour can be 75–100 minutes, especially on the A406 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Cricklewood to Heathrow; you would take the Thameslink to West Hampstead and change onto the Jubilee line, then change onto the Piccadilly line. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £60–£90 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the A40 approach to the M4 are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Cricklewood's Gladstone Park is a genuinely good pre-flight walk."
+  },
+  {
+    "slug": "cricklewood-to-london-city-taxi",
+    "route_description": "The route heads south-east via the A5 and A40 into the City, entering the congestion charge zone. Drivers choose between the A5 and the A1 depending on City traffic.",
+    "journey_times": "Off-peak is 35–50 minutes; rush hour can be 60–80 minutes due to congestion on the A5 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "Thameslink from Cricklewood to Farringdon is direct and takes about 20–25 minutes for roughly £4–6 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £45–£70 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Cricklewood's Gladstone Park and the nearby Brent Reservoir are both worth a visit."
+  },
+  {
+    "slug": "cricklewood-to-luton-taxi",
+    "route_description": "The route heads north via the A5 and M1 northbound to Luton, or via the A406 North Circular to the M1. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–60 minutes; rush hour can be 70–90 minutes, particularly on the M1 northbound between Junctions 4 and 10.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "Thameslink from Cricklewood to Luton Airport Parkway is direct and takes about 40–50 minutes for roughly £15–20. A taxi is door-to-door but costs significantly more.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Cricklewood's Gladstone Park and the nearby Brent Reservoir are both worth a visit."
+  }
+]

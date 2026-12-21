@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "canary-wharf-to-gatwick-taxi",
+    "route_description": "From Canary Wharf, drivers head south via the A1206 and A200 through the Rotherhithe Tunnel, then the A2 and M25 southbound to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, particularly around the Rotherhithe Tunnel, the A2 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Canary Wharf to Gatwick; you would take the Jubilee line to London Bridge and change onto Thameslink, or the Elizabeth Line to Farringdon and change. A taxi avoids the changes but costs more than the roughly £15–25 rail fare.",
+    "pricing_note": "Expect roughly £80–£115 for a saloon car.",
+    "local_tip": "The Rotherhithe Tunnel has height and weight restrictions and queues badly — for Gatwick, the Blackwall Tunnel route via the A2 is often faster after 7am. Canary Wharf's Crossrail Place roof garden is free and a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "canary-wharf-to-london-city-airport-taxi",
+    "route_description": "This is a short eastbound run via the A1206 and A13 to the Royal Docks, avoiding the congestion charge zone entirely. The A1020 and Connaught Road roundabout form the final approach.",
+    "journey_times": "Off-peak is 15–25 minutes; rush hour can be 35–50 minutes, especially on the A13 and around the Blackwall Tunnel approach.",
+    "destination_info": "London City Airport (LCY) is the only airport physically inside London, with a single terminal in the Royal Docks known for short check-in times and a business-traveller focus. Its 1,500m runway limits it to smaller narrow-body jets.",
+    "vs_alternatives": "The DLR from Canary Wharf to London City Airport is direct and takes about 15–20 minutes for roughly £3–5 — usually faster than a taxi. A taxi makes sense mainly for luggage or late-night arrivals.",
+    "pricing_note": "Around £25–£40 for a saloon car.",
+    "local_tip": "The A13 Canning Town flyover queues at peak times — the A1020 via Silvertown is often a quicker alternative. Canary Wharf's Crossrail Place roof garden and the nearby Museum of London Docklands (free) are both worth a visit."
+  },
+  {
+    "slug": "canary-wharf-to-london-city-taxi",
+    "route_description": "The route heads west via the A1206 and A13 into the City, entering the congestion charge zone. Drivers choose between the A13 and the A11 depending on City traffic.",
+    "journey_times": "Off-peak is 15–25 minutes; rush hour can be 35–50 minutes due to congestion on the A13 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The Jubilee line from Canary Wharf to Bank takes about 10–15 minutes for roughly £2.50–3 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £25–£40 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Canary Wharf's Crossrail Place roof garden and the nearby Museum of London Docklands are both worth a visit."
+  },
+  {
+    "slug": "canary-wharf-to-luton-taxi",
+    "route_description": "The route heads north-west via the A1206 and A11 to the A406 North Circular, then the M1 northbound to Luton. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–130 minutes, particularly on the A11 and the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Canary Wharf to Luton; you would take the Elizabeth Line to Farringdon and change onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £100–£140 for a saloon car.",
+    "local_tip": "The A11 Bow and the A406 North Circular can add 25–30 minutes in the morning peak — for early flights, route via the M25 clockwise and M1 if traffic is heavy. Canary Wharf's Museum of London Docklands is free and genuinely good."
+  },
+  {
+    "slug": "canary-wharf-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A1206 and A13 to the A406 North Circular, then the M11 northbound to Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 55–75 minutes; rush hour can be 85–110 minutes, especially on the A406 and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Canary Wharf to Stansted; you would take the Jubilee line to London Bridge and change onto the Stansted Express, or the Elizabeth Line to Liverpool Street and change. A taxi is door-to-door but more expensive than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £85–£120 for a saloon car.",
+    "local_tip": "The A406 North Circular around Redbridge and the M11 Junction 8 can queue badly — for early flights, allow an extra 30 minutes. Canary Wharf's Crossrail Place roof garden is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "cannon-street-to-gatwick-taxi",
+    "route_description": "From Cannon Street, drivers head south via the A3 and A2 to the M25 anti-clockwise, then the M23 to Gatwick. The route exits the congestion charge zone via the A3 or A2, though Cannon Street is inside the zone boundary.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly around the Blackwall Tunnel, the A2 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "Thameslink from nearby London Bridge to Gatwick is direct and takes about 30–40 minutes for roughly £15–20 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The Blackwall Tunnel northbound has height restrictions and queues badly — for Gatwick, the Rotherhithe Tunnel route via the A2 is often faster after 7am. Cannon Street's London Stone and the nearby St Paul's Cathedral are both worth a look if you have time before departure."
+  },
+  {
+    "slug": "cannon-street-to-heathrow-taxi",
+    "route_description": "The route heads west via the A4 or A40 through the City and along the Embankment or Marylebone Road, entering the congestion charge zone. Drivers may use the A406 North Circular to skirt central congestion.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the A4 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Elizabeth Line from Liverpool Street (a short walk from Cannon Street) to Heathrow is direct and takes about 35–40 minutes for roughly £10–13 — usually faster and cheaper than a taxi. A taxi wins mainly for luggage, early or late flights, or door-to-door convenience.",
+    "pricing_note": "Roughly £70–£100 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A4 Cromwell Road and the M4 Chiswick flyover are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable than the M4. Cannon Street's London Stone is a genuinely mysterious ancient artefact, and St Paul's Cathedral is a short walk away."
+  },
+  {
+    "slug": "cannon-street-to-london-city-taxi",
+    "route_description": "This is a very short central London run within the City, typically via Cannon Street or Queen Victoria Street, entirely within the congestion charge zone. The route is only about 0.5–1 mile.",
+    "journey_times": "Off-peak is 5–10 minutes; rush hour can be 15–25 minutes due to City traffic and road closures.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The District and Circle lines from Cannon Street to Monument or Bank take 2–5 minutes for around £2.50–3 — almost always faster than a taxi. A taxi is only worthwhile with heavy luggage or mobility needs.",
+    "pricing_note": "Roughly £10–£18 for a saloon car, plus the congestion charge where applicable.",
+    "local_tip": "Bishopsgate and Leadenhall Street are frequently closed for construction or events — check before travelling, as diversions can double the journey time. Cannon Street's London Stone and the nearby St Paul's Cathedral are both worth a visit."
+  },
+  {
+    "slug": "cannon-street-to-luton-taxi",
+    "route_description": "The route heads north via the A1 or A10 to the M1 northbound, or via the A406 North Circular to the M1, reaching Luton. It exits the congestion charge zone quickly via the A1 or A10.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "Thameslink from nearby London Bridge or Farringdon to Luton Airport Parkway is direct and takes about 40–50 minutes for roughly £15–20. A taxi is door-to-door but costs significantly more.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A1 Holloway Road and Archway can be slow in the morning peak — the A10 via Kingsland Road is often quicker for reaching the M1. Cannon Street's London Stone is a genuinely mysterious ancient artefact worth a look before departure."
+  },
+  {
+    "slug": "cannon-street-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A12 and M11 northbound to Stansted, or via the A406 North Circular to the M11. It avoids the congestion charge zone once clear of Cannon Street, though Cannon Street itself is inside the zone.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the M11 and the A12.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "The Stansted Express from Liverpool Street (a short walk from Cannon Street) is direct and takes about 50 minutes for roughly £20–25. A taxi is door-to-door but more expensive. Stansted's single terminal makes drop-off straightforward.",
+    "pricing_note": "Roughly £95–£130 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A12 at Hackney Wick and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable than the A12. Cannon Street's London Stone is a genuinely mysterious ancient artefact worth a look before departure."
+  },
+  {
+    "slug": "canonbury-to-gatwick-taxi",
+    "route_description": "From Canonbury in north London, drivers head south via the A1 and A501 to the A2 or A20, then join the M25 southbound to Gatwick. The route exits the congestion charge zone via the A1, though Canonbury is just outside the zone.",
+    "journey_times": "Off-peak is 70–90 minutes; rush hour can be 100–125 minutes, particularly around the Blackwall Tunnel, the A2 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Canonbury to Gatwick; you would take the London Overground to Highbury & Islington and change onto the Victoria line, then change again onto Thameslink. A taxi avoids the changes but costs more than the roughly £25–35 rail fare.",
+    "pricing_note": "Expect roughly £90–£125 for a saloon car.",
+    "local_tip": "The Blackwall Tunnel northbound has height restrictions and queues badly — for Gatwick, the Rotherhithe Tunnel route via the A2 is often faster after 7am. Canonbury's New River Walk and the nearby Union Chapel are both worth a visit."
+  },
+  {
+    "slug": "canonbury-to-heathrow-taxi",
+    "route_description": "The route heads west via the A1 and A406 North Circular to the M4, or via the A40, reaching Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the A406 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Canonbury to Heathrow; you would take the London Overground to Highbury & Islington and change onto the Piccadilly line at King's Cross, or the Elizabeth Line from nearby. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the A40 approach to the M4 are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Canonbury's New River Walk and the nearby Union Chapel are both worth a visit."
+  },
+  {
+    "slug": "canonbury-to-london-city-taxi",
+    "route_description": "The route heads south-east via the A1 and A501 into the City, entering the congestion charge zone. Drivers choose between the A1 and the A10 depending on City traffic.",
+    "journey_times": "Off-peak is 20–30 minutes; rush hour can be 40–55 minutes due to congestion on the A1 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The London Overground from Canonbury to Shoreditch High Street and a short walk to the City takes about 15–20 minutes for roughly £2.50–3 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £30–£45 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Canonbury's New River Walk and the nearby Union Chapel are both worth a visit."
+  },
+  {
+    "slug": "canonbury-to-luton-taxi",
+    "route_description": "The route heads north-west via the A1 and M1 northbound to Luton, or via the A406 North Circular to the M1. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 55–75 minutes; rush hour can be 85–110 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Canonbury to Luton; you would take the London Overground to Highbury & Islington and change onto Thameslink at St Pancras. A taxi avoids the changes but costs more than the roughly £15–25 rail fare.",
+    "pricing_note": "Roughly £75–£110 for a saloon car.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Canonbury's New River Walk and the nearby Union Chapel are both worth a visit."
+  },
+  {
+    "slug": "canonbury-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A1 and A406 North Circular to the M11 northbound, or through the A12, reaching Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, especially on the M11 and the A406.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Canonbury to Stansted; you would take the London Overground to Highbury & Islington and change onto the Victoria line to Liverpool Street, then the Stansted Express. A taxi is door-to-door but more expensive than the roughly £20–25 rail fare.",
+    "pricing_note": "Roughly £95–£130 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable. Canonbury's New River Walk and the nearby Union Chapel are both worth a visit."
+  },
+  {
+    "slug": "canterbury-to-gatwick-taxi",
+    "route_description": "From Canterbury in Kent, drivers head west via the A28 and M2, then the M20 and M26 to the M25 clockwise and M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 1h 20m–1h 40m; rush hour can be 1h 50m–2h 20m, particularly on the M20 and the M25 clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Canterbury to London Victoria and St Pancras, but no direct train to Gatwick; you would change at London onto Thameslink. A taxi avoids the changes but costs more than the roughly £30–40 rail fare.",
+    "pricing_note": "Expect roughly £130–£175 for a saloon car.",
+    "local_tip": "The M20 around Ashford and the M25 clockwise around Junction 5 (M26) can queue badly — allow an extra 25 minutes if travelling after 7am. Canterbury's cathedral and the nearby St Augustine's Abbey are both worth a visit if you have time before departure."
+  },
+  {
+    "slug": "canterbury-to-heathrow-taxi",
+    "route_description": "The route heads west via the A28 and M2, then the M20 and M25 clockwise to the M4 and Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 1h 35m–1h 55m; rush hour can be 2h 05m–2h 35m, particularly on the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is a direct train from Canterbury to London St Pancras, and from there you can change onto the Elizabeth Line or Piccadilly line to Heathrow. There is no direct train to Heathrow; a taxi avoids the changes but costs more than the roughly £35–45 rail fare.",
+    "pricing_note": "Roughly £150–£195 for a saloon car.",
+    "local_tip": "The M20 around Ashford and the M25 clockwise around Junction 5 (M26) can queue badly — allow an extra 30 minutes. Canterbury's cathedral and the nearby St Augustine's Abbey are both worth a visit."
+  }
+]

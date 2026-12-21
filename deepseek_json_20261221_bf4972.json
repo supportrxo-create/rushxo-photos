@@ -1,0 +1,263 @@
+[
+  {
+    "slug": "cardiff-to-heathrow-taxi",
+    "route_description": "From Cardiff in south Wales, drivers head east via the M4 across the Severn Bridge to Heathrow. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 2h 15m–2h 45m; rush hour can be 2h 45m–3h 15m, particularly on the M4 around Newport and the Brynglas Tunnels.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is a direct train from Cardiff Central to London Paddington, and from there you can change onto the Elizabeth Line or Piccadilly line to Heathrow. There is no direct train to Heathrow; a taxi avoids the changes but costs more than the roughly £50–70 rail fare.",
+    "pricing_note": "Roughly £190–£250 for a saloon car.",
+    "local_tip": "The M4 Brynglas Tunnels at Newport are a notorious bottleneck — allow an extra 30 minutes if travelling after 3pm on a Friday. Cardiff's Victorian arcades off St Mary Street have the best independent shops and cafés, away from the stadium crowds."
+  },
+  {
+    "slug": "catford-to-gatwick-taxi",
+    "route_description": "From Catford in south-east London, drivers head south via the A205 and A21 to the M25 anti-clockwise, then the M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 50–65 minutes; rush hour can be 75–95 minutes, particularly on the A205 and the M25 anti-clockwise around Junction 6.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Catford to London Bridge, but no direct train to Gatwick; you would change at London Bridge onto Thameslink. A taxi is door-to-door but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Expect roughly £65–£95 for a saloon car.",
+    "local_tip": "The A205 South Circular around Catford and the M25 Junction 6 (Godstone) can queue badly — allow an extra 20 minutes. Catford's Mountsfield Park and the nearby Horniman Museum (free) are both worth a visit."
+  },
+  {
+    "slug": "catford-to-heathrow-taxi",
+    "route_description": "The route heads west via the A205 and A23 to the A3 and M3, then the M25 clockwise to the M4 and Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, particularly on the A23 and the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Catford to Heathrow; you would take the Southeastern service to London Bridge and change onto the Elizabeth Line or Piccadilly line. A taxi is door-to-door but costs more than the roughly £10–15 rail fare.",
+    "pricing_note": "Roughly £80–£110 for a saloon car.",
+    "local_tip": "The A23 around Streatham and the M25 clockwise around Junction 10 (A3) are frequent blackspots — allow an extra 20 minutes for an early flight. Catford's Horniman Museum, with its free museum and gardens, is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "catford-to-london-city-taxi",
+    "route_description": "The route heads north-west via the A205 and A2 into the City, entering the congestion charge zone. Drivers choose between the A2 and the A21 depending on City traffic.",
+    "journey_times": "Off-peak is 30–45 minutes; rush hour can be 55–75 minutes due to congestion on the A2 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "There is a direct train from Catford to London Bridge, taking about 15–20 minutes for roughly £4–6, but London Bridge is not the City. A taxi is door-to-door but costs significantly more; the rail option requires a short walk or Tube change.",
+    "pricing_note": "Roughly £40–£60 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Catford's Horniman Museum, with its free museum and gardens, is a genuinely good pre-City stop."
+  },
+  {
+    "slug": "catford-to-luton-taxi",
+    "route_description": "The route heads north-west via the A205 and A23 to the A406 North Circular, then the M1 northbound to Luton. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 80–100 minutes; rush hour can be 110–140 minutes, particularly on the A23 and the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Catford to Luton; you would take the Southeastern service to London Bridge and change onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £105–£145 for a saloon car.",
+    "local_tip": "The A23 around Streatham and the A406 North Circular can add 25–30 minutes in the morning peak — for early flights, route via the M25 clockwise and M1 if traffic is heavy. Catford's Horniman Museum is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "catford-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A205 and A2 to the A406 North Circular, then the M11 northbound to Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 90–110 minutes; rush hour can be 120–150 minutes, especially on the A406 and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Catford to Stansted; you would take the Southeastern service to London Bridge and change onto the Stansted Express. A taxi is door-to-door but considerably more expensive than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £120–£160 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, allow an extra 30 minutes. Catford's Horniman Museum is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "charing-cross-to-gatwick-taxi",
+    "route_description": "From Charing Cross, drivers head south via the A3217 and A3 to the M25 anti-clockwise, then the M23 to Gatwick. The route enters the congestion charge zone at the start, though it exits via the A3 quickly.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly on the A3 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "Thameslink from nearby London Bridge to Gatwick is direct and takes about 30–40 minutes for roughly £15–20 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A3 around Wandsworth and the M25 Junction 8 (Reigate) can queue badly — allow an extra 20 minutes. Charing Cross's Trafalgar Square and the nearby National Gallery (free) are both worth a visit if you have time before departure."
+  },
+  {
+    "slug": "charing-cross-to-heathrow-taxi",
+    "route_description": "The route heads west via the A4 or A40 through central London to the M4 and Heathrow. It enters the congestion charge zone if routed through central London, though drivers often use the A406 North Circular to avoid it.",
+    "journey_times": "Off-peak is 45–65 minutes; rush hour can be 75–100 minutes, especially on the A4 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Elizabeth Line from Tottenham Court Road (a short walk from Charing Cross) to Heathrow is direct and takes about 30–35 minutes for roughly £10–13 — usually faster and cheaper than a taxi. A taxi wins mainly for luggage, early or late flights, or door-to-door convenience.",
+    "pricing_note": "Roughly £60–£90 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A4 Cromwell Road and the M4 Chiswick flyover are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Charing Cross's Trafalgar Square and the nearby National Gallery are both good pre-flight stops."
+  },
+  {
+    "slug": "charing-cross-to-london-city-taxi",
+    "route_description": "The route heads east via the A4 to the Strand or the A40 to Marylebone Road, entering the congestion charge zone. Drivers choose between the two depending on City traffic.",
+    "journey_times": "Off-peak is 15–25 minutes; rush hour can be 35–50 minutes due to congestion on the A4 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The District and Circle lines from Embankment to Monument or Bank take about 10–15 minutes for roughly £2.50–3 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £25–£40 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Charing Cross's Trafalgar Square and the nearby National Gallery are both worth a visit."
+  },
+  {
+    "slug": "charing-cross-to-luton-taxi",
+    "route_description": "The route heads north via the A400 and A41 to the M1 northbound, or via the A406 North Circular to the M1. It exits the congestion charge zone via the A400, though Charing Cross is inside the zone boundary.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "Thameslink from nearby London Bridge or Farringdon to Luton Airport Parkway is direct and takes about 40–50 minutes for roughly £15–20. A taxi is door-to-door but costs significantly more.",
+    "pricing_note": "Roughly £90–£125 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Charing Cross's Trafalgar Square and the nearby National Gallery are both good pre-flight stops."
+  },
+  {
+    "slug": "charing-cross-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A4 and A406 North Circular to the M11 northbound, or through the A12, reaching Stansted. It exits the congestion charge zone via the A4, though Charing Cross is inside the zone boundary.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, especially on the M11 and the A406.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "The Stansted Express from Liverpool Street (a short Tube ride from Charing Cross) is direct and takes about 50 minutes for roughly £20–25. A taxi is door-to-door but considerably more expensive.",
+    "pricing_note": "Roughly £95–£130 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable. Charing Cross's Trafalgar Square and the nearby National Gallery are both good pre-flight stops."
+  },
+  {
+    "slug": "chatham-to-gatwick-taxi",
+    "route_description": "From Chatham in Kent, drivers head west via the A2 and M2 to the M20 and M26, then the M25 clockwise and M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, particularly on the M20 and the M25 clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Chatham to London Victoria, but no direct train to Gatwick; you would change at London onto Thameslink or Southern. A taxi avoids the changes but costs more than the roughly £25–35 rail fare.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car.",
+    "local_tip": "The M20 around Maidstone and the M25 clockwise around Junction 5 (M26) can queue badly — allow an extra 25 minutes if travelling after 7am. Chatham's Historic Dockyard is a genuinely good pre-flight stop if you have time."
+  },
+  {
+    "slug": "chatham-to-heathrow-taxi",
+    "route_description": "The route heads west via the A2 and M2 to the M20 and M25 clockwise, then the M4 to Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–130 minutes, particularly on the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Chatham to Heathrow; you would take the Southeastern service to London Victoria and change onto the District or Piccadilly line. A taxi is door-to-door but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £100–£135 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 5 (M26) and Junction 15 (M4) can queue badly — allow an extra 25 minutes for an early flight. Chatham's Historic Dockyard is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "chatham-to-london-city-taxi",
+    "route_description": "The route heads west via the A2 and A200 into the City, entering the congestion charge zone. Drivers choose between the A2 and the A20 depending on City traffic.",
+    "journey_times": "Off-peak is 45–60 minutes; rush hour can be 70–90 minutes due to congestion on the A2 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "There is a direct train from Chatham to London Victoria, taking about 45–50 minutes for roughly £12–18, but Victoria is not the City. A taxi is door-to-door but costs significantly more; the rail option requires a Tube change.",
+    "pricing_note": "Roughly £60–£85 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Chatham's Historic Dockyard is a genuinely good pre-City stop."
+  },
+  {
+    "slug": "chatham-to-stansted-taxi",
+    "route_description": "The route heads north-west via the A2 and M2 to the M25 clockwise, then the M11 northbound to Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 80–100 minutes; rush hour can be 110–140 minutes, especially on the M25 clockwise and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Chatham to Stansted; you would take the Southeastern service to London and change onto the Stansted Express. A taxi is door-to-door but considerably more expensive than the roughly £30–40 rail fare.",
+    "pricing_note": "Roughly £115–£155 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 5 (M26) and Junction 23 (South Mimms) can queue badly — for early flights, allow an extra 30 minutes. Chatham's Historic Dockyard is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "chelmsford-to-gatwick-taxi",
+    "route_description": "From Chelmsford in Essex, drivers head south via the A12 and M25 anti-clockwise, then the M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 110–135 minutes, particularly on the A12 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Chelmsford to London Liverpool Street, but no direct train to Gatwick; you would change at London onto Thameslink. A taxi avoids the changes but costs more than the roughly £25–35 rail fare.",
+    "pricing_note": "Expect roughly £100–£135 for a saloon car.",
+    "local_tip": "The A12 around Chelmsford and the M25 anti-clockwise around Junction 28 (A12) can queue badly — allow an extra 25 minutes if travelling after 7am. Chelmsford's Hylands House and the nearby Chelmsford Museum are both worth a visit."
+  },
+  {
+    "slug": "chelmsford-to-heathrow-taxi",
+    "route_description": "The route heads south-west via the A12 and M25 clockwise, then the M4 to Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 70–90 minutes; rush hour can be 100–125 minutes, particularly on the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is a direct train from Chelmsford to London Liverpool Street, and from there you can change onto the Elizabeth Line to Heathrow. There is no direct train to Heathrow; a taxi avoids the changes but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £90–£125 for a saloon car.",
+    "local_tip": "The A12 around Chelmsford and the M25 clockwise around Junction 28 (A12) can queue badly — allow an extra 25 minutes for an early flight. Chelmsford's Hylands House is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "chelmsford-to-london-city-taxi",
+    "route_description": "The route heads south-west via the A12 and A11 into the City, entering the congestion charge zone. Drivers choose between the A12 and the A11 depending on City traffic.",
+    "journey_times": "Off-peak is 45–60 minutes; rush hour can be 70–90 minutes due to congestion on the A12 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "There is a direct train from Chelmsford to London Liverpool Street, taking about 35–40 minutes for roughly £10–15, but Liverpool Street is not quite the City. A taxi is door-to-door but costs significantly more; the rail option requires a short walk or Tube change.",
+    "pricing_note": "Roughly £60–£85 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Chelmsford's Hylands House and the nearby Chelmsford Museum are both worth a visit."
+  },
+  {
+    "slug": "chelmsford-to-luton-taxi",
+    "route_description": "The route heads north-west via the A12 and M25 clockwise, then the M1 northbound to Luton. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 90–110 minutes; rush hour can be 120–150 minutes, particularly on the M25 clockwise and the M1.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Chelmsford to Luton; you would take the Greater Anglia service to London Liverpool Street and change onto Thameslink. A taxi avoids the changes but costs significantly more than the roughly £30–40 rail fare.",
+    "pricing_note": "Roughly £120–£160 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 28 (A12) and Junction 23 (South Mimms) can queue badly — allow an extra 30 minutes for an early flight. Chelmsford's Hylands House is a genuinely good pre-flight stop."
+  },
+  {
+    "slug": "chelmsford-to-stansted-taxi",
+    "route_description": "The route heads north via the A12 and A130 to Stansted, or via the A414 and M11. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 30–40 minutes; rush hour can be 45–60 minutes, particularly on the A12 and the A130.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Chelmsford to Stansted; you would take the Greater Anglia service to London Liverpool Street and change onto the Stansted Express, or take the A130 bus. A taxi is door-to-door but more expensive than the roughly £15–25 rail fare.",
+    "pricing_note": "Roughly £55–£80 for a saloon car.",
+    "local_tip": "The A12 around Chelmsford and the A130 can queue badly — allow an extra 15 minutes for an early flight. Chelmsford's Hylands House and the nearby Chelmsford Museum are both worth a visit."
+  },
+  {
+    "slug": "chelsea-to-gatwick-taxi",
+    "route_description": "From Chelsea, drivers head south via the A3217 and A3 to the M25 anti-clockwise, then the M23 to Gatwick. The route enters the congestion charge zone at the start, though it exits via the A3 quickly.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly on the A3 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Chelsea to Gatwick; you would take the District line to Victoria and change onto Southern or Thameslink. A taxi avoids the change and luggage haul but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A3 around Wandsworth and the M25 Junction 8 (Reigate) can queue badly — allow an extra 20 minutes. Chelsea's King's Road and the nearby Chelsea Physic Garden are both worth a visit if you have time before departure."
+  },
+  {
+    "slug": "chelsea-to-heathrow-taxi",
+    "route_description": "The route heads west via the A4 or A40 to the M4 and Heathrow. It enters the congestion charge zone if routed through central London, though drivers often use the A406 North Circular to avoid it.",
+    "journey_times": "Off-peak is 40–55 minutes; rush hour can be 65–90 minutes, especially on the A4 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Elizabeth Line from Paddington (a short walk from Chelsea) to Heathrow is direct and takes about 25–30 minutes for roughly £10–13 — usually faster and cheaper than a taxi. A taxi wins mainly for luggage, early or late flights, or door-to-door convenience.",
+    "pricing_note": "Roughly £55–£85 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A4 Cromwell Road and the M4 Chiswick flyover are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Chelsea's King's Road and the nearby Chelsea Physic Garden are both good pre-flight stops."
+  },
+  {
+    "slug": "chelsea-to-london-city-airport-taxi",
+    "route_description": "This is a short eastbound run via the A3217 and A13 to the Royal Docks, avoiding the congestion charge zone once clear of Chelsea. The A1020 and Connaught Road roundabout form the final approach.",
+    "journey_times": "Off-peak is 35–50 minutes; rush hour can be 55–75 minutes, especially on the A13 and around the Blackwall Tunnel approach.",
+    "destination_info": "London City Airport (LCY) is the only airport physically inside London, with a single terminal in the Royal Docks known for short check-in times and a business-traveller focus. Its 1,500m runway limits it to smaller narrow-body jets.",
+    "vs_alternatives": "There is no direct train from Chelsea to LCY; you would take the District line to Bank and change onto the DLR, or the Victoria line to Green Park and change onto the Jubilee to Canary Wharf. A taxi is simpler with luggage, but the rail route is roughly £5–8.",
+    "pricing_note": "Around £45–£70 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A13 Canning Town flyover queues at peak times — the A1020 via Silvertown is often a quicker alternative. Chelsea's King's Road and the nearby Chelsea Physic Garden are both worth a visit."
+  },
+  {
+    "slug": "chelsea-to-london-city-taxi",
+    "route_description": "The route heads east via the A4 to the Strand or the A40 to Marylebone Road, entering the congestion charge zone. Drivers choose between the two depending on City traffic.",
+    "journey_times": "Off-peak is 25–35 minutes; rush hour can be 45–65 minutes due to congestion on the A4 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The District and Circle lines from Sloane Square to Monument or Bank take about 15–20 minutes for roughly £2.50–3 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £35–£55 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Chelsea's King's Road and the nearby Chelsea Physic Garden are both worth a visit."
+  },
+  {
+    "slug": "chelsea-to-luton-taxi",
+    "route_description": "The route heads north via the A4 and A41 to the M1 northbound, or via the A406 North Circular to the M1. It exits the congestion charge zone via the A4, though Chelsea is inside the zone boundary.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Chelsea to Luton; you would take the District line to Victoria and change onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £15–25 rail fare.",
+    "pricing_note": "Roughly £90–£125 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Chelsea's King's Road and the nearby Chelsea Physic Garden are both good pre-flight stops."
+  },
+  {
+    "slug": "chelsea-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A4 and A406 North Circular to the M11 northbound, or through the A12, reaching Stansted. It exits the congestion charge zone via the A4, though Chelsea is inside the zone boundary.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–135 minutes, especially on the M11 and the A406.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Chelsea to Stansted; you would take the District line to Liverpool Street and change onto the Stansted Express. A taxi is door-to-door but considerably more expensive than the roughly £20–25 rail fare.",
+    "pricing_note": "Roughly £105–£145 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable. Chelsea's King's Road and the nearby Chelsea Physic Garden are both good pre-flight stops."
+  },
+  {
+    "slug": "cheshunt-to-gatwick-taxi",
+    "route_description": "From Cheshunt in Hertfordshire, drivers head south via the A10 and M25 anti-clockwise, then the M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–130 minutes, particularly on the M25 anti-clockwise between Junctions 25 and 12.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Cheshunt to London Liverpool Street, but no direct train to Gatwick; you would change at London onto Thameslink. A taxi avoids the changes but costs more than the roughly £25–35 rail fare.",
+    "pricing_note": "Expect roughly £100–£135 for a saloon car.",
+    "local_tip": "The M25 anti-clockwise around Junction 25 (A10) and Junction 23 (South Mimms) can queue badly — allow an extra 25 minutes if travelling after 7am. Cheshunt's Lee Valley Park and the nearby Waltham Abbey are both worth a visit."
+  },
+  {
+    "slug": "cheshunt-to-heathrow-taxi",
+    "route_description": "The route heads south-west via the A10 and M25 clockwise, then the M4 to Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, particularly on the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Cheshunt to Heathrow; you would take the Greater Anglia service to London Liverpool Street and change onto the Elizabeth Line. A taxi is door-to-door but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £80–£110 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 25 (A10) and Junction 15 (M4) can queue badly — allow an extra 20 minutes for an early flight. Cheshunt's Lee Valley Park is a genuinely good pre-flight walk."
+  },
+  {
+    "slug": "cheshunt-to-london-city-taxi",
+    "route_description": "The route heads south via the A10 and A11 into the City, entering the congestion charge zone. Drivers choose between the A10 and the A1 depending on City traffic.",
+    "journey_times": "Off-peak is 40–55 minutes; rush hour can be 65–85 minutes due to congestion on the A10 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "There is a direct train from Cheshunt to London Liverpool Street, taking about 25–30 minutes for roughly £6–9, but Liverpool Street is not quite the City. A taxi is door-to-door but costs significantly more; the rail option requires a short walk or Tube change.",
+    "pricing_note": "Roughly £55–£80 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Cheshunt's Lee Valley Park and the nearby Waltham Abbey are both worth a visit."
+  }
+]

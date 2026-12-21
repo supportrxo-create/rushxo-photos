@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "aylesbury-to-stansted-taxi",
+    "route_description": "From Aylesbury, drivers head east via the A418 and A505 to the M1, or via the A41 and M25 clockwise to the M11 northbound, reaching Stansted. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 90–110 minutes; rush hour can be 120–150 minutes, particularly on the M25 clockwise and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Aylesbury to Stansted; you would take Chiltern Railways to London Marylebone and change onto the Stansted Express. A taxi is door-to-door but considerably more expensive than the roughly £35–45 rail fare.",
+    "pricing_note": "Roughly £125–£165 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 23 (South Mimms) is a notorious bottleneck — for early flights, allow an extra 30 minutes. Aylesbury's Waterside Theatre and the Roald Dahl Children's Gallery are both worth a look if you have time before departure."
+  },
+  {
+    "slug": "balham-to-gatwick-taxi",
+    "route_description": "From Balham, drivers head south via the A24 and A217 to the M25 anti-clockwise, then the M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 50–65 minutes; rush hour can be 75–95 minutes, particularly on the A24 and the M25 anti-clockwise around Junction 8.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Balham to Gatwick, operated by Southern, taking about 35–45 minutes for roughly £10–15. A taxi is door-to-door but costs several times the rail fare; the train is usually the better choice unless you have heavy luggage or are travelling in a group.",
+    "pricing_note": "Expect roughly £65–£95 for a saloon car.",
+    "local_tip": "The A24 around Tooting and the M25 Junction 8 (Reigate) can queue badly — allow an extra 20 minutes. Balham's Bedford Hill has a strong independent restaurant scene, and the nearby Tooting Bec Lido is one of the largest freshwater outdoor pools in Europe."
+  },
+  {
+    "slug": "balham-to-heathrow-taxi",
+    "route_description": "The route heads west via the A214 and A3 to the A316 and M3, then the M25 clockwise to the M4 and Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–65 minutes; rush hour can be 75–100 minutes, particularly on the A3 and the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Balham to Heathrow; you would take the Northern line to Paddington or the District line to Hammersmith and change onto the Piccadilly or Elizabeth line. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The A3 Tibbet's Corner and the M25 clockwise around Junction 10 (A3) are frequent blackspots — allow an extra 20 minutes for an early flight. Balham's Weir Road industrial estate has been converted into a cluster of independent breweries and food producers, a genuinely local alternative to the tourist pubs."
+  },
+  {
+    "slug": "balham-to-london-city-taxi",
+    "route_description": "The route heads north-east via the A24 and A3 into the City, entering the congestion charge zone. Drivers choose between the A24/A3 and the A23/A202 depending on City traffic.",
+    "journey_times": "Off-peak is 35–50 minutes; rush hour can be 60–80 minutes due to congestion on the A24 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "There is no direct Tube from Balham to the City without a change; you would take the Northern line to Bank or Moorgate, which is direct from Balham and takes about 25–30 minutes for roughly £3–4. That is almost always faster than a taxi.",
+    "pricing_note": "Roughly £45–£70 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Balham's Soho Theatre-style small venues and the Bedford pub's comedy nights make it a good base for an evening in south London before a City meeting."
+  },
+  {
+    "slug": "balham-to-luton-taxi",
+    "route_description": "The route heads north via the A24 and A3 to the A406 North Circular, then the M1 northbound to Luton. It exits the congestion charge zone via the A3, though Balham itself is outside the zone.",
+    "journey_times": "Off-peak is 75–95 minutes; rush hour can be 105–130 minutes, particularly on the A3 and the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Balham to Luton; you would take the Northern line to King's Cross and change onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £100–£140 for a saloon car.",
+    "local_tip": "The A3 around Wandsworth and the A406 North Circular can add 20–25 minutes in the morning peak — for early flights, route via the M25 clockwise and M1 if traffic is heavy. Balham's Tooting Bec Lido, open from May to September, is a 30-metre outdoor pool that locals swear by for an early-morning swim before a flight."
+  },
+  {
+    "slug": "balham-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A24 and A3 to the A406 North Circular, then the M11 northbound to Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 85–105 minutes; rush hour can be 115–145 minutes, especially on the A406 and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Balham to Stansted; you would take the Northern line to Liverpool Street and change onto the Stansted Express. A taxi is door-to-door but considerably more expensive than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £115–£155 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross is a notorious bottleneck — for early flights, allow an extra 30 minutes. Balham's Bedford Hill and Hildreth Street market are good for a pre-flight breakfast; Hildreth Street runs Tuesday to Saturday and is much cheaper than airport food."
+  },
+  {
+    "slug": "bank-to-gatwick-taxi",
+    "route_description": "From Bank, drivers head south via the A3 or A2 through the City and Southwark, then join the M25 southbound to Gatwick. The route exits the congestion charge zone quickly via the A3 or A2, though Bank itself is inside the zone.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 100–125 minutes, particularly around the Blackwall Tunnel, the A2 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "Thameslink from London Bridge (a short walk from Bank) to Gatwick is direct and takes about 30–40 minutes for roughly £15–20 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The Blackwall Tunnel northbound has height restrictions and queues badly — for Gatwick, the Rotherhithe Tunnel route via the A2 is often faster after 7am. Bank's Leadenhall Market and the nearby Royal Exchange are among the City's most photogenic spots, and the market is a good place to wait if you are early."
+  },
+  {
+    "slug": "bank-to-heathrow-taxi",
+    "route_description": "The route heads west via the A4 or A40 through the City and along the Embankment or Marylebone Road, entering the congestion charge zone. Drivers may use the A406 North Circular to skirt central congestion.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the A4 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "The Elizabeth Line from Liverpool Street (a short walk from Bank) to Heathrow is direct and takes about 35–40 minutes for roughly £10–13 — usually faster and cheaper than a taxi. A taxi wins mainly for luggage, early or late flights, or door-to-door convenience.",
+    "pricing_note": "Roughly £70–£100 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A4 Cromwell Road and the M4 Chiswick flyover are frequent blackspots — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable than the M4. Bank's St Mary Woolnoth church, designed by Nicholas Hawksmoor, is one of the City's finest baroque interiors and free to visit."
+  },
+  {
+    "slug": "bank-to-london-city-airport-taxi",
+    "route_description": "This is a short eastbound run via the A13 and A1020 to the Royal Docks, avoiding the congestion charge zone once clear of Bank. The A13 Canning Town flyover and Connaught Road roundabout form the final approach.",
+    "journey_times": "Off-peak is 25–35 minutes; rush hour can be 45–60 minutes, especially on the A13 and around the Blackwall Tunnel approach.",
+    "destination_info": "London City Airport (LCY) is the only airport physically inside London, with a single terminal in the Royal Docks known for short check-in times and a business-traveller focus. Its 1,500m runway limits it to smaller narrow-body jets.",
+    "vs_alternatives": "The DLR from Bank to London City Airport is direct and takes about 20–25 minutes for roughly £4–6 — usually faster than a taxi. A taxi makes sense mainly for luggage or late-night arrivals. LCY's small size means you can arrive 45–60 minutes before departure on many flights.",
+    "pricing_note": "Around £35–£55 for a saloon car.",
+    "local_tip": "The A13 Canning Town flyover queues at peak times — the A1020 via Silvertown is often a quicker alternative for the airport. Bank's St Margaret Lothbury church and the nearby Guildhall are free to visit and among the City's hidden corners."
+  },
+  {
+    "slug": "bank-to-london-city-taxi",
+    "route_description": "This is a very short central London run within the City, typically via Bishopsgate or Cornhill, entirely within the congestion charge zone. The route is only about 0.5–1 mile.",
+    "journey_times": "Off-peak is 5–10 minutes; rush hour can be 15–25 minutes due to City traffic and road closures.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The Circle, District and Metropolitan lines from Bank to Liverpool Street or Moorgate are direct and take 3–5 minutes for around £2.50–3 — almost always faster than a taxi. A taxi is only worthwhile with heavy luggage or mobility needs.",
+    "pricing_note": "Roughly £10–£18 for a saloon car, plus the congestion charge where applicable.",
+    "local_tip": "Bishopsgate and Leadenhall Street are frequently closed for construction or events — check before travelling, as diversions can double the journey time. Bank's Royal Exchange and the Bank of England Museum, which is free and includes a real gold bar you can lift, are both worth a visit."
+  },
+  {
+    "slug": "bank-to-luton-taxi",
+    "route_description": "The route heads north via the A1 or A10 to the M1 northbound, or via the A406 North Circular to the M1, reaching Luton. It exits the congestion charge zone quickly via the A1 or A10.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, particularly on the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "Thameslink from Farringdon (a short walk from Bank) to Luton Airport Parkway is direct and takes about 40–50 minutes for roughly £15–20. A taxi is door-to-door but costs significantly more.",
+    "pricing_note": "Expect roughly £85–£120 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A1 Holloway Road and Archway can be slow in the morning peak — the A10 via Kingsland Road is often quicker for reaching the M1. Bank's St Paul's Cathedral is a short walk away, and climbing to the Whispering Gallery (when open) is a genuinely memorable pre-flight stop."
+  },
+  {
+    "slug": "bank-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A12 and M11 northbound to Stansted, or via the A406 North Circular to the M11. It avoids the congestion charge zone once clear of Bank, though Bank itself is inside the zone.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the M11 and the A12.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "The Stansted Express from Liverpool Street (a short walk from Bank) is direct and takes about 50 minutes for roughly £20–25. A taxi is door-to-door but more expensive. Stansted's single terminal makes drop-off straightforward.",
+    "pricing_note": "Roughly £95–£130 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A12 at Hackney Wick and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable than the A12. Bank's Tower of London and Tower Bridge are both within walking distance, and the Tower's Crown Jewels are worth the queue if you have a spare hour."
+  },
+  {
+    "slug": "barbican-to-london-city-airport-taxi",
+    "route_description": "From the Barbican, drivers head east via the A1210 and A13 to the Royal Docks, avoiding the congestion charge zone once clear of the City. The A1020 and Connaught Road roundabout form the final approach.",
+    "journey_times": "Off-peak is 25–35 minutes; rush hour can be 45–60 minutes, especially on the A13 and around the Blackwall Tunnel approach.",
+    "destination_info": "London City Airport (LCY) is the only airport physically inside London, with a single terminal in the Royal Docks known for short check-in times and a business-traveller focus. Its 1,500m runway limits it to smaller narrow-body jets.",
+    "vs_alternatives": "The DLR from nearby Moorgate or Bank to London City Airport is direct and takes about 20–25 minutes for roughly £4–6 — usually faster than a taxi. A taxi makes sense mainly for luggage or late-night arrivals.",
+    "pricing_note": "Around £35–£55 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A13 Canning Town flyover queues at peak times — the A1020 via Silvertown is often a quicker alternative. The Barbican Estate's brutalist architecture divides opinion, but its Conservatory (a free tropical garden) and the Barbican Arts Centre's programme of theatre and music are genuinely world-class."
+  },
+  {
+    "slug": "barking-and-dagenham-to-gatwick-taxi",
+    "route_description": "From Barking and Dagenham, drivers head south via the A13 and A406 to the Blackwall Tunnel or Rotherhithe Tunnel, then the A2 and M25 southbound to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 100–125 minutes, particularly around the Blackwall Tunnel, the A2 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Barking to Gatwick; you would take the District line to Blackfriars or London Bridge and change onto Thameslink. A taxi avoids the change and luggage haul but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Expect roughly £95–£130 for a saloon car.",
+    "local_tip": "The Blackwall Tunnel northbound has height restrictions and queues badly — for Gatwick, the Rotherhithe Tunnel route via the A2 is often faster after 7am. Barking's Eastbury Manor House, a National Trust property, is a rare surviving Elizabethan gentry house in east London."
+  },
+  {
+    "slug": "barking-and-dagenham-to-heathrow-taxi",
+    "route_description": "The route heads west via the A13 and A406 North Circular to the A40 and M4, or via the M25 clockwise, reaching Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 55–75 minutes; rush hour can be 85–110 minutes, especially on the A13, A406 and M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Barking to Heathrow; you would take the District line to Hammersmith and change onto the Piccadilly line, or the Elizabeth Line from nearby Ilford. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £70–£100 for a saloon car.",
+    "local_tip": "The A13 Canning Town flyover and the A406 North Circular around Redbridge can add 20–25 minutes in the morning peak — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Barking's Abbey Ruins, a 7th-century abbey site, are a peaceful and genuinely historic spot away from the traffic."
+  },
+  {
+    "slug": "barking-and-dagenham-to-london-city-taxi",
+    "route_description": "The route heads west via the A13 and A1203 into the City, entering the congestion charge zone. Drivers choose between the A13 and the A11 depending on City traffic.",
+    "journey_times": "Off-peak is 30–45 minutes; rush hour can be 55–75 minutes due to congestion on the A13 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The District and Hammersmith & City lines from Barking to Aldgate or Bank take about 25–30 minutes for roughly £3–4 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £45–£70 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Barking Market, open Monday to Saturday, is one of east London's largest street markets and considerably cheaper than anything in the City."
+  },
+  {
+    "slug": "barking-and-dagenham-to-luton-taxi",
+    "route_description": "The route heads north-west via the A406 North Circular to the M1 northbound, or via the M25 clockwise, reaching Luton. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 70–90 minutes; rush hour can be 100–125 minutes, particularly on the A406 and the M1 northbound.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Barking to Luton; you would take the District line to King's Cross and change onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £95–£130 for a saloon car.",
+    "local_tip": "The A406 North Circular around Redbridge and Brent Cross can add 25–30 minutes in the morning peak — for early flights, route via the M25 clockwise and M1 if traffic is heavy. Barking's Valence House Museum, in a 17th-century manor house, is free and tells the history of Dagenham's former Ford factory."
+  },
+  {
+    "slug": "barking-and-dagenham-to-stansted-taxi",
+    "route_description": "The route heads north-east via the A12 and M11 northbound to Stansted, or via the A406 North Circular to the M11. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the M11 and the A12.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Barking to Stansted; you would take the District line to Liverpool Street and change onto the Stansted Express. A taxi is door-to-door but more expensive than the roughly £20–25 rail fare.",
+    "pricing_note": "Roughly £85–£115 for a saloon car.",
+    "local_tip": "The A12 at Hackney Wick and the M11 Junction 8 can queue badly — for early flights, the A406 to the M11 is usually more reliable than the A12. Barking's Eastbury Manor House and the nearby Abbey Ruins make a good half-day if you have time before departure."
+  },
+  {
+    "slug": "barnet-to-gatwick-taxi",
+    "route_description": "From Barnet, drivers head south via the A1 or A41 to the M25 anti-clockwise, then the M23 to Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 80–100 minutes; rush hour can be 110–140 minutes, particularly on the M25 anti-clockwise between Junctions 16 and 12.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is no direct train from Barnet to Gatwick; you would take the Northern line to London Bridge and change onto Thameslink. A taxi avoids the change but costs more than the roughly £25–35 rail fare.",
+    "pricing_note": "Expect roughly £110–£150 for a saloon car.",
+    "local_tip": "The M25 anti-clockwise between Junctions 16 and 12 is a notorious bottleneck — allow an extra 25 minutes if travelling after 7am. Barnet's High Street has a good independent shop scene, and the nearby Barnet Museum is free and covers the area's role in the Wars of the Roses."
+  },
+  {
+    "slug": "barnet-to-heathrow-taxi",
+    "route_description": "The route heads south-west via the A1 and A406 North Circular to the M4, or via the M25 clockwise, reaching Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 50–70 minutes; rush hour can be 80–105 minutes, especially on the A406 and the M4 approach.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Barnet to Heathrow; you would take the Northern line to King's Cross and change onto the Piccadilly line, or use the Elizabeth Line from nearby. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the A1 can add 20–25 minutes in the morning peak — for Terminal 5, the M25 clockwise to Junction 14 is often more reliable. Barnet's Monken Hadley Common and the nearby Trent Park are good green escapes before a long flight."
+  },
+  {
+    "slug": "barnet-to-london-city-taxi",
+    "route_description": "The route heads south via the A1 or A41 into the City, entering the congestion charge zone. Drivers choose between the A1 and the A41 depending on City traffic.",
+    "journey_times": "Off-peak is 35–50 minutes; rush hour can be 60–80 minutes due to congestion on the A1 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The Northern line from High Barnet to Bank is direct and takes about 35–40 minutes for roughly £4–5 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £50–£75 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Barnet's historic High Street and the nearby Barnet Fair, one of England's oldest fairs, date back to 1585."
+  },
+  {
+    "slug": "barnet-to-luton-taxi",
+    "route_description": "The route heads north-west via the A1 and M25 clockwise to the M1 northbound, reaching Luton. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–60 minutes; rush hour can be 70–90 minutes, particularly on the M1 northbound between Junctions 4 and 10.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Barnet to Luton; you would take the Northern line to King's Cross and change onto Thameslink. A taxi avoids the change but costs more than the roughly £15–25 rail fare.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The M1 Junction 10 roundabout is a notorious bottleneck — for early-morning flights, leave 15 minutes earlier than you think you need to. Barnet's Greenhill Gardens and the nearby King George's Fields are pleasant green spaces for a pre-flight walk."
+  },
+  {
+    "slug": "barnet-to-stansted-taxi",
+    "route_description": "The route heads east via the A1 and A406 North Circular to the M11 northbound, or via the M25 clockwise, reaching Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 65–85 minutes; rush hour can be 95–120 minutes, especially on the A406 and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Barnet to Stansted; you would take the Northern line to Liverpool Street and change onto the Stansted Express. A taxi is door-to-door but more expensive than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £100–£135 for a saloon car.",
+    "local_tip": "The A406 North Circular around Brent Cross and the M11 Junction 8 can queue badly — for early flights, the M25 clockwise to the M11 is often more reliable. Barnet's Museum and the nearby RAF Museum London in Colindale (free) are both worth a detour."
+  },
+  {
+    "slug": "basildon-to-gatwick-taxi",
+    "route_description": "From Basildon in Essex, drivers head south via the A127 and A406 to the Blackwall Tunnel or Dartford Crossing, then the M25 clockwise to the M23 and Gatwick. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 70–90 minutes; rush hour can be 105–130 minutes, particularly around the Dartford Crossing and the M25 clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Basildon to London Fenchurch Street, and from there you can change onto Thameslink to Gatwick. There is no direct train to Gatwick; a taxi avoids the two changes but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Expect roughly £100–£135 for a saloon car.",
+    "local_tip": "The Dartford Crossing can queue badly at peak times — allow an extra 25 minutes. Basildon's Wat Tyler Country Park, on the site of a former explosives factory, is a genuinely good green space with a free museum."
+  },
+  {
+    "slug": "basildon-to-heathrow-taxi",
+    "route_description": "The route heads west via the A127 and M25 clockwise, then the M4 to Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 60–80 minutes; rush hour can be 90–115 minutes, especially on the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Basildon to Heathrow; you would take the c2c to London Fenchurch Street and change onto the Elizabeth Line or Piccadilly line. A taxi is door-to-door but costs more than the roughly £20–30 rail fare.",
+    "pricing_note": "Roughly £80–£110 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 15 (M4) is a frequent bottleneck — allow an extra 20 minutes for an early flight. Basildon's Eastgate shopping centre and the nearby Festival Leisure Park are convenient pre-flight stops, but the town's real charm is its 1960s New Town architecture."
+  },
+  {
+    "slug": "basildon-to-london-city-taxi",
+    "route_description": "The route heads west via the A127 and A13 into the City, entering the congestion charge zone. Drivers choose between the A127/A13 and the A12 depending on City traffic.",
+    "journey_times": "Off-peak is 40–55 minutes; rush hour can be 65–85 minutes due to congestion on the A127 and around the City.",
+    "destination_info": "The City of London is the historic financial district, home to the Bank of England, St Paul's Cathedral and the Gherkin, and the square-mile core of London's banking and insurance industries. It is busiest on weekday mornings and quietens sharply at weekends.",
+    "vs_alternatives": "The c2c from Basildon to London Fenchurch Street is direct and takes about 35–40 minutes for roughly £10–15 — usually faster than a taxi. A taxi makes sense mainly for luggage, late nights or door-to-door trips.",
+    "pricing_note": "Roughly £55–£85 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The congestion charge applies 7am–6pm weekdays and 12–6pm weekends — confirm the driver has included it in the fixed price. Basildon's Towngate Theatre has a strong programme of touring drama, and the nearby Wat Tyler Country Park is a good pre-City walk."
+  },
+  {
+    "slug": "basildon-to-luton-taxi",
+    "route_description": "The route heads north-west via the A127 and M25 clockwise, then the M1 northbound to Luton. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 80–100 minutes; rush hour can be 110–140 minutes, particularly on the M25 clockwise and the M1.",
+    "destination_info": "Luton Airport is a major base for easyJet, Wizz Air and Ryanair, with a single terminal and the Luton DART shuttle to Luton Airport Parkway station. It sits just east of Luton town in Bedfordshire.",
+    "vs_alternatives": "There is no direct train from Basildon to Luton; you would take the c2c to London Fenchurch Street and change onto Thameslink. A taxi avoids the change but costs significantly more than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £110–£150 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 23 (South Mimms) is a notorious bottleneck — for early flights, allow an extra 30 minutes. Basildon's New Town architecture is a genuine curiosity: the town was built in the 1950s and 60s, and its modernist planning is increasingly recognised."
+  },
+  {
+    "slug": "basildon-to-stansted-taxi",
+    "route_description": "The route heads north-west via the A127 and M25 clockwise, then the M11 northbound to Stansted. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 55–75 minutes; rush hour can be 85–110 minutes, especially on the M25 clockwise and the M11.",
+    "destination_info": "Stansted is London's third-busiest airport and a major base for Ryanair and easyJet, with a single terminal and the Stansted Express rail link to Liverpool Street. It sits near Bishop's Stortford in Essex.",
+    "vs_alternatives": "There is no direct train from Basildon to Stansted; you would take the c2c to London and change onto the Stansted Express. A taxi is door-to-door but considerably more expensive than the roughly £25–35 rail fare.",
+    "pricing_note": "Roughly £75–£105 for a saloon car.",
+    "local_tip": "The M25 clockwise around Junction 23 (South Mimms) and the M11 Junction 8 can queue badly — for early flights, allow an extra 25 minutes. Basildon's Wat Tyler Country Park has a marina and a nature reserve, and is a good pre-flight stop for families."
+  },
+  {
+    "slug": "battersea-to-gatwick-taxi",
+    "route_description": "From Battersea, drivers head south via the A3 or A24 to the M25 anti-clockwise, then the M23 to Gatwick. The route exits the congestion charge zone via the A3, though Battersea is partly inside the zone boundary.",
+    "journey_times": "Off-peak is 55–70 minutes; rush hour can be 80–105 minutes, particularly on the A3 and the M25 anti-clockwise.",
+    "destination_info": "Gatwick has North and South terminals linked by a free 24-hour shuttle, and is a major hub for easyJet and British Airways short-haul. The South Terminal sits above the railway station, the interchange for Thameslink and Southern services.",
+    "vs_alternatives": "There is a direct train from Battersea Park to Gatwick via Clapham Junction, operated by Southern, taking about 35–45 minutes for roughly £10–15. A taxi is door-to-door but costs several times the rail fare; the train is usually the better choice unless you have heavy luggage.",
+    "pricing_note": "Expect roughly £70–£100 for a saloon car, including the congestion charge where applicable.",
+    "local_tip": "The A3 around Wandsworth and the M25 Junction 8 (Reigate) can queue badly — allow an extra 20 minutes. Battersea's Battersea Arts Centre, in a former town hall, is a genuinely innovative venue, and the nearby Battersea Power Station redevelopment has brought a good food scene."
+  },
+  {
+    "slug": "battersea-to-heathrow-taxi",
+    "route_description": "The route heads west via the A3 and A316 to the M3, then the M25 clockwise to the M4 and Heathrow. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 45–65 minutes; rush hour can be 75–100 minutes, particularly on the A3 and the M25 clockwise around Junction 15.",
+    "destination_info": "Heathrow is the UK's largest airport and British Airways' main hub, with Terminals 2, 3, 4 and 5 handling around 80 million passengers a year. Terminal 5 is BA's dedicated home and Terminal 2 hosts most Star Alliance carriers.",
+    "vs_alternatives": "There is no direct train from Battersea to Heathrow; you would take the Northern line to Paddington or the District line to Hammersmith and change onto the Piccadilly or Elizabeth line. A taxi is door-to-door but costs more than the roughly £8–14 rail fare.",
+    "pricing_note": "Roughly £65–£95 for a saloon car.",
+    "local_tip": "The A3 Tibbet's Corner and the M25 clockwise around Junction 10 (A3) are frequent blackspots — allow an extra 20 minutes for an early flight. Battersea Park's boating lake, children's zoo and Peace Pagoda are a good pre-flight walk, and the park is a short walk from much of Battersea."
+  }
+]

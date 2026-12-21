@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "gatwick-to-cambridge-taxi",
+    "route_description": "From Gatwick, drivers join the M23 northbound, merge onto the M25 anti-clockwise, then take the M11 northbound to Cambridge. The route stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is roughly 1h 45m–2h; weekday rush hour can stretch to 2h 30m–3h, particularly on the M25 anti-clockwise between Junctions 7 and 10.",
+    "destination_info": "Cambridge is a historic university city on the River Cam, home to the University of Cambridge (founded 1209) and its famous colleges, including King's College Chapel. It's also a major tech hub known as 'Silicon Fen' and is one of the UK's most visited tourist destinations outside London.",
+    "vs_alternatives": "There is no direct train from Gatwick to Cambridge; you would take Thameslink to Farringdon or London Bridge and change onto the Thameslink or Greater Anglia service to Cambridge. A taxi is door-to-door and avoids the London change, but costs significantly more than the roughly £40–55 rail fare. The rail journey typically takes around 2 hours with one change.",
+    "pricing_note": "Expect roughly £140–£190 for a saloon car.",
+    "local_tip": "The M25 anti-clockwise around Junction 10 (Wisley) is a frequent bottleneck — for early flights, allow an extra 20 minutes. If you have time in Cambridge, the Mathematical Bridge at Queens' College and the view from Castle Hill are free and worth the walk."
+  },
+  {
+    "slug": "gatwick-to-oxford-taxi",
+    "route_description": "The route heads north on the M23, joins the M25 anti-clockwise, then takes the M40 north-west to Oxford. It stays outside the congestion charge zone.",
+    "journey_times": "Off-peak is about 1h 40m–2h; rush hour can be 2h 20m–2h 45m, especially on the M25 and the M40 approach to Oxford.",
+    "destination_info": "Oxford is a historic university city on the River Thames, home to the University of Oxford (founded around 1096) and its famous colleges, including Christ Church and Magdalen. It's known for its dreaming spires, the Bodleian Library, and as a filming location for Harry Potter and Inspector Morse.",
+    "vs_alternatives": "There is no direct train from Gatwick to Oxford; you would take Thameslink to London and change onto the Great Western Railway or Chiltern service. A taxi avoids the London change but costs more than the roughly £35–50 rail fare. The rail journey typically takes around 2h 15m with one change.",
+    "pricing_note": "Roughly £130–£180 for a saloon car.",
+    "local_tip": "The M40 around Junction 8 (Oxford services) can queue on Friday afternoons — if you're heading into the city centre, the A40 approach is often slower than the A34 from the south. For a free view, St Mary the Virgin's tower offers the best panorama of the dreaming spires."
+  },
+  {
+    "slug": "gatwick-to-brighton-taxi",
+    "route_description": "The most direct route runs south on the A23 from Gatwick to Brighton, passing through Crawley and the Sussex countryside. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is 35–45 minutes; rush hour can be 55–70 minutes, particularly on the A23 around Crawley and the Brighton bypass.",
+    "destination_info": "Brighton is a seaside city on the south coast known for its Regency architecture, the Brighton Pavilion, and its vibrant LGBTQ+ scene. It's a popular day-trip destination from London and a major university town, with the Brighton Palace Pier and the pebble beach as its best-known landmarks.",
+    "vs_alternatives": "There is a direct train from Gatwick to Brighton, operated by Southern and Thameslink, taking about 30–40 minutes for roughly £10–15. A taxi is door-to-door but costs several times the rail fare; the train is usually the better choice unless you have heavy luggage or are travelling in a group.",
+    "pricing_note": "Expect roughly £55–£80 for a saloon car.",
+    "local_tip": "The A23 at Crawley can be slow on weekday mornings — the train from Gatwick is so quick and frequent that a taxi only makes sense if you're staying somewhere off the rail line. In Brighton, the North Laine area has the best independent shops and cafés, away from the tourist-heavy pier."
+  },
+  {
+    "slug": "gatwick-to-bristol-taxi",
+    "route_description": "The route heads north on the M23, joins the M25 anti-clockwise, then takes the M4 westbound across Wiltshire to Bristol. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is roughly 2h 15m–2h 45m; rush hour can be 3h–3h 30m, particularly on the M4 around Reading and Swindon.",
+    "destination_info": "Bristol is a creative and historic city in the south-west, known for its harbour, the Clifton Suspension Bridge, and its street art scene (Banksy is from Bristol). It's also a major university city and was named the UK's best city to live in by the Sunday Times in 2017.",
+    "vs_alternatives": "There is no direct train from Gatwick to Bristol; you would take Thameslink to London and change onto Great Western Railway from Paddington. A taxi avoids the London change but costs significantly more than the roughly £50–70 rail fare. The rail journey typically takes around 2h 30m with one change.",
+    "pricing_note": "Roughly £170–£220 for a saloon car.",
+    "local_tip": "The M4 around Reading and the M32 into Bristol can queue badly on Friday afternoons — allow an extra 30 minutes. In Bristol, the Harbourside and Stokes Croft areas are where locals go, rather than the tourist-heavy Clifton Village."
+  },
+  {
+    "slug": "gatwick-to-cardiff-taxi",
+    "route_description": "The route heads north on the M23, joins the M25 anti-clockwise, then takes the M4 westbound across the Severn Bridge into Wales and on to Cardiff. It stays entirely outside the congestion charge zone.",
+    "journey_times": "Off-peak is roughly 2h 45m–3h 15m; rush hour can be 3h 30m–4h, particularly on the M4 around Newport and the Brynglas Tunnels.",
+    "destination_info": "Cardiff is the capital of Wales, known for Cardiff Castle, the Millennium Stadium (Principality Stadium), and its Victorian arcades. It's a compact, walkable city and a major cultural hub, with the Wales Millennium Centre in Cardiff Bay as its best-known modern landmark.",
+    "vs_alternatives": "There is no direct train from Gatwick to Cardiff; you would take Thameslink to London and change onto Great Western Railway from Paddington. A taxi avoids the London change but costs significantly more than the roughly £60–80 rail fare. The rail journey typically takes around 3 hours with one change.",
+    "pricing_note": "Roughly £200–£260 for a saloon car.",
+    "local_tip": "The M4 Brynglas Tunnels at Newport are a notorious bottleneck — allow an extra 30 minutes if travelling after 3pm on a Friday. In Cardiff, the arcades off St Mary Street have the best independent shops and cafés, away from the stadium crowds."
+  }
+]
