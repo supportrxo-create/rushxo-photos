@@ -8,7 +8,7 @@ for f in glob.glob(D + '/*-to-london-city-airport-taxi.html'):
         continue
     t = re.search(r'<title>(.*?)</title>', s, re.S)
     title = (t.group(1).split('|')[0].strip() if t else os.path.basename(f)[:-5].replace('-', ' ').title())
-    m = re.search(r'<main[^>]*>.*?</nav>', s, re.S)
+    m = re.search(r'<nav class="breadcrumb">.*?</(?:nav|p)>', s, re.S)
     if not m:
         print('no main/nav in', os.path.basename(f)); continue
     shutil.copy(f, '/root/xlink-backup/glt-h1-' + os.path.basename(f))
