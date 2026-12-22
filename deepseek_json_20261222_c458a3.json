@@ -1,0 +1,25 @@
+{
+  "url": "/private-jet-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "London private jet transfers",
+  "meta_title": "London Private Jet Transfers | Luton, Farnborough FBO",
+  "meta_description": "Fixed-price private jet transfers from Luton, Farnborough and Biggin Hill FBOs. Executive car, SUV and MPV with meet and greet. Pre-book online.",
+  "h1": "London Private Jet Transfers",
+  "h2s": ["FBOs we cover","Executive and SUV options","Meet and greet","Fixed-price quote","FAQs"],
+  "body_markdown": "## FBOs we cover\n\nLuton, Farnborough and Biggin Hill private jet terminals — meet and greet at the FBO with a name board.\n\n## Executive and SUV options\n\nExecutive car for business travellers, SUV for families and winter gear, MPV for groups.\n\n## Meet and greet\n\nYour driver waits at the FBO, tracks the flight and helps with luggage.\n\n## Fixed-price quote\n\nInstant online quote or WhatsApp; fixed price agreed before you book.",
+  "faqs": [
+    {"q": "Do you meet at Luton FBO?", "a": "Yes — meet and greet at the Luton private jet terminal with a name board and help with luggage."},
+    {"q": "Which vehicle for a private jet transfer?", "a": "Executive car for business, SUV for families and winter gear, MPV for groups."},
+    {"q": "Can I pre-book a private jet transfer?", "a": "Yes — pre-book online or via WhatsApp for guaranteed availability."}
+  ],
+  "internal_links": [
+    {"anchor": "Luton private jet transfer", "url": "/luton-private-jet-transfer/"},
+    {"anchor": "Farnborough private jet transfer", "url": "/farnborough-private-jet-transfer/"},
+    {"anchor": "Biggin Hill private jet transfer", "url": "/biggin-hill-private-jet-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/private-jet/","/fbo-transfer/"]
+}

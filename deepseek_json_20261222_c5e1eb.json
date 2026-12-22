@@ -1,0 +1,32 @@
+{
+  "url": "/",
+  "page_type": "hub",
+  "primary_keyword": "London transfer company",
+  "meta_title": "London Transfer Company | Airport, City & Port Transfers",
+  "meta_description": "Fixed-price London transfers by saloon, SUV, MPV, 8-seater, executive and chauffeur. Airport, city, port and event transfers with child seats and meet and greet.",
+  "h1": "London Transfer Company — Fixed-Price Airport, City & Port Transfers",
+  "h2s": ["Why book with us","Vehicle types","Airport transfers","City & port transfers","Event transfers","How to book","Child seats & family transfers","FAQs"],
+  "body_markdown": "## Why book with us\n\nFixed prices agreed before you travel, meet and greet inside arrivals, child seats fitted before pickup and a vehicle chosen for your party. No surge pricing, no meters, no queue at the taxi rank.\n\n## Vehicle types\n\nSaloon, SUV, MPV, 8-seater, executive and chauffeur — each with its own capacity, luggage allowance and price tier. Choose the vehicle that matches your party, not the other way round.\n\n## Airport transfers\n\nHeathrow, Gatwick, Stansted, Luton and London City, plus city-to-airport pairs and private jet FBOs. Meet and greet, flight tracking and 60 minutes free wait on international arrivals.\n\n## City & port transfers\n\nCentral London, Canary Wharf, the City and 24 city-to-city routes, plus Southampton, Dover, Portsmouth, Harwich, Tilbury and Fishguard port transfers.\n\n## Event transfers\n\nExCeL London, the O2 Arena, Wembley, West End theatres, weddings and golf days — saloon, MPV, SUV, 8-seater and executive.\n\n## How to book\n\nBook online for an instant fixed-price quote, message us on WhatsApp for same-day transfers, or pre-book in advance for guaranteed availability.\n\n## Child seats & family transfers\n\nInfant carriers, toddler seats and booster seats fitted before pickup, included in the fixed price. MPV, SUV and 8-seater for pushchairs and large luggage.",
+  "faqs": [
+    {"q": "How do I get a fixed-price quote?", "a": "Use the online quote form or message us on WhatsApp with your route, date, passengers and luggage. The price is agreed before you book and does not change."},
+    {"q": "Are child seats included?", "a": "Yes. Infant carriers, toddler seats and booster seats are fitted before pickup and included in the fixed price."},
+    {"q": "Can I book via WhatsApp?", "a": "Yes. Message +442088889988 with your route and party details for a quote, including same-day bookings."}
+  ],
+  "internal_links": [
+    {"anchor": "airport transfers", "url": "/airport-transfers/"},
+    {"anchor": "city transfers", "url": "/city-transfers/"},
+    {"anchor": "port transfers", "url": "/port-transfers/"},
+    {"anchor": "event transfers", "url": "/event-transfers/"},
+    {"anchor": "city to city transfers", "url": "/city-to-city-transfers/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "chauffeur transfer London", "url": "/chauffeur-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"},
+    {"anchor": "WhatsApp booking", "url": "/whatsapp-booking/"}
+  ],
+  "schema": ["LocalBusiness","WebSite","FAQPage","BreadcrumbList"],
+  "redirect_from": []
+}

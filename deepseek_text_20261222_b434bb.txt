@@ -1,0 +1,31 @@
+/london-transfer-site/
+├── README.md
+├── content/
+│   ├── hubs/
+│   ├── vehicles/
+│   ├── airports/
+│   ├── pairs/
+│   ├── booking/
+│   ├── info/
+│   ├── family/
+│   ├── ports/
+│   ├── events/
+│   ├── rail/
+│   ├── private-jet/
+│   ├── other/
+│   └── city-to-city/
+├── schema/
+│   ├── localbusiness.json
+│   ├── website.json
+│   ├── service-template.json
+│   ├── faq-template.json
+│   └── breadcrumb-template.json
+├── seo/
+│   ├── page-map.csv
+│   ├── redirects.csv
+│   ├── gsc-audit-template.csv
+│   └── sitemap.xml
+└── docs/
+    ├── body-copy-outlines.md
+    ├── implementation-order.md
+    └── validation-checklist.md

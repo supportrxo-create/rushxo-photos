@@ -1,0 +1,24 @@
+{
+  "url": "/excel-london-transfer/",
+  "page_type": "event",
+  "primary_keyword": "ExCeL London transfer",
+  "meta_title": "ExCeL London Transfer | Exhibition & Event Groups",
+  "meta_description": "Fixed-price ExCeL London transfer for exhibitions and events. MPV and 8-seater for groups, executive saloon for business.",
+  "h1": "ExCeL London Transfer",
+  "h2s": ["Group vehicles for exhibitions","Pickup and drop-off","Executive saloon for business","Fixed-price quote","FAQs"],
+  "body_markdown": "## Group vehicles for exhibitions\n\nMPV and 8-seater for exhibition groups with luggage and displays; executive saloon for business visitors.\n\n## Pickup and drop-off\n\nPre-booked pickup and drop-off timed around the event, with driver contact before pickup.\n\n## Executive saloon for business\n\nExecutive car for corporate visitors who want a quieter, more formal pickup.\n\n## Fixed-price quote\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Can I book an 8-seater for an exhibition group?", "a": "Yes — an 8-seater carries up to 8 passengers with luggage."},
+    {"q": "Is pickup timed around the event?", "a": "Yes — pre-booked pickup and drop-off timed around your event."},
+    {"q": "Do you offer executive saloon for business visitors?", "a": "Yes — executive car with meet and greet for corporate visitors."}
+  ],
+  "internal_links": [
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "event transfers", "url": "/event-transfers/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/excel-transfer/"]
+}

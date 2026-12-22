@@ -1,0 +1,23 @@
+{
+  "url": "/ski-airport-transfer/",
+  "page_type": "other",
+  "primary_keyword": "ski airport transfer London",
+  "meta_title": "Ski Airport Transfer London | SUV & Roof Box",
+  "meta_description": "Fixed-price ski airport transfer from London to Heathrow and Gatwick with SUV, roof box and winter equipment space.",
+  "h1": "Ski Airport Transfer London",
+  "h2s": ["SUV and roof box","Winter equipment space","Airport pickups","Fixed-price quote","FAQs"],
+  "body_markdown": "## SUV and roof box\n\nSUVs with roof boxes for skis, snowboards and winter gear.\n\n## Winter equipment space\n\nSkis and snowboards travel on the roof; boots and cases in the boot.\n\n## Airport pickups\n\nHeathrow and Gatwick pickups with meet and greet and free wait time.\n\n## Fixed-price quote\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Can you carry skis and snowboards?", "a": "Yes — SUVs with roof boxes carry skis and snowboards; boots and cases go in the boot."},
+    {"q": "Do you cover Heathrow and Gatwick?", "a": "Yes — ski airport transfers run to Heathrow and Gatwick with meet and greet."},
+    {"q": "Is the price fixed?", "a": "Yes — the price is agreed before you book and does not change."}
+  ],
+  "internal_links": [
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "Gatwick airport transfer", "url": "/gatwick-airport-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/ski-transfer/"]
+}

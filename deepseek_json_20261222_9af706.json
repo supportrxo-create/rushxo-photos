@@ -1,0 +1,26 @@
+{
+  "url": "/family-airport-transfers-child-seats/",
+  "page_type": "family",
+  "primary_keyword": "family airport transfer child seats",
+  "meta_title": "Family Airport Transfers with Child Seats | Infant to Booster",
+  "meta_description": "Family airport transfers with infant carriers, toddler seats and booster seats fitted before pickup. MPV and SUV, meet and greet, fixed price.",
+  "h1": "Family Airport Transfers with Child Seats",
+  "h2s": ["Child seats fitted before pickup","Which seat for which age","MPV and 8-seater for pushchairs","Meet and greet for families","Fixed price, no surge","FAQs"],
+  "body_markdown": "## Child seats fitted before pickup\n\nInfant carriers, toddler seats and booster seats are fitted before pickup and included in the fixed price.\n\n## Which seat for which age\n\n0–12 months: infant carrier; 1–4 years: toddler seat; 4–11 years: booster seat. Tell us ages when booking and we fit the right seat.\n\n## MPV and 8-seater for pushchairs\n\nMPVs and 8-seaters carry pushchairs and cases alongside child seats.\n\n## Meet and greet for families\n\nYour driver waits inside arrivals with a name board and helps with luggage and pushchairs.\n\n## Fixed price, no surge\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Are child seats included in the price?", "a": "Yes — infant carriers, toddler seats and booster seats are fitted before pickup and included in the fixed price."},
+    {"q": "Which vehicle for a family of 5 with pushchairs?", "a": "An MPV carries 4–6 passengers with pushchairs and child seats; an 8-seater for larger families."},
+    {"q": "Do you meet inside arrivals?", "a": "Yes — meet and greet inside arrivals with a name board and help with luggage."}
+  ],
+  "internal_links": [
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "can I book child seats", "url": "/can-i-book-child-seats/"},
+    {"anchor": "where to meet your driver", "url": "/where-to-meet-driver/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/airport-transfers-families-child-seats.html"]
+}

@@ -1,0 +1,28 @@
+{
+  "url": "/event-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "London event transfers",
+  "meta_title": "London Event Transfers | ExCeL, O2 & Wembley Groups",
+  "meta_description": "Fixed-price event transfers to ExCeL London, the O2 Arena, Wembley, West End theatres, weddings and golf days. Saloon, SUV, MPV and 8-seater.",
+  "h1": "London Event Transfers",
+  "h2s": ["Venues we cover","Group vehicles","Pickup and drop-off","Fixed-price quote","FAQs"],
+  "body_markdown": "## Venues we cover\n\nExCeL London, the O2 Arena, Wembley Stadium, West End theatres, wedding venues and golf courses in Surrey and Kent.\n\n## Group vehicles\n\nMPV and 8-seater for groups, executive saloon for hospitality, SUV for families.\n\n## Pickup and drop-off\n\nPre-booked pickup and drop-off timed around the event, with driver contact before pickup.\n\n## Fixed-price quote\n\nInstant online quote or WhatsApp; fixed price agreed before you book.",
+  "faqs": [
+    {"q": "Do you cover ExCeL London for exhibitions?", "a": "Yes — MPV and 8-seater for exhibition groups, executive saloon for business visitors."},
+    {"q": "Can I book an event transfer for 8 people?", "a": "Yes — an 8-seater carries up to 8 passengers with luggage."},
+    {"q": "Is pickup timed around the event?", "a": "Yes — pre-booked pickup and drop-off timed around your event, with driver contact before pickup."}
+  ],
+  "internal_links": [
+    {"anchor": "ExCeL London transfer", "url": "/excel-london-transfer/"},
+    {"anchor": "O2 Arena transfer", "url": "/o2-arena-transfer/"},
+    {"anchor": "Wembley transfer", "url": "/wembley-transfer/"},
+    {"anchor": "theatre transfer London", "url": "/theatre-transfer-london/"},
+    {"anchor": "wedding transfer London", "url": "/wedding-transfer-london/"},
+    {"anchor": "golf transfer London", "url": "/golf-transfer-london/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": []
+}

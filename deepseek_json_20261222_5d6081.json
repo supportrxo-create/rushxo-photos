@@ -1,0 +1,24 @@
+{
+  "url": "/southampton-port-transfer/",
+  "page_type": "port",
+  "primary_keyword": "Southampton port transfer",
+  "meta_title": "Southampton Port Transfer | Cruise Terminal Fixed Price",
+  "meta_description": "Fixed-price Southampton port transfer from London and Heathrow to the cruise terminal. MPV and 8-seater for families and luggage.",
+  "h1": "Southampton Port Transfer",
+  "h2s": ["Cruise terminal pickup","MPV and 8-seater luggage capacity","London and Heathrow pickups","Fixed-price quote","FAQs"],
+  "body_markdown": "## Cruise terminal pickup\n\nYour driver meets you at the terminal with a name board and helps with luggage. Timing is built around your sailing.\n\n## MPV and 8-seater luggage capacity\n\nMPV carries 4–6 cases; 8-seater up to 8 cases. Both take pushchairs and child seats.\n\n## London and Heathrow pickups\n\nWe collect from central London, Canary Wharf and Heathrow for Southampton sailings.\n\n## Fixed-price quote\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "How long is London to Southampton port?", "a": "Allow 90–120 minutes depending on traffic and pickup point."},
+    {"q": "How many cases fit in an MPV?", "a": "An MPV carries 4–6 cases; an 8-seater carries up to 8 cases."},
+    {"q": "Do you meet at the cruise terminal?", "a": "Yes — meet and greet at the terminal with a name board and help with luggage."}
+  ],
+  "internal_links": [
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "port transfers", "url": "/port-transfers/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/southampton-cruise-transfer/"]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "/whatsapp-booking/",
+  "page_type": "booking",
+  "primary_keyword": "WhatsApp London transfer booking",
+  "meta_title": "WhatsApp London Transfer Booking | Quote in Minutes",
+  "meta_description": "Book a London transfer via WhatsApp. Send your route and get a fixed-price quote for saloon, SUV, MPV or 8-seater. Same-day bookings.",
+  "h1": "WhatsApp London Transfer Booking",
+  "h2s": ["How WhatsApp booking works","What to send","Same-day bookings","Fixed-price quote","FAQs"],
+  "body_markdown": "## How WhatsApp booking works\n\nMessage +442088889988 with your pickup, destination, date, time, passengers and luggage. We reply with a fixed-price quote and confirm your driver.\n\n## What to send\n\nPickup address, destination, date and time, passenger count, luggage and any child seats.\n\n## Same-day bookings\n\nWhatsApp is the fastest route for same-day and short-notice transfers.\n\n## Fixed-price quote\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Can I book a same-day transfer on WhatsApp?", "a": "Yes — WhatsApp is the fastest route for same-day and short-notice bookings."},
+    {"q": "What details do I need to send?", "a": "Pickup, destination, date and time, passenger count, luggage and any child seats."},
+    {"q": "Is the WhatsApp quote fixed?", "a": "Yes — the price is agreed before you book and does not change."}
+  ],
+  "internal_links": [
+    {"anchor": "book online", "url": "/book-online/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/whatsapp-transfer/"]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "/pre-book-transfer/",
+  "page_type": "booking",
+  "primary_keyword": "pre-book London transfer",
+  "meta_title": "Pre-Book London Transfer | Advance Booking & Free Wait",
+  "meta_description": "Pre-book your London transfer in advance for fixed prices, guaranteed availability and free wait time. Saloon, SUV, MPV, executive and chauffeur.",
+  "h1": "Pre-Book London Transfer",
+  "h2s": ["Why pre-book","When to pre-book","Free wait time","Advance booking","FAQs"],
+  "body_markdown": "## Why pre-book\n\nGuaranteed availability, fixed prices and a driver waiting for you with a name board — no queue at the taxi rank.\n\n## When to pre-book\n\nBook at least 24 hours ahead for airport transfers; earlier for groups, peak dates and child seats.\n\n## Free wait time\n\n60 minutes international, 45 minutes UK on airport transfers.\n\n## Advance booking\n\nBook online or via WhatsApp; confirmation includes driver details and pickup instructions.",
+  "faqs": [
+    {"q": "How far in advance should I pre-book?", "a": "At least 24 hours ahead for airport transfers; earlier for groups, peak dates and child seats."},
+    {"q": "Do I get free wait time?", "a": "Yes — 60 minutes international and 45 minutes UK on airport transfers."},
+    {"q": "Can I pre-book via WhatsApp?", "a": "Yes — message +442088889988 with your route and party details."}
+  ],
+  "internal_links": [
+    {"anchor": "why pre-book airport transfer", "url": "/why-pre-book-airport-transfer/"},
+    {"anchor": "when to book airport transfer", "url": "/when-to-book-airport-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"},
+    {"anchor": "WhatsApp booking", "url": "/whatsapp-booking/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/prebook-airport-transfer/"]
+}

@@ -1,0 +1,48 @@
+from,to,type,notes
+/airport-transfers-old/,/airport-transfers/,301,Old hub URL
+/heathrow-transfers/,/heathrow-airport-transfer/,301,Consolidate Heathrow
+/gatwick-transfers/,/gatwick-airport-transfer/,301,Consolidate Gatwick
+/saloon-airport-transfer/,/saloon-transfer/,301,Merge then redirect
+/suv-airport-transfer/,/suv-transfer/,301,New SUV page owns term
+/4x4-transfer/,/suv-transfer/,301,Synonym
+/mpv-airport-transfer/,/mpv-transfer/,301,Consolidate MPV
+/people-carrier-transfer/,/mpv-transfer/,301,Synonym
+/8-seater-airport-transfer/,/8-seater-transfer/,301,Consolidate 8-seater
+/executive-car-transfer/,/executive-transfer/,301,Consolidate executive
+/business-transfer/,/executive-transfer/,301,Synonym
+/executive-airport-transfer/,/executive-transfer/,301,Consolidate
+/executive-chauffeur-transfer/,/executive-transfer/,301,Consolidate
+/chauffeur-airport-transfer/,/chauffeur-transfer/,301,Consolidate chauffeur
+/book-airport-transfer/,/book-online/,301,Consolidate booking
+/whatsapp-transfer/,/whatsapp-booking/,301,Consolidate WhatsApp
+/prebook-airport-transfer/,/pre-book-transfer/,301,Consolidate pre-book
+/airport-transfer-price/,/fixed-price-quote/,301,Consolidate quote
+/meet-and-greet/,/where-to-meet-driver/,301,Consolidate meet & greet
+/free-wait-time/,/do-i-get-free-wait/,301,Consolidate wait time
+/child-seats/,/can-i-book-child-seats/,301,Consolidate child seats
+/airport-transfers-families-child-seats.html,/family-airport-transfers-child-seats/,301,Old blog URL
+/southampton-cruise-transfer/,/southampton-port-transfer/,301,Consolidate port
+/dover-cruise-transfer/,/dover-port-transfer/,301,Consolidate port
+/portsmouth-cruise-transfer/,/portsmouth-port-transfer/,301,Consolidate port
+/harwich-ferry-transfer/,/harwich-port-transfer/,301,Consolidate port
+/tilbury-cruise-transfer/,/tilbury-port-transfer/,301,Consolidate port
+/fishguard-ferry-transfer/,/fishguard-port-transfer/,301,Consolidate port
+/excel-transfer/,/excel-london-transfer/,301,Consolidate event
+/o2-transfer/,/o2-arena-transfer/,301,Consolidate event
+/wembley-stadium-transfer/,/wembley-transfer/,301,Consolidate event
+/theatre-car-transfer/,/theatre-transfer-london/,301,Consolidate event
+/wedding-car-transfer/,/wedding-transfer-london/,301,Consolidate event
+/golf-day-transfer/,/golf-transfer-london/,301,Consolidate event
+/rail-station-transfer/,/rail-station-transfers/,301,Consolidate hub
+/st-pancras-transfers/,/st-pancras-transfer/,301,Singular/plural
+/private-jet/,/private-jet-transfers/,301,Consolidate hub
+/fbo-transfer/,/private-jet-transfers/,301,Consolidate hub
+/luton-fbo-transfer/,/luton-private-jet-transfer/,301,Consolidate FBO
+/farnborough-fbo-transfer/,/farnborough-private-jet-transfer/,301,Consolidate FBO
+/biggin-hill-fbo-transfer/,/biggin-hill-private-jet-transfer/,301,Consolidate FBO
+/ski-transfer/,/ski-airport-transfer/,301,Consolidate other
+/school-run/,/school-run-transfer/,301,Consolidate other
+/city-to-city/,/city-to-city-transfers/,301,Consolidate hub
+/london-birmingham-transfer/,/london-to-birmingham-transfer/,301,Missing 'to'
+/london-manchester-transfer/,/london-to-manchester-transfer/,301,Missing 'to'
+/london-oxford-transfer/,/london-to-oxford-transfer/,301,Missing 'to'

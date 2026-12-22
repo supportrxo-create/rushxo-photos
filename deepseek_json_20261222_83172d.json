@@ -1,0 +1,24 @@
+{
+  "url": "/london-to-birmingham-transfer/",
+  "page_type": "city-to-city",
+  "primary_keyword": "London to Birmingham transfer",
+  "meta_title": "London to Birmingham Transfer | City to City MPV",
+  "meta_description": "Fixed-price London to Birmingham city to city transfer by saloon, MPV or 8-seater. Door-to-door, pre-book online or WhatsApp.",
+  "h1": "London to Birmingham Transfer",
+  "h2s": ["City-to-city MPV option","Saloon and 8-seater","Door-to-door fixed price","Why pre-book over the train","FAQs"],
+  "body_markdown": "## City-to-city MPV option\n\nAn MPV carries 4–6 passengers with luggage for the 100–125 mile run to Birmingham.\n\n## Saloon and 8-seater\n\nSaloon for 1–3 passengers; 8-seater for groups and eight cases.\n\n## Door-to-door fixed price\n\nWe collect from your London address and drop at your Birmingham destination — fixed price agreed before you book.\n\n## Why pre-book over the train\n\nNo station transfers, no luggage limits and a driver who waits for you.",
+  "faqs": [
+    {"q": "How long is London to Birmingham by car?", "a": "Allow 2–2.5 hours depending on traffic and pickup point."},
+    {"q": "Which vehicle for a family of 5?", "a": "An MPV carries 4–6 passengers with luggage; an 8-seater for larger groups."},
+    {"q": "Is the price fixed?", "a": "Yes — door-to-door fixed price agreed before you book."}
+  ],
+  "internal_links": [
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "city to city transfers", "url": "/city-to-city-transfers/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/london-birmingham-transfer/"]
+}

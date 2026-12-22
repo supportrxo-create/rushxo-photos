@@ -1,0 +1,27 @@
+{
+  "url": "/rail-station-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "London rail station transfers",
+  "meta_title": "London Rail Station Transfers | St Pancras, Euston, Paddington",
+  "meta_description": "Fixed-price London rail station transfers from St Pancras, Euston, Paddington and King's Cross. Saloon, SUV, MPV and executive. Pre-book online.",
+  "h1": "London Rail Station Transfers",
+  "h2s": ["Stations we cover","Vehicle options","Meet and greet at arrivals","Fixed-price quote","FAQs"],
+  "body_markdown": "## Stations we cover\n\nSt Pancras International, Euston, Paddington and King's Cross — plus connections to all London airports.\n\n## Vehicle options\n\nSaloon, SUV, MPV, 8-seater, executive and chauffeur. Choose by party size and luggage.\n\n## Meet and greet at arrivals\n\nYour driver waits inside the station with a name board and helps with luggage.\n\n## Fixed-price quote\n\nInstant online quote or WhatsApp; fixed price agreed before you book.",
+  "faqs": [
+    {"q": "Do you meet inside St Pancras?", "a": "Yes — meet and greet inside the station with a name board and help with luggage."},
+    {"q": "Can I transfer from Euston to Heathrow?", "a": "Yes — fixed-price Euston to Heathrow transfers by saloon, SUV, MPV or executive."},
+    {"q": "Is Paddington to Heathrow available?", "a": "Yes — fixed-price Paddington to Heathrow transfers, pre-booked online or via WhatsApp."}
+  ],
+  "internal_links": [
+    {"anchor": "St Pancras transfer", "url": "/st-pancras-transfer/"},
+    {"anchor": "Euston transfer", "url": "/euston-transfer/"},
+    {"anchor": "Paddington transfer", "url": "/paddington-transfer/"},
+    {"anchor": "King's Cross transfer", "url": "/kings-cross-transfer/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/rail-station-transfer/"]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "/fixed-price-quote/",
+  "page_type": "booking",
+  "primary_keyword": "fixed price London transfer quote",
+  "meta_title": "Fixed Price London Transfer Quote | No Surge Pricing",
+  "meta_description": "Get a fixed-price London transfer quote with no surge pricing. Saloon, SUV, MPV, 8-seater, executive and chauffeur. Instant online quote or WhatsApp.",
+  "h1": "Fixed Price London Transfer Quote",
+  "h2s": ["How fixed pricing works","No surge guarantee","Instant quote","Vehicle options","FAQs"],
+  "body_markdown": "## How fixed pricing works\n\nThe price is agreed before you book and does not change with traffic, demand or time of day.\n\n## No surge guarantee\n\nNo meters, no surge pricing, no extras for luggage or child seats.\n\n## Instant quote\n\nEnter your route and party details for an instant quote, or message us on WhatsApp.\n\n## Vehicle options\n\nSaloon, SUV, MPV, 8-seater, executive and chauffeur — each with its own fixed price.",
+  "faqs": [
+    {"q": "Is the quote really fixed?", "a": "Yes — the price is agreed before you book and does not change with traffic, demand or time of day."},
+    {"q": "Are there extra charges for luggage?", "a": "No — luggage and child seats are included in the fixed price."},
+    {"q": "Can I get a quote on WhatsApp?", "a": "Yes — message +442088889988 with your route and party details."}
+  ],
+  "internal_links": [
+    {"anchor": "book online", "url": "/book-online/"},
+    {"anchor": "WhatsApp booking", "url": "/whatsapp-booking/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/airport-transfer-price/"]
+}

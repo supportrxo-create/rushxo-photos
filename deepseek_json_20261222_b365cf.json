@@ -1,0 +1,13 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "serviceType": "{{SERVICE_TYPE}}",
+  "name": "{{SERVICE_NAME}}",
+  "provider": {"@id": "https://getlondontransfer.co.uk/#organization"},
+  "areaServed": {"@type": "City", "name": "London"},
+  "availableChannel": {
+    "@type": "ServiceChannel",
+    "serviceUrl": "{{URL}}",
+    "servicePhone": "+442088889988"
+  }
+}

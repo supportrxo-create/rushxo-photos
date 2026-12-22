@@ -1,0 +1,24 @@
+{
+  "url": "/chauffeur-transfer/",
+  "page_type": "vehicle",
+  "primary_keyword": "chauffeur transfer London",
+  "meta_title": "Chauffeur Transfer London | Executive & Business Travel",
+  "meta_description": "Fixed-price chauffeur transfer London for business, executive and airport travel. Executive saloon or MPV with meet and greet. Pre-book online.",
+  "h1": "Chauffeur Transfer London",
+  "h2s": ["Business and executive travel","Chauffeur vs taxi","Airport chauffeur transfers","Fixed-price quote","FAQs"],
+  "body_markdown": "## Business and executive travel\n\nA formal, suited driver for business travel, events and VIP pickups — fixed price agreed before you book.\n\n## Chauffeur vs taxi\n\nA chauffeur is pre-booked with a fixed price and meet and greet; a taxi is metered and queued at arrivals.\n\n## Airport chauffeur transfers\n\nHeathrow, Gatwick, Stansted, Luton and London City with meet and greet inside arrivals.\n\n## Fixed-price quote\n\nYour price is agreed before you book and does not change — no surge, no meters.",
+  "faqs": [
+    {"q": "What is a chauffeur transfer?", "a": "A pre-booked, fixed-price transfer with a formal, suited driver and meet and greet."},
+    {"q": "Is a chauffeur cheaper than a taxi?", "a": "A chauffeur is fixed price and agreed before you book; a taxi is metered and can rise with traffic and demand."},
+    {"q": "Can I book a chauffeur for a business airport transfer?", "a": "Yes — chauffeur transfers run to all London airports with meet and greet."}
+  ],
+  "internal_links": [
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/chauffeur-airport-transfer/"]
+}

@@ -1,0 +1,24 @@
+{
+  "url": "/luton-private-jet-transfer/",
+  "page_type": "private-jet",
+  "primary_keyword": "Luton private jet transfer",
+  "meta_title": "Luton Private Jet Transfer | FBO Meet & Greet",
+  "meta_description": "Fixed-price Luton private jet transfer from the FBO to London. Executive car, SUV and MPV with meet and greet.",
+  "h1": "Luton Private Jet Transfer",
+  "h2s": ["FBO pickup","Executive and SUV options","Meet and greet","Fixed-price quote","FAQs"],
+  "body_markdown": "## FBO pickup\n\nYour driver waits at the Luton FBO with a name board, tracks the flight and helps with luggage.\n\n## Executive and SUV options\n\nExecutive car for business, SUV for families and winter gear, MPV for groups.\n\n## Meet and greet\n\nMeet and greet at the FBO with a name board and help with luggage.\n\n## Fixed-price quote\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Do you meet at Luton FBO?", "a": "Yes — meet and greet at the Luton private jet terminal with a name board."},
+    {"q": "Which vehicle for a private jet transfer?", "a": "Executive car for business, SUV for families, MPV for groups."},
+    {"q": "Is the price fixed?", "a": "Yes — the price is agreed before you book and does not change."}
+  ],
+  "internal_links": [
+    {"anchor": "private jet transfers", "url": "/private-jet-transfers/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/luton-fbo-transfer/"]
+}

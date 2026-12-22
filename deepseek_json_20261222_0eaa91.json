@@ -1,0 +1,33 @@
+{
+  "url": "/airport-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "London airport transfers",
+  "meta_title": "London Airport Transfers | Fixed Price, MPV & Child Seats",
+  "meta_description": "Fixed-price London airport transfers to Heathrow, Gatwick, Stansted, Luton and London City. Saloon, SUV, MPV, 8-seater and executive with meet and greet.",
+  "h1": "London Airport Transfers",
+  "h2s": ["Airports we cover","Vehicle options","What's included","Child seats","How to book","FAQs"],
+  "body_markdown": "## Airports we cover\n\n- Heathrow airport transfer — meet and greet inside arrivals, 60 minutes free wait on international flights\n- Gatwick airport transfer — saloon, SUV or MPV, child seats fitted before pickup\n- Stansted airport transfer — 8-seater and people carrier for groups and luggage\n- Luton airport transfer — chauffeur and executive car for business travellers\n- London City airport transfer — executive saloon with 45-minute UK wait\n\n## Vehicle options\n\nSaloon for solo and couple travel; SUV for families and winter gear; MPV for pushchairs and child seats; 8-seater for groups; executive and chauffeur for business.\n\n## What's included\n\nMeet and greet inside arrivals with a name board, flight tracking, 60 minutes free wait international and 45 minutes UK, child seats fitted before pickup, fixed price agreed before booking.\n\n## Child seats\n\nInfant carriers, toddler seats and booster seats fitted before pickup at no extra charge. MPV, SUV and 8-seater for pushchairs.\n\n## How to book\n\nBook online for an instant quote, WhatsApp for same-day, pre-book for advance pricing and guaranteed availability.",
+  "faqs": [
+    {"q": "Do I get free wait time at Heathrow?", "a": "Yes — 60 minutes on international arrivals and 45 minutes on UK arrivals, starting from scheduled landing."},
+    {"q": "Are child seats included?", "a": "Yes — infant carriers, toddler seats and booster seats are fitted before pickup and included in the fixed price."},
+    {"q": "Can I book via WhatsApp?", "a": "Yes — message +442088889988 with your route, passenger count and luggage for a fixed-price quote."}
+  ],
+  "internal_links": [
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "Gatwick airport transfer", "url": "/gatwick-airport-transfer/"},
+    {"anchor": "Stansted airport transfer", "url": "/stansted-airport-transfer/"},
+    {"anchor": "Luton airport transfer", "url": "/luton-airport-transfer/"},
+    {"anchor": "London City airport transfer", "url": "/london-city-airport-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "chauffeur transfer London", "url": "/chauffeur-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"},
+    {"anchor": "WhatsApp booking", "url": "/whatsapp-booking/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/airport-transfers-old/"]
+}

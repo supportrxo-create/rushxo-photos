@@ -1,0 +1,28 @@
+{
+  "url": "/port-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "London port transfers",
+  "meta_title": "London Port Transfers | Southampton, Dover & Tilbury",
+  "meta_description": "Fixed-price port transfers from London to Southampton, Dover, Portsmouth, Harwich, Tilbury and Fishguard. MPV and 8-seater for families and luggage.",
+  "h1": "London Port Transfers",
+  "h2s": ["Ports we cover","Cruise terminal pickup","Vehicle options","Luggage capacity","FAQs"],
+  "body_markdown": "## Ports we cover\n\nSouthampton, Dover, Portsmouth, Harwich, Tilbury and Fishguard — cruise and ferry terminals.\n\n## Cruise terminal pickup\n\nYour driver meets you at the terminal with a name board and helps with luggage. Timing is built around your sailing.\n\n## Vehicle options\n\nMPV and 8-seater for families and cases; saloon and SUV for couples and small parties; executive for business travel.\n\n## Luggage capacity\n\nMPV carries 4–6 cases, 8-seater up to 8 cases, SUV 3 cases with room for pushchairs.",
+  "faqs": [
+    {"q": "Do you cover Southampton cruise terminal?", "a": "Yes — fixed-price Southampton port transfers from London and Heathrow with MPV and 8-seater options."},
+    {"q": "How much luggage fits in an MPV?", "a": "An MPV carries 4–6 cases plus pushchairs; an 8-seater carries up to 8 cases."},
+    {"q": "Can I pre-book a port transfer?", "a": "Yes — pre-book online or via WhatsApp for guaranteed availability and advance pricing."}
+  ],
+  "internal_links": [
+    {"anchor": "Southampton port transfer", "url": "/southampton-port-transfer/"},
+    {"anchor": "Dover port transfer", "url": "/dover-port-transfer/"},
+    {"anchor": "Portsmouth port transfer", "url": "/portsmouth-port-transfer/"},
+    {"anchor": "Harwich port transfer", "url": "/harwich-port-transfer/"},
+    {"anchor": "Tilbury port transfer", "url": "/tilbury-port-transfer/"},
+    {"anchor": "Fishguard port transfer", "url": "/fishguard-port-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": []
+}

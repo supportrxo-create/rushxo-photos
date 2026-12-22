@@ -1,0 +1,12 @@
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "url": "https://getlondontransfer.co.uk/",
+  "name": "Get London Transfer",
+  "publisher": {"@id": "https://getlondontransfer.co.uk/#organization"},
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://getlondontransfer.co.uk/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}

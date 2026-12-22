@@ -1,0 +1,22 @@
+{
+  "url": "/school-run-transfer/",
+  "page_type": "other",
+  "primary_keyword": "school run transfer London",
+  "meta_title": "School Run Transfer London | MPV Contract",
+  "meta_description": "Fixed-price school-run transfer London with MPV, child seats and a consistent driver. Term-time contracts available.",
+  "h1": "School Run Transfer London",
+  "h2s": ["Term-time contract","MPV and child seats","Consistent driver","Fixed-price quote","FAQs"],
+  "body_markdown": "## Term-time contract\n\nA fixed weekly price for term-time school runs, with the same driver each day.\n\n## MPV and child seats\n\nMPVs with infant carriers, toddler seats and booster seats fitted before the first pickup.\n\n## Consistent driver\n\nA named driver who knows the route, the children and the school gates.\n\n## Fixed-price quote\n\nA weekly or term price agreed before you start.",
+  "faqs": [
+    {"q": "Do you provide a consistent driver?", "a": "Yes — a named driver who knows the route and the children."},
+    {"q": "Are child seats included?", "a": "Yes — infant carriers, toddler seats and booster seats are fitted before the first pickup."},
+    {"q": "Is it term-time only?", "a": "Yes — contracts run for term time, with a fixed weekly price."}
+  ],
+  "internal_links": [
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "family airport transfers with child seats", "url": "/family-airport-transfers-child-seats/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/school-run/"]
+}

@@ -1,0 +1,25 @@
+{
+  "url": "/central-london-to-heathrow-transfer/",
+  "page_type": "pair",
+  "primary_keyword": "central London to Heathrow transfer",
+  "meta_title": "Central London to Heathrow Transfer | Fixed Price",
+  "meta_description": "Fixed-price central London to Heathrow transfer by saloon, SUV, MPV or executive. Door-to-door pickup, pre-book online or WhatsApp.",
+  "h1": "Central London to Heathrow Transfer",
+  "h2s": ["Door-to-door pickup","Vehicle options","Journey time","Fixed-price quote","FAQs"],
+  "body_markdown": "## Door-to-door pickup\n\nWe pick up from your hotel, office or home in central London and drop you at your Heathrow terminal — no taxi rank, no luggage on the Tube.\n\n## Vehicle options\n\nSaloon for 1–3 passengers; SUV for 4; MPV for 4–6 with pushchairs; 8-seater for groups; executive for business.\n\n## Journey time\n\nAllow 45–75 minutes depending on traffic and terminal. Your driver monitors traffic and adjusts pickup time.\n\n## Fixed-price quote\n\nYour price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "How long does central London to Heathrow take?", "a": "Allow 45–75 minutes depending on traffic and terminal."},
+    {"q": "Can I book an MPV for a family of 5?", "a": "Yes — an MPV carries 4–6 passengers with child seats and luggage."},
+    {"q": "Is the price fixed?", "a": "Yes — the price is agreed before you book and does not change."}
+  ],
+  "internal_links": [
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": []
+}

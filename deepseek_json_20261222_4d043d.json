@@ -1,0 +1,26 @@
+{
+  "url": "/saloon-transfer/",
+  "page_type": "vehicle",
+  "primary_keyword": "saloon transfer London",
+  "meta_title": "Saloon Transfer London | Fixed-Price Executive Saloon",
+  "meta_description": "Fixed-price saloon transfer London for airport, city and business travel. Executive saloon with meet and greet. Book online or WhatsApp.",
+  "h1": "Saloon Transfer London",
+  "h2s": ["When a saloon is right","Saloon vs MPV","Fixed-price quote","Airport and city routes","FAQs"],
+  "body_markdown": "## When a saloon is right\n\nA saloon carries up to 3 passengers and 2 cases — the fixed-price choice for solo travellers, couples and business travellers who want a quiet, comfortable car.\n\n## Saloon vs MPV\n\nThe saloon is cheaper and more comfortable for 1–3 passengers. An MPV costs more but carries 4–6 passengers, pushchairs and child seats. See MPV transfer London for families.\n\n## Fixed-price quote\n\nYour price is agreed before you book and does not change — no surge, no meters.\n\n## Airport and city routes\n\nHeathrow, Gatwick, Stansted, Luton and London City, plus city-to-airport pairs and city-to-city routes.",
+  "faqs": [
+    {"q": "How many passengers fit in a saloon?", "a": "Up to 3 passengers with 2 cases."},
+    {"q": "Is a saloon cheaper than an MPV?", "a": "Yes — a saloon is the lowest fixed price; an MPV costs more but carries 4–6 passengers and child seats."},
+    {"q": "Can I book a saloon for a business airport transfer?", "a": "Yes — saloon transfers are available for all London airports with meet and greet."}
+  ],
+  "internal_links": [
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "which vehicle for airport transfer", "url": "/which-vehicle-airport-transfer/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/saloon-airport-transfer/"]
+}

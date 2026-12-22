@@ -1,0 +1,25 @@
+{
+  "url": "/8-seater-transfer/",
+  "page_type": "vehicle",
+  "primary_keyword": "8 seater transfer London",
+  "meta_title": "8 Seater Transfer London | Groups & Large Luggage",
+  "meta_description": "Fixed-price 8 seater transfer London for groups, families and large luggage. Mercedes Vito and VW Transporter minibuses. Pre-book online.",
+  "h1": "8 Seater Transfer London",
+  "h2s": ["8-seater vs MPV","Luggage capacity","Group airport transfers","Port and event transfers","FAQs"],
+  "body_markdown": "## 8-seater vs MPV\n\nAn 8-seater carries 7–8 passengers and up to 8 cases — the group choice. An MPV is cheaper for 4–6 passengers.\n\n## Luggage capacity\n\nUp to 8 cases in a Mercedes Vito or VW Transporter minibus.\n\n## Group airport transfers\n\nStansted, Heathrow, Gatwick, Luton and London City for groups and luggage-heavy travel.\n\n## Port and event transfers\n\nSouthampton, Dover, Portsmouth, Harwich, Tilbury and Fishguard ports; ExCeL, the O2 and Wembley for events.",
+  "faqs": [
+    {"q": "How many passengers fit in an 8-seater?", "a": "Up to 8 passengers with up to 8 cases."},
+    {"q": "Which vehicle is used for an 8-seater transfer?", "a": "Mercedes Vito and VW Transporter minibuses."},
+    {"q": "Can I book an 8-seater for Stansted?", "a": "Yes — 8-seater transfers run to and from Stansted and all London airports."}
+  ],
+  "internal_links": [
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "Stansted airport transfer", "url": "/stansted-airport-transfer/"},
+    {"anchor": "Southampton port transfer", "url": "/southampton-port-transfer/"},
+    {"anchor": "ExCeL London transfer", "url": "/excel-london-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/8-seater-airport-transfer/"]
+}

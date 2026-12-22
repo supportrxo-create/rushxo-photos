@@ -1,0 +1,29 @@
+{
+  "url": "/heathrow-airport-transfer/",
+  "page_type": "airport",
+  "primary_keyword": "Heathrow airport transfer",
+  "meta_title": "Heathrow Airport Transfer | MPV, Child Seats & Fixed Price",
+  "meta_description": "Fixed-price Heathrow airport transfers with meet and greet inside arrivals, 60-minute free wait, child seats and MPV, SUV or 8-seater for families.",
+  "h1": "Heathrow Airport Transfer",
+  "h2s": ["What's included","Vehicle options for Heathrow","Family transfers and child seats","Meet and greet at Heathrow arrivals","Free wait time","How to book","FAQs"],
+  "body_markdown": "## What's included\n\nMeet and greet inside arrivals with a name board, flight tracking, 60 minutes free wait on international flights and 45 minutes on UK flights, child seats fitted before pickup and a fixed price agreed before you book.\n\n## Vehicle options for Heathrow\n\nSaloon for 1–3 passengers; SUV for 4 with 3 cases; MPV for 4–6 with pushchairs; 8-seater for groups and 8 cases; executive and chauffeur for business.\n\n## Family transfers and child seats\n\nInfant carriers, toddler seats and booster seats fitted before pickup. MPV and SUV for pushchairs and cases.\n\n## Meet and greet at Heathrow arrivals\n\nYour driver waits inside the arrivals hall with a name board and helps with luggage. You receive the driver's name and mobile number before pickup.\n\n## Free wait time\n\n60 minutes on international arrivals from scheduled landing; 45 minutes on UK arrivals. Flight tracking adjusts for delays.\n\n## How to book\n\nBook online for an instant quote, WhatsApp for same-day, pre-book for guaranteed availability.",
+  "faqs": [
+    {"q": "Do you meet inside Heathrow arrivals?", "a": "Yes — meet and greet with a name board is included on every Heathrow transfer."},
+    {"q": "How much free wait time do I get?", "a": "60 minutes on international arrivals and 45 minutes on UK arrivals, starting from scheduled landing."},
+    {"q": "Can I book child seats?", "a": "Yes — infant carriers, toddler seats and booster seats are fitted before pickup at no extra charge."},
+    {"q": "What if my flight is delayed?", "a": "Your driver tracks the flight and the free wait starts from actual landing."}
+  ],
+  "internal_links": [
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "family airport transfers with child seats", "url": "/family-airport-transfers-child-seats/"},
+    {"anchor": "where to meet your driver", "url": "/where-to-meet-driver/"},
+    {"anchor": "do I get free wait time", "url": "/do-i-get-free-wait/"},
+    {"anchor": "book online", "url": "/book-online/"},
+    {"anchor": "WhatsApp booking", "url": "/whatsapp-booking/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/heathrow-transfers/"]
+}

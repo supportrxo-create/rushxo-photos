@@ -1,0 +1,27 @@
+{
+  "url": "/city-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "London city transfers",
+  "meta_title": "London City Transfers | Fixed-Price Saloon, MPV & Chauffeur",
+  "meta_description": "London city transfers between central London, Canary Wharf, the City and all airports. Fixed price, saloon, SUV, MPV or executive. Pre-book online.",
+  "h1": "London City Transfers",
+  "h2s": ["City-to-airport routes","City-to-city routes","Vehicle options","Fixed-price quote","FAQs"],
+  "body_markdown": "## City-to-airport routes\n\nCentral London, Canary Wharf and the City to Heathrow, Gatwick, Stansted, Luton and London City — door-to-door with fixed prices.\n\n## City-to-city routes\n\n24 routes including London to Birmingham, Manchester, Oxford, Cambridge, Bristol, Leeds, Liverpool, Edinburgh and more.\n\n## Vehicle options\n\nSaloon, SUV, MPV, 8-seater, executive and chauffeur. Choose by party size, luggage and comfort.\n\n## Fixed-price quote\n\nInstant online quote, WhatsApp quote or pre-book in advance. No surge pricing.",
+  "faqs": [
+    {"q": "Do you cover Canary Wharf to Heathrow?", "a": "Yes — fixed-price door-to-door transfers from Canary Wharf to Heathrow by saloon, SUV, MPV or executive."},
+    {"q": "Are city-to-city transfers fixed price?", "a": "Yes — door-to-door fixed prices agreed before you book, with no surge pricing."},
+    {"q": "Can I book a city transfer via WhatsApp?", "a": "Yes — message +442088889988 with your route and party details."}
+  ],
+  "internal_links": [
+    {"anchor": "central London to Heathrow transfer", "url": "/central-london-to-heathrow-transfer/"},
+    {"anchor": "Heathrow to central London transfer", "url": "/heathrow-to-central-london-transfer/"},
+    {"anchor": "city to city transfers", "url": "/city-to-city-transfers/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": []
+}

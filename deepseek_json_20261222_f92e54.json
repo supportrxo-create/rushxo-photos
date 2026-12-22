@@ -1,0 +1,29 @@
+{
+  "url": "/city-to-city-transfers/",
+  "page_type": "hub",
+  "primary_keyword": "city to city transfers UK",
+  "meta_title": "City to City Transfers UK | London to Birmingham, Manchester",
+  "meta_description": "Fixed-price city to city transfers from London to Birmingham, Manchester, Oxford, Cambridge, Bristol and 20 more UK cities. Saloon, SUV, MPV and executive.",
+  "h1": "City to City Transfers UK",
+  "h2s": ["Routes we cover","Vehicle options","Why pre-book","Fixed-price quote","FAQs"],
+  "body_markdown": "## Routes we cover\n\n24 routes including London to Birmingham, Manchester, Oxford, Cambridge, Bristol, Leeds, Liverpool, Sheffield, Nottingham, Leicester, Coventry, Bath, York, Southampton, Portsmouth, Brighton, Reading, Milton Keynes, Norwich, Exeter, Cardiff, Edinburgh, Glasgow and Newcastle.\n\n## Vehicle options\n\nSaloon for solo and couples; SUV for families and winter gear; MPV for 4–6 passengers; 8-seater for groups; executive and chauffeur for business.\n\n## Why pre-book\n\nDoor-to-door fixed price, no train changes, no luggage limits and a driver who waits for you.\n\n## Fixed-price quote\n\nInstant online quote or WhatsApp; price agreed before you book.",
+  "faqs": [
+    {"q": "How many city-to-city routes do you cover?", "a": "24 routes from London to major UK cities, each with a fixed door-to-door price."},
+    {"q": "Which vehicle for a family of 5?", "a": "An MPV or SUV for 4–6 passengers with luggage; an 8-seater for larger groups."},
+    {"q": "Why pre-book instead of the train?", "a": "Door-to-door fixed price, no changes, no luggage limits and a driver who waits for you."}
+  ],
+  "internal_links": [
+    {"anchor": "London to Birmingham transfer", "url": "/london-to-birmingham-transfer/"},
+    {"anchor": "London to Manchester transfer", "url": "/london-to-manchester-transfer/"},
+    {"anchor": "London to Oxford transfer", "url": "/london-to-oxford-transfer/"},
+    {"anchor": "London to Edinburgh transfer", "url": "/london-to-edinburgh-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "executive transfer London", "url": "/executive-transfer/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/city-to-city/"]
+}

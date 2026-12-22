@@ -1,0 +1,26 @@
+{
+  "url": "/executive-transfer/",
+  "page_type": "vehicle",
+  "primary_keyword": "executive transfer London",
+  "meta_title": "Executive Transfer London | Executive Car & Business Travel",
+  "meta_description": "Fixed-price executive transfer London for business and corporate travel. Executive car with meet and greet. Pre-book online or WhatsApp.",
+  "h1": "Executive Transfer London",
+  "h2s": ["Business and corporate travel","Executive vs saloon vs chauffeur","Airport executive transfers","Fixed-price quote","FAQs"],
+  "body_markdown": "## Business and corporate travel\n\nExecutive cars for corporate travel, roadshows and early flights — a quieter, more formal pickup with a fixed price agreed before you book.\n\n## Executive vs saloon vs chauffeur\n\nAn executive car is a premium saloon for business travel. A saloon is the standard fixed-price option. A chauffeur service adds a formal, suited driver for events and VIP travel.\n\n## Airport executive transfers\n\nHeathrow, Luton, London City, Gatwick and Stansted with meet and greet inside arrivals.\n\n## Fixed-price quote\n\nYour price is agreed before you book and does not change — no surge, no meters.",
+  "faqs": [
+    {"q": "What is the difference between executive and chauffeur?", "a": "An executive car is a premium saloon for business travel; a chauffeur service adds a formal, suited driver for events and VIP travel."},
+    {"q": "Can I book an executive car for a 5am Heathrow pickup?", "a": "Yes — pre-book an executive transfer for early morning Heathrow pickups."},
+    {"q": "Is an executive transfer suitable for 4 passengers?", "a": "An executive car carries up to 3 passengers with 2–3 cases; for 4 passengers choose an SUV or MPV."}
+  ],
+  "internal_links": [
+    {"anchor": "chauffeur transfer London", "url": "/chauffeur-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "Luton airport transfer", "url": "/luton-airport-transfer/"},
+    {"anchor": "London City airport transfer", "url": "/london-city-airport-transfer/"},
+    {"anchor": "where to meet your driver", "url": "/where-to-meet-driver/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/executive-car-transfer/","/business-transfer/","/executive-airport-transfer/","/executive-chauffeur-transfer/"]
+}

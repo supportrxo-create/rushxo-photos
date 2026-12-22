@@ -1,0 +1,25 @@
+{
+  "url": "/heathrow-to-central-london-transfer/",
+  "page_type": "pair",
+  "primary_keyword": "Heathrow to central London transfer",
+  "meta_title": "Heathrow to Central London Transfer | Meet & Greet",
+  "meta_description": "Fixed-price Heathrow to central London transfer with meet and greet inside arrivals, 60-minute free wait and saloon, SUV, MPV or executive.",
+  "h1": "Heathrow to Central London Transfer",
+  "h2s": ["Meet and greet at arrivals","Free wait time","Vehicle options","Fixed-price quote","FAQs"],
+  "body_markdown": "## Meet and greet at arrivals\n\nYour driver waits inside the arrivals hall with a name board and helps with luggage.\n\n## Free wait time\n\n60 minutes on international arrivals and 45 minutes on UK arrivals from scheduled landing.\n\n## Vehicle options\n\nSaloon for 1–3; SUV for 4; MPV for 4–6; 8-seater for groups; executive for business.\n\n## Fixed-price quote\n\nYour price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Where do I meet my driver at Heathrow?", "a": "Inside the arrivals hall with a name board — see where to meet your driver for terminal details."},
+    {"q": "How much free wait time do I get?", "a": "60 minutes international, 45 minutes UK."},
+    {"q": "Can I book an MPV with child seats?", "a": "Yes — infant carriers, toddler seats and booster seats are fitted before pickup."}
+  ],
+  "internal_links": [
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "where to meet your driver", "url": "/where-to-meet-driver/"},
+    {"anchor": "do I get free wait time", "url": "/do-i-get-free-wait/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": []
+}

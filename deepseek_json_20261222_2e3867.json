@@ -1,0 +1,26 @@
+{
+  "url": "/mpv-transfer/",
+  "page_type": "vehicle",
+  "primary_keyword": "MPV transfer London",
+  "meta_title": "MPV Transfer London | People Carrier for Families",
+  "meta_description": "Fixed-price MPV transfer London by people carrier for families and groups. Child seats, booster seats and large luggage. Pre-book online or WhatsApp.",
+  "h1": "MPV Transfer London",
+  "h2s": ["MPV vs saloon","Child seats and boosters","Luggage capacity","Family airport transfers","FAQs"],
+  "body_markdown": "## MPV vs saloon\n\nAn MPV carries 4–6 passengers with 4–6 cases — the family default. A saloon is cheaper for 1–3 passengers but cannot carry pushchairs or multiple child seats.\n\n## Child seats and boosters\n\nInfant carriers, toddler seats and booster seats are fitted before pickup at no extra charge.\n\n## Luggage capacity\n\n4–6 cases plus pushchairs fold into the boot; the MPV is the practical choice for airport runs with children.\n\n## Family airport transfers\n\nHeathrow, Gatwick, Stansted, Luton and London City with meet and greet inside arrivals and 60 minutes free wait on international flights.",
+  "faqs": [
+    {"q": "How many passengers fit in an MPV?", "a": "4–6 passengers with 4–6 cases and pushchairs."},
+    {"q": "Can I fit two child seats and a booster?", "a": "Yes — two child seats and a booster fit in an MPV with room for a pushchair in the boot."},
+    {"q": "Is an MPV cheaper than an 8-seater?", "a": "Yes — an MPV is cheaper; an 8-seater is for 7–8 passengers and eight cases."}
+  ],
+  "internal_links": [
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "8 seater transfer London", "url": "/8-seater-transfer/"},
+    {"anchor": "family airport transfers with child seats", "url": "/family-airport-transfers-child-seats/"},
+    {"anchor": "can I book child seats", "url": "/can-i-book-child-seats/"},
+    {"anchor": "which vehicle for airport transfer", "url": "/which-vehicle-airport-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/mpv-airport-transfer/","/people-carrier-transfer/"]
+}

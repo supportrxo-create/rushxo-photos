@@ -1,0 +1,25 @@
+{
+  "url": "/book-online/",
+  "page_type": "booking",
+  "primary_keyword": "book London transfer online",
+  "meta_title": "Book London Transfer Online | Instant Fixed-Price Quote",
+  "meta_description": "Book your London transfer online with an instant fixed-price quote. Saloon, SUV, MPV, 8-seater, executive and chauffeur. No surge pricing.",
+  "h1": "Book London Transfer Online",
+  "h2s": ["How online booking works","Instant quote","Vehicle selection","Child seats","Payment","FAQs"],
+  "body_markdown": "## How online booking works\n\nEnter your pickup, destination, date, time and party details. Choose your vehicle and add child seats if needed. Confirm and receive your booking details by email.\n\n## Instant quote\n\nThe price is calculated instantly and agreed before you book — no surge, no meters.\n\n## Vehicle selection\n\nSaloon, SUV, MPV, 8-seater, executive or chauffeur. Add child seats and booster seats at no extra charge.\n\n## Child seats\n\nInfant carriers, toddler seats and booster seats fitted before pickup.\n\n## Payment\n\nPay online or on arrival; confirmation includes driver details and pickup instructions.",
+  "faqs": [
+    {"q": "How do I get an instant quote?", "a": "Enter your route, date, time and party details — the price is calculated instantly."},
+    {"q": "Can I add child seats online?", "a": "Yes — add infant carriers, toddler seats and booster seats at no extra charge."},
+    {"q": "Can I change or cancel a booking?", "a": "Yes — contact us before pickup to change or cancel."}
+  ],
+  "internal_links": [
+    {"anchor": "WhatsApp booking", "url": "/whatsapp-booking/"},
+    {"anchor": "pre-book", "url": "/pre-book-transfer/"},
+    {"anchor": "fixed price quote", "url": "/fixed-price-quote/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "SUV transfer London", "url": "/suv-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/book-airport-transfer/"]
+}

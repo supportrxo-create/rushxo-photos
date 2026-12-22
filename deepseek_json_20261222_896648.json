@@ -1,0 +1,24 @@
+{
+  "url": "/st-pancras-transfer/",
+  "page_type": "rail",
+  "primary_keyword": "St Pancras transfer",
+  "meta_title": "St Pancras Transfer | Rail Station Fixed Price",
+  "meta_description": "Fixed-price St Pancras transfer to hotels, airports and UK towns. Saloon, SUV, MPV and executive. Meet and greet at the station.",
+  "h1": "St Pancras Transfer",
+  "h2s": ["Station pickup","Vehicle options","Airport connections","Fixed-price quote","FAQs"],
+  "body_markdown": "## Station pickup\n\nYour driver waits inside St Pancras with a name board and helps with luggage.\n\n## Vehicle options\n\nSaloon, SUV, MPV, 8-seater, executive and chauffeur.\n\n## Airport connections\n\nSt Pancras to Heathrow, Gatwick, Stansted, Luton and London City — fixed price.\n\n## Fixed-price quote\n\nThe price is agreed before you book and does not change.",
+  "faqs": [
+    {"q": "Where do I meet my driver at St Pancras?", "a": "Inside the station with a name board — the driver helps with luggage."},
+    {"q": "Can I transfer from St Pancras to Heathrow?", "a": "Yes — fixed-price St Pancras to Heathrow transfers by saloon, SUV, MPV or executive."},
+    {"q": "Is the price fixed?", "a": "Yes — the price is agreed before you book and does not change."}
+  ],
+  "internal_links": [
+    {"anchor": "rail station transfers", "url": "/rail-station-transfers/"},
+    {"anchor": "Heathrow airport transfer", "url": "/heathrow-airport-transfer/"},
+    {"anchor": "saloon transfer London", "url": "/saloon-transfer/"},
+    {"anchor": "MPV transfer London", "url": "/mpv-transfer/"},
+    {"anchor": "book online", "url": "/book-online/"}
+  ],
+  "schema": ["Service","FAQPage","BreadcrumbList"],
+  "redirect_from": ["/st-pancras-transfers/"]
+}
