@@ -1,0 +1,295 @@
+{
+  "_meta": {
+    "project": "GLT nearest-airport-to-[attraction] pages",
+    "brief": "GLT-ATTRACTION-PAGES.md",
+    "generated": "2026-12-23",
+    "phase": 1,
+    "notes": [
+      "Do not publish until owner confirms CONFIRM items.",
+      "Distances are straight-line. Always print 'in a straight line' beside them.",
+      "No fares. Use 'Get a fixed quote'.",
+      "Wheelchair wording must say 'on request'.",
+      "Before building Big Ben or London Eye, check existing live pages: Westminster Abbey taxi page and London Eye taxi page already answer the nearest-airport question. Improve those instead of adding duplicates.",
+      "Photo URLs are placeholders. Replace PHOTO_URL_* with the real asset path in the repo."
+    ],
+    "site": {
+      "base_url": "https://getlondontransfer.co.uk/",
+      "phone": "020 8888 9988",
+      "phone_intl": "+442088889988",
+      "whatsapp": "https://wa.me/442088889988",
+      "booking_url": "/booking.html",
+      "accessibility_url": "/special-assistance-transfers.html",
+      "heathrow_url": "/heathrow-airport-transfers.html",
+      "london_city_url": "/london-city-airport-transfers.html",
+      "airport_transfers_url": "/airport-transfers.html"
+    },
+    "confirm_items": [
+      "fares: site shows conflicting from-prices; use 'Get a fixed quote' only",
+      "wheelchair vehicles: available on request, never guaranteed",
+      "journey times: verify section 4 times against real trips",
+      "drop-off points: stopping restricted near several attractions; owner to confirm"
+    ]
+  },
+
+  "shared": {
+    "wheelchair_section": {
+      "heading": "Travelling with a wheelchair?",
+      "body": "We can arrange a vehicle with a ramp or lift on request for passengers who stay in their wheelchair. Folding wheelchairs and walking aids travel free. Tell us your wheelchair type when you book so we can confirm the right vehicle before you travel. Help inside the airport is separate: ask your airline at least 48 hours before you fly.",
+      "link_text": "Special assistance transfers",
+      "link_url": "/special-assistance-transfers.html"
+    },
+    "buttons": [
+      {"label": "Get a fixed quote", "url": "/booking.html", "style": "primary"},
+      {"label": "WhatsApp", "url": "https://wa.me/442088889988", "style": "secondary"}
+    ],
+    "faq_starters": [
+      "Is Heathrow or London City closer to {attraction}?",
+      "How long does it take to get from Heathrow to {attraction} by car?",
+      "Can I get from the airport to {attraction} by public transport?",
+      "Can I book a wheelchair-accessible transfer to {attraction}?",
+      "What happens if my flight is delayed?"
+    ],
+    "flight_delay_answer": "We track your flight. If it lands late, your driver adjusts. You get 60 minutes' free waiting after landing.",
+    "airports": {
+      "LCY": {"name": "London City", "full": "London City Airport (LCY)"},
+      "LHR": {"name": "Heathrow", "full": "Heathrow (LHR)"},
+      "LGW": {"name": "Gatwick", "full": "Gatwick (LGW)"},
+      "LTN": {"name": "Luton", "full": "Luton (LTN)"},
+      "STN": {"name": "Stansted", "full": "Stansted (STN)"},
+      "SOU": {"name": "Southend", "full": "Southend (SOU)"}
+    }
+  },
+
+  "pages": [
+    {
+      "slug": "nearest-airport-to-big-ben",
+      "attraction": "Big Ben",
+      "phase": 1,
+      "status": "CHECK_EXISTING_PAGE",
+      "existing_page_warning": "A live GLT Westminster Abbey/Big Ben page already answers this question with different figures (LCY 7.6 mi straight / 10 mi road; LHR 14 mi / 19 mi). Improve that page instead of publishing a duplicate.",
+      "title": "Nearest Airport to Big Ben: Distance & Transfers",
+      "meta_description": "London City is the nearest airport to Big Ben, 12.5 km away in a straight line. Compare Heathrow, journey times and private transfers.",
+      "h1": "What is the nearest airport to Big Ben?",
+      "direct_answer": "The nearest airport to Big Ben is London City Airport (LCY), 12.5 km (7.7 miles) away in a straight line. Heathrow (LHR) is 23.1 km (14.3 miles) away. By car, allow 30–40 minutes from London City or 50–60 minutes from Heathrow outside peak hours. Get London Transfer runs direct private transfers from both, with wheelchair-accessible vehicles on request.",
+      "breadcrumb": ["Home", "Airport Transfers", "Nearest airport to Big Ben"],
+      "hero_image": {"src": "PHOTO_URL_BIG_BEN", "alt": "Big Ben and the Houses of Parliament seen from Westminster Bridge"},
+      "distances": {
+        "LCY": {"km": 12.5, "mi": 7.7},
+        "LHR": {"km": 23.1, "mi": 14.3},
+        "LGW": {"km": 38.8},
+        "LTN": {"km": 44.9},
+        "STN": {"km": 49.6},
+        "SOU": {"km": 57.3}
+      },
+      "car_times": {
+        "LCY": {"off_peak": "30–40", "peak": "45–65"},
+        "LHR": {"off_peak": "50–60", "peak": "70–95"}
+      },
+      "public_transport": {
+        "station": "Westminster",
+        "from_LCY": "DLR to Canning Town, Jubilee line",
+        "from_LHR": "Elizabeth line to Bond Street, Jubilee line"
+      },
+      "arrival": {
+        "heading": "Arriving at Big Ben",
+        "body": "Big Ben, Westminster Abbey and the Houses of Parliament are next to each other, so one drop-off covers all three. Stopping is restricted around Parliament Square, so your driver will use a nearby licensed set-down point and tell you which way to walk.",
+        "confirm": "DROP-OFF POINT CONFIRM"
+      },
+      "faqs": [
+        {"q": "Is Heathrow or London City closer to Big Ben?", "a": "London City Airport is closer. It is 12.5 km from Big Ben in a straight line, compared with 23.1 km for Heathrow."},
+        {"q": "How long does it take to get from Heathrow to Big Ben by car?", "a": "Allow 50–60 minutes off-peak and 70–95 minutes at peak times. Road distance is longer than the straight-line figure."},
+        {"q": "Can I get from the airport to Big Ben by public transport?", "a": "Yes. From Heathrow, take the Elizabeth line to Bond Street then the Jubilee line to Westminster. From London City, take the DLR to Canning Town then the Jubilee line to Westminster."},
+        {"q": "Can I book a wheelchair-accessible transfer to Big Ben?", "a": "Yes. We can arrange a vehicle with a ramp or lift on request. Tell us your wheelchair type when you book."},
+        {"q": "What happens if my flight is delayed?", "a": "We track your flight. If it lands late, your driver adjusts. You get 60 minutes' free waiting after landing."}
+      ],
+      "related": [
+        "/heathrow-airport-transfers.html",
+        "/london-city-airport-transfers.html",
+        "/special-assistance-transfers.html",
+        "/nearest-airport-to-london-eye.html",
+        "/nearest-airport-to-tower-bridge.html"
+      ],
+      "jsonld": {
+        "breadcrumb_name": "Nearest airport to Big Ben",
+        "service_name": "Airport transfers to Big Ben"
+      }
+    },
+
+    {
+      "slug": "nearest-airport-to-london-eye",
+      "attraction": "London Eye",
+      "phase": 1,
+      "status": "CHECK_EXISTING_PAGE",
+      "existing_page_warning": "A live GLT London Eye taxi page already answers this question with different figures (LCY 7.3 mi straight / 9.6 mi road; LHR 15 mi / 19 mi). Improve that page instead of publishing a duplicate.",
+      "title": "Nearest Airport to the London Eye: Distance & Transfers",
+      "meta_description": "London City is the nearest airport to the London Eye, 12.1 km away in a straight line. See Heathrow times, Tube routes and private transfers.",
+      "h1": "What is the nearest airport to the London Eye?",
+      "direct_answer": "London City Airport (LCY) is the nearest airport to the London Eye, 12.1 km (7.5 miles) away in a straight line. Heathrow (LHR) is 23.5 km (14.6 miles) away. The drive takes around 30–40 minutes from London City or 50–60 minutes from Heathrow off-peak. Get London Transfer can collect you at either airport, with wheelchair-accessible vehicles on request.",
+      "breadcrumb": ["Home", "Airport Transfers", "Nearest airport to the London Eye"],
+      "hero_image": {"src": "PHOTO_URL_LONDON_EYE", "alt": "The London Eye on the South Bank with the River Thames in front"},
+      "distances": {
+        "LCY": {"km": 12.1, "mi": 7.5},
+        "LHR": {"km": 23.5, "mi": 14.6},
+        "LGW": {"km": 39.1},
+        "LTN": {"km": 44.7},
+        "STN": {"km": 49.2},
+        "SOU": {"km": 56.9}
+      },
+      "car_times": {
+        "LCY": {"off_peak": "30–40", "peak": "45–65"},
+        "LHR": {"off_peak": "50–60", "peak": "70–95"}
+      },
+      "public_transport": {
+        "station": "Waterloo",
+        "from_LCY": "DLR to Canning Town, Jubilee line",
+        "from_LHR": "Elizabeth line to Bond Street, Jubilee line"
+      },
+      "arrival": {
+        "heading": "Arriving at the London Eye",
+        "body": "The London Eye is on the South Bank, across the river from Big Ben. Visitors with a timed ticket should allow for peak traffic and airport queues. Your driver will set you down on a nearby licensed street and point you to the entrance.",
+        "confirm": "DROP-OFF POINT CONFIRM"
+      },
+      "faqs": [
+        {"q": "Is Heathrow or London City closer to the London Eye?", "a": "London City Airport is closer. It is 12.1 km from the London Eye in a straight line, compared with 23.5 km for Heathrow."},
+        {"q": "How long does it take to get from Heathrow to the London Eye by car?", "a": "Allow 50–60 minutes off-peak and 70–95 minutes at peak times. Road distance is longer than the straight-line figure."},
+        {"q": "Can I get from the airport to the London Eye by public transport?", "a": "Yes. From Heathrow, take the Elizabeth line to Bond Street then the Jubilee line to Waterloo. From London City, take the DLR to Canning Town then the Jubilee line to Waterloo."},
+        {"q": "Can I book a wheelchair-accessible transfer to the London Eye?", "a": "Yes. We can arrange a vehicle with a ramp or lift on request. Tell us your wheelchair type when you book."},
+        {"q": "What happens if my flight is delayed?", "a": "We track your flight. If it lands late, your driver adjusts. You get 60 minutes' free waiting after landing."}
+      ],
+      "related": [
+        "/heathrow-airport-transfers.html",
+        "/london-city-airport-transfers.html",
+        "/special-assistance-transfers.html",
+        "/nearest-airport-to-big-ben.html",
+        "/nearest-airport-to-tower-bridge.html"
+      ],
+      "jsonld": {
+        "breadcrumb_name": "Nearest airport to the London Eye",
+        "service_name": "Airport transfers to the London Eye"
+      }
+    },
+
+    {
+      "slug": "nearest-airport-to-tower-bridge",
+      "attraction": "Tower Bridge",
+      "phase": 1,
+      "status": "BUILD",
+      "title": "Nearest Airport to Tower Bridge: Distance & Transfers",
+      "meta_description": "London City is the nearest airport to Tower Bridge, just 9 km away in a straight line. Compare journey times, public transport and transfers.",
+      "h1": "What is the nearest airport to Tower Bridge?",
+      "direct_answer": "Tower Bridge is closest to London City Airport (LCY), just 9.0 km (5.6 miles) away in a straight line. Heathrow (LHR) is 26.5 km (16.5 miles) away. Off-peak, allow 20–30 minutes by car from London City or 50–65 minutes from Heathrow. Get London Transfer offers direct transfers from both, with wheelchair-accessible vehicles on request.",
+      "breadcrumb": ["Home", "Airport Transfers", "Nearest airport to Tower Bridge"],
+      "hero_image": {"src": "PHOTO_URL_TOWER_BRIDGE", "alt": "Tower Bridge spanning the River Thames with its two towers and walkways"},
+      "distances": {
+        "LCY": {"km": 9.0, "mi": 5.6},
+        "LHR": {"km": 26.5, "mi": 16.5},
+        "LGW": {"km": 39.8},
+        "LTN": {"km": 45.7},
+        "STN": {"km": 47.5},
+        "SOU": {"km": 53.8}
+      },
+      "car_times": {
+        "LCY": {"off_peak": "20–30", "peak": "30–45"},
+        "LHR": {"off_peak": "50–65", "peak": "75–100"}
+      },
+      "public_transport": {
+        "station": "Tower Hill",
+        "from_LCY": "DLR to Bank, then walk from Monument or take the District or Circle line",
+        "from_LHR": "Elizabeth line to Liverpool Street, Circle line"
+      },
+      "arrival": {
+        "heading": "Arriving at Tower Bridge",
+        "body": "The Tower of London is beside the bridge's north end. Tell the driver which side of the river you need. Stopping on the bridge itself is restricted, so your driver will use a nearby licensed set-down point and tell you which way to walk.",
+        "confirm": "DROP-OFF POINT CONFIRM"
+      },
+      "faqs": [
+        {"q": "Is Heathrow or London City closer to Tower Bridge?", "a": "London City Airport is closer. It is 9.0 km from Tower Bridge in a straight line, compared with 26.5 km for Heathrow."},
+        {"q": "How long does it take to get from Heathrow to Tower Bridge by car?", "a": "Allow 50–65 minutes off-peak and 75–100 minutes at peak times. Road distance is longer than the straight-line figure."},
+        {"q": "Can I get from the airport to Tower Bridge by public transport?", "a": "Yes. From Heathrow, take the Elizabeth line to Liverpool Street then the Circle line to Tower Hill. From London City, take the DLR to Bank, then walk from Monument or take the District or Circle line."},
+        {"q": "Can I book a wheelchair-accessible transfer to Tower Bridge?", "a": "Yes. We can arrange a vehicle with a ramp or lift on request. Tell us your wheelchair type when you book."},
+        {"q": "What happens if my flight is delayed?", "a": "We track your flight. If it lands late, your driver adjusts. You get 60 minutes' free waiting after landing."}
+      ],
+      "related": [
+        "/heathrow-airport-transfers.html",
+        "/london-city-airport-transfers.html",
+        "/special-assistance-transfers.html",
+        "/nearest-airport-to-big-ben.html",
+        "/nearest-airport-to-london-eye.html"
+      ],
+      "jsonld": {
+        "breadcrumb_name": "Nearest airport to Tower Bridge",
+        "service_name": "Airport transfers to Tower Bridge"
+      }
+    },
+
+    {
+      "slug": "nearest-airport-to-british-museum",
+      "attraction": "British Museum",
+      "phase": 1,
+      "status": "BUILD",
+      "title": "Nearest Airport to the British Museum: Transfers & Times",
+      "meta_description": "London City is the nearest airport to the British Museum, 12.7 km away in a straight line. Compare Heathrow by Elizabeth line or private transfer.",
+      "h1": "What is the nearest airport to the British Museum?",
+      "direct_answer": "The British Museum's nearest airport is London City (LCY), 12.7 km (7.9 miles) away in a straight line. Heathrow (LHR) is 23.3 km (14.5 miles) away, but has a direct Elizabeth line train to Tottenham Court Road. By car, allow 35–45 minutes from London City or 40–50 minutes from Heathrow off-peak. Get London Transfer serves both, with wheelchair-accessible vehicles on request.",
+      "breadcrumb": ["Home", "Airport Transfers", "Nearest airport to the British Museum"],
+      "hero_image": {"src": "PHOTO_URL_BRITISH_MUSEUM", "alt": "The British Museum's columned entrance and Great Court facade"},
+      "distances": {
+        "LCY": {"km": 12.7, "mi": 7.9},
+        "LHR": {"km": 23.3, "mi": 14.5},
+        "LGW": {"km": 40.8},
+        "LTN": {"km": 42.9},
+        "STN": {"km": 47.9},
+        "SOU": {"km": 57.2}
+      },
+      "car_times": {
+        "LCY": {"off_peak": "35–45", "peak": "50–70"},
+        "LHR": {"off_peak": "40–50", "peak": "60–80"}
+      },
+      "public_transport": {
+        "station": "Tottenham Court Road",
+        "from_LCY": "DLR to Bank, Central line",
+        "from_LHR": "Elizabeth line direct"
+      },
+      "arrival": {
+        "heading": "Arriving at the British Museum",
+        "body": "Travellers coming straight from the airport should check the museum's luggage rules before setting off. The museum's main entrance is on Great Russell Street. Your driver will use a nearby licensed set-down point and point you to the entrance.",
+        "confirm": "DROP-OFF POINT CONFIRM"
+      },
+      "faqs": [
+        {"q": "Is Heathrow or London City closer to the British Museum?", "a": "London City Airport is closer. It is 12.7 km from the British Museum in a straight line, compared with 23.3 km for Heathrow."},
+        {"q": "How long does it take to get from Heathrow to the British Museum by car?", "a": "Allow 40–50 minutes off-peak and 60–80 minutes at peak times. Road distance is longer than the straight-line figure."},
+        {"q": "Can I get from the airport to the British Museum by public transport?", "a": "Yes. From Heathrow, the Elizabeth line runs direct to Tottenham Court Road. From London City, take the DLR to Bank then the Central line."},
+        {"q": "Can I book a wheelchair-accessible transfer to the British Museum?", "a": "Yes. We can arrange a vehicle with a ramp or lift on request. Tell us your wheelchair type when you book."},
+        {"q": "What happens if my flight is delayed?", "a": "We track your flight. If it lands late, your driver adjusts. You get 60 minutes' free waiting after landing."}
+      ],
+      "related": [
+        "/heathrow-airport-transfers.html",
+        "/london-city-airport-transfers.html",
+        "/special-assistance-transfers.html",
+        "/nearest-airport-to-tower-bridge.html",
+        "/nearest-airport-to-big-ben.html"
+      ],
+      "jsonld": {
+        "breadcrumb_name": "Nearest airport to the British Museum",
+        "service_name": "Airport transfers to the British Museum"
+      }
+    }
+  ],
+
+  "sitemap_entries": [
+    {"loc": "https://getlondontransfer.co.uk/nearest-airport-to-big-ben.html", "lastmod": "PUBLISH_DATE", "priority": 0.8},
+    {"loc": "https://getlondontransfer.co.uk/nearest-airport-to-london-eye.html", "lastmod": "PUBLISH_DATE", "priority": 0.8},
+    {"loc": "https://getlondontransfer.co.uk/nearest-airport-to-tower-bridge.html", "lastmod": "PUBLISH_DATE", "priority": 0.8},
+    {"loc": "https://getlondontransfer.co.uk/nearest-airport-to-british-museum.html", "lastmod": "PUBLISH_DATE", "priority": 0.8}
+  ],
+
+  "internal_links_to_add": [
+    {"from": "/airport-transfers.html", "to": ["/nearest-airport-to-big-ben.html", "/nearest-airport-to-london-eye.html", "/nearest-airport-to-tower-bridge.html", "/nearest-airport-to-british-museum.html"]},
+    {"from": "/heathrow-airport-transfers.html", "to": ["/nearest-airport-to-big-ben.html", "/nearest-airport-to-london-eye.html", "/nearest-airport-to-tower-bridge.html", "/nearest-airport-to-british-museum.html"]},
+    {"from": "/london-city-airport-transfers.html", "to": ["/nearest-airport-to-big-ben.html", "/nearest-airport-to-london-eye.html", "/nearest-airport-to-tower-bridge.html", "/nearest-airport-to-british-museum.html"]},
+    {"from": "/blog/westminster-abbey-big-ben-parliament-tickets-tours.html", "to": ["/nearest-airport-to-big-ben.html"]},
+    {"from": "/blog/tower-of-london-tickets-prices-what-is-included.html", "to": ["/nearest-airport-to-tower-bridge.html"]},
+    {"from": "/blog/free-museums-london-which-to-visit-how-to-book.html", "to": ["/nearest-airport-to-british-museum.html"]},
+    {"from": "/blog/london-airport-transfer-with-wheelchair.html", "to": ["/nearest-airport-to-big-ben.html", "/nearest-airport-to-london-eye.html", "/nearest-airport-to-tower-bridge.html", "/nearest-airport-to-british-museum.html"]}
+  ]
+}

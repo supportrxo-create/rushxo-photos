@@ -1,0 +1,38 @@
+"outside_london_airports": {
+  "status": "CONFIRM_REQUIRED",
+  "note": "Brief section 4 has no data for airports outside London. Owner must supply straight-line distances and car times before build.",
+  "airports": [
+    {
+      "code": "BRS",
+      "name": "Bristol Airport",
+      "glt_serves": true,
+      "glt_evidence": "GLT Bristol Airport page confirms service to London",
+      "distance_km": "CONFIRM",
+      "distance_mi": "CONFIRM",
+      "car_time_off_peak": "CONFIRM",
+      "car_time_peak": "CONFIRM",
+      "public_transport": "CONFIRM"
+    },
+    {
+      "code": "BHX",
+      "name": "Birmingham Airport",
+      "glt_serves": true,
+      "glt_evidence": "GLT Birmingham Airport page confirms London service",
+      "distance_km": "CONFIRM",
+      "distance_mi": "CONFIRM",
+      "car_time_off_peak": "CONFIRM",
+      "car_time_peak": "CONFIRM",
+      "public_transport": "CONFIRM"
+    },
+    {
+      "code": "EMA",
+      "name": "East Midlands Airport",
+      "glt_serves": "CONFIRM",
+      "distance_km": "CONFIRM",
+      "distance_mi": "CONFIRM",
+      "car_time_off_peak": "CONFIRM",
+      "car_time_peak": "CONFIRM",
+      "public_transport": "CONFIRM"
+    }
+  ]
+}

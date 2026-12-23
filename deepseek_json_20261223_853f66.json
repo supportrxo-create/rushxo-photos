@@ -1,0 +1,139 @@
+"event_venues": {
+  "status": "MIXED_READY_AND_CONFIRM",
+  "note": "Existing GLT pages use road miles + event-day times, not the brief's straight-line format. Ready data can be used; missing items marked CONFIRM.",
+  "venues": [
+    {
+      "slug": "nearest-airport-to-wembley-stadium",
+      "venue": "Wembley Stadium",
+      "type": "stadium",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LHR",
+      "distances": {"LHR": {"mi": 15, "km": "CONFIRM"}, "LCY": {"mi": 18}, "LTN": {"mi": 25}, "LGW": {"mi": 35}, "STN": {"mi": 50}},
+      "car_times": {"LHR": {"off_peak": "40", "matchday": "60-75"}, "LCY": {"off_peak": "50", "matchday": "75-90"}, "LTN": {"off_peak": "50", "matchday": "75-90"}, "LGW": {"off_peak": "75", "matchday": "105-120"}, "STN": {"off_peak": "85", "matchday": "105-135"}},
+      "dropoff": ["Olympic Way (south end)", "Engineers Way (east approach)", "Wembley Park Boulevard (north approach)"],
+      "post_event_pickup": ["Hilton Wembley lobby", "Wembley Park Tube station forecourt", "Holiday Inn London Wembley"],
+      "source": "GLT Wembley guide + Heathrow to Wembley page",
+      "confirm": ["straight-line km for all airports", "peak times beyond matchday"]
+    },
+    {
+      "slug": "nearest-airport-to-the-o2-arena",
+      "venue": "The O2 Arena",
+      "type": "arena",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LCY",
+      "distances": {"LCY": {"mi": 4, "km": "CONFIRM"}, "LHR": {"mi": 28, "km": "CONFIRM"}},
+      "car_times": {"LCY": {"off_peak": "15"}, "LHR": {"off_peak": "75"}},
+      "dropoff": ["Peninsula Square official set-down", "Indigo at The O2", "ABBA Arena"],
+      "source": "GLT LCY to O2 + Heathrow to O2 pages",
+      "confirm": ["straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-twickenham-stadium",
+      "venue": "Twickenham Stadium",
+      "type": "stadium",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LHR",
+      "distances": {"LHR": {"mi": 8, "km": "CONFIRM"}, "LCY": {"mi": 25, "km": "CONFIRM"}},
+      "car_times": {"LHR": {"off_peak": "25"}, "LCY": {"off_peak": "65"}},
+      "dropoff": ["Twickenham Stadium", "Twickenham Stoop", "Richmond", "Whitton"],
+      "source": "GLT Heathrow to Twickenham + LCY to Twickenham pages",
+      "confirm": ["straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-london-stadium",
+      "venue": "London Stadium (West Ham)",
+      "type": "stadium",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LCY",
+      "distances": {"LCY": {"mi": 5, "km": "CONFIRM"}},
+      "car_times": {"LCY": {"off_peak": "20"}},
+      "dropoff": ["London Stadium", "Westfield Stratford", "Stratford Station"],
+      "source": "GLT LCY to London Stadium page",
+      "confirm": ["other airports", "straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-tottenham-hotspur-stadium",
+      "venue": "Tottenham Hotspur Stadium",
+      "type": "stadium",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LCY",
+      "distances": {"LCY": {"mi": 12, "km": "CONFIRM"}},
+      "car_times": {"LCY": {"off_peak": "35"}},
+      "dropoff": ["Tottenham Hotspur Stadium", "White Hart Lane", "Tottenham Hale"],
+      "source": "GLT LCY to Tottenham page",
+      "confirm": ["other airports", "straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-emirates-stadium",
+      "venue": "Emirates Stadium",
+      "type": "stadium",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LTN",
+      "distances": {"LTN": {"mi": 25, "km": "CONFIRM"}},
+      "car_times": {"LTN": {"off_peak": "55"}},
+      "dropoff": ["Drayton Park", "Hornsey Road"],
+      "source": "GLT Luton to Emirates page",
+      "confirm": ["other airports", "straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-stamford-bridge",
+      "venue": "Stamford Bridge",
+      "type": "stadium",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LHR",
+      "distances": {"LHR": {"mi": 15, "km": "CONFIRM"}, "LCY": {"mi": 13, "km": "CONFIRM"}, "LGW": {"mi": 31}, "LTN": {"mi": 34}, "STN": {"mi": 41}},
+      "car_times": {"LHR": {"off_peak": "35-65"}, "LCY": {"off_peak": "30-60"}, "LGW": {"off_peak": "60-90"}, "LTN": {"off_peak": "60-90"}, "STN": {"off_peak": "70-105"}},
+      "dropoff": ["Fulham Road (north side)", "Britannia Road (south side)", "Edith Grove"],
+      "source": "GLT Stamford Bridge page",
+      "confirm": ["straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-excel-london",
+      "venue": "ExCeL London",
+      "type": "exhibition_centre",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LCY",
+      "distances": {"LCY": {"mi": 1.5, "km": "CONFIRM"}, "LHR": {"mi": 28}, "LGW": {"mi": 38}, "LTN": {"mi": 38}, "STN": {"mi": 31}},
+      "car_times": {"LCY": {"off_peak": "5-10"}, "LHR": {"off_peak": "60-95"}, "LGW": {"off_peak": "70-105"}, "LTN": {"off_peak": "65-100"}, "STN": {"off_peak": "55-80"}},
+      "dropoff": ["East entrance: Western Gateway / Sandstone Lane", "West entrance: Seagull Lane"],
+      "source": "GLT ExCeL London page",
+      "confirm": ["straight-line km"]
+    },
+    {
+      "slug": "nearest-airport-to-alexandra-palace",
+      "venue": "Alexandra Palace",
+      "type": "event_venue",
+      "status": "READY_WITH_EXISTING_DATA",
+      "closest_airport": "LCY",
+      "distances": {"LCY": {"mi_straight": 9.9, "mi_road": 13}, "LHR": {"mi_straight": 16, "mi_road": 22}, "LTN": {"mi_straight": 22, "mi_road": 29}, "STN": {"mi_straight": 26, "mi_road": 33}, "LGW": {"mi_straight": 30, "mi_road": 38}, "SEN": {"mi_straight": 36, "mi_road": 44}},
+      "car_times": {"LCY": {"off_peak": "35-55"}, "LHR": {"off_peak": "45-65"}, "LTN": {"off_peak": "55-80"}, "STN": {"off_peak": "50-75"}, "LGW": {"off_peak": "55-85"}, "SEN": {"off_peak": "65-95"}},
+      "note": "Has complete six-airport comparison table; only venue with both straight-line and road data",
+      "source": "GLT Alexandra Palace page",
+      "confirm": ["km conversions for straight-line figures"]
+    },
+    {
+      "slug": "nearest-airport-to-ascot-racecourse",
+      "venue": "Ascot Racecourse",
+      "type": "racecourse",
+      "status": "PARTIAL_CONFIRM",
+      "closest_airport": "LHR",
+      "distances": {"LHR": {"mi": 16, "km": "CONFIRM"}},
+      "car_times": {"LHR": {"off_peak": "30-50"}},
+      "dropoff": ["Ascot Racecourse main entrance (Royal Ascot week)", "Ascot Park entrance (via Winkfield Road)"],
+      "source": "GLT Royal Ascot page",
+      "confirm": ["other airports", "straight-line km", "peak times"]
+    },
+    {
+      "slug": "nearest-airport-to-wimbledon",
+      "venue": "Wimbledon (All England Club)",
+      "type": "sports_venue",
+      "status": "CONFIRM_REQUIRED",
+      "closest_airport": "CONFIRM",
+      "distances": {"LHR": {"mi": "CONFIRM"}},
+      "car_times": {"LHR": {"off_peak": "40-120 (range too wide, needs narrowing)"}},
+      "dropoff": ["Southfields station", "Wimbledon station", "Church Road Gate 4", "Somerset Road Gate 12"],
+      "source": "GLT Wimbledon page",
+      "confirm": ["specific distance", "narrow time range", "other airports", "straight-line km"]
+    }
+  ]
+}
