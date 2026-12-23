@@ -1,0 +1,714 @@
+{
+  "site": {
+    "name": "Rushxo",
+    "url": "https://rushxo.co.uk",
+    "phone": "+44 20 0000 0000",
+    "whatsapp": "https://wa.me/442000000000"
+  },
+  "boroughs": [
+    {
+      "slug": "barnet",
+      "name": "Barnet",
+      "upper": "BARNET",
+      "startPrice": 110,
+      "postcodes": ["EN4", "EN5", "HA8", "N2", "N3", "N11", "N12", "N20", "NW4", "NW7", "NW11"],
+      "stations": ["High Barnet", "Finchley Central", "Golders Green", "Mill Hill East", "New Barnet", "Oakleigh Park"],
+      "landmarks": ["Barnet Hospital", "RAF Museum London", "Trent Park", "Hendon Aerodrome", "Sarum Hall", "The Spires Shopping Centre"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 18, "time": "40–55 min", "fare": 128 },
+        { "code": "LGW", "name": "Gatwick", "miles": 55, "time": "1h 10m", "fare": 165 },
+        { "code": "STN", "name": "Stansted", "miles": 36, "time": "45–60 min", "fare": 142 },
+        { "code": "LTN", "name": "Luton", "miles": 26, "time": "35–50 min", "fare": 132 }
+      ],
+      "routes": [
+        { "from": "Barnet to Heathrow Airport", "price": 128, "time": "40–55 min" },
+        { "from": "Barnet to Stansted Airport", "price": 142, "time": "45–60 min" },
+        { "from": "Barnet to Central London", "price": 95, "time": "30–45 min" }
+      ],
+      "intro": "Fixed-fare private hire across Barnet: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From High Barnet's historic hilltop to Finchley, Golders Green and Mill Hill, Rushxo provides pre-booked, TfL-licensed chauffeur transfers across the London Borough of Barnet. Whether you're catching an early flight from Luton or Stansted, heading to a wedding in Trent Park, or travelling into the City for a board meeting, your fare is fixed before you leave the kerb."
+    },
+    {
+      "slug": "barking-and-dagenham",
+      "name": "Barking and Dagenham",
+      "upper": "BARKING AND DAGENHAM",
+      "startPrice": 105,
+      "postcodes": ["IG11", "RM8", "RM9", "RM10"],
+      "stations": ["Barking", "Dagenham East", "Dagenham Heathway", "Becontree", "Upney"],
+      "landmarks": ["Barking Riverside", "Old Dagenham Village", "Valence House", "Eastbrookend Country Park", "Barking Abbey"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 32, "time": "1h 5m", "fare": 142 },
+        { "code": "LGW", "name": "Gatwick", "miles": 45, "time": "1h", "fare": 155 },
+        { "code": "STN", "name": "Stansted", "miles": 32, "time": "45–55 min", "fare": 138 },
+        { "code": "LCY", "name": "London City", "miles": 9, "time": "25 min", "fare": 105 }
+      ],
+      "routes": [
+        { "from": "Barking to London City Airport", "price": 105, "time": "25 min" },
+        { "from": "Barking and Dagenham to Stansted", "price": 138, "time": "45–55 min" },
+        { "from": "Dagenham to Central London", "price": 92, "time": "35–45 min" }
+      ],
+      "intro": "Fixed-fare private hire across Barking and Dagenham: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Barking, Dagenham, Becontree and Barking Riverside, Rushxo offers reliable pre-booked private hire across East London. Ideal for London City, Stansted and Heathrow flights, Tilbury cruise sailings, or daily commutes to Canary Wharf and the City."
+    },
+    {
+      "slug": "bexley",
+      "name": "Bexley",
+      "upper": "BEXLEY",
+      "startPrice": 115,
+      "postcodes": ["DA5", "DA6", "DA7", "DA8", "DA14", "DA15", "DA16", "DA17", "SE2", "SE9"],
+      "stations": ["Bexley", "Bexleyheath", "Sidcup", "Welling", "Erith", "Belvedere", "Albany Park"],
+      "landmarks": ["Hall Place", "Danson Park", "The O2 (via A2)", "Bluewater", "Bexleyheath Broadway"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 38, "time": "1h 15m", "fare": 152 },
+        { "code": "LGW", "name": "Gatwick", "miles": 38, "time": "50 min", "fare": 145 },
+        { "code": "STN", "name": "Stansted", "miles": 40, "time": "55 min", "fare": 148 },
+        { "code": "LCY", "name": "London City", "miles": 12, "time": "30 min", "fare": 112 }
+      ],
+      "routes": [
+        { "from": "Bexley to Gatwick Airport", "price": 145, "time": "50 min" },
+        { "from": "Bexleyheath to Heathrow", "price": 152, "time": "1h 15m" },
+        { "from": "Sidcup to Central London", "price": 105, "time": "45 min" }
+      ],
+      "intro": "Fixed-fare private hire across Bexley: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From Bexleyheath and Sidcup to Welling, Erith and Belvedere, Rushxo covers the Borough of Bexley with pre-booked, fixed-fare chauffeur transfers. Popular for Gatwick and Heathrow departures, Bluewater shopping trips, and cruise transfers to Tilbury."
+    },
+    {
+      "slug": "brent",
+      "name": "Brent",
+      "upper": "BRENT",
+      "startPrice": 110,
+      "postcodes": ["HA0", "HA1", "HA2", "HA3", "HA9", "NW2", "NW6", "NW9", "NW10"],
+      "stations": ["Wembley Central", "Wembley Park", "Willesden Green", "Kilburn", "Neasden", "Kingsbury", "Harlesden"],
+      "landmarks": ["Wembley Stadium", "Ovo Arena Wembley", "London Designer Outlet", "Twyford Abbey", "Roundwood Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 14, "time": "35–45 min", "fare": 118 },
+        { "code": "LGW", "name": "Gatwick", "miles": 50, "time": "1h 10m", "fare": 155 },
+        { "code": "STN", "name": "Stansted", "miles": 38, "time": "50 min", "fare": 140 },
+        { "code": "LTN", "name": "Luton", "miles": 28, "time": "40 min", "fare": 128 }
+      ],
+      "routes": [
+        { "from": "Wembley to Heathrow Airport", "price": 118, "time": "35–45 min" },
+        { "from": "Brent to Luton Airport", "price": 128, "time": "40 min" },
+        { "from": "Wembley to Central London", "price": 88, "time": "30 min" }
+      ],
+      "intro": "Fixed-fare private hire across Brent: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Wembley, Willesden, Kilburn, Harlesden and Kingsbury, Rushxo is the go-to pre-booked chauffeur service for Brent. Match-day transfers to Wembley Stadium, early flights from Heathrow and Luton, and corporate travel into the City are all fixed-price."
+    },
+    {
+      "slug": "bromley",
+      "name": "Bromley",
+      "upper": "BROMLEY",
+      "startPrice": 115,
+      "postcodes": ["BR1", "BR2", "BR3", "BR4", "BR5", "BR6", "BR7", "SE20", "SE26"],
+      "stations": ["Bromley South", "Bromley North", "Beckenham Junction", "Orpington", "Chislehurst", "Shortlands", "Penge East"],
+      "landmarks": ["The Glades", "Bromley Palace", "Crystal Palace Park", "Chislehurst Caves", "Down House (Darwin)"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 35, "time": "1h 10m", "fare": 148 },
+        { "code": "LGW", "name": "Gatwick", "miles": 30, "time": "40–50 min", "fare": 132 },
+        { "code": "STN", "name": "Stansted", "miles": 45, "time": "1h", "fare": 155 },
+        { "code": "LCY", "name": "London City", "miles": 12, "time": "30 min", "fare": 115 }
+      ],
+      "routes": [
+        { "from": "Bromley to Gatwick Airport", "price": 132, "time": "40–50 min" },
+        { "from": "Orpington to Heathrow", "price": 148, "time": "1h 10m" },
+        { "from": "Bromley to Central London", "price": 98, "time": "40 min" }
+      ],
+      "intro": "Fixed-fare private hire across Bromley: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Bromley, Beckenham, Orpington, Chislehurst and Penge, Rushxo offers fixed-fare transfers across the largest London borough. Gatwick is our most popular airport run from Bromley, alongside Heathrow, London City and cruise port transfers to Dover and Tilbury."
+    },
+    {
+      "slug": "camden",
+      "name": "Camden",
+      "upper": "CAMDEN",
+      "startPrice": 110,
+      "postcodes": ["NW1", "NW3", "NW5", "NW6", "NW8", "WC1", "WC2", "EC1"],
+      "stations": ["Euston", "King's Cross St Pancras", "Camden Town", "Mornington Crescent", "Hampstead", "Belsize Park", "Finchley Road"],
+      "landmarks": ["British Museum", "Regent's Park", "Camden Market", "Hampstead Heath", "Lord's Cricket Ground", "ZSL London Zoo"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 17, "time": "45–55 min", "fare": 122 },
+        { "code": "LGW", "name": "Gatwick", "miles": 40, "time": "1h 5m", "fare": 152 },
+        { "code": "STN", "name": "Stansted", "miles": 36, "time": "50 min", "fare": 138 },
+        { "code": "LTN", "name": "Luton", "miles": 32, "time": "45 min", "fare": 135 }
+      ],
+      "routes": [
+        { "from": "Camden to Heathrow Airport", "price": 122, "time": "45–55 min" },
+        { "from": "King's Cross to Luton Airport", "price": 135, "time": "45 min" },
+        { "from": "Camden to Central London", "price": 85, "time": "15–25 min" }
+      ],
+      "intro": "Fixed-fare private hire across Camden: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From Euston and King's Cross St Pancras to Hampstead, Belsize Park and Camden Town, Rushxo provides pre-booked chauffeur transfers across the Borough of Camden. Perfect for Eurostar arrivals, Heathrow and Luton airport runs, and corporate travel into the West End and City."
+    },
+    {
+      "slug": "croydon",
+      "name": "Croydon",
+      "upper": "CROYDON",
+      "startPrice": 112,
+      "postcodes": ["CR0", "CR2", "CR3", "CR4", "CR5", "CR6", "CR7", "CR8", "SE25"],
+      "stations": ["East Croydon", "West Croydon", "Norwood Junction", "Purley", "Coulsdon South", "Sanderstead", "Thornton Heath"],
+      "landmarks": ["Boxpark Croydon", "Fairfield Halls", "Croydon Airport", "Addington Palace", "Lloyd Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 30, "time": "1h", "fare": 140 },
+        { "code": "LGW", "name": "Gatwick", "miles": 18, "time": "30–40 min", "fare": 118 },
+        { "code": "STN", "name": "Stansted", "miles": 50, "time": "1h 10m", "fare": 160 },
+        { "code": "LCY", "name": "London City", "miles": 14, "time": "35 min", "fare": 118 }
+      ],
+      "routes": [
+        { "from": "Croydon to Gatwick Airport", "price": 118, "time": "30–40 min" },
+        { "from": "East Croydon to Heathrow", "price": 140, "time": "1h" },
+        { "from": "Croydon to Central London", "price": 95, "time": "35–45 min" }
+      ],
+      "intro": "Fixed-fare private hire across Croydon: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Croydon, Purley, Coulsdon, Thornton Heath and Sanderstead, Rushxo is the trusted pre-booked chauffeur service for South London's largest borough. Gatwick is just 30–40 minutes away on a fixed fare, with Heathrow, London City and Stansted also covered 24/7."
+    },
+    {
+      "slug": "ealing",
+      "name": "Ealing",
+      "upper": "EALING",
+      "startPrice": 110,
+      "postcodes": ["W3", "W5", "W7", "W13", "UB1", "UB2", "UB5", "UB6", "NW10"],
+      "stations": ["Ealing Broadway", "Acton Central", "Southall", "West Ealing", "Northfields", "Perivale", "Greenford"],
+      "landmarks": ["Ealing Studios", "Walpole Park", "Pitzhanger Manor", "Gunnersbury Park", "Westfield (via Central line)"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 10, "time": "25–35 min", "fare": 110 },
+        { "code": "LGW", "name": "Gatwick", "miles": 42, "time": "1h", "fare": 150 },
+        { "code": "STN", "name": "Stansted", "miles": 45, "time": "1h 5m", "fare": 155 },
+        { "code": "LTN", "name": "Luton", "miles": 35, "time": "50 min", "fare": 138 }
+      ],
+      "routes": [
+        { "from": "Ealing to Heathrow Airport", "price": 110, "time": "25–35 min" },
+        { "from": "Southall to Heathrow", "price": 108, "time": "20–30 min" },
+        { "from": "Ealing Broadway to Central London", "price": 88, "time": "25–35 min" }
+      ],
+      "intro": "Fixed-fare private hire across Ealing: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Ealing, Acton, Southall, Greenford and Perivale, Rushxo offers fixed-fare Heathrow transfers in as little as 25 minutes. Whether you're flying from Heathrow, Luton or Gatwick, or heading into the West End, your price is agreed before you travel."
+    },
+    {
+      "slug": "enfield",
+      "name": "Enfield",
+      "upper": "ENFIELD",
+      "startPrice": 115,
+      "postcodes": ["EN1", "EN2", "EN3", "EN4", "N9", "N11", "N13", "N14", "N18", "N21"],
+      "stations": ["Enfield Town", "Enfield Chase", "Edmonton Green", "Southgate", "Cockfosters", "Palmers Green", "Winchmore Hill"],
+      "landmarks": ["Forty Hall", "Trent Park", "Capel Manor Gardens", "Enfield Town Market", "Myddelton House"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 22, "time": "50 min", "fare": 135 },
+        { "code": "LGW", "name": "Gatwick", "miles": 55, "time": "1h 15m", "fare": 168 },
+        { "code": "STN", "name": "Stansted", "miles": 28, "time": "40 min", "fare": 128 },
+        { "code": "LTN", "name": "Luton", "miles": 30, "time": "45 min", "fare": 130 }
+      ],
+      "routes": [
+        { "from": "Enfield to Stansted Airport", "price": 128, "time": "40 min" },
+        { "from": "Enfield to Luton Airport", "price": 130, "time": "45 min" },
+        { "from": "Enfield to Heathrow", "price": 135, "time": "50 min" }
+      ],
+      "intro": "Fixed-fare private hire across Enfield: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From Enfield Town, Edmonton and Southgate to Cockfosters and Winchmore Hill, Rushxo provides pre-booked, TfL-licensed transfers across North London. Stansted and Luton are close by, with Heathrow and Gatwick also covered on fixed fares."
+    },
+    {
+      "slug": "greenwich",
+      "name": "Greenwich",
+      "upper": "GREENWICH",
+      "startPrice": 112,
+      "postcodes": ["SE3", "SE7", "SE9", "SE10", "SE18", "SE28", "DA16"],
+      "stations": ["Greenwich", "Cutty Sark (DLR)", "Woolwich Arsenal", "Eltham", "Charlton", "Blackheath", "Abbey Wood"],
+      "landmarks": ["Royal Observatory", "Cutty Sark", "The O2", "Greenwich Market", "Eltham Palace", "Royal Arsenal Woolwich"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 22, "time": "55 min", "fare": 135 },
+        { "code": "LGW", "name": "Gatwick", "miles": 35, "time": "50 min", "fare": 140 },
+        { "code": "STN", "name": "Stansted", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "LCY", "name": "London City", "miles": 6, "time": "20 min", "fare": 102 }
+      ],
+      "routes": [
+        { "from": "Greenwich to London City Airport", "price": 102, "time": "20 min" },
+        { "from": "Greenwich to Gatwick Airport", "price": 140, "time": "50 min" },
+        { "from": "Woolwich to Heathrow", "price": 135, "time": "55 min" }
+      ],
+      "intro": "Fixed-fare private hire across Greenwich: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Greenwich, Blackheath, Eltham, Charlton and Woolwich, Rushxo is ideal for O2 Arena events, London City Airport runs and cruise transfers. Fixed fares, TfL-licensed chauffeurs and 24/7 availability across the Royal Borough."
+    },
+    {
+      "slug": "hackney",
+      "name": "Hackney",
+      "upper": "HACKNEY",
+      "startPrice": 110,
+      "postcodes": ["E1", "E2", "E5", "E8", "E9", "E10", "N1", "N4", "N16"],
+      "stations": ["Hackney Central", "Dalston Junction", "London Fields", "Stoke Newington", "Homerton", "Clapton", "Shoreditch High Street"],
+      "landmarks": ["Hackney Marshes", "Victoria Park", "Shoreditch", "Broadway Market", "Hackney Empire", "Sutton House"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 20, "time": "55 min", "fare": 130 },
+        { "code": "LGW", "name": "Gatwick", "miles": 42, "time": "1h 5m", "fare": 152 },
+        { "code": "STN", "name": "Stansted", "miles": 32, "time": "45 min", "fare": 135 },
+        { "code": "LCY", "name": "London City", "miles": 7, "time": "25 min", "fare": 105 }
+      ],
+      "routes": [
+        { "from": "Hackney to London City Airport", "price": 105, "time": "25 min" },
+        { "from": "Shoreditch to Stansted", "price": 135, "time": "45 min" },
+        { "from": "Hackney to Heathrow", "price": 130, "time": "55 min" }
+      ],
+      "intro": "Fixed-fare private hire across Hackney: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From Dalston and Shoreditch to Stoke Newington, Homerton and London Fields, Rushxo serves the Borough of Hackney with pre-booked chauffeur transfers. Popular for London City and Stansted flights, corporate travel into the City and late-night events."
+    },
+    {
+      "slug": "hammersmith-and-fulham",
+      "name": "Hammersmith and Fulham",
+      "upper": "HAMMERSMITH AND FULHAM",
+      "startPrice": 110,
+      "postcodes": ["W6", "W12", "W14", "SW6", "SW10", "NW10"],
+      "stations": ["Hammersmith", "Fulham Broadway", "Parsons Green", "Putney Bridge", "Shepherd's Bush", "White City", "Barons Court"],
+      "landmarks": ["Craven Cottage", "Loftus Road", "Westfield London", "Riverside Studios", "Bishops Park", "Eventim Apollo"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 12, "time": "30–40 min", "fare": 115 },
+        { "code": "LGW", "name": "Gatwick", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "STN", "name": "Stansted", "miles": 42, "time": "1h", "fare": 150 },
+        { "code": "LTN", "name": "Luton", "miles": 32, "time": "45 min", "fare": 132 }
+      ],
+      "routes": [
+        { "from": "Fulham to Heathrow Airport", "price": 115, "time": "30–40 min" },
+        { "from": "Hammersmith to Gatwick", "price": 145, "time": "55 min" },
+        { "from": "Fulham to Central London", "price": 85, "time": "20–30 min" }
+      ],
+      "intro": "Fixed-fare private hire across Hammersmith and Fulham: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Hammersmith, Fulham, Parsons Green, Shepherd's Bush and White City, Rushxo offers fixed-fare Heathrow transfers in around 30 minutes. Ideal for Craven Cottage match days, Westfield shopping trips and corporate travel into the City."
+    },
+    {
+      "slug": "haringey",
+      "name": "Haringey",
+      "upper": "HARINGEY",
+      "startPrice": 112,
+      "postcodes": ["N4", "N8", "N10", "N11", "N15", "N17", "N22"],
+      "stations": ["Seven Sisters", "Finsbury Park", "Wood Green", "Tottenham Hale", "Harringay", "Hornsey", "Alexandra Palace"],
+      "landmarks": ["Alexandra Palace", "Tottenham Hotspur Stadium", "Bruce Castle", "Highgate Wood", "Crouch End Broadway"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 20, "time": "50 min", "fare": 130 },
+        { "code": "LGW", "name": "Gatwick", "miles": 45, "time": "1h 10m", "fare": 155 },
+        { "code": "STN", "name": "Stansted", "miles": 28, "time": "40 min", "fare": 128 },
+        { "code": "LTN", "name": "Luton", "miles": 30, "time": "45 min", "fare": 130 }
+      ],
+      "routes": [
+        { "from": "Haringey to Stansted Airport", "price": 128, "time": "40 min" },
+        { "from": "Wood Green to Heathrow", "price": 130, "time": "50 min" },
+        { "from": "Finsbury Park to Central London", "price": 88, "time": "25 min" }
+      ],
+      "intro": "Fixed-fare private hire across Haringey: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Wood Green, Tottenham, Finsbury Park, Crouch End and Alexandra Palace, Rushxo provides pre-booked chauffeur transfers across Haringey. Perfect for Tottenham Hotspur Stadium events, Stansted and Luton flights, and daily travel into the City."
+    },
+    {
+      "slug": "harrow",
+      "name": "Harrow",
+      "upper": "HARROW",
+      "startPrice": 115,
+      "postcodes": ["HA1", "HA2", "HA3", "HA5", "HA7", "HA8"],
+      "stations": ["Harrow-on-the-Hill", "Harrow & Wealdstone", "Pinner", "North Harrow", "Stanmore", "Kenton", "Rayners Lane"],
+      "landmarks": ["Harrow School", "Headstone Manor", "Pinner Village", "Stanmore Hill", "Harrow Arts Centre"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 15, "time": "35–45 min", "fare": 120 },
+        { "code": "LGW", "name": "Gatwick", "miles": 48, "time": "1h 5m", "fare": 158 },
+        { "code": "STN", "name": "Stansted", "miles": 40, "time": "55 min", "fare": 145 },
+        { "code": "LTN", "name": "Luton", "miles": 28, "time": "40 min", "fare": 128 }
+      ],
+      "routes": [
+        { "from": "Harrow to Heathrow Airport", "price": 120, "time": "35–45 min" },
+        { "from": "Pinner to Luton Airport", "price": 128, "time": "40 min" },
+        { "from": "Harrow-on-the-Hill to Central London", "price": 95, "time": "35 min" }
+      ],
+      "intro": "Fixed-fare private hire across Harrow: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Harrow-on-the-Hill, Pinner, Stanmore, Wealdstone and Rayners Lane, Rushxo offers fixed-fare Heathrow and Luton transfers across North West London. Popular with Harrow School visitors, families and commuters."
+    },
+    {
+      "slug": "havering",
+      "name": "Havering",
+      "upper": "HAVERING",
+      "startPrice": 120,
+      "postcodes": ["RM1", "RM2", "RM3", "RM4", "RM5", "RM11", "RM12", "RM13", "RM14"],
+      "stations": ["Romford", "Hornchurch", "Upminster", "Elm Park", "Gidea Park", "Harold Wood", "Rainham"],
+      "landmarks": ["Queen's Theatre Hornchurch", "Romford Market", "Havering Country Park", "Upminster Windmill", "Liberty Shopping Centre"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 35, "time": "1h 10m", "fare": 150 },
+        { "code": "LGW", "name": "Gatwick", "miles": 45, "time": "1h 5m", "fare": 158 },
+        { "code": "STN", "name": "Stansted", "miles": 32, "time": "45 min", "fare": 138 },
+        { "code": "LCY", "name": "London City", "miles": 12, "time": "30 min", "fare": 115 }
+      ],
+      "routes": [
+        { "from": "Romford to Stansted Airport", "price": 138, "time": "45 min" },
+        { "from": "Havering to London City", "price": 115, "time": "30 min" },
+        { "from": "Upminster to Heathrow", "price": 150, "time": "1h 10m" }
+      ],
+      "intro": "Fixed-fare private hire across Havering: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From Romford and Hornchurch to Upminster, Rainham and Harold Wood, Rushxo covers the Borough of Havering with pre-booked, fixed-fare transfers. Stansted and London City are within easy reach, alongside Tilbury cruise transfers."
+    },
+    {
+      "slug": "hillingdon",
+      "name": "Hillingdon",
+      "upper": "HILLINGDON",
+      "startPrice": 115,
+      "postcodes": ["UB3", "UB4", "UB7", "UB8", "UB9", "UB10", "HA4", "HA6"],
+      "stations": ["Uxbridge", "Ruislip", "Hayes & Harlington", "West Drayton", "Ickenham", "Eastcote", "Northwood"],
+      "landmarks": ["Brunel University", "Stockley Park", "Ruislip Lido", "Hillingdon Court", "The Chimes Uxbridge"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 4, "time": "10–20 min", "fare": 105 },
+        { "code": "LGW", "name": "Gatwick", "miles": 42, "time": "1h", "fare": 150 },
+        { "code": "STN", "name": "Stansted", "miles": 48, "time": "1h 10m", "fare": 160 },
+        { "code": "LTN", "name": "Luton", "miles": 35, "time": "50 min", "fare": 138 }
+      ],
+      "routes": [
+        { "from": "Uxbridge to Heathrow Airport", "price": 105, "time": "10–20 min" },
+        { "from": "Hayes to Heathrow", "price": 102, "time": "10–15 min" },
+        { "from": "Ruislip to Central London", "price": 95, "time": "40 min" }
+      ],
+      "intro": "Fixed-fare private hire across Hillingdon: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Uxbridge, Hayes, Ruislip, West Drayton and Northwood, Rushxo is the closest chauffeur service to Heathrow Airport. Fixed fares from £105, flight tracking, meet & greet and 24/7 availability across the Borough of Hillingdon."
+    },
+    {
+      "slug": "hounslow",
+      "name": "Hounslow",
+      "upper": "HOUNSLOW",
+      "startPrice": 110,
+      "postcodes": ["TW3", "TW4", "TW5", "TW6", "TW7", "TW8", "TW13", "TW14"],
+      "stations": ["Hounslow Central", "Hounslow East", "Chiswick", "Brentford", "Feltham", "Isleworth", "Osterley"],
+      "landmarks": ["Syon Park", "Kew Bridge", "Osterley Park", "Chiswick House", "Boston Manor", "Gunnersbury Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 3, "time": "10–20 min", "fare": 102 },
+        { "code": "LGW", "name": "Gatwick", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "STN", "name": "Stansted", "miles": 45, "time": "1h 5m", "fare": 155 },
+        { "code": "LTN", "name": "Luton", "miles": 35, "time": "50 min", "fare": 138 }
+      ],
+      "routes": [
+        { "from": "Hounslow to Heathrow Airport", "price": 102, "time": "10–20 min" },
+        { "from": "Chiswick to Heathrow", "price": 112, "time": "25 min" },
+        { "from": "Brentford to Central London", "price": 88, "time": "30 min" }
+      ],
+      "intro": "Fixed-fare private hire across Hounslow: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Hounslow, Chiswick, Brentford, Isleworth and Feltham, Rushxo offers the shortest Heathrow transfer times in London. Fixed fares, flight tracking and meet & greet at all terminals, 24 hours a day."
+    },
+    {
+      "slug": "islington",
+      "name": "Islington",
+      "upper": "ISLINGTON",
+      "startPrice": 110,
+      "postcodes": ["N1", "N4", "N5", "N7", "N19", "EC1", "WC1"],
+      "stations": ["Angel", "Highbury & Islington", "King's Cross St Pancras", "Finsbury Park", "Old Street", "Caledonian Road", "Archway"],
+      "landmarks": ["Emirates Stadium", "The Business Design Centre", "Sadler's Wells", "Upper Street", "Camden Passage", "Union Chapel"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 18, "time": "50 min", "fare": 125 },
+        { "code": "LGW", "name": "Gatwick", "miles": 40, "time": "1h 5m", "fare": 150 },
+        { "code": "STN", "name": "Stansted", "miles": 34, "time": "45 min", "fare": 135 },
+        { "code": "LTN", "name": "Luton", "miles": 32, "time": "45 min", "fare": 132 }
+      ],
+      "routes": [
+        { "from": "Islington to Heathrow Airport", "price": 125, "time": "50 min" },
+        { "from": "Angel to Luton Airport", "price": 132, "time": "45 min" },
+        { "from": "Islington to Central London", "price": 82, "time": "15–20 min" }
+      ],
+      "intro": "Fixed-fare private hire across Islington: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "From Angel and Upper Street to Highbury, Archway and Finsbury Park, Rushxo provides pre-booked chauffeur transfers across the Borough of Islington. Ideal for Emirates Stadium match days, Eurostar departures and City corporate travel."
+    },
+    {
+      "slug": "kensington-and-chelsea",
+      "name": "Kensington and Chelsea",
+      "upper": "KENSINGTON AND CHELSEA",
+      "startPrice": 112,
+      "postcodes": ["SW1", "SW3", "SW5", "SW7", "SW10", "W8", "W10", "W11", "W14"],
+      "stations": ["South Kensington", "High Street Kensington", "Sloane Square", "Notting Hill Gate", "Earl's Court", "Gloucester Road", "Knightsbridge"],
+      "landmarks": ["Royal Albert Hall", "V&A Museum", "Natural History Museum", "Harrods", "Portobello Road", "Chelsea Physic Garden"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 14, "time": "35–45 min", "fare": 120 },
+        { "code": "LGW", "name": "Gatwick", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "STN", "name": "Stansted", "miles": 42, "time": "1h", "fare": 150 },
+        { "code": "LCY", "name": "London City", "miles": 10, "time": "30 min", "fare": 112 }
+      ],
+      "routes": [
+        { "from": "Chelsea to Heathrow Airport", "price": 120, "time": "35–45 min" },
+        { "from": "Kensington to Gatwick", "price": 145, "time": "55 min" },
+        { "from": "Knightsbridge to Central London", "price": 85, "time": "15–25 min" }
+      ],
+      "intro": "Fixed-fare private hire across Kensington and Chelsea: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Kensington, Chelsea, Knightsbridge, Notting Hill and South Kensington, Rushxo offers discreet, fixed-fare chauffeur transfers across the Royal Borough. Popular for Harrods visitors, museum district stays and Heathrow departures."
+    },
+    {
+      "slug": "kingston-upon-thames",
+      "name": "Kingston upon Thames",
+      "upper": "KINGSTON UPON THAMES",
+      "startPrice": 120,
+      "postcodes": ["KT1", "KT2", "KT3", "KT4", "KT5", "KT6", "KT9", "SW15"],
+      "stations": ["Kingston", "Surbiton", "New Malden", "Norbiton", "Berrylands", "Tolworth", "Chessington South"],
+      "landmarks": ["Hampton Court Palace", "Kingston Market", "Rose Theatre", "Chessington World of Adventures", "Richmond Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 14, "time": "35–45 min", "fare": 122 },
+        { "code": "LGW", "name": "Gatwick", "miles": 28, "time": "40–50 min", "fare": 130 },
+        { "code": "STN", "name": "Stansted", "miles": 50, "time": "1h 15m", "fare": 162 },
+        { "code": "LCY", "name": "London City", "miles": 18, "time": "45 min", "fare": 128 }
+      ],
+      "routes": [
+        { "from": "Kingston to Heathrow Airport", "price": 122, "time": "35–45 min" },
+        { "from": "Surbiton to Gatwick", "price": 130, "time": "40–50 min" },
+        { "from": "Kingston to Central London", "price": 105, "time": "45 min" }
+      ],
+      "intro": "Fixed-fare private hire across Kingston upon Thames: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Kingston, Surbiton, New Malden, Chessington and Tolworth, Rushxo provides pre-booked chauffeur transfers across South West London. Ideal for Heathrow and Gatwick flights, Hampton Court visits and family days at Chessington."
+    },
+    {
+      "slug": "lambeth",
+      "name": "Lambeth",
+      "upper": "LAMBETH",
+      "startPrice": 110,
+      "postcodes": ["SE1", "SE5", "SE11", "SE13", "SE17", "SE21", "SE24", "SE27", "SW2", "SW4", "SW8", "SW9", "SW12", "SW16"],
+      "stations": ["Waterloo", "Vauxhall", "Brixton", "Clapham Common", "Streatham", "Herne Hill", "Stockwell"],
+      "landmarks": ["London Eye", "Royal Festival Hall", "The Oval", "Brockwell Park", "Tate Britain", "Imperial War Museum"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 18, "time": "45–55 min", "fare": 122 },
+        { "code": "LGW", "name": "Gatwick", "miles": 32, "time": "50 min", "fare": 135 },
+        { "code": "STN", "name": "Stansted", "miles": 40, "time": "1h", "fare": 148 },
+        { "code": "LCY", "name": "London City", "miles": 8, "time": "25 min", "fare": 108 }
+      ],
+      "routes": [
+        { "from": "Lambeth to Heathrow Airport", "price": 122, "time": "45–55 min" },
+        { "from": "Brixton to Gatwick", "price": 135, "time": "50 min" },
+        { "from": "Waterloo to Central London", "price": 82, "time": "10–15 min" }
+      ],
+      "intro": "Fixed-fare private hire across Lambeth: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Waterloo, Vauxhall, Brixton, Clapham, Streatham and Herne Hill, Rushxo offers pre-booked, fixed-fare transfers across the Borough of Lambeth. Ideal for Southbank events, Gatwick flights and corporate travel into the City."
+    },
+    {
+      "slug": "lewisham",
+      "name": "Lewisham",
+      "upper": "LEWISHAM",
+      "startPrice": 117,
+      "postcodes": ["SE4", "SE6", "SE8", "SE12", "SE13", "SE14", "SE23", "SE26"],
+      "stations": ["Lewisham", "Catford", "Deptford", "New Cross", "Forest Hill", "Sydenham", "Blackheath"],
+      "landmarks": ["Horniman Museum", "Greenwich Park (border)", "Lewisham Market", "Deptford Market Yard", "Ladywell Fields"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 22, "time": "55 min", "fare": 135 },
+        { "code": "LGW", "name": "Gatwick", "miles": 28, "time": "45 min", "fare": 130 },
+        { "code": "STN", "name": "Stansted", "miles": 40, "time": "1h", "fare": 148 },
+        { "code": "LCY", "name": "London City", "miles": 8, "time": "25 min", "fare": 108 }
+      ],
+      "routes": [
+        { "from": "Lewisham to Gatwick Airport", "price": 130, "time": "45 min" },
+        { "from": "Catford to Heathrow", "price": 135, "time": "55 min" },
+        { "from": "Lewisham to Central London", "price": 98, "time": "35 min" }
+      ],
+      "intro": "Fixed-fare private hire across Lewisham: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Lewisham, Catford, Deptford, New Cross, Forest Hill and Sydenham, Rushxo is the trusted pre-booked chauffeur service for South East London. Gatwick is around 45 minutes away on a fixed fare, with Heathrow, London City and Stansted also covered 24/7."
+    },
+    {
+      "slug": "merton",
+      "name": "Merton",
+      "upper": "MERTON",
+      "startPrice": 115,
+      "postcodes": ["SW19", "SW20", "CR4", "SM4", "KT3"],
+      "stations": ["Wimbledon", "Wimbledon Park", "Morden", "Raynes Park", "Mitcham", "Colliers Wood", "South Wimbledon"],
+      "landmarks": ["Wimbledon All England Club", "Wimbledon Common", "Morden Hall Park", "Polka Theatre", "Cannizaro Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 16, "time": "40 min", "fare": 122 },
+        { "code": "LGW", "name": "Gatwick", "miles": 26, "time": "40 min", "fare": 128 },
+        { "code": "STN", "name": "Stansted", "miles": 45, "time": "1h 10m", "fare": 155 },
+        { "code": "LCY", "name": "London City", "miles": 15, "time": "40 min", "fare": 122 }
+      ],
+      "routes": [
+        { "from": "Wimbledon to Gatwick Airport", "price": 128, "time": "40 min" },
+        { "from": "Wimbledon to Heathrow", "price": 122, "time": "40 min" },
+        { "from": "Wimbledon to Central London", "price": 95, "time": "35 min" }
+      ],
+      "intro": "Fixed-fare private hire across Merton: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Wimbledon, Morden, Raynes Park, Mitcham and Colliers Wood, Rushxo provides pre-booked chauffeur transfers across the Borough of Merton. Especially popular during The Championships at Wimbledon, with fixed fares to Gatwick and Heathrow."
+    },
+    {
+      "slug": "newham",
+      "name": "Newham",
+      "upper": "NEWHAM",
+      "startPrice": 110,
+      "postcodes": ["E6", "E7", "E12", "E13", "E15", "E16", "E20"],
+      "stations": ["Stratford", "West Ham", "East Ham", "Barking (border)", "Forest Gate", "Upton Park", "Royal Victoria (DLR)"],
+      "landmarks": ["London Stadium", "Westfield Stratford City", "ExCeL London", "The O2 (via Jubilee)", "Queen Elizabeth Olympic Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 22, "time": "55 min", "fare": 132 },
+        { "code": "LGW", "name": "Gatwick", "miles": 40, "time": "1h", "fare": 148 },
+        { "code": "STN", "name": "Stansted", "miles": 30, "time": "45 min", "fare": 132 },
+        { "code": "LCY", "name": "London City", "miles": 4, "time": "15 min", "fare": 98 }
+      ],
+      "routes": [
+        { "from": "Newham to London City Airport", "price": 98, "time": "15 min" },
+        { "from": "Stratford to Stansted", "price": 132, "time": "45 min" },
+        { "from": "Newham to Heathrow", "price": 132, "time": "55 min" }
+      ],
+      "intro": "Fixed-fare private hire across Newham: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Stratford, West Ham, East Ham, Forest Gate and the Royal Docks, Rushxo offers fixed-fare transfers across the Borough of Newham. Ideal for ExCeL events, London Stadium match days, London City Airport and Stratford International."
+    },
+    {
+      "slug": "redbridge",
+      "name": "Redbridge",
+      "upper": "REDBRIDGE",
+      "startPrice": 112,
+      "postcodes": ["IG1", "IG2", "IG3", "IG4", "IG5", "IG6", "IG7", "IG8", "E11", "E18"],
+      "stations": ["Ilford", "Woodford", "South Woodford", "Wanstead", "Gants Hill", "Barkingside", "Seven Kings"],
+      "landmarks": ["Valentines Park", "Wanstead Park", "Ilford Exchange", "Fairlop Waters", "Claybury Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 28, "time": "1h", "fare": 140 },
+        { "code": "LGW", "name": "Gatwick", "miles": 42, "time": "1h 5m", "fare": 152 },
+        { "code": "STN", "name": "Stansted", "miles": 28, "time": "40 min", "fare": 128 },
+        { "code": "LCY", "name": "London City", "miles": 8, "time": "25 min", "fare": 108 }
+      ],
+      "routes": [
+        { "from": "Ilford to Stansted Airport", "price": 128, "time": "40 min" },
+        { "from": "Redbridge to London City", "price": 108, "time": "25 min" },
+        { "from": "Ilford to Heathrow", "price": 140, "time": "1h" }
+      ],
+      "intro": "Fixed-fare private hire across Redbridge: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Ilford, Woodford, Wanstead, Gants Hill and Barkingside, Rushxo covers the Borough of Redbridge with pre-booked, fixed-fare chauffeur transfers. Stansted and London City are close by, with Heathrow and Gatwick also covered 24/7."
+    },
+    {
+      "slug": "richmond-upon-thames",
+      "name": "Richmond upon Thames",
+      "upper": "RICHMOND UPON THAMES",
+      "startPrice": 118,
+      "postcodes": ["TW1", "TW2", "TW7", "TW9", "TW10", "TW11", "TW12", "SW13", "SW14", "SW15"],
+      "stations": ["Richmond", "Twickenham", "Teddington", "Hampton", "Barnes", "Mortlake", "Kew Gardens"],
+      "landmarks": ["Kew Gardens", "Twickenham Stadium", "Richmond Park", "Hampton Court Palace", "Ham House", "Richmond Theatre"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 9, "time": "25–35 min", "fare": 112 },
+        { "code": "LGW", "name": "Gatwick", "miles": 30, "time": "45 min", "fare": 135 },
+        { "code": "STN", "name": "Stansted", "miles": 48, "time": "1h 10m", "fare": 158 },
+        { "code": "LCY", "name": "London City", "miles": 16, "time": "45 min", "fare": 125 }
+      ],
+      "routes": [
+        { "from": "Richmond to Heathrow Airport", "price": 112, "time": "25–35 min" },
+        { "from": "Twickenham to Heathrow", "price": 108, "time": "25 min" },
+        { "from": "Richmond to Central London", "price": 98, "time": "35–45 min" }
+      ],
+      "intro": "Fixed-fare private hire across Richmond upon Thames: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Richmond, Twickenham, Teddington, Barnes, Kew and Hampton, Rushxo offers fixed-fare Heathrow transfers in around 25–35 minutes. Popular for Twickenham Stadium match days, Kew Gardens visits and riverside weddings."
+    },
+    {
+      "slug": "southwark",
+      "name": "Southwark",
+      "upper": "SOUTHWARK",
+      "startPrice": 110,
+      "postcodes": ["SE1", "SE5", "SE15", "SE16", "SE17", "SE21", "SE22", "SE24"],
+      "stations": ["London Bridge", "Borough", "Elephant & Castle", "Peckham Rye", "Denmark Hill", "Canada Water", "Surrey Quays"],
+      "landmarks": ["The Shard", "Borough Market", "Tate Modern", "Tower Bridge", "Shakespeare's Globe", "Dulwich Picture Gallery"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 18, "time": "50 min", "fare": 125 },
+        { "code": "LGW", "name": "Gatwick", "miles": 30, "time": "45 min", "fare": 132 },
+        { "code": "STN", "name": "Stansted", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "LCY", "name": "London City", "miles": 7, "time": "25 min", "fare": 105 }
+      ],
+      "routes": [
+        { "from": "Southwark to Heathrow Airport", "price": 125, "time": "50 min" },
+        { "from": "London Bridge to Gatwick", "price": 132, "time": "45 min" },
+        { "from": "Southwark to Central London", "price": 80, "time": "10–15 min" }
+      ],
+      "intro": "Fixed-fare private hire across Southwark: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving London Bridge, Borough, Elephant & Castle, Peckham, Dulwich and Canada Water, Rushxo provides pre-booked chauffeur transfers across the Borough of Southwark. Ideal for City corporate travel, The Shard events and Gatwick departures."
+    },
+    {
+      "slug": "sutton",
+      "name": "Sutton",
+      "upper": "SUTTON",
+      "startPrice": 118,
+      "postcodes": ["SM1", "SM2", "SM3", "SM5", "SM6", "SM7", "KT4"],
+      "stations": ["Sutton", "Sutton Common", "Carshalton", "Cheam", "Wallington", "Belmont", "Hackbridge"],
+      "landmarks": ["Nonsuch Park", "Cheam Village", "Sutton High Street", "Carshalton Ponds", "Beddington Park"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 18, "time": "45 min", "fare": 128 },
+        { "code": "LGW", "name": "Gatwick", "miles": 20, "time": "35 min", "fare": 120 },
+        { "code": "STN", "name": "Stansted", "miles": 50, "time": "1h 15m", "fare": 162 },
+        { "code": "LCY", "name": "London City", "miles": 18, "time": "45 min", "fare": 128 }
+      ],
+      "routes": [
+        { "from": "Sutton to Gatwick Airport", "price": 120, "time": "35 min" },
+        { "from": "Cheam to Heathrow", "price": 128, "time": "45 min" },
+        { "from": "Sutton to Central London", "price": 105, "time": "50 min" }
+      ],
+      "intro": "Fixed-fare private hire across Sutton: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Sutton, Cheam, Carshalton, Wallington and Belmont, Rushxo offers fixed-fare Gatwick transfers in around 35 minutes. Ideal for South London families, Nonsuch Park weddings and early-morning flight departures."
+    },
+    {
+      "slug": "tower-hamlets",
+      "name": "Tower Hamlets",
+      "upper": "TOWER HAMLETS",
+      "startPrice": 110,
+      "postcodes": ["E1", "E2", "E3", "E14", "E1W", "E16", "SE16"],
+      "stations": ["Canary Wharf", "Whitechapel", "Liverpool Street (border)", "Shoreditch High Street", "Mile End", "Bow Road", "Poplar"],
+      "landmarks": ["Tower of London", "Tower Bridge", "Canary Wharf", "Museum of London Docklands", "Victoria Park", "Billingsgate"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 20, "time": "55 min", "fare": 130 },
+        { "code": "LGW", "name": "Gatwick", "miles": 40, "time": "1h", "fare": 148 },
+        { "code": "STN", "name": "Stansted", "miles": 32, "time": "45 min", "fare": 135 },
+        { "code": "LCY", "name": "London City", "miles": 5, "time": "20 min", "fare": 100 }
+      ],
+      "routes": [
+        { "from": "Canary Wharf to London City Airport", "price": 100, "time": "20 min" },
+        { "from": "Tower Hamlets to Stansted", "price": 135, "time": "45 min" },
+        { "from": "Canary Wharf to Heathrow", "price": 130, "time": "55 min" }
+      ],
+      "intro": "Fixed-fare private hire across Tower Hamlets: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Canary Wharf, Whitechapel, Bow, Mile End, Poplar and Wapping, Rushxo provides pre-booked chauffeur transfers across the Borough of Tower Hamlets. The go-to for Canary Wharf corporate accounts, London City Airport and City Airport transfers."
+    },
+    {
+      "slug": "waltham-forest",
+      "name": "Waltham Forest",
+      "upper": "WALTHAM FOREST",
+      "startPrice": 112,
+      "postcodes": ["E4", "E10", "E11", "E17", "E18", "E20", "N8", "N16", "N17"],
+      "stations": ["Walthamstow Central", "Leyton", "Leytonstone", "Chingford", "Wood Street", "Highams Park", "Blackhorse Road"],
+      "landmarks": ["Walthamstow Market", "Walthamstow Wetlands", "William Morris Gallery", "Queen Elizabeth Olympic Park (border)", "Epping Forest"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 22, "time": "55 min", "fare": 132 },
+        { "code": "LGW", "name": "Gatwick", "miles": 42, "time": "1h 5m", "fare": 152 },
+        { "code": "STN", "name": "Stansted", "miles": 26, "time": "40 min", "fare": 125 },
+        { "code": "LCY", "name": "London City", "miles": 8, "time": "25 min", "fare": 108 }
+      ],
+      "routes": [
+        { "from": "Walthamstow to Stansted Airport", "price": 125, "time": "40 min" },
+        { "from": "Waltham Forest to London City", "price": 108, "time": "25 min" },
+        { "from": "Walthamstow to Heathrow", "price": 132, "time": "55 min" }
+      ],
+      "intro": "Fixed-fare private hire across Waltham Forest: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Walthamstow, Leyton, Leytonstone, Chingford and Highams Park, Rushxo offers fixed-fare Stansted transfers in around 40 minutes. Ideal for Walthamstow Wetlands visitors, Epping Forest trips and early-morning flights."
+    },
+    {
+      "slug": "wandsworth",
+      "name": "Wandsworth",
+      "upper": "WANDSWORTH",
+      "startPrice": 110,
+      "postcodes": ["SW4", "SW8", "SW11", "SW12", "SW15", "SW16", "SW17", "SW18", "SW19"],
+      "stations": ["Clapham Junction", "Earlsfield", "Wandsworth Town", "Putney", "Balham", "Tooting Broadway", "Battersea Park"],
+      "landmarks": ["Battersea Power Station", "Clapham Common", "Tooting Bec Lido", "Wandsworth Park", "Putney Heath"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 15, "time": "40 min", "fare": 120 },
+        { "code": "LGW", "name": "Gatwick", "miles": 28, "time": "45 min", "fare": 130 },
+        { "code": "STN", "name": "Stansted", "miles": 42, "time": "1h", "fare": 150 },
+        { "code": "LCY", "name": "London City", "miles": 12, "time": "35 min", "fare": 115 }
+      ],
+      "routes": [
+        { "from": "Wandsworth to Heathrow Airport", "price": 120, "time": "40 min" },
+        { "from": "Clapham Junction to Gatwick", "price": 130, "time": "45 min" },
+        { "from": "Battersea to Central London", "price": 85, "time": "20 min" }
+      ],
+      "intro": "Fixed-fare private hire across Wandsworth: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Serving Clapham Junction, Battersea, Putney, Balham, Tooting and Wandsworth Town, Rushxo provides pre-booked chauffeur transfers across the Borough of Wandsworth. Popular for Heathrow and Gatwick flights, Battersea Power Station events and corporate travel."
+    },
+    {
+      "slug": "westminster",
+      "name": "Westminster",
+      "upper": "WESTMINSTER",
+      "startPrice": 110,
+      "postcodes": ["W1", "W2", "W9", "W10", "SW1", "NW1", "NW8", "WC2"],
+      "stations": ["Victoria", "Paddington", "Baker Street", "Oxford Circus", "Piccadilly Circus", "Charing Cross", "Marylebone"],
+      "landmarks": ["Buckingham Palace", "Big Ben", "Westminster Abbey", "Hyde Park", "Marble Arch", "Oxford Street", "Trafalgar Square"],
+      "airports": [
+        { "code": "LHR", "name": "Heathrow", "miles": 15, "time": "40–50 min", "fare": 120 },
+        { "code": "LGW", "name": "Gatwick", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "STN", "name": "Stansted", "miles": 38, "time": "55 min", "fare": 145 },
+        { "code": "LCY", "name": "London City", "miles": 9, "time": "30 min", "fare": 110 }
+      ],
+      "routes": [
+        { "from": "Westminster to Heathrow Airport", "price": 120, "time": "40–50 min" },
+        { "from": "Victoria to Gatwick", "price": 145, "time": "55 min" },
+        { "from": "Westminster to Central London", "price": 80, "time": "10–15 min" }
+      ],
+      "intro": "Fixed-fare private hire across Westminster: airport transfers, stations, cruise ports and city-to-city journeys, with a licensed chauffeur and the price agreed before you travel.",
+      "localCopy": "Covering Victoria, Paddington, Mayfair, Marylebone, Soho and the West End, Rushxo offers discreet, fixed-fare chauffeur transfers across the City of Westminster. Ideal for Heathrow and Gatwick flights, theatre trips and corporate travel."
+    }
+  ]
+}

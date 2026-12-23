@@ -1,0 +1,21 @@
+rushxo-boroughs/
+├── README.md
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── js/
+│   │   └── main.js
+│   └── img/
+│       └── (hero images, icons)
+├── data/
+│   └── boroughs.json
+├── scripts/
+│   ├── build.js
+│   └── generate.sh
+├── templates/
+│   ├── base.html
+│   └── borough.html
+├── index.html
+├── sitemap.xml
+├── robots.txt
+└── <borough>-transfers.html   (×33)

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESC}}">
+  <link rel="canonical" href="{{CANONICAL}}">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESC}}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{CANONICAL}}">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  {{JSON_LD}}
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">Rush<span>X0</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="/chauffeur-services.html">Chauffeur services</a>
+        <a href="/airport-transfers.html">Airport transfers</a>
+        <a href="/corporate-accounts.html">Corporate accounts</a>
+        <a href="/fleet.html">Fleet</a>
+        <a href="/about.html">About</a>
+        <a href="/contact.html">Contact</a>
+        <a href="/travel-guides.html">Travel guides</a>
+        <a class="btn-gold" href="/book-now.html">Book now</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="container breadcrumb">
+    <a href="/">Home</a> › <a href="/#boroughs">London Boroughs</a> › {{BOROUGH_NAME}}
+  </div>
+
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Pre-booked private hire · UK-wide · 24 hours · <a href="https://wa.me/442000000000" style="color:#fff">WhatsApp</a></p>
+      <h1>{{BOROUGH_NAME}} Taxi &amp; Chauffeur Transfers</h1>
+      <p class="lead">{{INTRO}}</p>
+      <div class="badges">
+        <span class="badge">TfL-licensed</span>
+        <span class="badge">Fixed fares</span>
+        <span class="badge">Flight tracking</span>
+        <span class="badge">Meet &amp; greet</span>
+        <span class="badge">24/7</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>{{BOROUGH_NAME}} private hire &amp; chauffeur coverage</h2>
+      <p class="sub">{{LOCAL_COPY}}</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Postcodes covered</h3>
+          <p>{{POSTCODES}}</p>
+        </div>
+        <div class="card">
+          <h3>Key stations</h3>
+          <p>{{STATIONS}}</p>
+        </div>
+        <div class="card">
+          <h3>Local landmarks</h3>
+          <p>{{LANDMARKS}}</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Airport transfer fares from {{BOROUGH_NAME}}</h2>
+      <p class="sub">Fixed, all-inclusive prices — no surge, no meter, no surprises. Tolls and airport drop-off included.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Airport</th><th>Distance</th><th>Typical journey</th><th>Fixed fare from</th></tr>
+          </thead>
+          <tbody>
+            {{AIRPORT_ROWS}}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>Popular routes from {{BOROUGH_NAME}}</h2>
+      <p class="sub">Pre-book any of these journeys online or via WhatsApp — your price is confirmed before travel.</p>
+      <div class="grid">
+        {{ROUTE_CARDS}}
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="container">
+      <h2>Frequently asked questions — {{BOROUGH_NAME}}</h2>
+      <details>
+        <summary>How much is a taxi from {{BOROUGH_NAME}} to Heathrow Airport?</summary>
+        <p>Fixed fares from {{BOROUGH_NAME}} to Heathrow start from £{{START_PRICE}}, depending on vehicle class and terminal. The price is confirmed before you travel and includes flight tracking and meet &amp; greet.</p>
+      </details>
+      <details>
+        <summary>Are Rushxo chauffeurs TfL-licensed in {{BOROUGH_NAME}}?</summary>
+        <p>Yes. Every Rushxo driver holds a TfL private hire licence, is fully insured and DBS-checked, and operates 24/7 across {{BOROUGH_NAME}}.</p>
+      </details>
+      <details>
+        <summary>Do you offer meet &amp; greet at arrivals?</summary>
+        <p>Yes. Your chauffeur tracks your flight, meets you in the arrivals hall with a name board, and includes 60 minutes of free waiting time for international flights and 45 minutes for domestic.</p>
+      </details>
+      <details>
+        <summary>Can I book a return transfer from {{BOROUGH_NAME}}?</summary>
+        <p>Yes. Book both legs together for a fixed return price, with free cancellation up to 24 hours before pickup.</p>
+      </details>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Book your {{BOROUGH_NAME}} transfer today</h2>
+      <p>Fixed fares · TfL-licensed chauffeurs · 24/7 availability</p>
+      <a href="/book-now.html">Book now</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <h2>London boroughs we cover</h2>
+      <p class="sub">Select your borough for local fares, postcodes and airport transfer times.</p>
+      <ul class="borough-grid">
+        {{BOROUGH_GRID}}
+      </ul>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand" href="/" style="color:#fff">Rush<span>X0</span></a>
+        <p>Pre-booked private hire and chauffeur transfers across London and the UK.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <p><a href="/chauffeur-services.html">Chauffeur services</a><br>
+        <a href="/airport-transfers.html">Airport transfers</a><br>
+        <a href="/corporate-accounts.html">Corporate accounts</a></p>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <p><a href="/about.html">About</a><br>
+        <a href="/contact.html">Contact</a><br>
+        <a href="/travel-guides.html">Travel guides</a></p>
+      </div>
+    </div>
+  </footer>
+  <script src="/assets/js/main.js"></script>
+</body>
+</html>

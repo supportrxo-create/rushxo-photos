@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rushxo.co.uk/sitemap.xml
