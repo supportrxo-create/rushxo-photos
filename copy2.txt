@@ -1,0 +1,188 @@
+#claridges|Claridge's
+R|Claridge's is on Brook Street in Mayfair. The A4 from Piccadilly is the usual way to Heathrow. Bond Street's shopping traffic slows the nearby roads most on Saturday afternoons and in December.
+S|The main door on Brook Street has a doorman, who can call you when the car arrives. Bond Street station is a few minutes' walk away.
+Q|Can the driver come to the door?|Yes, for loading. Waiting space is short, so have your cases down in the lobby first.
+#bloomsbury-hotels|Bloomsbury hotels
+R|Bloomsbury is north of Holborn and south of Euston Road. King's Cross, St Pancras and Euston are all minutes away, while Heathrow is by Marylebone Road and the A40 or A4.
+S|Hotels around Russell Square and Southampton Row often have similar names and more than one door. Several streets in the area are one-way or closed to through traffic, so send the postcode.
+Q|Is a car sensible for St Pancras?|With one case you could walk. With children, several bags or an early Eurostar, a car is much easier.
+#corinthia-london|Corinthia London
+R|The Corinthia is on Whitehall Place, close to the river. The Embankment and A4 lead to Heathrow. Marches and state events in Whitehall can close the surrounding roads at short notice.
+S|Embankment station is almost next door, and Charing Cross is a short walk. The hotel entrance has a set-down area for loading.
+Q|What if Whitehall is closed on my date?|Tell us your flight and we will suggest an earlier pickup or a meeting point on the open side.
+#rosewood-london|Rosewood London
+R|Rosewood is on High Holborn, between the West End and the City. That suits trips to London City Airport as well as Heathrow. High Holborn is a main bus route and is slow in the evening peak.
+S|Cars set down in the courtyard through the arch from High Holborn. Holborn and Chancery Lane stations are on either side.
+Q|Can a larger vehicle use the courtyard?|Ask when booking. For an 8-seater we may agree a kerbside point with the hotel first.
+#the-berkeley|The Berkeley
+R|The Berkeley is on Wilton Place in Knightsbridge, just off the main A4. That gives one of the simplest hotel trips to Heathrow in central London, apart from Hyde Park Corner at rush hour.
+S|Knightsbridge and Hyde Park Corner stations are both nearby. The entrance on Wilton Place is quieter than the main road for loading.
+Q|Do you cover shopping trips from the hotel?|Yes. Book by the hour if you want the car to stay with you between stops.
+#the-connaught|The Connaught
+R|The Connaught stands on Carlos Place, at the corner of Mount Street. Park Lane is close, for the A4 to Heathrow or the A40 to Luton and Oxford.
+S|The forecourt faces the small square with the water feature. Streets around here are narrow, and deliveries can block them in the morning.
+Q|Which station is closest?|Bond Street and Green Park are both within walking distance, though neither is ideal with heavy luggage.
+#the-dorchester|The Dorchester
+R|The Dorchester is on Park Lane, facing Hyde Park. Heathrow is by Hyde Park Corner and the A4, and Luton is by Marble Arch and the A41 or A5. Park Lane is divided, so the direction you leave in matters.
+S|There is a forecourt for set-down. Tell the door team your booking name, because several cars often arrive together.
+Q|What changes during Winter Wonderland and summer concerts?|Park Lane is much busier in the evening. Allow extra time, or go before the crowds leave.
+#the-ned|The Ned
+R|The Ned is on Poultry, beside Bank junction in the City. London City Airport is the nearest airport. Bank junction limits general traffic on weekday daytimes, so the route in may not be the most obvious one.
+S|Bank station has many exits, one of them very close to the hotel. The side streets are narrow and busy at lunchtime.
+Q|Is it easier at weekends?|Usually. The City is much quieter then, and the weekday limits at the junction are lifted.
+#the-savoy|The Savoy
+R|The Savoy is between the Strand and the river. The Embankment is the usual way west to Heathrow or east to the City. The eastern Strand near Aldwych is now for pedestrians, which changes some routes.
+S|Cars enter by Savoy Court, known as the place in Britain where traffic keeps to the right. The river entrance on the Embankment side is another option for some guests.
+Q|Can you collect after a show at the Savoy Theatre?|Yes. The theatre shares Savoy Court with the hotel, so agree whether to meet there or on a nearby street.
+#canary-wharf-hotels|Canary Wharf hotels
+R|London City Airport is a very short trip. Stansted is by the A12 and M11, while Heathrow means crossing London and is often quicker by the Elizabeth line at peak times.
+S|The estate has security points and several levels of road. Give the hotel name and the street, as two places on a map can be on different levels.
+Q|When does a car make sense for Heathrow?|Very early, late at night, with a group, or when you have too much luggage for the train.
+#covent-garden-hotels|Covent Garden hotels
+R|Covent Garden is close to the Strand and Kingsway. Theatre traffic is heaviest from early evening and again when shows end. Heathrow is by the Embankment and A4.
+S|The Piazza and several nearby streets are for pedestrians. Drivers usually meet guests on Bow Street, Long Acre or Bedford Street, a minute or two on foot.
+Q|Can the car reach my hotel door?|Often, but not always. Send the hotel name and we will confirm the closest legal stop.
+#earls-court-hotels|Earl's Court hotels
+R|Earl's Court is right by the A4, so Heathrow is direct. Gatwick is by the A3 or A23 across the river. Warwick Road and Earl's Court Road are one-way and slow in the evening.
+S|Many hotels are in terraced houses with steps and no lift. Tell us if you need help with cases down to the kerb.
+Q|Is the Piccadilly line a good alternative?|Yes for light luggage. A car avoids stairs and suits families, night flights and groups.
+#hilton-london-metropole|Hilton London Metropole
+R|The Metropole is on Edgware Road beside the A40 Westway. That is ideal for Heathrow, Oxford and Luton. The junction with Marylebone Road is the slow point.
+S|The hotel is very large and has conference entrances apart from the main lobby. Say which one you will use, mainly on the last day of an event.
+Q|Can you collect a conference group?|Yes. Send the headcount, bags and finish time, and name one person as the contact.
+#marble-arch-hotels|Marble Arch hotels
+R|Marble Arch is where Oxford Street, Park Lane, Edgware Road and Bayswater Road meet. Heathrow is by the A40 or A4, and Luton is up the A5 or A41.
+S|Oxford Street limits general traffic, so pickups are usually on Great Cumberland Place, Portman Street or a side road.
+Q|How far is the Heathrow Express?|Paddington is about a mile away. If you need a car to the station, compare that with one direct car to the airport.
+#south-bank-hotels|South Bank hotels
+R|Hotels here are close to Waterloo, Westminster and Blackfriars bridges. Gatwick is by south London roads, and Heathrow by Vauxhall or the Embankment.
+S|The riverside path is for walkers only. Drivers meet guests on Belvedere Road, York Road or Stamford Street, on the land side of the hotels.
+Q|Can we be collected from the London Eye?|Yes, from a road nearby. Belvedere Road is the usual choice.
+#the-landmark-london|The Landmark London
+R|The Landmark is on Marylebone Road, with the A40 a few minutes west for Heathrow and Oxford. Luton is by the A41 and M1. Marylebone Road is busy for most of the day.
+S|Marylebone station is directly behind the hotel, with trains to Oxford, Bicester and Birmingham. There are doors on both the main road and the station side.
+Q|Which door should I use?|Confirm with the concierge, then put that street on your booking.
+#the-langham-london|The Langham
+R|The Langham is at the top of Regent Street, on Portland Place. Heathrow is by Marylebone Road and the A40. The Christmas lights and Regent Street traffic-free days affect the roads to the south.
+S|It faces All Souls Church and BBC Broadcasting House. Oxford Circus is the nearest station, but its stairs and crowds make it hard work with cases.
+Q|Is Portland Place good for loading?|Yes, it is wide and easier than the side streets.
+#the-ritz-london|The Ritz
+R|The Ritz is on Piccadilly beside Green Park, straight on to the A4 for Heathrow. Piccadilly now has two-way sections, and it closes for some parades.
+S|The hotel door is on Arlington Street, round the corner from Piccadilly. Green Park station is next door and has step-free access.
+Q|Where do I meet a car after afternoon tea?|Arlington Street, by the main entrance. It is a dead end for through traffic, so be ready when the driver arrives.
+#the-tower-hotel|The Tower Hotel
+R|The hotel is on St Katharine's Way next to Tower Bridge. London City Airport is close by. When the bridge lifts for a ship, traffic can stand still for several minutes.
+S|Tower Hill and Tower Gateway stations are a short walk through the dock. The streets near the hotel are cobbled, which is awkward for small wheels.
+Q|Can I check if the bridge will lift?|Yes. Tower Bridge publishes its lift times in advance, so look before you choose your pickup.
+#tower-hill-hotels|Tower Hill hotels
+R|Tower Hill is on the eastern edge of the City. Stansted is by the A12 and M11, London City Airport by the A13, and Gatwick is across Tower Bridge.
+S|Fenchurch Street station is close, for trains to Essex. Tower Hill itself is a red route, so drivers normally stop on Pepys Street, Cooper's Row or another side road.
+Q|Can you take a tour group to a cruise?|Yes. Tilbury is the nearest cruise port. Send the number of large cases with your request.
+#shangri-la-the-shard|Shangri-La The Shard
+R|The Shard is beside London Bridge. Gatwick is by the A23 or A2 and M25, and City Airport is across the river. Tooley Street and Borough High Street are the slow parts.
+S|The hotel has its own street-level entrance on St Thomas Street, apart from the viewing platform and restaurants. Reception is high in the tower, so allow a few minutes for the lift.
+Q|Where should the driver wait?|At the hotel entrance on St Thomas Street, for loading only. Call down before you leave your room.
+#craven-cottage|Craven Cottage
+R|Fulham's ground is by the river on Stevenage Road, in a grid of residential streets. Local roads and parking are controlled on match days, and Putney Bridge backs up before kick-off.
+S|Putney Bridge station is a pleasant walk through Bishop's Park. A pickup near Fulham Palace Road or on the Putney side avoids the closed streets.
+Q|Can you collect away fans?|Yes. Give us the end you are in, because the Putney End and Hammersmith End empty in different directions.
+#adams-park|Adams Park
+R|Wycombe Wanderers play at the end of Hillbottom Road, on an industrial estate west of High Wycombe. There is one road in and out. The M40 is a few minutes away at junction 4.
+S|High Wycombe station is about two and a half miles from the ground. A pickup further along Hillbottom Road or on Lane End Road is easier than the gate.
+Q|How long should I wait after full time?|About half an hour lets most of the queue on the single road clear.
+#alexandra-palace|Alexandra Palace
+R|The Palace is on a hill in north London, with one road, Alexandra Palace Way, crossing the park. The A10 and North Circular are the main roads nearby.
+S|Alexandra Palace station is at the foot of the hill and Wood Green is further off, linked by bus. It is exposed and cold in winter, so do not plan to wait outside.
+Q|Where is best after the darts or a gig?|Agree a street at the bottom of the hill, on the Muswell Hill or Wood Green side, and walk down.
+#eventim-apollo|Eventim Apollo
+R|The Apollo is on Queen Caroline Street, under Hammersmith flyover. The A4 is right there, which makes Heathrow and the west very easy after a show.
+S|Hammersmith has two stations across the road from each other, one for the District and Piccadilly lines and one for the Hammersmith & City and Circle.
+Q|Can the car stop outside?|Not when the show ends. Use a side street towards the river or Fulham Palace Road.
+#olympia-london|Olympia London
+R|Olympia is on Hammersmith Road, between Kensington and Hammersmith. The A4 is just south. Major building work has been changing the site, so check the entrance on your ticket.
+S|Kensington (Olympia) station has limited Underground trains, although Overground and Southern services run more often. Many visitors walk from Barons Court or Hammersmith.
+Q|Can exhibitors bring stock by car?|Yes, but loading bays need a slot from the organiser. Use general set-down if you have only a few boxes.
+#london-stadium|London Stadium
+R|The stadium is inside Queen Elizabeth Olympic Park in Stratford. The A12 passes close by. Roads in the park close on event days, and cars cannot drop off at the turnstiles.
+S|Stratford station and Stratford International are both around twenty minutes on foot. The walk back through Westfield is controlled with stop-and-go boards after matches.
+Q|Where should we meet after a West Ham game?|Try Hackney Wick or Fish Island on the west side, away from the Westfield crowd.
+#twickenham-stadium|Twickenham Stadium
+R|Now named Allianz Stadium, the ground is on Whitton Road, near the A316. The A316 leads to the M3 and is the main road for Heathrow and Surrey. Whitton Road closes around big matches.
+S|Twickenham station is the closest. Whitton, Hounslow East and Richmond spread the crowd out and can be better meeting areas.
+Q|Can we go straight from the match to Heathrow?|Yes, it is close by road. Leave a wide margin for the closures, and keep your luggage in the car or at a hotel, not at the ground.
+#ascot-racecourse|Ascot Racecourse
+R|Ascot is reached by the A329 and A332, with the M3 to the south and M4 to the north. Heathrow and Windsor are both close. On big days, police direct traffic to set approaches.
+S|Ascot station is a short uphill walk from the course. The High Street side is best for drop-off, away from the car park lanes.
+Q|Is there racing in winter?|Yes. The jumps season runs from autumn to spring, and those days are far easier for traffic than June.
+#excel-london|ExCeL London
+R|ExCeL is at Royal Victoria Dock, reached by the A13 or from Canary Wharf. London City Airport is on the opposite side of the dock. The Silvertown Tunnel gives another way across the river.
+S|The Elizabeth line at Custom House is the quickest link to central London. Hotels stand at both ends of the building, so use the street name.
+Q|How do I book for a trade show with colleagues?|Send one list of names, hotel and finish times. One larger car is simpler than three small ones.
+#wembley-stadium|Wembley Stadium
+R|Wembley is just off the North Circular, with the M1, A40 and M4 all in reach. That works well for Heathrow and Luton arrivals. Fulton Road and Engineers Way close around events.
+S|Meet in a residential street outside the event parking zone, or by a hotel on the far side of your own route home. Wembley Park station has the longest queue.
+Q|Can you wait for extra time and penalties?|Yes, if you say so when booking. Choose a later pickup rather than a guess at the final whistle.
+#all-england-club|All England Club
+R|The Wimbledon grounds are on Church Road, SW19. During the Championships, Church Road and nearby streets have controls and parking bans. The A3 is the main road for Surrey and Heathrow.
+S|Southfields is the nearest Underground station and Wimbledon has the trains. The numbered gates are spread along Church Road and Somerset Road, so give yours.
+Q|What time does play end?|It depends on the matches and the light. Book a flexible return, or message when the last set starts.
+#bst-hyde-park|BST Hyde Park
+R|The summer concerts use the eastern side of Hyde Park near Park Lane. That road is packed when the music stops, so a car on the Bayswater or Knightsbridge side has a better start.
+S|Entrances are signed from Marble Arch and Hyde Park Corner. Your ticket says which gate opens earliest for your type of pass.
+Q|What is a good meeting point?|A named hotel or street several minutes' walk north of Marble Arch, or towards Knightsbridge.
+#royal-albert-hall|Royal Albert Hall
+R|The Hall is on Kensington Gore, facing Hyde Park. The A4 is a few minutes south for Heathrow. Exhibition Road is shared with walkers and moves slowly.
+S|Every seat is linked to a numbered door. Pick up near your own door's side of the building: Prince Consort Road to the south, or Queen's Gate to the west.
+Q|Is there step-free access?|The Hall offers it at certain doors. Ask the venue which door to use, then tell us so we stop on that side.
+#the-oval|The Oval
+R|The Oval is in Kennington, close to Vauxhall. Harleyford Road and Kennington Park Road pass the ground, and Vauxhall Cross is the main hold-up. Gatwick is by the A23.
+S|Oval station is a few minutes from the ground, and Vauxhall has trains, Tube and buses. Gates are named, so check yours before choosing a corner.
+Q|Will rain change my booking?|Cricket can stop early. Message us if play is called off so we can see about an earlier car.
+#emirates-stadium|Emirates Stadium
+R|Arsenal's ground is between Holloway Road and Hornsey Road. Streets for some distance around it close before and after matches. The A1 is the main road north.
+S|Arsenal station is nearest, Finsbury Park has the most trains, and Holloway Road can be shut or limited on match days. Highbury Corner is a sensible place to walk towards.
+Q|Can you get to Stansted or Luton after a night match?|Yes. Check the last flight carefully, or plan for a hotel, as evening games finish close to ten.
+#stamford-bridge|Stamford Bridge
+R|Chelsea's ground is on Fulham Road, which closes on match days. The A4 and King's Road run either side. Heathrow is an easy trip once you are clear of Fulham Broadway.
+S|Fulham Broadway station is just along the road. Walking to Earl's Court, Parsons Green or the King's Road gives a much quicker pickup.
+Q|Do you cover stadium tours and hotel stays?|Yes. On days without a match, cars can stop much closer to the entrance.
+#lords-cricket-ground|Lord's Cricket Ground
+R|Lord's is in St John's Wood, near Regent's Park. Wellington Road and St John's Wood Road border the ground. Luton is by the A41 and M1, and Heathrow by the A40.
+S|The Grace Gate is on St John's Wood Road and the North Gate on Wellington Road. St John's Wood is the closest station.
+Q|Can I bring a picnic hamper in the car?|Of course. Check the ground's own limits on bags and bottles before you set out.
+#tottenham-hotspur-stadium|Tottenham Hotspur Stadium
+R|The stadium is on Tottenham High Road, which closes for matches, NFL games and concerts. The North Circular and A10 are the main roads near it.
+S|White Hart Lane station is beside the ground, with Northumberland Park, Seven Sisters and Tottenham Hale further out. Match-day buses run to some of them.
+Q|Do concerts and NFL games work differently?|They finish at other times and draw more visitors from overseas. Use the event's own finish time, not a football one.
+#warner-bros-studio-tour|Warner Bros. Studio Tour
+R|The studios are in Leavesden, near Watford. The M1 and M25 are both close. From central London, the trip out is against the main flow in the morning but not when you return.
+S|There is no station at the door. Watford Junction is the nearest, with a shuttle bus. A car is useful with young children, or if you are going on to an airport.
+Q|Do I need a ticket before I travel?|Yes. Tickets are sold in advance for a set time, and many days sell out. Most people spend around three to four hours inside.
+#southampton-cruise|Southampton cruise terminals
+R|Southampton is at the end of the M3, with the M27 along its northern edge. Work backwards from your boarding time, and remember that several ships can sail on the same day.
+S|The terminals are in the Eastern and Western Docks, with separate gates. Look for the terminal name on your e-ticket, not just "Southampton".
+Q|What if the terminal changes?|Tell us as soon as your cruise line does. It is worth checking again the evening before you sail.
+#celebrity-cruises-southampton-cruise|Celebrity Cruises
+R|Check in on the Celebrity app before you travel and note the arrival time it gives you. Your road pickup should work back from that slot, not from the sailing time.
+S|Label the large cases before the car arrives and keep passports, medicines and chargers in a hand bag. Porters take the large cases at the terminal, and they come to your cabin later.
+Q|Can we stop on the way?|Yes, if you ask when you book. A short break on the M3 is easy to plan for.
+#msc-cruises-southampton-cruise|MSC Cruises
+R|MSC gives each booking an arrival time. Some of its sailings also take on passengers in other countries, so the ship may be busy even early in the day. Travel to match your own slot.
+S|Print your luggage labels at home and fix them before pickup. Families should count buggies and car seats as luggage when choosing the size of vehicle.
+Q|Which size of car do four of us need?|If each person has a large case, an MPV is the safer choice.
+#princess-cruises-southampton-cruise|Princess Cruises
+R|Princess uses a wearable Medallion to board. Finish the set-up in the app at home, as this can shorten your time in the terminal. Then plan your pickup around the boarding group you are given.
+S|Longer voyages mean more luggage. Tell us about garment bags, walking aids and any extra cases so the boot has room.
+Q|Can you collect us after a long cruise?|Yes. Send the ship name and date, and choose a time after your disembarkation group.
+#royal-caribbean-southampton-cruise|Royal Caribbean
+R|Choose your arrival time in the Royal Caribbean app early, because the first slots go quickly in school holidays. That one time decides when you should leave home, your hotel or the airport.
+S|Children's life can be easier with swimwear and snacks in a day bag, as large cases may reach the cabin only in the afternoon. Tell us each child's age for the right seat.
+Q|Can two families travel together?|Yes. Tell us the number of people and cases, and compare one 8-seater with two cars.
+#disney-cruise-line-southampton-cruise|Disney Cruise Line
+R|Check in online and pick a port arrival time as soon as your booking opens. Leave a wider gap than you would for a normal trip, since young children need breaks.
+S|Pack costumes and anything for the first evening in a hand bag. Pushchairs count as luggage, so mention them along with child seats when you ask for a price.
+Q|Which child seat should I request?|Give each child's age, height and weight, and we will confirm what can be supplied.
+#cunard-southampton-cruise|Cunard
+R|Southampton is Cunard's home port, and many voyages are long. Travel with more margin before a transatlantic crossing: there is no easy way to catch up with the ship.
+S|Gala evenings mean suit carriers and extra cases. Tell us if garments must hang or lie flat, and whether anyone needs help with steps.
+Q|Can I fly home from Heathrow the same day?|Often, but avoid a morning flight. Leave enough time for disembarkation, the M3 and airport check-in.
