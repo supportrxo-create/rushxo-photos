@@ -1,0 +1,130 @@
+#stations/waterloo/index.html
+H|Which Waterloo exit should you use?
+P|Waterloo is one of the largest stations in Britain, and the exits come out on different streets. The Victory Arch leads down steps to the South Bank side, so it is awkward with cases. The Waterloo Road and Station Approach sides are easier on wheels. Tell your driver which exit you have used rather than just saying "outside the station".
+P|Waterloo East is a separate station for trains to Kent and south-east London, joined to the main concourse by a walkway. If your train arrives there, allow several more minutes to reach the car.
+H|When a car beats the train from Waterloo
+P|No direct train runs from Waterloo to Heathrow, Gatwick, Stansted, Luton or London City, so each airport means at least one change. A car makes most difference with two or more large cases, with children, or when you land in London late and want to go straight to a hotel.
+H|Waterloo and the South Bank
+P|The London Eye, the National Theatre, the Southbank Centre and the Old Vic are all close. If you are leaving a show, use the theatre as your pickup address. St Thomas' Hospital is also nearby, on the Westminster Bridge side.
+#stations/liverpool-street/index.html
+H|Finding your car at Liverpool Street
+P|The station has exits to Bishopsgate, Liverpool Street itself and the Broadgate office estate. The Elizabeth line also has a western entrance at Moorgate, which is a different street altogether. Check the signs before you go up, then message your exit.
+P|Bishopsgate has daytime traffic restrictions on some sections, so your driver may suggest a side street a minute or two away.
+H|Stansted Express or a car?
+P|The Stansted Express leaves from here and is a sensible choice for one or two people with light bags. A car is better before the first train, after the last one, during engineering works, or when a group would otherwise be buying several tickets.
+H|Around the station
+P|Spitalfields Market, Shoreditch and the City offices are all within walking distance. For a hotel pickup, use the hotel address instead of the station: it saves dragging luggage along Bishopsgate.
+#stations/victoria/index.html
+H|Train station or coach station?
+P|This is the most common mix-up at Victoria. The railway station faces Terminus Place. Victoria Coach Station is several minutes' walk away on Buckingham Palace Road, and its arrivals building is separate from departures. Tell us which one, and give the coach or train time.
+H|Getting to Gatwick from Victoria
+P|The Gatwick Express and Southern trains run from here, so the railway is quick when it is running normally. People tend to choose a car for very early flights, for late arrivals, on strike or engineering days, and when they are starting from a hotel in Pimlico or Belgravia.
+H|Roads that affect your pickup
+P|Buckingham Palace is close, and roads near The Mall close for Changing the Guard, state visits and some Sunday events. If your booking is late morning, give yourself a little more time.
+#stations/paddington/index.html
+H|Meeting points at Paddington
+P|Paddington opens on to Praed Street, Eastbourne Terrace and the canal at Paddington Basin. The Elizabeth line entrance is on the Eastbourne Terrace side. Agree one of these before you travel, because walking between them with luggage takes longer than it looks.
+H|Heathrow by rail or by car
+P|The Heathrow Express and the Elizabeth line both leave from Paddington. For a solo traveller already at the station, the train is usually quicker. A car is worth comparing for a family, for a group sharing one fare, or if you are staying a few streets away and would need a taxi to the station anyway.
+H|Arriving from Wales and the West
+P|Trains from Bristol, Cardiff, Exeter and Oxford end here. If you are going on to Gatwick, Stansted or Luton, Paddington has no direct service to any of them, so a booked car avoids crossing London with cases.
+#stations/euston/index.html
+H|Leaving Euston with luggage
+P|The main way out is through the piazza towards Euston Road. Building work for HS2 has changed the streets on the west side of the station, and road layouts there can alter. Follow the current station signs, then send your driver the street name you can see.
+H|Euston, St Pancras or King's Cross?
+P|The three stations are along the same road, with Euston about ten minutes' walk from the other two. If you are changing to the Eurostar, that walk is manageable with one case. With children or several bags, a short car trip may be kinder.
+H|Where Euston passengers are going
+P|Trains here come from Birmingham, Manchester, Liverpool and Glasgow, and the overnight Caledonian Sleeper arrives early in the morning. For a sleeper arrival, book the car for a little after the scheduled time so you are not rushed off the train.
+#stations/london-bridge/index.html
+H|Exits at London Bridge
+P|The rebuilt concourse opens on to Tooley Street to the north and St Thomas Street to the south. St Thomas Street is by The Shard and Guy's Hospital. Tooley Street is better for the river, HMS Belfast and Tower Bridge. They are on opposite sides, so confirm which one you will use.
+H|Trains to the airport from here
+P|Thameslink trains run from London Bridge to Gatwick, and to Luton Airport Parkway through the centre of London. They work well in the daytime. A car suits early starts, groups, and anyone going to Heathrow or Stansted, which need changes.
+H|Hospital, hotel and market pickups
+P|Guy's Hospital has several entrances, so give the building name. Borough Market streets are full of pedestrians from Thursday to Saturday, and a pickup on St Thomas Street or Tooley Street is easier for everyone.
+#stations/kings-cross/index.html
+H|King's Cross and St Pancras are two stations
+P|They share an Underground station and stand side by side, but the exits are different. King's Cross trains arrive from Leeds, York, Newcastle and Edinburgh. St Pancras has the Eurostar, Thameslink, East Midlands and Kent high-speed trains. Send your train details and we will match the pickup to the right building.
+H|Where to meet your driver
+P|Pancras Road runs between the two stations and is the usual area for arrivals. King's Cross Square, at the front, is for pedestrians only. After a long train journey, message as you leave the platform so the car is ready when you reach the road.
+H|Early Eurostar departures
+P|Eurostar asks you to arrive well before departure for passport and security checks. Work back from the time printed on your ticket, not the departure time, when you choose a pickup.
+#events/twickenham-stadium/index.html
+H|Train or car on match day
+P|Twickenham station is about ten minutes' walk from the stadium, and queues form there after full time. A car avoids the queue only if it is parked outside the closed roads, which is why a pickup point a short walk away works best.
+H|Hospitality and group bookings
+P|For a hospitality lounge, give us the gate printed on your pass. For a group, choose one lead passenger and share one phone number, as mobile signal is poor when the ground empties.
+H|Concerts at the stadium
+P|Summer concerts finish later than rugby matches, and curfews mean everyone leaves together. Book the return when you book the outward trip, and allow time for the encore and the walk.
+#events/silverstone-circuit/index.html
+H|How to reach the circuit
+P|Most drivers come off the A43, from the M40 to the south or the M1 to the north. From London, both motorways are possible, and the better one depends on the day. During the Grand Prix, a traffic plan controls the final miles and you may be sent to a set gate.
+H|Arriving by train first
+P|Silverstone has no station. Milton Keynes, Northampton and Banbury are the usual railheads, with a road trip to finish. We can collect from any of them.
+H|Planning the day
+P|The site is very large, and walking from one side to the other can take most of an hour. Set your pickup by gate name, not "main entrance". Bring ear protection for children, and agree a time after the crowds thin rather than at the chequered flag.
+#events/excel-london/index.html
+H|East or west entrance?
+P|ExCeL is close to a kilometre long, with entrances at both ends. Custom House station, on the Elizabeth line and DLR, is at the western end, and Prince Regent DLR is at the east. Check which halls your show uses and give us that end.
+H|Exhibitors with stands and samples
+P|Exhibitor vehicles normally need a booked slot for the loading areas. If you have display boards or boxes, tell us the sizes. A car can use the visitor drop-off, but not the loading roads without permission from the organiser.
+H|London City Airport is next door
+P|The airport is across the dock, so a flight on the day of a show is realistic. For Heathrow, allow for crossing the whole of London, or travel the night before.
+#events/ascot-racecourse/index.html
+H|Royal Ascot week
+P|Royal Ascot runs for five days in June and brings the biggest crowds of the year. The High Street and roads around the course are managed, and morning traffic builds well before the first race. Set off early and have lunch there, not on the road.
+H|Which enclosure are you in?
+P|The enclosures have separate entrances, and heels on a long walk are no fun. Put your enclosure and car park or gate on the booking so you are dropped at the right place.
+H|Ascot without a car park pass
+P|Ascot station is a walk uphill to the course, and trains back are crowded after the last race. A car booked for an hour later gives the roads time to clear, and the singing round the bandstand after racing at the Royal Meeting fills the gap.
+#events/wembley-stadium/index.html
+H|Stadium or arena?
+P|Wembley Stadium and OVO Arena Wembley share the same approach and often have events on the same day. Put the exact venue and entrance on your booking. Hotels along Olympic Way are inside the busiest area, so a car may not reach the door near kick-off.
+H|Three stations, one crowd
+P|Wembley Park, Wembley Central and Wembley Stadium stations all queue at the end of a match. If you are travelling with children or someone who cannot stand for long, plan to wait inside for a while and then walk to an agreed street.
+H|Coming from an airport
+P|Heathrow and Luton are both sensible airports for Wembley. If you are landing on the day, leave several hours between arrival and kick-off, and bring only a small bag, because the stadium limits bag sizes.
+#events/o2-arena/index.html
+H|The peninsula has few roads
+P|The O2 is on the Greenwich Peninsula, with the river on three sides. Most cars arrive from the A102 by the Blackwall Tunnel. The Silvertown Tunnel now runs close by, and both tunnels have charges at certain times. Ask us to confirm that any charge is in your quote.
+H|After the show
+P|North Greenwich station is next to the arena and is very busy for the first half hour. The restaurants inside stay open after many shows, so a drink before you leave often means an easier pickup.
+H|One building, several venues
+P|The main arena, indigo at The O2, the cinema and the roof climb are all under one roof. Put the right one on your booking and pick a landmark outside, as phone signal drops when the arena empties.
+#events/royal-albert-hall/index.html
+H|Use your door number
+P|The hall is round, and its numbered doors go all the way around it. Your ticket shows the door for your seat. The front faces Kensington Gore and Hyde Park, and the back has steps down towards Prince Consort Road, which are hard for anyone with limited mobility.
+H|No station at the door
+P|South Kensington is the closest Underground station, about a fifteen-minute walk. That makes a car more useful here than at many London venues, mainly in winter or in formal clothes.
+H|Proms season
+P|The BBC Proms run from July to September, with late concerts on some nights. Finish times vary, so look at the programme before you set the return. Kensington Gore fills quickly, and streets near Queen's Gate are calmer.
+#stations/index.html
+H|Pick the right station first
+P|London has more than a dozen main-line terminals, and some have near neighbours. King's Cross and St Pancras stand side by side. Waterloo and Waterloo East are joined by a walkway. Victoria has a separate coach station. Copy the name from your ticket, along with the train time.
+H|What helps your driver find you
+P|Three details make a station pickup easy: the train number or departure town, the exit you plan to use, and a mobile number that works in the UK. Station roads rarely allow long waiting, so message when you leave the platform and not before.
+H|Between two stations
+P|Crossing London between trains is a common booking. Leave a sensible gap for a delayed arrival, more so if the second ticket is for one train only. For the Eurostar, count back from check-in, not departure.
+#events/index.html
+H|How to choose a pickup point
+P|After a big event, the closest street is usually the slowest. Look for a road five to ten minutes' walk away, on the side you will be driving towards. Hotels, pubs and churches make good markers because they are lit and easy to find on a map.
+H|When to book the return
+P|Book both directions together, and set the return for thirty to sixty minutes after the advertised finish. That covers extra time, encores and the walk out. If you are hiring for several stops or an uncertain finish, ask for a waiting price.
+H|Travelling as a group
+P|One 8-seater is easier to find than two cars, and everybody leaves at the same time. Name one person as the contact, count bags as well as people, and tell us if anybody needs step-free access or a child seat.
+#cruise/index.html
+H|Check the terminal, not just the port
+P|Southampton has several cruise terminals spread across the Eastern and Western Docks, and they use different dock gates. Your cruise line may change the terminal shortly before sailing. Send us the ship name and date, then check the terminal again the day before.
+H|Dover, Tilbury and Southampton compared
+P|Southampton is the busiest and is reached by the M3. Dover's cruise terminals are at the Western Docks, apart from the ferry port. Tilbury is the closest to London, by the A13. Each needs its own travel time, so do not reuse the plan from your last cruise.
+H|Luggage and arrival slots
+P|Most lines give you a boarding time, and arriving very early means waiting with your bags. Tell us how many large cases you have for each person. Four people with cruise luggage often need an MPV even though they would fit in a saloon.
+H|Coming home
+P|Passengers leave the ship in groups through the morning. Pick a time after your group is called, and allow for customs. If you have a flight the same day, leave a wide margin and avoid anything before the afternoon.
+#europe/index.html
+H|One plan for both ends of the trip
+P|You can book the ride to your London airport and the ride from the airport you land at. Give us the same flight number for both. That way the arrival pickup follows the real landing time, and not the time you expected when you booked.
+H|What changes abroad
+P|Drivers meet you in the arrivals hall or at a named point, which differs by airport. Paris and Milan have more than one airport, so copy the three-letter code from your ticket. Child seat rules also vary by country, so give each child's age and height.
+H|Flight or train to Paris?
+P|The Eurostar runs from St Pancras to Gare du Nord, in the centre of the city. Flying may suit you better if you live near a London airport or are going to the edge of Paris. Compare the whole trip from door to door, including check-in and the time to reach your hotel.

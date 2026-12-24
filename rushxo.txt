@@ -1,0 +1,220 @@
+#cobham|Cobham
+R|Cobham sits beside the A3 just outside the M25 at junction 10, so Heathrow is reached by the western M25 and Gatwick by the southern side. The A3 also runs straight into south-west London, which makes evening theatre and dinner trips simple to plan.
+S|Cobham & Stoke D'Abernon station is some way south of the High Street, in Stoke D'Abernon. If you are being collected from a train, say which side of the line you will be on. For homes on private estates such as Fairmile, send the gate details with the booking.
+Q|Can you collect from Chelsea FC's training ground area?|Yes. Give the exact entrance and a contact name, because the lanes around Stoke D'Abernon have few places to wait.
+#epsom|Epsom
+R|Epsom is a short drive from M25 junction 9 at Leatherhead, and the A24 and A217 link it to south London. Gatwick is usually the easiest airport from here; Heathrow means the M25 past the A3 and M3 junctions, so allow more time in the morning peak.
+S|Epsom station is in the town centre and serves both Waterloo and Victoria. On Derby weekend in early June the roads over the Downs are controlled, and pickups near the racecourse need a meeting point agreed in advance.
+Q|Can I book a car for the Derby?|Yes, but book early and choose a collection point away from Tattenham Corner Road, where traffic is heaviest after the last race.
+#esher|Esher
+R|Esher is next to the A3 with the M25 a few minutes further on, giving a direct run to Heathrow and a motorway route to Gatwick. The A307 through the High Street is the slow part, so school-run departures need a little extra time.
+S|Esher station is north of the town, next to Sandown Park. Claygate and Hinchley Wood have their own stations, so check which one your guest is using before you book a collection.
+Q|Do you cover Sandown Park race days?|Yes. The station side gets busy after racing, so many people prefer to be collected from Esher High Street or The Green.
+#harlow|Harlow
+R|Harlow is on the M11, with Stansted the next major stop to the north and the M25 a short way south. That makes Stansted by far the simplest airport from the town. Heathrow, Gatwick and Luton all depend on how the M25 is moving.
+S|Harlow has two stations: Harlow Town, on the Stansted and Cambridge line, and Harlow Mill to the east. Princess Alexandra Hospital has its own pickup area, so tell us which entrance suits you.
+Q|Is a car worth it for Stansted when there is a train?|For one person with a small bag the train is fine. For early flights, families or several cases, a car from your door saves the change of transport.
+#hatfield|Hatfield
+R|Hatfield lies on the A1(M) with the M25 just to the south at South Mimms. Luton is reached across country or by the M1, and Stansted by the M25 and M11. The Hatfield Tunnel on the A1(M) is the usual pinch point.
+S|Hatfield station is opposite the entrance to Hatfield House. The University of Hertfordshire has separate College Lane and de Havilland campuses about a mile apart, so please name the campus when booking.
+Q|Can you move a student with luggage at the end of term?|Yes. Choose an MPV or 8-seater and tell us roughly how many boxes and cases there are.
+#weybridge|Weybridge
+R|Weybridge is close to M25 junction 11, and Heathrow is only a short motorway run north. Gatwick is a straightforward trip around the M25 and down the M23. Brooklands Road and the town centre are the slower parts at commuter times.
+S|Weybridge station is on Heath Road, south of the town centre. Business visitors to Brooklands often arrive by train, while St George's Hill and other private roads need a gate name or code.
+Q|Can you wait during a meeting at Brooklands?|Yes. Book by the hour if the finish time is uncertain, or as a return if you know when you will be done.
+#bournemouth|Bournemouth
+R|From Bournemouth the A338 joins the A31, then the M27 and M3 lead towards Heathrow. The A31 through the New Forest is a single main route, and on summer Saturdays it is the part most likely to cause delay.
+S|Bournemouth station is about a mile from the seafront, with the coach station beside it. Hotels on the East Cliff and West Cliff have similar names, so include the postcode. Southampton's cruise terminals are an easy transfer along the M27.
+Q|How early should I leave Bournemouth for a Heathrow flight?|Plan for around two hours on the road in normal traffic, more on a summer weekend, and then add your airline's check-in time.
+#brentwood|Brentwood
+R|Brentwood stands where the A12 meets the M25 at junction 28. Stansted is reached by the M25 and M11 or across through Chelmsford, and London City by the A12 or A13. For Gatwick and Kent, the Dartford Crossing decides the journey time.
+S|Brentwood and Shenfield stations are both on the Elizabeth line, and Shenfield also has main-line trains. Tell us which one, because they are a couple of miles apart.
+Q|Is the Dartford Crossing charge extra?|Ask for it to be confirmed in your quote. The price you accept is agreed before the journey.
+#hertford|Hertford
+R|Hertford is on the A10 and A414. The A10 drops south to the M25, the A414 runs east towards Harlow and the M11 for Stansted, and west towards Hatfield and the A1(M). The Gascoyne Way junctions are slow at peak times.
+S|There are two stations with separate lines: Hertford North, for Moorgate and King's Cross services, and Hertford East, for Liverpool Street. They are on opposite sides of the town, so naming the right one matters.
+Q|Can you pick up in the old town centre?|Yes, though several streets around Salisbury Square are narrow or restricted. We will suggest the nearest place a car can stop.
+#reigate|Reigate
+R|Reigate is just south of M25 junction 8. Gatwick is close by the A217 or the M23, and Heathrow is a direct run on the western M25. Reigate Hill is steep and can be slow when the motorway is congested.
+S|Reigate station is north of the centre beside a level crossing that holds traffic on London Road. Many travellers use Redhill instead, which has more trains, so check the station name on your ticket.
+Q|Is Gatwick really worth pre-booking from Reigate?|For early departures, yes. The distance is short, but a booked car removes the risk of finding nothing available before dawn.
+#peterborough|Peterborough
+R|Peterborough is beside the A1(M), with the A14 to the south and the A47 crossing the city. Stansted is the closest of the London airports, by the A14 and M11. Luton is reached down the A1, and Heathrow adds a stretch of the M25.
+S|Peterborough station is on the East Coast Main Line, a short walk from the cathedral and Queensgate. The parkway system makes it easy to go round the city, so a full address helps us choose the right side.
+Q|Is a long transfer to Heathrow comfortable?|Yes. Plan a stop if you would like one, and tell us when booking so the arrival time allows for it.
+#warwick|Warwick
+R|Warwick is next to the M40, which leads directly towards Heathrow by the M25. Birmingham Airport is much nearer, up the M40 and M42, so check which airport your flight uses before comparing prices.
+S|Warwick has a town station and Warwick Parkway, which is better for road access. Remember that the University of Warwick is not in Warwick: it is on the edge of Coventry.
+Q|Can you collect from Warwick Castle?|Yes. The main car parks and the town-side entrance are apart, so tell us which one you will leave by.
+#ashford|Ashford
+R|Ashford is on the M20 between Maidstone and Folkestone. Gatwick and Heathrow both start with the M20 and then the M26 and M25. The motorway can be affected by freight queues when Channel crossings are disrupted, which is worth checking before you travel.
+S|Ashford International has high-speed trains to St Pancras. The McArthurGlen outlet is a short distance south of the station and has its own pickup area.
+Q|Can I travel from Ashford to the Eurotunnel terminal?|Yes. It is one junction area further along the M20, near Folkestone. Foot passengers cannot board there, so you would need to be joining a vehicle.
+#aylesbury|Aylesbury
+R|Aylesbury has no motorway of its own. The A41 leads to the M25 at Kings Langley, and Luton is reached across country through Dunstable or by the A41 and M1. Several main roads meet in the town, so the inner ring road is slow at rush hour.
+S|Aylesbury station is in the town centre, while Aylesbury Vale Parkway serves the newer estates to the north-west. Stoke Mandeville Hospital is to the south, and also has a separate village station nearby.
+Q|Can you take a wheelchair user to Stoke Mandeville Hospital?|Tell us the type and size of chair when you ask for a quote, and whether the passenger will transfer to a seat, so the right vehicle can be confirmed.
+#chelmsford|Chelmsford
+R|Chelmsford is on the A12, with the A130 heading south to the A127 and Southend. Stansted is close, by the A120 or across country through Dunmow. The Army and Navy junction is the spot most local drivers plan around.
+S|Chelmsford station is in the city centre next to the bus station, and Beaulieu Park serves the north-east of the city. Broomfield Hospital is several miles north, so allow time to cross town.
+Q|Which airport is easiest from Chelmsford?|Stansted for most people, with Southend also close for the smaller number of flights it offers.
+#colchester|Colchester
+R|Colchester is on the A12, and the A120 gives a cross-country route to Stansted. Harwich International Port is to the east, so a Colchester stop works well before an overnight ferry to Holland.
+S|The main Colchester station is north of the centre. Colchester Town is a separate station near the south of the high street, and the University of Essex is nearest to Hythe. Please give the full station name.
+Q|Can you drive from Colchester to Harwich port?|Yes. Tell us the ferry sailing time and we will plan around the check-in deadline on your ticket.
+#eastbourne|Eastbourne
+R|From Eastbourne the A22 and A27 are the main roads out. Gatwick is the natural airport, by the A27 and A23 or up through Uckfield. There is no motorway for the first part of the journey, so distance looks shorter than it feels.
+S|Eastbourne station is in the town centre. Seafront hotels along Grand Parade and King Edward's Parade share similar names, and parking there is limited, so include the street number.
+Q|Can older passengers be helped to the door?|Yes. Mention any steps, walking frames or wheelchairs when you book so there is time allowed and the right car sent.
+#folkestone|Folkestone
+R|Folkestone is at the coastal end of the M20. The LeShuttle terminal is at junction 11A, and Dover's port is a few miles east by the A20. Airport trips to Gatwick or Heathrow are motorway nearly all the way.
+S|Folkestone Central and Folkestone West both have high-speed trains to London. The Creative Quarter and harbour are down steep, narrow streets, so a pickup at the top or on Tram Road can be easier.
+Q|Can I be dropped at LeShuttle on foot?|No. The terminal only takes passengers in vehicles. For a crossing without a car, the ferry from Dover may accept foot passengers; check with the operator first.
+#hastings|Hastings
+R|Hastings connects north by the A21 and west by the A259 and the link road to Bexhill. The A21 is single carriageway for long stretches, so trips to Gatwick or Heathrow need more time than the mileage suggests.
+S|Hastings station is above the town centre, and St Leonards Warrior Square is better for St Leonards. The Old Town has lanes a car cannot enter, so we normally agree a pickup on The Stade or Rock-a-Nore Road.
+Q|What is the best airport from Hastings?|Gatwick, for both distance and choice of flights.
+#margate|Margate
+R|Margate is reached by the A299 Thanet Way and the M2. Every London airport involves crossing most of Kent, and the Thanet Way can be slow in high winds or on hot weekends when visitors head for the beach.
+S|Margate station is right by the Main Sands. The Turner Contemporary and Old Town are at the other end of the bay, a longer walk with cases than it looks on a map.
+Q|Do you cover Broadstairs and Ramsgate as well?|Yes. Enter the full address, as house and street names are often repeated across the three towns.
+#norwich|Norwich
+R|Norwich to London airports means the A11, then the M11 for Stansted. Heathrow, Gatwick and Luton follow the same start and then the M25 or A505. The A11 is dual carriageway, so the first half of the trip is usually steady.
+S|Norwich station is by the river on Thorpe Road. The Norfolk and Norwich University Hospital and the University of East Anglia are on the opposite, western side of the city.
+Q|Is Norwich Airport covered too?|Yes. It is a few miles north of the centre and is handy for connections through Amsterdam.
+#stevenage|Stevenage
+R|Stevenage is on the A1(M) with two junctions, and Luton is a short cross-country trip through Hitchin. Heathrow and Stansted both use the A1(M) south to the M25. The A1(M) between Stevenage and Welwyn is the section most often slow.
+S|Stevenage station is next to the leisure park, and is served by fast trains to King's Cross. The business area at Gunnels Wood Road is large, so a building name is more useful than the road alone.
+Q|Can I book Lister Hospital trips?|Yes. Give the appointment time and department, and say if you want a return with a flexible collection.
+#basingstoke|Basingstoke
+R|Basingstoke is on the M3, with Heathrow a simple motorway run east. The A33 leads to Reading and the M4, and Southampton's cruise terminals are straight down the M3 in the other direction.
+S|Basingstoke station is on the north side of Festival Place. The town is known for its roundabouts and separate business parks, such as Chineham and Basing View, so please name the park as well as the company.
+Q|Is Southampton Airport closer than Heathrow?|They are broadly similar distances by road. The better choice depends on your airline and destination.
+#ipswich|Ipswich
+R|Ipswich is where the A12 and A14 meet. Stansted is reached by the A12 and A120, or by the A14 and M11. The Orwell Bridge on the A14 closes in very high winds, and that affects traffic right across the town.
+S|Ipswich station is south of the centre near Portman Road stadium and the waterfront. The Port of Felixstowe and Harwich are both within easy reach by road.
+Q|Can you help with crew travel to Felixstowe?|Yes. Send the berth or gate, the number of crew and their luggage so we can quote for the right vehicle.
+#swindon|Swindon
+R|Swindon has two junctions on the M4, and Heathrow is a direct motorway trip east. Bristol Airport is to the west. The A419 links the town to Cirencester and Cheltenham.
+S|Swindon station is between the town centre and the Outlet Village. The Great Western Hospital is by M4 junction 15 on the south-east side, well away from the station.
+Q|Heathrow or Bristol from Swindon?|Heathrow has far more long-haul flights. Bristol can suit European trips but involves more local roads at the end.
+#woking|Woking
+R|Woking lies between the M25 and the A3. Heathrow is close, by junction 11, and Gatwick is a longer trip around the M25. Local roads through Horsell and Old Woking are busy at school times.
+S|Woking station has exits on two sides: the town centre and Oriental Road to the south. Tell us which one you will use. There is also a RailAir coach from here to Heathrow, but it does not run door to door.
+Q|Do you serve the McLaren Technology Centre?|Yes. It is north of the town on the Chertsey Road. Give the visitor entrance and host name.
+#coventry|Coventry
+R|Coventry has good motorway links: the M6 to the north, the M40 by the A46, and the M1 to the east. Birmingham Airport is only a few miles away. Heathrow is normally reached by the M40.
+S|Coventry station is just south of the ring road, whose short slip roads surprise visitors. The University of Warwick campus and the Coventry Building Society Arena are on opposite sides of the city.
+Q|Can you collect a group from the arena?|Yes. Agree the meeting point before the event, as roads near the arena are managed at full time.
+#cheltenham|Cheltenham
+R|Cheltenham is beside the M5 at junctions 10 and 11. The usual road to Heathrow is the A417 and A419 to Swindon and then the M4, or the A40 to Oxford and the M40. Birmingham and Bristol airports are both nearer.
+S|Cheltenham Spa station is west of the centre, over a mile from the Promenade. During the March racing festival the whole town is busy, and hotels, roads and cars all book up early.
+Q|When should I book for the Cheltenham Festival?|As soon as you have tickets. Give us your first and last race times so the return can be planned sensibly.
+#bristol|Bristol
+R|Bristol has the M4 and M5 close by, with the M32 running into the centre. Heathrow is a direct M4 trip. Bristol Airport is south of the city on the A38, with no motorway or railway to its door.
+S|Bristol Temple Meads serves the city centre, and Bristol Parkway is on the northern edge near the M4 and M32. They are several miles apart. A Clean Air Zone covers part of the central area.
+Q|Can you collect from a cruise at Avonmouth or Portbury?|Yes. Send the ship name and the berth details from your cruise line, as access is through port security.
+#guildford|Guildford
+R|Guildford is on the A3, with the M25 to the north. Heathrow and Gatwick are both practical from here. The A3 past the Cathedral and the Hog's Back turn is slow at commuter times.
+S|Guildford station has exits to the town and to Walnut Tree Close, on the university side. London Road is a second, smaller station. The Royal Surrey County Hospital is west of the A3.
+Q|Heathrow or Gatwick from Guildford?|There is little between them by road, so choose on flight price and time.
+#northampton|Northampton
+R|Northampton is served by M1 junctions 15, 15A and 16. Luton is down the motorway, and Heathrow continues to the M25. Birmingham Airport is similar in effort by the M1 and M6 or M45.
+S|Northampton station is on the west side of the centre near Franklin's Gardens. The Brackmills and Swan Valley estates are large, so give a unit or company name.
+Q|Can you get to Silverstone from Northampton?|Yes. It is a short trip along the A43. On Grand Prix weekend, follow the gate on your ticket and leave much earlier than normal.
+#bath|Bath
+R|Bath is south of the M4, reached by the A46 from junction 18. That hill into the city is the slow part of any Heathrow transfer. Bristol Airport is nearer in miles, but the roads to it are winding.
+S|Bath Spa station is in the centre. Many Georgian streets are narrow, some have bus gates, and there is a Clean Air Zone, so we may suggest a nearby corner for loading cases.
+Q|Can we stop at Stonehenge between Bath and London?|Yes, if arranged beforehand. Tell us how long you want there and book your entry time first.
+#salisbury|Salisbury
+R|Salisbury has the A36, A30 and A338, and the A303 is a few miles north. Heathrow is reached by the A303 and M3. Southampton, for both airport and cruise terminals, is the closest major hub.
+S|Salisbury station is a short walk west of the centre. Stonehenge is about eight miles north, near Amesbury, and is not within walking distance of any station.
+Q|Can you take us to Stonehenge and wait?|Yes. Book it as a waiting return, and allow time for the shuttle between the visitor centre and the stones.
+#portsmouth|Portsmouth
+R|Portsmouth is at the end of the A3(M) and the M27. Gatwick is along the A27 and up the A23 or A24, while Heathrow is by the A3 or M3. Portsea Island has few roads off it, so allow extra time at rush hour.
+S|There are two main stations: Portsmouth & Southsea in the centre, and Portsmouth Harbour beside the Historic Dockyard and Gunwharf Quays. The International Port is separate, close to the M275.
+Q|Can you meet us from a ferry or cruise?|Yes. Tell us the ship and whether you are on foot. Isle of Wight ferries leave from different places, so check your ticket.
+#winchester|Winchester
+R|Winchester is on the M3. Heathrow is up the motorway, and Southampton Airport and the cruise terminals are a short run south. Junction 9, where the A34 joins, has long been the busiest point nearby.
+S|Winchester station is at the top of the hill, north-west of the High Street. Much of the centre near the cathedral is pedestrianised, so College Street or Jewry Street can be easier for pickup.
+Q|Is Winchester a good stop before a cruise?|Yes. It is close enough to Southampton for a relaxed transfer on embarkation day.
+#dover|Dover
+R|Dover has two routes inland: the A20 and M20 by Folkestone, and the A2 and M2 by Canterbury. If one is held up by port traffic the other may still be moving. Gatwick and Heathrow are both reached by the M20 and M25.
+S|The Eastern Docks handle ferries to Calais and Dunkirk, while cruise ships use the Western Docks. They are at opposite ends of the seafront. Dover Priory is the main station and is uphill from both.
+Q|Which terminal should I give for a cruise?|Check your cruise ticket. Cruise ships use the terminals at the Western Docks, not the ferry terminal.
+#battersea|Battersea
+R|Battersea is just south of the river, with bridges at Chelsea, Albert, Battersea and Wandsworth. Albert Bridge has a weight and width limit, so larger vehicles use another crossing. Heathrow is by the A4 and Gatwick by the A23.
+S|Battersea Power Station has its own Northern line station, and Battersea Park station is close. Clapham Junction is also in Battersea, not Clapham. State which building or entrance at the Power Station you need.
+Q|Can a minibus reach the Power Station?|Yes, using the marked drop-off areas. Agree the meeting point first, since the riverside is for pedestrians.
+#reading|Reading
+R|Reading has three M4 junctions, and Heathrow is a direct motorway trip. The A33 connects the centre to junction 11 and Green Park. Central one-way roads are slow around the station at peak times.
+S|Reading station has north and south entrances, on Caversham and town centre sides. The University is on Whiteknights, to the south-east. Say which entrance or gate you need.
+Q|Is a car better than the RailAir coach?|The coach is good value for one person near the station. A car suits early flights, groups and anyone starting from home.
+#brighton|Brighton
+R|Brighton is at the foot of the A23, which becomes the M23 at Pease Pottage. Gatwick is straight up that road, and it is by far the easiest airport from the city. Heathrow continues round the M25.
+S|Brighton station is at the top of Queens Road. Seafront hotels between the Palace Pier and Hove have limited stopping space, and The Lanes are closed to cars, so we agree a nearby corner.
+Q|Are roads closed for big events?|Often, yes. Pride, the marathon and the London to Brighton rides all affect the seafront, so leave more time on those dates.
+#cambridge|Cambridge
+R|Cambridge is on the M11, with Stansted the first airport south. Luton is across country by the A505, and Heathrow is by the M11 and M25. The A14 passes the north of the city.
+S|Many college gates are on streets closed to general traffic, protected by cameras. We usually meet at a nearby point such as Queen's Road, Silver Street or Trumpington Street. Cambridge North and Cambridge South serve the Science Park and Addenbrooke's areas.
+Q|Can you help at the start or end of term?|Yes. Colleges give arrival slots for unloading, so send us yours with the booking.
+#oxford|Oxford
+R|Oxford is close to the M40, with Heathrow a direct trip by the M25. The A34 heads south to Newbury and the M4, and is often busy. Both Luton and Gatwick are realistic, but take longer.
+S|Oxford station is west of the centre and Oxford Parkway is to the north. The High Street and other central roads have bus gates and restrictions, so college pickups may need a short walk.
+Q|Can you collect from a college?|Yes. Give the lodge address and the gate. Some colleges have a back entrance that is much better for luggage.
+#slough|Slough
+R|Slough is next to the M4 and only a few miles from Heathrow. Terminal 5 is the closest, while Terminal 4 takes longer because it is on the south side of the airport. Gatwick is around the M25.
+S|Slough station is on the Elizabeth line and the Great Western main line. The Trading Estate covers a very large area to the west, so give the street and company as well as the postcode.
+Q|Is there a minimum fare for a short Heathrow trip?|The price shown before you confirm is the price for your journey. Enter your terminal to see it.
+#canterbury|Canterbury
+R|Canterbury is on the A2, with the M2 starting near Faversham. Gatwick and Heathrow both cross Kent to the M25. Dover is a short drive in the other direction, which makes the city a useful overnight stop before a crossing.
+S|Canterbury West has the high-speed trains and Canterbury East is on a different line, on the other side of the walls. Streets around the cathedral are mostly closed to cars in the daytime.
+Q|Can you collect from the University of Kent?|Yes. The campus is on the hill north of the city, so tell us the college or building name.
+#shoreditch|Shoreditch
+R|Shoreditch is on the edge of the City. London City Airport is the nearest, through the Limehouse Link or Commercial Road, and Stansted is reached by the A12 and M11. Friday and Saturday nights are slow around Old Street and the High Street.
+S|Shoreditch High Street station is on the Windrush line, with Liverpool Street and Old Street both close. Many hotels have entrances on side streets, and some roads are closed to motor traffic at set times.
+Q|Can you pick up late on a weekend night?|Yes. Choose a quieter side street away from the bars, and stay reachable on your phone.
+#chelsea|Chelsea
+R|Chelsea has easy access to the A4 for Heathrow, which avoids crossing central London. Gatwick is over the river by Chelsea or Battersea Bridge. The King's Road and Sloane Square are slowest on Saturday afternoons.
+S|Sloane Square is the only Underground station in the heart of Chelsea, with South Kensington to the north. During the Chelsea Flower Show in May, Royal Hospital Road and nearby streets have extra restrictions.
+Q|Can you take garden purchases home from the Flower Show?|Yes. Tell us about large plants so an estate or MPV can be sent.
+#waterloo|Waterloo
+R|Waterloo is on the south bank with Westminster, Waterloo and Blackfriars bridges close by. Gatwick is reached by south London roads, Heathrow by the Embankment and A4, and City Airport by the river's north side.
+S|The station has several exits. The Victory Arch steps, Station Approach and the Waterloo Road side are all possible meeting points, and they are not next to each other. Waterloo East is a separate station joined by a footbridge.
+Q|Can I go from Waterloo to a Southampton cruise by car?|Yes. It avoids carrying cases on and off a train and takes you to the terminal on your ticket.
+#victoria|Victoria
+R|Victoria is well placed for Gatwick by the A23 and for Heathrow by the A4. Buckingham Palace Road and Vauxhall Bridge Road are the main routes, and both are affected when The Mall closes for ceremonies.
+S|Victoria railway station and Victoria Coach Station are different places, several minutes' walk apart. The coach station also has separate arrivals and departures buildings, so give the right one.
+Q|Can you meet passengers from a coach?|Yes. Send the coach operator and arrival time, and pick a meeting point outside the arrivals building.
+#paddington|Paddington
+R|Paddington is beside the A40 Westway, which gives a quick route west to Heathrow and Oxford. Luton is by the A5 or A41 and the M1. Praed Street is usually the slow part when leaving.
+S|The station has entrances on Praed Street, Eastbourne Terrace and the canal side, and the Elizabeth line has its own on Eastbourne Terrace. St Mary's Hospital is next door, so use the building name for a medical pickup.
+Q|Why take a car when the Heathrow Express is here?|The train is faster on its own. A car makes sense when you have several cases, are starting from a hotel, or are sharing the cost between a group.
+#kensington|Kensington
+R|Kensington is on the A4, the main road to Heathrow. Gatwick is reached over the river through Wandsworth or by the A3 and M25. Cromwell Road and Kensington High Street both carry heavy traffic for most of the day.
+S|High Street Kensington, South Kensington and Gloucester Road are the main stations. The museums have large entrances on Exhibition Road and Cromwell Road, so choose one for the meeting point.
+Q|Can you collect from the Royal Albert Hall?|Yes. Kensington Gore fills up at the end of a show, so a side street towards Queen's Gate is normally easier.
+#bedford|Bedford
+R|Bedford is between the M1 and the A1, linked by the A421. Luton is the closest airport, down the M1 or A6. Stansted means crossing to the A1 and M11, and Heathrow is by the M1 and M25.
+S|Bedford station is west of the town centre and has Thameslink trains as far as Gatwick. St John's is a smaller station by the hospital's south wing area. Check which one is on your ticket.
+Q|Is there a direct train to Gatwick?|Yes, on Thameslink. A car is more useful when trains are not running early enough or you have a lot to carry.
+#horsham|Horsham
+R|Horsham is a few miles from Gatwick, by the A264 past Crawley. Heathrow is by the A24 or M23 and the M25. The A24 and A264 around the town are often slow at the roundabouts.
+S|Horsham station is on North Street, close to the park. Christ's Hospital has its own station to the south-west, and the school has more than one entrance, so give the right one.
+Q|Can I book a school run to Christ's Hospital at half term?|Yes. Tell us the house, the collection time and how many cases are coming home.
+#maidstone|Maidstone
+R|Maidstone is between the M20 and M2, and Gatwick is reached by the M20, M26 and M25. For Heathrow, continue round the M25. The town centre bridges over the Medway are the usual bottleneck.
+S|Maidstone East, West and Barracks are three different stations. East is on the London Victoria line, and West is on the Medway Valley line. Leeds Castle is outside the town, near M20 junction 8.
+Q|Can you arrange a trip to Leeds Castle?|Yes. It is a short drive from the town. Ask for a waiting return if you do not want to fix a time.
+#windsor|Windsor
+R|Windsor is close to the M4 and M25, and Heathrow is only a few miles away. Terminal 5 is the easiest to reach. The town centre is slow around the Changing of the Guard and at weekends.
+S|There are two stations: Windsor & Eton Central, for the shuttle from Slough, and Windsor & Eton Riverside, for Waterloo. Legoland is south-west of town, well beyond walking distance from either.
+Q|Can we visit the castle between flights?|Yes, if you have enough hours. The castle is closed on some days, so check before booking and tell us your onward flight time.
+#leicester|Leicester
+R|Leicester is on the M1 and M69. East Midlands Airport is the closest, up the M1, and Birmingham is reached by the M69 and M6. Luton and Heathrow are both direct trips south on the M1.
+S|Leicester station is on London Road, just outside the centre. The city's three hospitals are on different sites, so name the Royal Infirmary, General or Glenfield clearly.
+Q|Is Heathrow practical from Leicester?|Yes, particularly for long-haul flights. Leave extra time for the M1 and the western M25.
+#newbury|Newbury
+R|Newbury is where the A34 crosses the M4 at junction 13. Heathrow is straight along the motorway, and Southampton is down the A34 and M3. That makes it a good midpoint for both flights and cruises.
+S|Newbury station is just south of the centre. The racecourse has its own station, used mostly on race days, and the Vodafone campus is to the north of the town.
+Q|Can I book for Newbury races?|Yes. Say which entrance you want, and leave a little time after the final race before collection.
