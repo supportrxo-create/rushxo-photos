@@ -62,7 +62,7 @@ def do(root,rel):
       if i<0:
         fs=[m.start() for m in re.finditer('<footer',s)]; i=fs[-1] if fs else s.rfind('</body>')
     s=s[:i]+ML+f+w+s[i:]
-    j=s.rfind('</body>'); s=s[:j]+'<script src="/assets/rx-live.js?v=1" defer></script>'+s[j:]
+    j=s.rfind('</body>'); s=s[:j]+'<script src="/assets/rx-live.js?v=2" defer></script>'+s[j:]
   if s!=o:
     n['files']+=1
     if go:
