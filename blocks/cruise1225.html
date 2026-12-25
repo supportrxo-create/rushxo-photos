@@ -1,0 +1,57 @@
+<section class="cz1225" id="cruise-calc1225"><!--cruise1225--><style>.cz1225{background:#0d1b2a;color:#eef2f7;border-radius:16px;padding:1.6rem;margin:2rem auto;max-width:980px}.cz1225 h2{color:#c9a35c;margin:0 0 .4rem}.cz1225 label{display:inline-block;min-width:200px;margin:.5rem 1rem .5rem 0;font-weight:600;vertical-align:top}.cz1225 select,.cz1225 input[type=time],.cz1225 input[type=number]{display:block;margin-top:.3rem;padding:.55rem .7rem;border:2px solid #c9a35c;border-radius:10px;background:#122438;color:#fff;font-size:1rem;font-weight:700}.cz1225 input[type=number]{width:110px}.cz1225 .chk{display:inline-flex;align-items:center;gap:.4rem;margin:.4rem 1rem .4rem 0;background:#122438;border-radius:999px;padding:.4rem .8rem;cursor:pointer;font-weight:600}.cz1225 .verdict{margin:.8rem 0 .4rem;padding:1rem 1.2rem;border-radius:12px;font-weight:800;font-size:1.08rem}.cz1225 .vg{background:#15321b;border:1px solid #2e7d32;color:#c9f3cf}.cz1225 .va{background:#2a2410;border:1px solid #c9a35c;color:#f3e3bd}.cz1225 .vr{background:#321515;border:1px solid #7d2e2e;color:#f3c9c9}.cz1225 .brk{background:#122438;border-radius:12px;padding:.8rem 1rem;font-size:.92rem}.cz1225 .brk div{display:flex;justify-content:space-between;padding:.2rem 0;border-bottom:1px dashed #243750}.cz1225 .sugg{margin:.6rem 0;padding:.7rem .9rem;border-radius:10px;background:#122438;border:1px dashed #c9a35c;font-size:.95rem}.cz1225 .bdg{display:flex;flex-wrap:wrap;gap:.4rem;margin:.6rem 0}.cz1225 .bdg span{border:1px dashed #c9a35c;border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:#e9d7ae}.cz1225 .czb{display:inline-block;margin:.6rem .5rem .2rem 0;padding:.75rem 1.3rem;border-radius:999px;background:#c9a35c;color:#101418;font-weight:800;text-decoration:none}.cz1225 .note{font-size:.8rem;color:#9fb0c8;margin-top:.6rem}</style>
+<h2>Southampton cruise planner — ship-safe timing &amp; the right car</h2>
+<p>All-aboard is not negotiable. Check whether a Stonehenge or Winchester stop fits your sailing, and which executive vehicle takes your party and cruise luggage in one go.</p>
+<div>
+<label>Direction<select id="cz-dir"><option value="pre">Flight → Southampton cruise</option><option value="post">Southampton cruise → flight</option></select></label>
+<label>Start point<select id="cz-from"><option value="80|75">Heathrow</option><option value="95|95">Gatwick</option><option value="110|90">Central London</option><option value="115|100">Canary Wharf</option></select></label>
+<label id="cz-l1">You land / clear ship at<input type="time" id="cz-a" value="08:30"></label>
+<label id="cz-l2">All-aboard / flight departs at<input type="time" id="cz-b" value="16:30"></label>
+</div>
+<div>
+<label class="chk"><input type="checkbox" id="cz-sh"> Stonehenge stop (~75 min)</label>
+<label class="chk"><input type="checkbox" id="cz-wi"> Winchester stop (~90 min)</label>
+<label class="chk"><input type="checkbox" id="cz-sa"> Salisbury stop (~60 min)</label>
+<label class="chk"><input type="checkbox" id="cz-us"> US traveller (longer immigration / 3-hour airline check-in)</label>
+</div>
+<div>
+<label>Passengers<input type="number" id="cz-pax" value="2" min="1" max="12"></label>
+<label>Large suitcases<input type="number" id="cz-big" value="4" min="0" max="14"></label>
+<label>Carry-ons<input type="number" id="cz-cab" value="2" min="0" max="14"></label>
+</div>
+<p class="verdict vg" id="cz-v" aria-live="polite"></p>
+<div class="brk" id="cz-brk"></div>
+<div class="sugg" id="cz-car"></div>
+<div class="bdg"><span>We track your ship and flight</span><span>Direct drop at your Southampton terminal</span><span>Name-board meet &amp; greet</span><span>Fixed quote — gratuity and taxes included, no cash needed</span><span>USD or GBP quote on request</span></div>
+__CTA__
+<p class="note">Timings are typical estimates; traffic and queues vary. Use the all-aboard time printed in your cruise documents (usually 60–90 minutes before sailing). We confirm exact routing, your terminal (City, Mayflower, Horizon or Ocean) and safe cutoffs when you book.</p>
+<script>(function(){function g(i){return document.getElementById(i)}
+var dir=g("cz-dir"),fr=g("cz-from"),ta=g("cz-a"),tb=g("cz-b"),sh=g("cz-sh"),wi=g("cz-wi"),sa=g("cz-sa"),us=g("cz-us"),pax=g("cz-pax"),big=g("cz-big"),cab=g("cz-cab"),v=g("cz-v"),brk=g("cz-brk"),car=g("cz-car");
+function mins(t){if(!t)return null;var p=t.split(":");return (+p[0])*60+(+p[1])}
+function hm(m){m=Math.round(m);var h=Math.floor(m/60),x=m%60;return (h>0?h+"h ":"")+(x<10&&h>0?"0":"")+x+"m"}
+function run(){var a=mins(ta.value),b=mins(tb.value);if(a==null||b==null)return;
+var win=b-a;if(win<=0)win+=1440;
+var parts=fr.value.split("|"),direct=+parts[0],legA=+parts[1];
+var pre=dir.value=="pre";
+g("cz-l1").firstChild.textContent=pre?"You land at":"You clear the ship at";
+g("cz-l2").firstChild.textContent=pre?"All-aboard time":"Flight departs at";
+var fixed=pre?(us.checked?75:50):(us.checked?180:120);
+var visits=(sh.checked?75:0)+(wi.checked?90:0)+(sa.checked?60:0);
+var exc=sh.checked||wi.checked||sa.checked;
+var drive=exc?(legA+55+(wi.checked?20:0)+(sa.checked?15:0)):direct;
+var buf=30,need=fixed+drive+visits+buf,slack=win-need;
+brk.innerHTML="<div><span>Time between the two</span><b>"+hm(win)+"</b></div>"+
+"<div><span>"+(pre?(us.checked?"Deplane + immigration (US passports)":"Deplane + immigration"):(us.checked?"Airline check-in cutoff (US carriers)":"Airline check-in cutoff"))+"</span><b>−"+hm(fixed)+"</b></div>"+
+"<div><span>Driving"+(exc?" via your stops":" direct")+"</span><b>−"+hm(drive)+"</b></div>"+
+(visits?"<div><span>Time at your stops</span><b>−"+hm(visits)+"</b></div>":"")+
+"<div><span>Traffic / terminal buffer</span><b>−"+hm(buf)+"</b></div>"+
+"<div><span>Spare margin</span><b>"+(slack>0?hm(slack):"none")+"</b></div>";
+v.className="verdict";
+if(slack>=90){v.classList.add("vg");v.textContent="SHIP-SAFE — comfortable. You arrive with about "+hm(slack)+" in hand."+(exc?"":" You may even have time for a Stonehenge stop — tick it above to check.");}
+else if(slack>=30){v.classList.add("va");v.textContent="TIGHT — workable only with a pre-booked chauffeur holding the schedule. About "+hm(slack)+" of margin; coaches and trains cannot guarantee this.";}
+else{v.classList.add("vr");v.textContent=exc?"NOT RECOMMENDED — drop a stop. This plan risks "+(pre?"missing the ship.":"missing your flight."):"NOT SAFE — "+(pre?"this landing time is too close to all-aboard. Talk to us about options.":"this flight is too close to disembarkation. Consider a later flight or a London overnight.");}
+var P=+pax.value||1,B=+big.value||0;
+if(P>8||B>8)car.textContent="Party of "+P+" with "+B+" large cases: two vehicles in convoy (for example a V-Class plus an estate), one invoice, both ship-tracked.";
+else if(P<=2&&B<=2)car.textContent="Party of "+P+" with "+B+" large cases: an Executive Saloon fits — but cruise luggage grows; an Estate costs little more and removes doubt.";
+else if(P<=4&&B<=4)car.textContent="Party of "+P+" with "+B+" large cases: Executive Estate / SUV — cruise cases, carry-ons and formal-wear bags all in the boot.";
+else car.textContent="Party of "+P+" with "+B+" large cases: Executive MPV (Mercedes V-Class or similar) — up to 8 passengers and 8 large cases, no squeezing at the terminal.";}
+[dir,fr,ta,tb,sh,wi,sa,us,pax,big,cab].forEach(function(e){e.addEventListener("input",run);e.addEventListener("change",run)});run();})();</script></section>

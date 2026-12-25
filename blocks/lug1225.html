@@ -1,0 +1,27 @@
+<section class="lg1225" id="luggage-calc1225"><!--lugcalc1225--><style>.lg1225{background:#0d1b2a;color:#eef2f7;border-radius:16px;padding:1.6rem;margin:2rem auto;max-width:980px}.lg1225 h2{color:#c9a35c;margin:0 0 .4rem}.lg1225 .lgwrap{display:flex;flex-wrap:wrap;gap:1.2rem}.lg1225 .lgl{flex:1 1 300px}.lg1225 .lgr{flex:1 1 300px}.lg1225 .cnt{display:flex;align-items:center;justify-content:space-between;margin:.5rem 0;background:#122438;border-radius:10px;padding:.5rem .8rem}.lg1225 .cnt b{font-weight:600}.lg1225 .cnt div{display:flex;align-items:center;gap:.6rem}.lg1225 .cnt button{width:34px;height:34px;border-radius:50%;border:2px solid #c9a35c;background:none;color:#c9a35c;font-size:1.2rem;font-weight:800;cursor:pointer}.lg1225 .cnt output{min-width:1.4rem;text-align:center;font-weight:800;font-size:1.1rem}.lg1225 .chk{display:inline-flex;align-items:center;gap:.4rem;margin:.35rem .8rem .35rem 0;background:#122438;border-radius:999px;padding:.4rem .8rem;cursor:pointer}.lg1225 .car{background:#122438;border:2px solid #c9a35c;border-radius:14px;padding:1rem 1.2rem}.lg1225 .car h3{margin:.1rem 0 .3rem;color:#fff}.lg1225 .car .em{font-size:2rem}.lg1225 .bdg{display:flex;flex-wrap:wrap;gap:.4rem;margin:.5rem 0}.lg1225 .bdg span{border:1px dashed #c9a35c;border-radius:999px;padding:.25rem .7rem;font-size:.8rem;color:#e9d7ae}.lg1225 .alert{margin:.6rem 0;padding:.7rem .9rem;border-radius:10px;background:#2a2410;border:1px solid #c9a35c;font-weight:600;font-size:.92rem}.lg1225 .lgb{display:inline-block;margin:.5rem .5rem .2rem 0;padding:.7rem 1.2rem;border-radius:999px;background:#c9a35c;color:#101418;font-weight:800;text-decoration:none}</style>
+<h2>Which executive car fits your party and luggage?</h2>
+<p>No cramming, no kerbside downgrade. Tell us who and what is travelling and we size the vehicle before you book — at a fixed rate.</p>
+<div class="lgwrap"><div class="lgl">
+<div class="cnt"><b>Passengers</b><div><button type="button" data-t="pax" data-d="-1">−</button><output id="lg-pax">2</output><button type="button" data-t="pax" data-d="1">+</button></div></div>
+<div class="cnt"><b>Large suitcases (28&quot;)</b><div><button type="button" data-t="big" data-d="-1">−</button><output id="lg-big">2</output><button type="button" data-t="big" data-d="1">+</button></div></div>
+<div class="cnt"><b>Cabin bags</b><div><button type="button" data-t="cab" data-d="-1">−</button><output id="lg-cab">2</output><button type="button" data-t="cab" data-d="1">+</button></div></div>
+<label class="chk"><input type="checkbox" id="lg-golf"> Golf clubs</label>
+<label class="chk"><input type="checkbox" id="lg-ski"> Skis / snowboard</label>
+<label class="chk"><input type="checkbox" id="lg-pram"> Pushchair / pram</label>
+<label class="chk"><input type="checkbox" id="lg-wc"> Folding wheelchair</label>
+</div><div class="lgr"><div class="car"><div class="em" id="lg-em">🚘</div><h3 id="lg-name">Executive Saloon</h3><p id="lg-desc" style="margin:.2rem 0"></p>
+<div class="bdg"><span>Flight tracking</span><span>60-min free waiting</span><span>DBS-checked chauffeur</span><span>Fixed rate, VAT receipt</span></div>
+<div id="lg-alert"></div>__CTA__</div></div></div>
+<script>(function(){var st={pax:2,big:2,cab:2};var caps={pax:[1,9],big:[0,9],cab:[0,9]};
+function g(id){return document.getElementById(id)}
+var golf=g("lg-golf"),ski=g("lg-ski"),pram=g("lg-pram"),wc=g("lg-wc");
+function pick(){var sp=golf.checked||ski.checked||pram.checked||wc.checked;
+if(st.pax>8||st.big>8){return["🚘🚘","Two-vehicle solution","For larger delegations we run two executive vehicles in convoy, with one invoice.","Message us and we will plan the convoy and a single corporate invoice."]}
+if(st.pax<=2&&st.big<=2&&st.cab<=2&&!sp){return["🚘","Executive Saloon","Mercedes E-Class or similar — 1–2 passengers, 2 large suitcases + 2 cabin bags. Discreet and quiet, with in-car charging.",st.big>=2?"Adding golf clubs or a third large bag? We would reserve an Estate at no hidden surcharge.":""]}
+if(st.pax<=4&&st.big<=4&&st.cab<=3){return["🚙","Executive Estate / SUV","Mercedes E-Class Estate or similar — up to 4 passengers, 4 large suitcases + 3 cabin bags. Swallows golf bags, prams and ski bags.",sp?"Special items noted — we reserve the extra boot space automatically, no surcharge on the fixed rate.":""]}
+return["🚐","Executive MPV (V-Class)","Mercedes V-Class or similar — up to 8 passengers with up to 8 large suitcases + cabin bags. Ideal for delegations, roadshows and family moves.",sp?"Multiple special items fit easily — all reserved in advance on one fixed rate.":""]}
+function render(){g("lg-pax").textContent=st.pax;g("lg-big").textContent=st.big;g("lg-cab").textContent=st.cab;
+var r=pick();g("lg-em").textContent=r[0];g("lg-name").textContent=r[1];g("lg-desc").textContent=r[2];
+g("lg-alert").innerHTML=r[3]?('<div class="alert">'+r[3]+"</div>"):"";}
+document.querySelectorAll(".lg1225 .cnt button").forEach(function(b){b.addEventListener("click",function(){var t=b.dataset.t,d=parseInt(b.dataset.d);st[t]=Math.min(caps[t][1],Math.max(caps[t][0],st[t]+d));render();});});
+[golf,ski,pram,wc].forEach(function(c){c.addEventListener("change",render)});render();})();</script></section>
