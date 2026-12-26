@@ -60,13 +60,22 @@ for s in slugs:
     fa, g = facts.get(s, {}), gen.get(s)
     if not g: problems.append(f'NOGEN {s}'); continue
     frm, to, a = ends(s)
+    hm = None
+    try:
+        _h = open(f'{SITE}/{s}/index.html', encoding='utf-8').read()
+        _hero = _h[_h.find('class="hero"'):][:1500]
+        m = re.search(r'(\d{1,3})\s*miles', txt(_hero))
+        hm = int(m.group(1)) if m else None
+    except Exception:
+        pass
+    miles = hm or int(g['miles'])
     nums = [int(re.sub(r'\D', '', v)) for v in fa.get('prices', {}).values() if re.sub(r'\D', '', v)]
     if len(nums) >= 5:
         prices, src = nums[:5], 'page'
     else:
-        sal = r5(16 + 1.45 * int(g['miles']))
+        sal = r5(16 + 1.45 * miles)
         prices, src = [sal + 15 * i for i in range(5)], 'pattern'
-    dist = fa.get('dist') or f"{g['miles']} miles"
+    dist = fa.get('dist') or f"{miles} miles"
     tm = fa.get('time') or g['time']
     D[s] = dict(frm=frm, to=to, a=a, name=f'{frm} to {to}', prices=prices, src=src, dist=dist, time=tm, g=g)
 
