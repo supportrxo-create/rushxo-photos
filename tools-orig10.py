@@ -23,10 +23,16 @@ ALIAS = {'heathrow': 'heathrow-airport', 'gatwick': 'gatwick-airport', 'luton': 
          'kingston': 'kingston-upon-thames', 'staines': 'staines-upon-thames', 'sunbury': 'sunbury-on-thames', 'walton': 'walton-on-thames',
          'southend': 'southend-airport', 'harwich': 'harwich-port', 'portsmouth-international-port': 'portsmouth-port', 'gillingham': 'gillingham-kent',
          'ashford': 'ashford-kent', 'victoria': 'victoria-station', 'paddington': 'paddington-station', 'waterloo': 'waterloo-station',
-         'euston': 'euston-station', 'liverpool-street': 'liverpool-street-station'}
+         'euston': 'euston-station', 'liverpool-street': 'liverpool-street-station',
+         'london-bridge': 'london-bridge-station', 'marylebone': 'marylebone-station', 'fenchurch-street': 'fenchurch-street-station',
+         'charing-cross': 'charing-cross-station', 'cannon-street': 'cannon-street-station', 'angel': 'angel-islington',
+         'elephant-castle': 'elephant-and-castle', 'hammersmith-and-fulham': 'hammersmith', 'kensington': 'kensington-and-chelsea',
+         'chelsea': 'kensington-and-chelsea', 'portsmouth-cruise-terminal': 'portsmouth-cruise-port', 'bst-hyde-park': 'hyde-park',
+         'paris-orly': 'paris-orly-airport', 'orly': 'paris-orly-airport', 'stoke-on-trent': 'stoke-on-trent'}
 
 def slugify(n):
-    s = re.sub(r'[^a-z0-9]+', '-', H.unescape(n).lower().replace("'", '').replace('&', 'and')).strip('-')
+    n = re.sub(r'\s*\([^)]*\)', '', H.unescape(n))
+    s = re.sub(r'[^a-z0-9]+', '-', n.lower().replace("'", '').replace('&', 'and')).strip('-')
     if s in PROF: return s
     for k in (s, re.sub(r'-(airport|station|taxi|town|centre|city)$', '', s), s.replace('-airport', '')):
         if k in ALIAS: return ALIAS[k]
