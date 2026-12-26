@@ -15,6 +15,12 @@ R = CFG['root']; O = CFG['origin']; E = html.escape
 T = open(f"{R}/{CFG['tpl']}/index.html", encoding='utf-8').read()
 WA = (re.search(r'https://wa\.me/(\d+)', T) or [None, ''])[1]
 existing = os.listdir(R)
+OURS = set()
+for e in existing:
+    if e.startswith(CFG['okey'] + '-airport-to-') and os.path.isfile(f'{R}/{e}/index.html'):
+        try:
+            if f"/{CFG['hub']}/" in open(f'{R}/{e}/index.html', encoding='utf-8').read(): OURS.add(e)
+        except Exception: pass
 SUF = ('-terminal-5', '-airport', '-station', '-stadium', '-racecourse', '-ferry-port', '-cruise-port', '-port', '-international', '-eurotunnel', '-upon-thames')
 def core(s):
     for x in SUF:
@@ -24,10 +30,7 @@ def taken(slug):
     c = core(slug); ok = CFG['okey']
     for e in existing:
         n = e.replace('.html', '')
-        if REBUILD and n == f"{ok}-airport-to-{slug}-taxi":
-            try:
-                if CFG['hub'] in open(f'{R}/{e}/index.html', encoding='utf-8').read(): continue
-            except Exception: pass
+        if REBUILD and e in OURS: continue
         if (n.startswith(ok) and re.search(r'-to-' + re.escape(c) + r'(-|$)', n)) or (n.startswith(c + '-') and ok in n and '-to-' + ok in n):
             return e
     return None
