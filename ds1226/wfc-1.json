@@ -1,0 +1,104 @@
+{
+  "bromley-to-heathrow-taxi": {
+    "p1": "From Bromley the run to Heathrow usually heads up the A21 to the South Circular, then picks up the M4 via the Chiswick flyover for Terminals 2, 3, 4 and 5 — or the A3 and M25 anti-clockwise when the M4 is snarled. Allow 70–100 minutes in normal conditions, stretching to two hours in the morning peak. Families with heavy luggage and business travellers on early departures are the main bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline's departure building; Terminal 5 sits off the A4 spur, Terminal 4 has its own approach road. For arrivals, the driver meets you in the arrivals hall by the information desk. Tip: Bromley's A21 gets congested around 7.30–9am, so book an earlier pickup if your flight is mid-morning.",
+    "q": "How long should I allow for a Bromley to Heathrow transfer in rush hour?",
+    "a": "Budget two hours door to door on weekday mornings, as the South Circular and Chiswick stretch of the M4 both slow down. Outside 7–9am and 4–7pm, 70 to 90 minutes is realistic. Always build in extra time for check-in and security on top of the drive."
+  },
+  "newbury-to-gatwick-taxi": {
+    "p1": "The Newbury to Gatwick run follows the A34 south to the M4 eastbound, then joins the M25 anti-clockwise at Junction 15 before peeling off onto the M23 south to Junction 9 for the airport. It's a long cross-country haul, typically 90–120 minutes, and can hit two and a half hours when the M25 is heavy. Holidaymakers with suitcases and early-morning charter passengers book this route most.",
+    "p2": "You're dropped at the North Terminal or South Terminal departures forecourt — check your airline's terminal before setting off. For arrivals, the meeting point is the arrivals hall, where the driver waits with a name board. Tip: the M4/M25 interchange at Junction 15 is a bottleneck on Friday afternoons, so avoid a late-afternoon pickup if you can.",
+    "q": "Which terminal does a Newbury to Gatwick transfer drop me at?",
+    "a": "It depends on your airline: Gatwick's North Terminal handles most long-haul and several short-haul carriers, while the South Terminal serves the rest. Your booking confirms the terminal, and the driver heads to the correct forecourt. If you're unsure, check your airline's website before the pickup."
+  },
+  "southampton-cruise-transfers": {
+    "p1": "Transfers to Southampton's cruise terminals run from the M27, which feeds directly into the port's Dock Gate 4, 8 and 10 approaches. From East London the route is the M11, M25 and M3 before joining the M27 westbound. Allow 2 hours to 2 hours 40 minutes depending on traffic. Cruise passengers — often groups and families with several cases — are the core bookers for this run.",
+    "p2": "Drop-off is at the City Cruise Terminal, Mayflower Terminal, Ocean Terminal or Horizon Terminal depending on your ship; the driver confirms which before leaving. Meeting points for inbound passengers are the terminal exits. Tip: luggage drop-off at Southampton closes around 90 minutes before sailing, so time your pickup to arrive with a buffer.",
+    "q": "How early should I book a transfer to Southampton cruise port?",
+    "a": "Book at least a week ahead for cruise departures, and earlier for school holidays or turn-around days when several ships sail together. The port's terminals are busy mid-morning, so an early pickup avoids the crush. Confirm your ship's terminal and check-in deadline when you book."
+  },
+  "luton-to-gatwick-taxi": {
+    "p1": "Luton to Gatwick crosses the region via the A1081 or M1 south to the M25, then anti-clockwise to the M23 and Junction 9. It's a substantial transfer — typically 90–120 minutes, and up to two and a half hours at peak. Passengers connecting between airports, plus holidaymakers living north of London, are the usual bookers for this cross-airport run.",
+    "p2": "Drop-off is at the North or South Terminal departures forecourt at Gatwick, confirmed against your airline. Inbound passengers are met in the arrivals hall. Tip: the M1/M25 junction at Junction 6A is a chronic pinch point on weekday mornings, so allow extra time if your flight is early afternoon.",
+    "q": "Is a direct Luton to Gatwick transfer faster than going via London?",
+    "a": "Yes — a direct car avoids the rail changes through central London and typically takes 90 to 120 minutes. Trains can be quicker off-peak but involve a change and luggage hauling. For families or anyone with heavy bags, the door-to-door car is usually the simpler choice."
+  },
+  "east-london-to-gatwick-taxi": {
+    "p1": "From East London the Gatwick run typically takes the A13 or A12 to the M25, then anti-clockwise to the M23 and Junction 9. The Blackwall Tunnel or Dartford Crossing choice depends on your side of the city — Dartford adds the crossing toll. Allow 75–100 minutes normally, up to two hours in peak. Holidaymakers and business flyers from Stratford, Ilford and Barking book this most.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall by the information desk. Tip: the A13 and Blackwell Tunnel back up badly from 7am, so an early pickup is wise for morning flights.",
+    "q": "Should I use the Blackwall Tunnel or Dartford Crossing for Gatwick?",
+    "a": "From most of East London, the Blackwall Tunnel and A2/M25 route is shorter, but Dartford can be quicker from Barking and Dagenham. The driver picks based on live traffic. Either way, allow 75 to 100 minutes off-peak and more at rush hour."
+  },
+  "hatfield-to-heathrow-taxi": {
+    "p1": "Hatfield to Heathrow heads down the A1(M) and M25 clockwise to Junction 15, then the M4 west to the terminals — or via the M1 and M25 if you're nearer St Albans. Expect 60–90 minutes, extending to two hours on a bad morning. Business travellers and Hertfordshire families on long-haul departures are the typical bookers.",
+    "p2": "You're dropped at the terminal forecourt for your airline — Terminal 5 is off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the M25 clockwise between Junction 23 and 21A can queue from 7.30am, so a slightly earlier start pays off for late-morning flights.",
+    "q": "How long does Hatfield to Heathrow take outside rush hour?",
+    "a": "Around 60 to 75 minutes via the A1(M) and M25 clockwise. In weekday peaks it can stretch to two hours, especially where the M25 meets the M4 at Junction 15. Book with a buffer if your flight is mid-morning or early afternoon."
+  },
+  "eastbourne-to-heathrow-taxi": {
+    "p1": "Eastbourne to Heathrow runs up the A22 or A27 to the A23, then the M23 north to the M25 and M4 west into the terminals. It's a long south-coast to airport haul, typically 100–130 minutes and up to two and a half hours at peak. Retirees and holidaymakers from the East Sussex coast are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline's building. Inbound passengers are met in the arrivals hall with a name board. Tip: the A27 around Polegate and the A23 at Handcross both slow down in the morning peak, so an early departure is sensible for afternoon flights.",
+    "q": "Is there a direct train from Eastbourne to Heathrow?",
+    "a": "No — rail requires changes at Brighton or London and a transfer to the Piccadilly line or Heathrow Express. A direct car takes 100 to 130 minutes door to door. For anyone with luggage or a group, the car is the simpler option."
+  },
+  "croydon-to-heathrow-taxi": {
+    "p1": "Croydon to Heathrow usually goes up the A23 and A232 to the A3, then the M25 clockwise to the M4 west — or via Sutton and the A3 directly when the M25 is clear. Allow 60–90 minutes, stretching to two hours in peak. Families, business flyers and holidaymakers from South London book this route regularly.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 on its own approach. Arrivals passengers are met in the arrivals hall. Tip: the A23 through Croydon and Streatham is slow from 7.30am, so a slightly earlier pickup helps for morning departures.",
+    "q": "What's the quickest route from Croydon to Heathrow?",
+    "a": "The A23/A232 to the A3 and then the M25 clockwise to the M4 is usually quickest, around 60 to 75 minutes off-peak. Through Sutton and the A3 directly can be faster when the M25 is busy. The driver chooses based on live traffic."
+  },
+  "heathrow-to-stratford-upon-avon-transfer": {
+    "p1": "Heathrow to Stratford-upon-Avon heads out on the M4 west to Junction 15, then the M40 north and the A46 west into Warwickshire. It's a long airport-to-town run, typically 100–130 minutes, and up to two and a half hours when the M40 is heavy. Theatre-goers, Shakespeare tourists and visiting families are the typical bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Stratford-upon-Avon hotel or the town centre. Tip: the M40 around Junction 8 and 9 can queue on Friday afternoons, so a mid-morning pickup suits weekend theatre breaks.",
+    "q": "How far is Stratford-upon-Avon from Heathrow by car?",
+    "a": "Around 100 to 130 minutes depending on traffic, via the M4, M40 and A46. It's roughly 90 miles, so it's a substantial transfer — best booked in advance with a meet and greet. Weekend traffic on the M40 can add time, especially Friday afternoons."
+  },
+  "hertford-to-heathrow-taxi": {
+    "p1": "Hertford to Heathrow takes the A414 to the A1(M), then the M25 clockwise to Junction 15 and the M4 west to the terminals. Allow 70–100 minutes, extending to two hours on a bad morning. Business travellers and Hertfordshire families with long-haul flights are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A414 at Hertford and the M25 clockwise near Junction 23 both slow from 7.30am, so an earlier start helps.",
+    "q": "How long is the drive from Hertford to Heathrow?",
+    "a": "About 70 to 90 minutes off-peak via the A414, A1(M) and M25 clockwise. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "heathrow-to-excel-london-taxi": {
+    "p1": "Heathrow to ExCeL London runs east on the M4 to the Chiswick flyover, then the A4 and A13 through the Limehouse Link to the Royal Docks. Allow 60–90 minutes, stretching to two hours in peak. Exhibition visitors, conference delegates and event attendees are the core bookers for this run.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at the ExCeL exhibition centre entrances on Royal Victoria Dock. Tip: the A13 and Limehouse Link back up from 7.30am, so a mid-morning pickup suits afternoon exhibition sessions.",
+    "q": "How do I get from Heathrow to ExCeL London by car?",
+    "a": "The driver takes the M4 east, then the A4 and A13 through the Limehouse Link to the Royal Docks, around 60 to 90 minutes off-peak. In peak traffic allow up to two hours. Pickup is a meet and greet in the arrivals hall, so no need to find the car park."
+  },
+  "andover-to-heathrow-taxi": {
+    "p1": "Andover to Heathrow heads up the A303 to the M3 north, then the M25 clockwise to the M4 west and the terminals. It's a Hampshire-to-airport run, typically 75–105 minutes and up to two hours at peak. Business flyers and families from north Hampshire are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A303 around Andover and the M3 at Junction 8 both slow in the morning peak, so an early start helps for late-morning flights.",
+    "q": "How long does Andover to Heathrow take by car?",
+    "a": "Around 75 to 105 minutes via the A303, M3 and M25 clockwise. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup if your flight is mid-morning."
+  },
+  "high-wycombe-to-heathrow-taxi": {
+    "p1": "High Wycombe to Heathrow takes the A404 to the M40 south, then the M25 clockwise to Junction 15 and the M4 west into the terminals. Allow 45–70 minutes, extending to 90 minutes in peak. Commuters, business flyers and Buckinghamshire families are the typical bookers for this relatively short transfer.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A404 at Handy Cross and the M40 southbound both slow from 7.30am, so an early start helps for morning flights.",
+    "q": "Is High Wycombe close to Heathrow?",
+    "a": "Yes — around 45 to 70 minutes by car via the A404, M40 and M25 clockwise. It's one of the shorter airport transfers in the region. Weekday peaks can add 20 minutes, so allow a buffer for mid-morning departures."
+  },
+  "surrey-to-gatwick-taxi": {
+    "p1": "From Surrey the Gatwick run depends on your town: the A24 and A217 feed the M25 anti-clockwise to the M23 and Junction 9, or the A23 direct from Redhill and Horley. Allow 40–70 minutes across the county, stretching to 90 minutes at peak. Holidaymakers and business flyers from Guildford, Woking and Dorking book this most.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A24 around Leatherhead and the M25 anti-clockwise near Junction 8 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long is the transfer from Surrey to Gatwick?",
+    "a": "It varies by town — 40 to 70 minutes from most of Surrey via the A24 or A217 and the M25/M23. Weekday peaks can add 20 to 30 minutes. Confirm your terminal and allow a buffer for check-in and security."
+  },
+  "getting-to-southampton-cruise-port": {
+    "p1": "Getting to Southampton cruise port from London and the Home Counties means the M3 south to the M27, which feeds directly into Dock Gate 4, 8 and 10 for the City, Mayflower, Ocean and Horizon terminals. Allow 2 hours to 2 hours 40 minutes from East London. Cruise passengers with several cases are the core bookers.",
+    "p2": "Drop-off is at your ship's terminal — City, Mayflower, Ocean or Horizon — confirmed before departure. Meeting points for inbound passengers are the terminal exits. Tip: luggage drop-off closes around 90 minutes before sailing, so time your pickup to arrive with a buffer.",
+    "q": "How do I get to Southampton cruise port from London?",
+    "a": "By car it's the M3 south to the M27, then the signed dock gates for your terminal — around 2 hours to 2 hours 40 minutes from East London. Rail goes to Southampton Central, but you'd still need a taxi to the terminal. A direct transfer is simpler with luggage."
+  },
+  "redhill-to-heathrow-taxi": {
+    "p1": "Redhill to Heathrow takes the A23 north to the M23, then the M25 clockwise to the M4 west and the terminals. Allow 50–75 minutes, extending to 100 minutes at peak. Holidaymakers and business flyers from Reigate, Redhill and Horley are the usual bookers for this Surrey-to-airport run.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A23 at Hooley and the M25 clockwise near Junction 8 both slow from 7.30am, so an early pickup helps for morning flights.",
+    "q": "How long does Redhill to Heathrow take?",
+    "a": "Around 50 to 75 minutes via the A23, M23 and M25 clockwise to the M4. Weekday peaks can push it to 100 minutes. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "north-london-to-gatwick-taxi": {
+    "p1": "From North London the Gatwick run typically takes the A1 or A10 to the M25, then anti-clockwise to the M23 and Junction 9 — or the North Circular and A23 direct when the M25 is busy. Allow 75–110 minutes, stretching to two hours in peak. Holidaymakers and business flyers from Barnet, Enfield and Finchley book this most.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the North Circular and A1 both slow from 7am, so an early pickup suits morning flights.",
+    "q": "What's the best route from North London to Gatwick?",
+    "a": "The M25 anti-clockwise to the M23 is usually quickest, around 75 to 110 minutes off-peak. The A23 direct can be faster when the M25 is busy. The driver picks based on live traffic. Confirm your terminal and allow a buffer for check-in."
+  }
+}

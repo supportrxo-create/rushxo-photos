@@ -1,0 +1,98 @@
+{
+  "ealing-to-heathrow-taxi": {
+    "p1": "Ealing to Heathrow is a short westward run: the A4 through Brentford and the Chiswick flyover, then the M4 to the terminal spurs, or the A312 via Hayes when the A4 is slow. Allow 25–45 minutes, stretching to 70 minutes at peak. Business travellers on early departures and West London families are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 on its own approach. Inbound passengers are met in the arrivals hall. Tip: the A4 at Brentford and Chiswick queues from 7.30am, so an early pickup matters most for late-morning flights.",
+    "q": "How long does Ealing to Heathrow take?",
+    "a": "Around 25 to 45 minutes via the A4 and M4, or the A312 through Hayes when the A4 is slow. Weekday peaks can push it to 70 minutes. Build in extra time for check-in and security, and book an earlier pickup for mid-morning flights."
+  },
+  "heathrow-to-wembley-stadium-taxi": {
+    "p1": "Heathrow to Wembley Stadium runs east on the M4 to the Chiswick flyover, then the A4 and A406 North Circular to the A404 and Stadium approach roads. Allow 45–70 minutes, stretching to 100 minutes on event days when the A406 and Wembley's road closures bite. Football and concert fans, plus hospitality guests, are the core bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at the official event-day drop-off points around Wembley Park, as directed by stewards. Tip: on match days the A406 and Wembley Hill Road close to general traffic after kick-off, so aim to arrive an hour early.",
+    "q": "How early should I leave Heathrow for a Wembley event?",
+    "a": "Allow 45 to 70 minutes for the drive, plus an extra 30 minutes on event days when the A406 and Wembley road closures slow everything. Aim to arrive an hour before kick-off. The driver uses the official drop-off points directed by stewards."
+  },
+  "grays-to-heathrow-taxi": {
+    "p1": "Grays to Heathrow crosses the Thames via the Dartford Crossing, then the M25 clockwise to Junction 15 and the M4 west into the terminals. Allow 60–90 minutes, stretching to two hours at peak. Business flyers and Thurrock families on long-haul departures are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the Dartford Crossing and the M25 clockwise near Junction 30 both slow from 7.30am, so an early start helps for morning flights.",
+    "q": "How long does Grays to Heathrow take?",
+    "a": "Around 60 to 90 minutes via the Dartford Crossing and the M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for the crossing toll and for check-in and security, and book an earlier pickup for mid-morning flights."
+  },
+  "alton-to-heathrow-taxi": {
+    "p1": "Alton to Heathrow takes the A31 to the M3 north, then the M25 clockwise to Junction 15 and the M4 west into the terminals. Allow 70–100 minutes, stretching to two hours at peak. Business flyers and Hampshire families on long-haul departures are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A31 at Alton and the M3 at Junction 5 both slow from 7.30am, so an early start helps for late-morning flights.",
+    "q": "How long is the drive from Alton to Heathrow?",
+    "a": "Around 70 to 100 minutes via the A31, M3 and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "maidenhead-to-gatwick-taxi": {
+    "p1": "Maidenhead to Gatwick takes the A4 or A404 to the M4 east, then the M25 anti-clockwise to the M23 and Junction 9. Allow 60–90 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Maidenhead and the Thames Valley are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the M4 eastbound at Junction 8/9 and the M25 anti-clockwise near Junction 15 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Maidenhead to Gatwick take?",
+    "a": "Around 60 to 90 minutes via the M4 east and M25 anti-clockwise to the M23. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "harrow-to-heathrow-taxi": {
+    "p1": "Harrow to Heathrow takes the A312 or A40 to the M4 west, or the A4005 and A312 via Hayes directly to the terminal spurs. Allow 30–55 minutes, stretching to 80 minutes at peak. Business flyers and North West London families are the typical bookers for this short run.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A312 at South Harrow and the A40 at Target roundabout both slow from 7.30am, so an early start helps for morning flights.",
+    "q": "How long does Harrow to Heathrow take?",
+    "a": "Around 30 to 55 minutes via the A312 and M4, or the A4005 through Hayes. Weekday peaks can push it to 80 minutes. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "london-to-gatwick-taxi": {
+    "p1": "London to Gatwick depends on your starting point: from the west the M4 and M25 anti-clockwise to the M23; from the north the M1 or A1 to the M25 anti-clockwise; from the east the A13 and Dartford Crossing to the M25 anti-clockwise. Allow 60–110 minutes across the capital, stretching to two hours at peak. Holidaymakers and business flyers from every borough are the core bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the M25 anti-clockwise between Junction 7 and 10 is the worst pinch point from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does London to Gatwick take by car?",
+    "a": "It varies by borough: 60 to 110 minutes from most of London via the M25 anti-clockwise to the M23. Weekday peaks can push it to two hours. Confirm your terminal and allow a buffer for check-in and security."
+  },
+  "uber-vs-taxi-gatwick-cost": {
+    "p1": "At Gatwick, app-hailing availability varies by terminal and time of day, and surge pricing kicks in when demand spikes — Friday evenings, bank holidays and early-morning departure waves can push fares well above the quoted estimate. A pre-booked car fixes the fare in advance, so what you're quoted is what you pay, regardless of traffic or demand.",
+    "p2": "App pickups at Gatwick are confined to designated ride-hailing zones in the short-stay car parks, reached by walking from arrivals — North Terminal's zone is off the arrivals level, South Terminal's is by the car park. A pre-booked car meets you in the arrivals hall with a name board. Tip: on a delayed flight, an app booking can expire or re-price, while a pre-booked meet and greet waits for you.",
+    "q": "Is Uber cheaper than a pre-booked taxi to Gatwick?",
+    "a": "Off-peak, an app quote can undercut a fixed fare, but surge pricing at peak times often erases the difference — and you won't know until you book. A pre-booked car guarantees the price in advance and includes a meet and greet in arrivals, which matters on delayed flights."
+  },
+  "heathrow-to-olympia-london-taxi": {
+    "p1": "Heathrow to Olympia runs east on the M4 to the Chiswick flyover, then the A4 through Hammersmith and Kensington to the exhibition centre's Hammersmith Road entrance. Allow 40–65 minutes, stretching to 90 minutes at peak. Exhibition visitors, conference delegates and event attendees are the core bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at the Olympia exhibition centre entrances on Hammersmith Road. Tip: the A4 at Hammersmith and Kensington High Street back up from 8am, so a mid-morning pickup suits afternoon exhibition sessions.",
+    "q": "How do I get from Heathrow to Olympia London by car?",
+    "a": "The driver takes the M4 east, then the A4 through Hammersmith and Kensington to the Hammersmith Road entrance, around 40 to 65 minutes off-peak. In peak traffic allow up to 90 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "slough-to-heathrow-taxi": {
+    "p1": "Slough to Heathrow is one of the shortest airport runs: the A4 east to the M4, then the terminal spurs, or the A355 and A312 via Colnbrook directly to the terminals. Allow 20–35 minutes, stretching to 55 minutes at peak. Business flyers and Slough families are the typical bookers for this short hop.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A4 at Slough and the M4 at Junction 5 both slow from 7.30am, so an early start helps for morning flights.",
+    "q": "How long does Slough to Heathrow take?",
+    "a": "Around 20 to 35 minutes via the A4 and M4, or the A355 through Colnbrook. Weekday peaks can push it to 55 minutes. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "uckfield-to-gatwick-taxi": {
+    "p1": "Uckfield to Gatwick runs up the A22 to East Grinstead, then the A264 to the M23 and Junction 9 — or the A272 and A23 when the A22 is slow. Allow 35–55 minutes, stretching to 75 minutes at peak. Holidaymakers and business flyers from Uckfield and the Weald are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A22 at Uckfield and the A264 at East Grinstead both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Uckfield to Gatwick take?",
+    "a": "Around 35 to 55 minutes via the A22, A264 and M23 to Junction 9. Weekday peaks can push it to 75 minutes. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "heathrow-to-ascot-taxi": {
+    "p1": "Heathrow to Ascot heads west on the M4 to Junction 6, then the A332 and A330 through Windsor and the Great Park to Ascot. Allow 25–45 minutes, stretching to 70 minutes at peak. Racegoers heading for Royal Ascot, business guests and hotel-bound visitors are the typical bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Ascot hotel or the racecourse entrances on High Street. Tip: during Royal Ascot week the A332 and High Street close to general traffic, so drop-offs move to the designated racecourse car parks.",
+    "q": "How long does Heathrow to Ascot take?",
+    "a": "Around 25 to 45 minutes via the M4 west and the A332 through Windsor. Weekday peaks and Royal Ascot week can push it to 70 minutes. Pickup is a meet and greet in the arrivals hall, so no car park to find."
+  },
+  "heathrow-to-liverpool-transfer": {
+    "p1": "Heathrow to Liverpool heads north on the M25 clockwise to the M40, then the M6 north to Junction 26 and the M58 into the city — or the M1 and M6 when the M40 is busy. It's a long airport-to-city haul, typically 3 hours 15 minutes to 4 hours, and longer on Friday afternoons. Football fans, business travellers and students are the core bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Liverpool hotel or city-centre address. Tip: the M6 northbound around Junction 15 to 19 queues heavily on Friday afternoons, so a mid-morning pickup suits weekend football trips.",
+    "q": "How long is the drive from Heathrow to Liverpool?",
+    "a": "Around 3 hours 15 minutes to 4 hours via the M25, M40 and M6 north to the M58. Friday afternoons and bank holidays can add significant time. Pickup is a meet and greet in the arrivals hall, and the driver builds in a rest stop on the way."
+  },
+  "hounslow-to-heathrow-taxi": {
+    "p1": "Hounslow to Heathrow is the shortest of airport runs: the A4 or A315 to the M4 and the terminal spurs, or the A3006 and A312 directly to Terminals 2 and 3. Allow 15–30 minutes, stretching to 50 minutes at peak. Business flyers and Hounslow families are the typical bookers for this short hop.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A4 at Hounslow and the A312 at Cranford both slow from 7.30am, so an early start helps for morning flights.",
+    "q": "How long does Hounslow to Heathrow take?",
+    "a": "Around 15 to 30 minutes via the A4 and M4, or the A3006 through Cranford. Weekday peaks can push it to 50 minutes. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "brighton-to-heathrow-taxi": {
+    "p1": "Brighton to Heathrow runs up the A23 and M23 north to the M25, then clockwise to the M4 west and the terminals — or the A24 and A3 to the M25 when the M23 is busy. Allow 80–115 minutes, stretching to two and a half hours at peak. Holidaymakers and business flyers from Brighton and Hove are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A23 at Pyecombe and the M23 near Junction 10 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Brighton to Heathrow take?",
+    "a": "Around 80 to 115 minutes via the A23, M23 and M25 clockwise to the M4. Weekday peaks can push it to two and a half hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "dunstable-to-gatwick-taxi": {
+    "p1": "Dunstable to Gatwick takes the A505 to the M1 south, then the M25 anti-clockwise to the M23 and Junction 9 — or the A5 and A41 to the M25 when the M1 is busy. Allow 75–105 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Dunstable and south Bedfordshire are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A505 at Dunstable and the M1 southbound near Junction 11 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long is the drive from Dunstable to Gatwick?",
+    "a": "Around 75 to 105 minutes via the A505, M1 south and M25 anti-clockwise to the M23. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  }
+}

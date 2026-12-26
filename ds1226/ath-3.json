@@ -1,0 +1,98 @@
+{
+  "london-city-to-heathrow-taxi": {
+    "p1": "London City Airport to Heathrow crosses east London westwards: the A1020 and A13 to the Blackwall Tunnel or A102, then the A4 via Hammersmith and the Chiswick flyover — or the A2 and South Circular to the A3 and M25 clockwise when the A4 is blocked. Allow 70–100 minutes, stretching to two hours at peak. Passengers connecting between the two airports are the usual bookers.",
+    "p2": "Pickup is at London City Airport's arrivals exit, where the driver waits with a name board. Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Tip: the Blackwall Tunnel northbound queues from 7am, so allow extra time for tight connections.",
+    "q": "How long does London City Airport to Heathrow take?",
+    "a": "Around 70 to 100 minutes via the A13, Blackwall Tunnel and A4 through Hammersmith. Weekday peaks can push it to two hours. Pickup is at the London City arrivals exit with a name board, and your Heathrow terminal is confirmed before departure."
+  },
+  "london-city-to-westminster-taxi": {
+    "p1": "London City Airport to Westminster runs west on the A13 and A102 to the Blackwall Tunnel, then the A2 and A201 to the Elephant and Castle, and the A3212 or A302 into the heart of the city. Allow 35–60 minutes, stretching to 85 minutes at peak. Business travellers, government visitors and tourists are the usual bookers.",
+    "p2": "Pickup is at London City Airport's arrivals exit, where the driver waits with a name board. Drop-off is at your Westminster hotel or the Parliament Square and Victoria Street area. Tip: the Blackwall Tunnel and the A201 at Elephant and Castle both slow from 7.30am, so a mid-morning pickup suits afternoon meetings.",
+    "q": "How long does London City Airport to Westminster take?",
+    "a": "Around 35 to 60 minutes via the A13, Blackwall Tunnel and A201 to the Elephant and Castle. Weekday peaks can push it to 85 minutes. Pickup is at the London City arrivals exit with a name board, so there's no car park to find."
+  },
+  "london-to-birmingham-taxi": {
+    "p1": "Central London to Birmingham heads north on the A40 or M1 to the M25, then the M40 north-west and the M42 to the M6 and A38 into the city — or the M1 all the way to the M6 when the M40 is busy. Allow 2 hours 15 minutes to 2 hours 50 minutes, stretching to three and a quarter hours at peak. Business travellers, football fans and visiting families are the core bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Birmingham hotel or city-centre address. Tip: the M40 northbound at Junction 8 and the M42 near Junction 6 both slow from 4.30pm, so a mid-morning pickup suits evening events in Birmingham.",
+    "q": "How long is the drive from central London to Birmingham?",
+    "a": "Around 2 hours 15 minutes to 2 hours 50 minutes via the M40 and M42 to the M6. Friday afternoons and bank holidays can push it to three and a quarter hours. Pickup is at your central London hotel or address, with the driver waiting outside."
+  },
+  "london-to-brighton-taxi": {
+    "p1": "Central London to Brighton heads south on the A23 through Streatham and Croydon to the M23, then the A23 straight down through Pyecombe and Patcham into the city. Allow 75–110 minutes, stretching to two and a half hours at peak. Holidaymakers, students and day-trippers heading for the seafront are the usual bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Brighton hotel or seafront address, including the Lanes and Hove. Tip: the A23 at Streatham and Patcham both slow from 4.30pm, so a late-afternoon pickup can add 20 minutes into Brighton.",
+    "q": "How long does central London to Brighton take?",
+    "a": "Around 75 to 110 minutes via the A23 and M23 into the city. Weekday peaks and Friday afternoons can push it to two and a half hours. Pickup is at your central London hotel or address, with the driver waiting outside."
+  },
+  "london-to-cambridge-taxi": {
+    "p1": "Central London to Cambridge heads north on the A1 or M11, then the M11 north to Junction 13 and the A1303 into the city — or the A10 through Ware when the M11 is busy. Allow 80–115 minutes, stretching to two and a half hours at peak. University visitors, business travellers and tourists heading for the colleges are the usual bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Cambridge hotel or city-centre address. Tip: the M11 north near Junction 8 and the A1303 at Madingley both slow from 4.30pm, so a mid-morning pickup suits afternoon college visits.",
+    "q": "How long does central London to Cambridge take?",
+    "a": "Around 80 to 115 minutes via the M11 north to Junction 13 and the A1303. Weekday peaks can push it to two and a half hours. Pickup is at your central London hotel or address, with the driver waiting outside."
+  },
+  "london-to-dover-taxi": {
+    "p1": "Central London to Dover heads south-east on the A2 to the M2, then the M20 south-east to Junction 13 and the A20 into the port and town — or the A2 all the way via Canterbury when the M20 is closed. Allow 1 hour 50 minutes to 2 hours 30 minutes, stretching to three hours at peak. Ferry passengers, cruise passengers and day-trippers are the core bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Dover hotel, the ferry terminal or the Eastern Docks cruise terminal. Tip: the M20 near Junction 7 and the A20 at Dover both slow from 4.30pm, and Operation Stack closures can add significant time, so allow a buffer for ferry check-in.",
+    "q": "How long does central London to Dover take?",
+    "a": "Around 1 hour 50 minutes to 2 hours 30 minutes via the A2, M2 and M20 south-east to the A20. Weekday peaks and Operation Stack closures can push it to three hours. Pickup is at your central London hotel or address."
+  },
+  "london-to-manchester-taxi": {
+    "p1": "Central London to Manchester heads north on the M1 to the M6, then the M6 north to Junction 19 and the A556 or Junction 21A and the M62 into the city — a long motorway haul with no easy alternative. Allow 3 hours 30 minutes to 4 hours 15 minutes, stretching to five hours at peak. Business travellers, football fans and students are the core bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Manchester hotel or city-centre address. Tip: the M6 northbound around Junction 15 to 19 queues heavily on Friday afternoons, so a mid-morning pickup suits weekend football trips, and the driver builds in a rest stop.",
+    "q": "How long is the drive from central London to Manchester?",
+    "a": "Around 3 hours 30 minutes to 4 hours 15 minutes via the M1 and M6 north. Friday afternoons and bank holidays can push it to five hours. Pickup is at your central London hotel or address, and the driver builds in a rest stop on the way."
+  },
+  "london-to-oxford-taxi": {
+    "p1": "Central London to Oxford heads west on the A40 to the M40, then north-west to Junction 8 and the A40 into the city — or the M4 west and A34 via Newbury when the M40 is busy. Allow 75–110 minutes, stretching to two and a half hours at peak. University visitors, business travellers and tourists heading for the colleges are the usual bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Oxford hotel or city-centre address. Tip: the M40 northbound at Junction 8 and the A40 at Headington both slow from 4.30pm, so a mid-morning pickup suits afternoon college visits.",
+    "q": "How long does central London to Oxford take?",
+    "a": "Around 75 to 110 minutes via the A40 and M40 north-west to the A40. Weekday peaks can push it to two and a half hours. Pickup is at your central London hotel or address, with the driver waiting outside."
+  },
+  "london-to-portsmouth-taxi": {
+    "p1": "Central London to Portsmouth heads south-west on the A3 through Kingston and Guildford, then the A3 south to Hindhead and the A27 west into the city — or the M3 and M27 via Winchester when the A3 is busy. Allow 1 hour 45 minutes to 2 hours 25 minutes, stretching to three hours at peak. Ferry passengers, naval visitors and holidaymakers heading for the Solent are the core bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Portsmouth hotel, the ferry port or the Historic Dockyard. Tip: the A3 at Hindhead and the A27 at Havant both slow from 4.30pm, so a late-afternoon pickup can add 20 minutes, and allow a buffer for ferry check-in.",
+    "q": "How long does central London to Portsmouth take?",
+    "a": "Around 1 hour 45 minutes to 2 hours 25 minutes via the A3 south and A27. Weekday peaks can push it to three hours. Pickup is at your central London hotel or address, and the driver allows a buffer for ferry check-in."
+  },
+  "london-to-southampton-cruise-port": {
+    "p1": "Central London to Southampton cruise port heads south-west on the M3 to the M27, which feeds directly into Dock Gate 4, 8 and 10 for the City, Mayflower, Ocean and Horizon terminals. Allow 2 hours to 2 hours 40 minutes, stretching to three hours at peak. Cruise passengers with several cases are the core bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your ship's terminal — City, Mayflower, Ocean or Horizon — confirmed before departure. Tip: luggage drop-off closes around 90 minutes before sailing, so time your pickup to arrive with a buffer.",
+    "q": "How long does central London to Southampton cruise port take?",
+    "a": "Around 2 hours to 2 hours 40 minutes via the M3 south and M27. Weekday peaks can push it to three hours. Pickup is at your central London hotel or address, and your ship's terminal is confirmed before departure."
+  },
+  "london-to-stratford-upon-avon-taxi": {
+    "p1": "Central London to Stratford-upon-Avon heads north-west on the A40 to the M40, then north-west to Junction 15 and the A46 into the town — or the M1 and A46 via Coventry when the M40 is busy. Allow 1 hour 50 minutes to 2 hours 30 minutes, stretching to three hours at peak. Theatre-goers, Shakespeare tourists and visiting families are the core bookers.",
+    "p2": "Pickup is at your central London hotel or address, with the driver waiting outside or in the agreed lay-by. Drop-off is at your Stratford-upon-Avon hotel or the town centre. Tip: the M40 northbound at Junction 8 and the A46 at Stratford both slow from 4.30pm, so a mid-morning pickup suits weekend theatre breaks.",
+    "q": "How long does central London to Stratford-upon-Avon take?",
+    "a": "Around 1 hour 50 minutes to 2 hours 30 minutes via the M40 north-west to Junction 15 and the A46. Weekday peaks can push it to three hours. Pickup is at your central London hotel or address, with the driver waiting outside."
+  },
+  "luton-to-bedford-taxi": {
+    "p1": "Luton Airport to Bedford runs north on the A1081 to the A6, then the A6 through Clophill and Wilstead into Bedford — or the M1 north to Junction 13 and the A421 when the A6 is slow. Allow 35–55 minutes, stretching to 75 minutes at peak. Business travellers, university visitors and returning Bedfordshire residents are the usual bookers.",
+    "p2": "Pickup is a Luton Airport arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Bedford hotel or town-centre address. Tip: the A6 at Clophill and the A421 at Bedford both slow from 4.30pm, so a late-afternoon pickup can add 15 minutes.",
+    "q": "How long does Luton Airport to Bedford take?",
+    "a": "Around 35 to 55 minutes via the A1081 and A6, or the M1 and A421. Weekday peaks can push it to 75 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "luton-to-cambridge-taxi": {
+    "p1": "Luton Airport to Cambridge heads east on the A505 to the M11, then the M11 north to Junction 13 and the A1303 into the city — or the A1 and A428 via St Neots when the M11 is busy. Allow 60–90 minutes, stretching to two hours at peak. University visitors, business travellers and tourists heading for the colleges are the usual bookers.",
+    "p2": "Pickup is a Luton Airport arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Cambridge hotel or city-centre address. Tip: the A505 at Hitchin and the M11 north near Junction 10 both slow from 4.30pm, so a mid-morning pickup suits afternoon college visits.",
+    "q": "How long does Luton Airport to Cambridge take?",
+    "a": "Around 60 to 90 minutes via the A505 and M11 north to Junction 13. Weekday peaks can push it to two hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "luton-to-milton-keynes-taxi": {
+    "p1": "Luton Airport to Milton Keynes heads west on the A505 to the A418 and A4146, then the A5 into the city — or the M1 north to Junction 14 and the A509 when the A5 is slow. Allow 40–65 minutes, stretching to 85 minutes at peak. Business travellers and visiting families are the usual bookers.",
+    "p2": "Pickup is a Luton Airport arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Milton Keynes hotel or city-centre address. Tip: the A505 at Dunstable and the A5 at Milton Keynes both slow from 4.30pm, so a late-afternoon pickup can add 15 minutes.",
+    "q": "How long does Luton Airport to Milton Keynes take?",
+    "a": "Around 40 to 65 minutes via the A505 and A5, or the M1 north and A509. Weekday peaks can push it to 85 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "luton-to-northampton-taxi": {
+    "p1": "Luton Airport to Northampton heads west on the A505 to the A418, then the A428 and A45 into the town — or the M1 north to Junction 15 and the A45 when the A428 is slow. Allow 45–70 minutes, stretching to 90 minutes at peak. Business travellers, university visitors and returning Northamptonshire residents are the usual bookers.",
+    "p2": "Pickup is a Luton Airport arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Northampton hotel or town-centre address. Tip: the A428 at Bedford and the A45 at Northampton both slow from 4.30pm, so a late-afternoon pickup can add 15 minutes.",
+    "q": "How long does Luton Airport to Northampton take?",
+    "a": "Around 45 to 70 minutes via the A505, A418 and A428, or the M1 north and A45. Weekday peaks can push it to 90 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "luton-to-oxford-taxi": {
+    "p1": "Luton Airport to Oxford heads west on the A505 to the A418, then the A418 and A40 into the city — or the M1 south and M40 north-west via the A421 when the A418 is slow. Allow 65–95 minutes, stretching to two hours at peak. University visitors, business travellers and tourists heading for the colleges are the usual bookers.",
+    "p2": "Pickup is a Luton Airport arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Oxford hotel or city-centre address. Tip: the A418 at Aylesbury and the A40 at Headington both slow from 4.30pm, so a mid-morning pickup suits afternoon college visits.",
+    "q": "How long does Luton Airport to Oxford take?",
+    "a": "Around 65 to 95 minutes via the A505, A418 and A40. Weekday peaks can push it to two hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  }
+}

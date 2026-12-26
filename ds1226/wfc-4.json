@@ -1,0 +1,92 @@
+{
+  "sittingbourne-to-heathrow-taxi": {
+    "p1": "Sittingbourne to Heathrow takes the A249 to the M20, then the M26 and M25 clockwise to Junction 15 and the M4 west into the terminals. Allow 75–105 minutes, stretching to two hours at peak. Business flyers and Swale families on long-haul departures are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A249 at Sittingbourne and the M20 near Junction 7 both slow from 7.30am, so an early start helps for late-morning flights.",
+    "q": "How long does Sittingbourne to Heathrow take?",
+    "a": "Around 75 to 105 minutes via the A249, M20, M26 and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "gillingham-to-heathrow-taxi": {
+    "p1": "Gillingham to Heathrow takes the A2 to the M2, then the M25 clockwise to Junction 15 and the M4 west into the terminals — or the A289 and A2 to the M25 at Junction 2. Allow 70–100 minutes, stretching to two hours at peak. Business flyers and Medway families on long-haul departures are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A2 at Gillingham and the M2 near Junction 4 both slow from 7.30am, so an early start helps for late-morning flights.",
+    "q": "How long is the drive from Gillingham to Heathrow?",
+    "a": "Around 70 to 100 minutes via the A2, M2 and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "west-london-to-heathrow-taxi": {
+    "p1": "West London to Heathrow depends on your borough: the A4 through Hammersmith and the Chiswick flyover, the M4 from Brentford, or the A312 through Hayes. Allow 30–60 minutes across the west, stretching to 90 minutes at peak. Business flyers, weekend holidaymakers and west London families are the core bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A4 at Hammersmith and the M4 at Chiswick queue from 7.30am, so an early pickup matters most for late-morning flights.",
+    "q": "How long does West London to Heathrow take?",
+    "a": "It varies by borough: 30 to 60 minutes from most of West London via the A4, M4 or A312. Weekday peaks can push it to 90 minutes. Build in extra time for check-in and security, and book an earlier pickup for mid-morning flights."
+  },
+  "fareham-to-heathrow-taxi": {
+    "p1": "Fareham to Heathrow takes the M27 west to the M3 north, then the M25 clockwise to Junction 15 and the M4 west into the terminals. Allow 75–105 minutes, stretching to two hours at peak. Business flyers and Hampshire families on long-haul departures are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the M27 at Junction 9 and the M3 at Junction 5 both slow from 7.30am, so an early start helps for late-morning flights.",
+    "q": "How long is the drive from Fareham to Heathrow?",
+    "a": "Around 75 to 105 minutes via the M27, M3 and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "basingstoke-to-heathrow-taxi": {
+    "p1": "Basingstoke to Heathrow takes the M3 north, then the M25 clockwise to Junction 15 and the M4 west into the terminals — or the A33 and A33 relief road via Reading when the M3 is busy. Allow 55–85 minutes, stretching to two hours at peak. Business flyers and Hampshire families are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the M3 at Junction 6 and the M25 clockwise near Junction 12 both slow from 7.30am, so an early start helps for morning flights.",
+    "q": "How long does Basingstoke to Heathrow take?",
+    "a": "Around 55 to 85 minutes via the M3 north and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "oxfordshire-to-gatwick-taxi": {
+    "p1": "Oxfordshire to Gatwick depends on your town: from Oxford the M40 south and M25 anti-clockwise to the M23; from Banbury the M40 south; from Didcot the A34 and M4 east. Allow 90–130 minutes across the county, stretching to two and a half hours at peak. Holidaymakers and business flyers from every Oxfordshire town are the core bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the M40 southbound at Junction 8 and the M25 anti-clockwise near Junction 16 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Oxfordshire to Gatwick take by car?",
+    "a": "It varies by town: 90 to 130 minutes from most of Oxfordshire via the M40 or A34 and the M25 anti-clockwise to the M23. Weekday peaks can push it to two and a half hours. Confirm your terminal and allow a buffer for check-in."
+  },
+  "barnet-to-gatwick-taxi": {
+    "p1": "Barnet to Gatwick takes the A1 or A41 to the M25, then anti-clockwise to the M23 and Junction 9 — or the North Circular and A23 when the M25 is busy. Allow 75–110 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Barnet and north London are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A1 at Apex Corner and the M25 anti-clockwise near Junction 23 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "What's the best route from Barnet to Gatwick?",
+    "a": "The A1 or A41 to the M25 anti-clockwise and then the M23 is usually quickest, around 75 to 110 minutes off-peak. The North Circular and A23 can be faster when the M25 is busy. The driver picks based on live traffic, and your terminal is confirmed in advance."
+  },
+  "bedfordshire-to-heathrow-taxi": {
+    "p1": "Bedfordshire to Heathrow depends on your town: from Luton the M1 south and M25 clockwise to the M4; from Bedford the A421 and M1; from Dunstable the A505 and M1. Allow 70–110 minutes across the county, stretching to two hours at peak. Business flyers and Bedfordshire families on long-haul departures are the core bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the M1 southbound near Junction 11 and the M25 clockwise at Junction 21A both slow from 7.30am, so an early start helps for late-morning flights.",
+    "q": "How long does Bedfordshire to Heathrow take by car?",
+    "a": "It varies by town: 70 to 110 minutes from most of Bedfordshire via the M1 south and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book an earlier pickup for mid-morning flights."
+  },
+  "bracknell-to-gatwick-taxi": {
+    "p1": "Bracknell to Gatwick takes the A329 to the M4 east, then the M25 anti-clockwise to the M23 and Junction 9 — or the A322 and A3 south to the M25 when the M4 is busy. Allow 60–90 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Bracknell and the Thames Valley are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A329 at Bracknell and the M4 eastbound near Junction 10 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Bracknell to Gatwick take?",
+    "a": "Around 60 to 90 minutes via the A329, M4 east and M25 anti-clockwise to the M23. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "chelmsford-to-heathrow-taxi": {
+    "p1": "Chelmsford to Heathrow takes the A12 south to the M25, then clockwise to Junction 15 and the M4 west into the terminals. Allow 75–105 minutes, stretching to two hours at peak. Business flyers and Essex families on long-haul departures are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the A12 at Chelmsford and the M25 clockwise near Junction 28 both slow from 7.30am, so an early start helps for late-morning flights.",
+    "q": "How long is the drive from Chelmsford to Heathrow?",
+    "a": "Around 75 to 105 minutes via the A12 and M25 clockwise to the M4. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "kingston-to-gatwick-taxi": {
+    "p1": "Kingston to Gatwick takes the A3 south to the M25 anti-clockwise, then the M23 to Junction 9 — or the A24 through Epsom and Reigate when the A3 is busy. Allow 50–80 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Kingston and Surbiton are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A3 at Tolworth and the M25 anti-clockwise near Junction 10 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "What's the quickest route from Kingston to Gatwick?",
+    "a": "The A3 south to the M25 anti-clockwise and then the M23 is usually quickest, around 50 to 80 minutes off-peak. The A24 through Epsom and Reigate can be faster when the A3 is blocked. The driver picks based on live traffic, and your terminal is confirmed in advance."
+  },
+  "luton-to-heathrow-taxi": {
+    "p1": "Luton to Heathrow crosses the region via the M1 south to the M25 clockwise, then Junction 15 and the M4 west into the terminals. It's a substantial cross-airport transfer, typically 60–90 minutes and up to two hours at peak. Passengers connecting between airports and Bedfordshire residents heading for Heathrow are the usual bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline — Terminal 5 off the A4 spur, Terminal 4 its own approach. Inbound passengers are met in the arrivals hall. Tip: the M1 southbound near Junction 10 and the M25 clockwise at Junction 21A both slow from 7.30am, so allow extra time for early-afternoon flights.",
+    "q": "Is a direct Luton to Heathrow transfer faster than going via London?",
+    "a": "Yes — a direct car avoids the rail changes through central London and typically takes 60 to 90 minutes. Trains can be quicker off-peak but involve a change and luggage hauling. For families or anyone with heavy bags, the door-to-door car is usually the simpler choice."
+  },
+  "bexhill-to-heathrow-taxi": {
+    "p1": "Bexhill to Heathrow runs up the A269 and A21 to the A23, then the M23 north to the M25 and M4 west into the terminals. It's a south-coast to airport haul, typically 105–135 minutes and up to two and a half hours at peak. Retirees and holidaymakers from the Bexhill and Hastings area are the typical bookers.",
+    "p2": "Drop-off is at the terminal forecourt for your airline's building. Inbound passengers are met in the arrivals hall with a name board. Tip: the A21 at Hurst Green and the A23 at Handcross both slow in the morning peak, so an early departure is sensible for afternoon flights.",
+    "q": "How long is the drive from Bexhill to Heathrow?",
+    "a": "Around 105 to 135 minutes via the A269, A21, A23 and M25 clockwise to the M4. Weekday peaks can push it to two and a half hours. Build in extra time for check-in and security, and book an earlier pickup for mid-morning flights."
+  },
+  "redhill-to-gatwick-taxi": {
+    "p1": "Redhill to Gatwick is a short direct run: the A23 north to the M23 and Junction 9, or the A23 through Horley directly to the terminal approaches. Allow 20–35 minutes, stretching to 55 minutes at peak. Holidaymakers, business flyers and Gatwick staff from Redhill and Reigate are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A23 at Hooley and the M23 near Junction 8 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Redhill to Gatwick take?",
+    "a": "Around 20 to 35 minutes via the A23 and M23 to Junction 9. Weekday peaks can push it to 55 minutes. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "winchester-to-gatwick-taxi": {
+    "p1": "Winchester to Gatwick takes the M3 north to the M25 anti-clockwise, then the M23 to Junction 9 — or the A272 and A23 east when the M3 is busy. Allow 80–110 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Winchester and central Hampshire are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the M3 at Junction 9 and the M25 anti-clockwise near Junction 12 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long is the drive from Winchester to Gatwick?",
+    "a": "Around 80 to 110 minutes via the M3 north and M25 anti-clockwise to the M23. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  }
+}

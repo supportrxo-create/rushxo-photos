@@ -1,0 +1,104 @@
+{
+  "weybridge-to-gatwick-taxi": {
+    "p1": "Weybridge to Gatwick takes the A317 and A245 to the M25 anti-clockwise, then the M23 south to Junction 9 — or the A3 south through Ripley and the A24 when the M25 is busy. Allow 50–80 minutes, stretching to two hours at peak. Holidaymakers and business flyers from Weybridge, Walton and Hersham are the usual bookers.",
+    "p2": "Drop-off is at the North or South Terminal forecourt — check your airline's terminal in advance. Arrivals passengers are met in the arrivals hall. Tip: the A245 at Byfleet and the M25 anti-clockwise near Junction 10 both slow from 7.30am, so an early pickup suits morning flights.",
+    "q": "How long does Weybridge to Gatwick take?",
+    "a": "Around 50 to 80 minutes via the A317, A245 and M25 anti-clockwise to the M23. Weekday peaks can push it to two hours. Build in extra time for check-in and security, and book a slightly earlier pickup for mid-morning flights."
+  },
+  "gatwick-to-brighton-taxi": {
+    "p1": "Gatwick to Brighton runs south on the M23 to Junction 11, then the A23 straight down through Pyecombe and Patcham into the city — one of the most direct airport runs on the south coast. Allow 35–55 minutes, stretching to 75 minutes at peak. Holidaymakers, students and business visitors heading for the seafront hotels are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Brighton hotel or seafront address, including the Lanes and Hove. Tip: the A23 at Patcham slows from 4.30pm, so a late-afternoon pickup can add 15 minutes into central Brighton.",
+    "q": "How long does Gatwick to Brighton take?",
+    "a": "Around 35 to 55 minutes via the M23 and A23 into the city centre. Weekday peaks and Friday afternoons can push it to 75 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-croydon-taxi": {
+    "p1": "Gatwick to Croydon heads north on the M23 to Junction 7, then the A23 through Coulsdon and Purley into the town centre — or the A217 via Banstead when the A23 is slow. Allow 30–50 minutes, stretching to 70 minutes at peak. Business travellers, returning commuters and holidaymakers heading for South London hotels are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Croydon hotel or town-centre address. Tip: the A23 at Coulsdon and Purley queues from 5pm, so a late-afternoon pickup can add 15 minutes into Croydon.",
+    "q": "How long does Gatwick to Croydon take?",
+    "a": "Around 30 to 50 minutes via the M23 and A23 through Coulsdon and Purley. Weekday peaks can push it to 70 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-eastbourne-taxi": {
+    "p1": "Gatwick to Eastbourne runs south on the M23 to Junction 10, then the A264 and A22 through East Grinstead and Hailsham, or the A27 east via Lewes. Allow 55–85 minutes, stretching to two hours at peak. Retirees, holidaymakers and conference delegates heading for the East Sussex coast are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Eastbourne hotel or seafront address. Tip: the A22 at Hailsham and the A27 at Polegate both slow from 4.30pm, so a late-afternoon pickup can add 15 minutes into Eastbourne.",
+    "q": "How long does Gatwick to Eastbourne take?",
+    "a": "Around 55 to 85 minutes via the M23, A264 and A22, or the A27 through Lewes. Weekday peaks can push it to two hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-guildford-taxi": {
+    "p1": "Gatwick to Guildford heads west on the M23 to Junction 9, then the M25 clockwise to the A3 south into the town — or the A264 and A281 through Cranleigh when the M25 is busy. Allow 45–70 minutes, stretching to 90 minutes at peak. Business travellers, university visitors and Surrey residents are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Guildford hotel or town-centre address. Tip: the A3 at Guildford and the M25 clockwise near Junction 10 both slow from 5pm, so a late-afternoon pickup can add 15 minutes.",
+    "q": "How long does Gatwick to Guildford take?",
+    "a": "Around 45 to 70 minutes via the M23 and M25 clockwise to the A3 south. Weekday peaks can push it to 90 minutes. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-luton-taxi": {
+    "p1": "Gatwick to Luton crosses the region via the M23 north to the M25 clockwise, then the M1 north to Junction 10 and the A1081 into the airport. It's a substantial cross-airport transfer, typically 90–120 minutes and up to two and a half hours at peak. Passengers connecting between airports are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at the Luton Airport terminal forecourt. Tip: the M25 clockwise at Junction 6A and the M1 north near Junction 9 both slow from 7.30am, so allow extra time for early-afternoon connections.",
+    "q": "Is a direct Gatwick to Luton transfer faster than going via London?",
+    "a": "Yes — a direct car avoids the rail changes through central London and typically takes 90 to 120 minutes. Trains can be quicker off-peak but involve a change and luggage hauling. For connecting passengers with heavy bags, the door-to-door car is usually the simpler choice."
+  },
+  "gatwick-to-oxford-taxi": {
+    "p1": "Gatwick to Oxford heads north on the M23 to the M25 anti-clockwise, then the M40 north-west and the A40 into the city — or the A34 from the M4 when the M40 is busy. Allow 95–130 minutes, stretching to two and a half hours at peak. University visitors, business travellers and tourists heading for the colleges are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Oxford hotel or city-centre address. Tip: the M40 northbound at Junction 8 and the A40 at Headington both slow from 4.30pm, so a late-afternoon pickup can add 20 minutes.",
+    "q": "How long does Gatwick to Oxford take?",
+    "a": "Around 95 to 130 minutes via the M23, M25 anti-clockwise and M40 north-west to the A40. Weekday peaks can push it to two and a half hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-portsmouth-taxi": {
+    "p1": "Gatwick to Portsmouth runs south on the M23 to the A23, then the A272 and A3 south to the A27 west into the city — or the M23 and M27 via Chichester when the A3 is busy. Allow 70–100 minutes, stretching to two hours at peak. Ferry passengers, naval visitors and holidaymakers heading for the Solent are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Portsmouth hotel, the ferry port or the Historic Dockyard. Tip: the A3 at Hindhead and the A27 at Havant both slow from 4.30pm, so a late-afternoon pickup can add 20 minutes.",
+    "q": "How long does Gatwick to Portsmouth take?",
+    "a": "Around 70 to 100 minutes via the M23, A23, A272 and A3 south to the A27. Weekday peaks can push it to two hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-reading-taxi": {
+    "p1": "Gatwick to Reading heads west on the M23 to the M25 clockwise, then the M4 west to Junction 10 and the A329 into the town — or the A3 and M3 via Basingstoke when the M4 is busy. Allow 70–100 minutes, stretching to two hours at peak. Business travellers and Thames Valley commuters are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Reading hotel or town-centre address. Tip: the M4 westbound at Junction 8/9 and the A329 at Reading both slow from 5pm, so a late-afternoon pickup can add 20 minutes.",
+    "q": "How long does Gatwick to Reading take?",
+    "a": "Around 70 to 100 minutes via the M23, M25 clockwise and M4 west to the A329. Weekday peaks can push it to two hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-southampton-cruise-port": {
+    "p1": "Gatwick to Southampton cruise port runs west on the M23 to the M25 clockwise, then the M3 south to the M27 and the signed dock gates for the City, Mayflower, Ocean and Horizon terminals. Allow 90–120 minutes, stretching to two and a half hours at peak. Cruise passengers with several cases are the core bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your ship's terminal — City, Mayflower, Ocean or Horizon — confirmed before departure. Tip: luggage drop-off closes around 90 minutes before sailing, so time your pickup to arrive with a buffer.",
+    "q": "How long does Gatwick to Southampton cruise port take?",
+    "a": "Around 90 to 120 minutes via the M23, M25 clockwise and M3 south to the M27. Weekday peaks can push it to two and a half hours. Pickup is a meet and greet in the arrivals hall, and your ship's terminal is confirmed before departure."
+  },
+  "gatwick-to-southampton-taxi": {
+    "p1": "Gatwick to Southampton heads west on the M23 to the M25 clockwise, then the M3 south to Junction 14 and the A33 into the city centre. Allow 85–115 minutes, stretching to two and a half hours at peak. Business travellers, university visitors and ferry passengers are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Southampton hotel or city-centre address. Tip: the M3 southbound at Junction 12 and the A33 at Chilworth both slow from 4.30pm, so a late-afternoon pickup can add 20 minutes.",
+    "q": "How long does Gatwick to Southampton take?",
+    "a": "Around 85 to 115 minutes via the M23, M25 clockwise and M3 south to the A33. Weekday peaks can push it to two and a half hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "gatwick-to-stansted-taxi": {
+    "p1": "Gatwick to Stansted crosses the region via the M23 north to the M25 clockwise, then the M11 north to Junction 8 and the A120 into the airport. It's a substantial cross-airport transfer, typically 100–130 minutes and up to two and a half hours at peak. Passengers connecting between airports are the usual bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at the Stansted Airport terminal forecourt. Tip: the M25 clockwise at Junction 6A and the M11 north near Junction 8 both slow from 7.30am, so allow extra time for early-afternoon connections.",
+    "q": "Is a direct Gatwick to Stansted transfer faster than going via London?",
+    "a": "Yes — a direct car avoids the rail changes through central London and typically takes 100 to 130 minutes. Trains can be quicker off-peak but involve a change and luggage hauling. For connecting passengers with heavy bags, the door-to-door car is usually the simpler choice."
+  },
+  "gatwick-to-wembley-transfer": {
+    "p1": "Gatwick to Wembley runs north on the M23 to the M25 clockwise, then the A41 or A1 to the North Circular and the A404 into the stadium approach roads. Allow 75–110 minutes, stretching to two hours on event days when Wembley's road closures bite. Football and concert fans, plus hospitality guests, are the core bookers.",
+    "p2": "Pickup is a Gatwick arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at the official event-day drop-off points around Wembley Park, as directed by stewards. Tip: on match days the A406 and Wembley Hill Road close to general traffic after kick-off, so aim to arrive an hour early.",
+    "q": "How early should I leave Gatwick for a Wembley event?",
+    "a": "Allow 75 to 110 minutes for the drive, plus an extra 30 minutes on event days when the A406 and Wembley road closures slow everything. Aim to arrive an hour before kick-off. The driver uses the official drop-off points directed by stewards."
+  },
+  "heathrow-to-birmingham-taxi": {
+    "p1": "Heathrow to Birmingham heads north on the M25 clockwise to the M40, then the M42 north to the M6 and the A38 into the city centre — or the M1 and M6 when the M40 is busy. Allow 2 hours to 2 hours 40 minutes, stretching to three hours at peak. Business travellers, football fans and visiting families are the core bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Birmingham hotel or city-centre address. Tip: the M40 northbound at Junction 8 and the M42 near Junction 6 both slow from 4.30pm, so a mid-morning pickup suits evening events in Birmingham.",
+    "q": "How long is the drive from Heathrow to Birmingham?",
+    "a": "Around 2 hours to 2 hours 40 minutes via the M25, M40 and M42 to the M6. Friday afternoons and bank holidays can push it to three hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "heathrow-to-brighton-taxi": {
+    "p1": "Heathrow to Brighton heads south on the M25 anti-clockwise to the M23, then the A23 straight down through Pyecombe and Patcham into the city. Allow 80–115 minutes, stretching to two and a half hours at peak. Holidaymakers, students and business visitors heading for the seafront hotels are the usual bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Brighton hotel or seafront address, including the Lanes and Hove. Tip: the M25 anti-clockwise at Junction 8 and the A23 at Patcham both slow from 4.30pm, so a late-afternoon pickup can add 20 minutes.",
+    "q": "How long does Heathrow to Brighton take?",
+    "a": "Around 80 to 115 minutes via the M25 anti-clockwise, M23 and A23 into the city. Weekday peaks can push it to two and a half hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "heathrow-to-bristol-taxi": {
+    "p1": "Heathrow to Bristol heads west on the M4 all the way to Junction 19, then the M32 into the city centre — a straightforward motorway run with no M25 detour. Allow 1 hour 45 minutes to 2 hours 20 minutes, stretching to two and three-quarter hours at peak. Business travellers, university visitors and holidaymakers heading for the West Country are the core bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Bristol hotel or city-centre address. Tip: the M4 westbound at Junction 15 and the M32 at Junction 2 both slow from 4.30pm, so a mid-morning pickup suits evening events in Bristol.",
+    "q": "How long is the drive from Heathrow to Bristol?",
+    "a": "Around 1 hour 45 minutes to 2 hours 20 minutes via the M4 west to Junction 19 and the M32. Weekday peaks can push it to two and three-quarter hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  },
+  "heathrow-to-cambridge-taxi": {
+    "p1": "Heathrow to Cambridge heads north on the M25 clockwise to the M11, then the M11 north to Junction 13 and the A1303 into the city — or the A1 and A14 when the M11 is busy. Allow 90–125 minutes, stretching to two and a half hours at peak. University visitors, business travellers and tourists heading for the colleges are the usual bookers.",
+    "p2": "Pickup is a Heathrow arrivals meet and greet — the driver waits in the arrivals hall with a name board. Drop-off is at your Cambridge hotel or city-centre address. Tip: the M25 clockwise at Junction 27 and the M11 north near Junction 8 both slow from 4.30pm, so a mid-morning pickup suits afternoon college visits.",
+    "q": "How long does Heathrow to Cambridge take?",
+    "a": "Around 90 to 125 minutes via the M25 clockwise and M11 north to the A1303. Weekday peaks can push it to two and a half hours. Pickup is a meet and greet in the arrivals hall, so there's no car park to find."
+  }
+}
