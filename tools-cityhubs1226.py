@@ -80,6 +80,21 @@ for sm in SITEMAPS:
         if exists(p):
             LIVE.add(p)
 LIVE.discard('/')
+# 2026-12-26 link audit: sitemap URLs the serving layers redirect. Twins are swapped
+# for their target; anything landing on a general page is dropped.
+SWAP = {'/canterbury-to-southampton-cruise-terminal-taxi.html': '/canterbury-to-southampton-cruise-port-taxi.html',
+        '/heathrow-airport-transfers.html': '/heathrow-airport-transfer.html',
+        '/southampton-cruise-port-transfers.html': '/southampton-cruise-transfers.html'}
+DROP = {'/cruise-transfers.html', '/dartford-to-gatwick-taxi.html', '/dartford-to-heathrow-taxi.html', '/dartford-to-luton-taxi.html',
+        '/dartford-to-stansted-taxi.html', '/maidstone-to-gatwick-taxi.html', '/milton-keynes-to-stansted-taxi.html',
+        '/sevenoaks-to-gatwick-taxi.html', '/tunbridge-wells-to-gatwick-taxi.html',
+        '/routes/woodford-to-kings-cross-chauffeur/', '/routes/woodford-to-liverpool-street-chauffeur/'}
+for a, b in SWAP.items():
+    if a in LIVE:
+        LIVE.discard(a); LIVE.add(b)
+LIVE -= DROP
+for g in FIXED:
+    FIXED[g] = list(dict.fromkeys(SWAP.get(x, x) for x in FIXED[g] if x not in DROP))
 print('live urls', len(LIVE))
 
 def stem(p):
