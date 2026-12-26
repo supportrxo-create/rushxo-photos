@@ -13,6 +13,7 @@ existing = set(os.listdir(R))
 def taken(slug):
     s = slug.replace('-station', '').replace('-international', '')
     for e in existing:
+        if '--rebuild' in sys.argv and e == 'luton-airport-to-' + slug + '-taxi' and 'luton-airport-destinations' in open(R + '/' + e + '/index.html', encoding='utf-8').read(): continue
         if e.endswith('-to-' + slug + '-taxi') or e.startswith(slug + '-to-luton') or e == 'luton-to-' + slug + '-taxi':
             return e
         if s != slug and (e.endswith('-to-' + s + '-taxi') or e.startswith(s + '-to-luton')):
