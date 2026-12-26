@@ -32,10 +32,25 @@ for f in sorted(glob.glob('/root/px/prof/*.json')):
             d = json.loads(cand); break
         except Exception as ex:
             err = ex
-    if d is None:
-        print('BAD', f, err); continue
+    if d is None or len(d) < len(re.findall(r'"[a-z0-9-]+":\{"overview"', t)):
+        d = {}
+        ms = list(re.finditer(r'"([a-z0-9-]+)":\{"overview"', t))
+        for k, m in enumerate(ms):
+            seg = t[m.end() - len('{"overview"'):(ms[k + 1].start() if k + 1 < len(ms) else len(t))].rstrip().rstrip(',')
+            try:
+                d[m.group(1)] = json.JSONDecoder().raw_decode(balance(seg))[0]
+            except Exception as ex:
+                print('BADSEG', f, m.group(1), ex)
+    if not d:
+        print('BAD', f); continue
     for k, v in d.items():
         if isinstance(v, dict) and v.get('overview'):
+            fq = v.get('faqs') or []
+            flat = []
+            for x in fq:
+                flat.extend(x if isinstance(x, list) else [x])
+            flat = [x for x in flat if isinstance(x, str)]
+            v['faqs'] = [[flat[i], flat[i + 1]] for i in range(0, len(flat) - 1, 2) if flat[i].strip().endswith('?')]
             out[k] = v
     print('OK', f, list(d))
 json.dump(out, open('/root/px/place-profiles.json', 'w', encoding='utf-8'), ensure_ascii=False)
