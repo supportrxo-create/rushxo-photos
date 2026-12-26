@@ -72,7 +72,7 @@ def miles(lat, lon, central):
     d = 2 * 3958.8 * math.asin(math.sqrt(math.sin(a(lat - o[0]) / 2) ** 2 + math.cos(a(o[0])) * math.cos(a(lat)) * math.sin(a(lon - o[1]) / 2) ** 2))
     return max(3, round(d * (1.35 if central else 1.25)))
 def mins(mi, central):
-    v = (mi * 1.9 + 15) if central else ((mi * 1.15 + 15) if mi > 40 else (mi * 1.3 + 8))
+    v = ((mi * 1.2 + 25) if mi > 45 else (mi * 1.9 + 15)) if central else ((mi * 1.15 + 15) if mi > 40 else (mi * 1.3 + 8))
     return round(v / 5) * 5
 def hm(m):
     h, r = divmod(m, 60)
