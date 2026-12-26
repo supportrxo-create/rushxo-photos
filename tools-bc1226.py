@@ -61,7 +61,7 @@ for k in only:
             else: cat = (hb['_routes'], 'All routes') if '_routes' in hb else None
             if False: cat = (hb[air], hubname(air)) if air else (hb['_routes'], 'All routes') if '_routes' in hb else None
             if not cat: stats['nocat'] += 1
-            crumbs = [('Home', '/')] + ([cat] if cat and cat[0] != url else []) + [(name, url)]
+            crumbs = [('Home', '/')] + ([(cat[1], cat[0])] if cat and cat[0] != url else []) + [(name, url)]
             h2 = h
             if '"BreadcrumbList"' not in h:
                 ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
