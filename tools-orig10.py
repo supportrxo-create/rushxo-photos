@@ -8,7 +8,7 @@ Backups: /root/px/deep10/<site>/
 """
 import os, re, sys, json, shutil, html as H
 
-SITES = {'hlt': '/docker/heathrowlicensedtaxis/html', 'lt247': '/docker/lutontaxi247/html',
+SITES = {'glt': '/docker/getlondontransfer/html', 'hlt': '/docker/heathrowlicensedtaxis/html', 'lt247': '/docker/lutontaxi247/html',
          'ltt': '/docker/lutontaxitransfers/html', 'gat': '/docker/gatwick-airporttaxis/site'}
 ARGS = dict(a[2:].split('=', 1) if '=' in a else (a[2:], '1') for a in sys.argv[1:] if a.startswith('--'))
 SITE = ARGS.get('site'); APPLY = 'apply' in ARGS
