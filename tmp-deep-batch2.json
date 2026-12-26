@@ -1,0 +1,62 @@
+{
+"luton-boroughs": {
+"guide": "Runs from Luton, Dunstable and Hitchin into other London boroughs are long-haul and motorway-dependent. The M1 southbound is the spine, feeding the A406 North Circular, A41 and A1. To Barnet and Enfield, 40-60 minutes via the M1 and A41/A1; to Harrow and Brent, 45-65 minutes via the M1 and A406; to central Westminster, 55-80 minutes. Professional drivers know the M1 J10 and J9 interchanges clog badly at peak, and that the A505 through Dunstable is a slow alternative. Drop-offs in outer boroughs need a pre-agreed side street because red routes and station forecourts leave little legal stopping. Allow 20 minutes contingency for any run beyond an hour.",
+"faq_q": "How long does it take from Luton to north London?",
+"faq_a": "Typically 40-60 minutes to Barnet or Enfield via the M1 and A41/A1, depending on traffic. In the morning peak allow 70-80 minutes. Drivers often check the M1 J10 and J9 queues before leaving and may route via the A5183 if the motorway is blocked."
+},
+"luton-kent": {
+"guide": "Kent runs from Luton are cross-country motorway hauls. The M1 south to the M25 clockwise, then the M20 or M2, is the standard route. Dartford and Sevenoaks are 60-85 minutes; Maidstone 75-100; Canterbury and the coast 110-140 minutes. The M25 anti-clockwise around Heathrow and the Dartford Crossing toll and queue are the recurring delays. Professional drivers check the M25 before leaving and will route via the A1(M) and M11 for north Kent if the M25 is snarled. Drop-offs in medieval centres like Canterbury and Rochester need a named point because parking is restricted. Allow 30 minutes contingency for any Kent run beyond 90 minutes.",
+"faq_q": "Do you use the Dartford Crossing for Kent from Luton?",
+"faq_a": "Only for Dartford, Gravesend and north Kent. For most of Kent, the M1 south to the M25 clockwise and then the M20 or M26 is quicker and avoids the toll and crossing queues. Drivers check the M25 anti-clockwise before committing to either route."
+},
+"luton-se-london": {
+"guide": "South-east London runs from Luton use the M1 south to the A406 North Circular, then the A2, A20 or A21. Greenwich and Lewisham are 60-85 minutes; Bromley and Croydon 55-80; Bexleyheath and Dartford 70-95. The North Circular at Brent Cross and the A2 at Blackheath are the persistent bottlenecks, and the Blackwall Tunnel adds 15-30 minutes at peak. Professional drivers often prefer the M1 to the A41 and A406 rather than cutting through central London. Drop-offs around the O2 and Greenwich Peninsula need pre-agreed points because event closures leave no casual stopping. Allow 25 minutes contingency.",
+"faq_q": "What is the quickest route from Luton to Greenwich?",
+"faq_a": "The M1 south to the A406 North Circular, then the A2 to Greenwich, usually takes 60-85 minutes. The Blackwall Tunnel is not needed for Greenwich itself. In the morning peak allow 90-100 minutes and check the A406 Brent Cross queues before leaving."
+},
+"luton-counties": {
+"guide": "County runs from Luton cover Bedfordshire, Hertfordshire, Buckinghamshire, Cambridgeshire and Northamptonshire. St Albans and Watford are 25-40 minutes via the M1 and A41/A405; Milton Keynes 35-50 via the M1 and A5; Cambridge 55-80 via the A505 and M11 or A1(M); Northampton 45-65 via the M1. The M1 J10 and J11 roadworks and the A505 around Hitchin are the usual delays. Professional drivers know that university and race days in Cambridge and Newmarket transform journey times and will pre-book drop-off points near colleges or the racecourse. Allow 15-20 minutes contingency for any county run beyond 45 minutes.",
+"faq_q": "How long to Cambridge from Luton?",
+"faq_a": "Usually 55-80 minutes via the A505 and M11, or the A1(M) and A505. Allow extra on university term dates and race days, when central Cambridge drop-offs are restricted and a pre-agreed point is essential. The A505 around Hitchin can be slow at peak."
+},
+"gatwick-airports": {
+"guide": "Airport runs from Crawley, Horley, Redhill, Reigate and East Grinstead are short but the Gatwick one-way system and terminal approaches dominate. From Horley, the A23 is 5-10 minutes; from Crawley, the A23 and Airport Way are 10-15; from Redhill and Reigate, the A23 north is 15-25; from East Grinstead, the A22 and A264 are 20-30. Professional drivers know the North and South Terminal roundabouts and the designated drop-off zones, and they confirm terminal and airline before leaving because the Airport Way one-way system penalises circling. Allow 15 minutes contingency for any airport run.",
+"faq_q": "Which Gatwick terminal should I be dropped at?",
+"faq_a": "Confirm your airline before leaving: North Terminal handles many long-haul and easyJet flights, South Terminal handles British Airways and many short-haul carriers. Drivers use the designated drop-off zones at each terminal, and the Airport Way one-way system means a wrong terminal choice costs 10-15 minutes to correct."
+},
+"gatwick-cruise-ports": {
+"guide": "Cruise transfers from Crawley, Horley and Redhill run to Southampton and Portsmouth. Southampton is the standard: A23 north to the M23, then M25 west and M3 south, around 90-120 minutes, or the A24 and A272 cross-country depending on traffic. Portsmouth via the A23, M23 and A3(M) is 75-100 minutes. Professional drivers leave 30 minutes contingency for cruise-turnaround Saturdays when the M3 and M27 queue near Eastleigh, and they confirm the terminal and berth before departure because Southampton's four terminals are spread out. Drop-off at all ports needs the booking reference ready for gate staff.",
+"faq_q": "How early should we leave Gatwick area for a Southampton cruise?",
+"faq_a": "Leave at least two-and-a-half to three hours before embarkation, and three-and-a-half on summer Saturdays. The M23, M25 and M3 combination can add 30-45 minutes at peak, and port gates and terminal check-in need a buffer beyond the drive itself."
+},
+"gatwick-stations": {
+"guide": "Station runs from Crawley, Horley, Redhill and Reigate are local and quick. Gatwick Airport station sits under the South Terminal and is 5-10 minutes from Horley via the A23; Three Bridges station is 5-10 minutes from Crawley; Redhill station on the A23 is 10-15 minutes from Redhill and Reigate. For London terminals, many drivers run to East Croydon or Clapham Junction rather than put passengers on the train, 30-50 minutes via the M23 and A23. Professional drivers know the station forecourts are small and the taxi ranks busy at commuter peaks, so they use the marked bays and time pickups against the Thameslink and Southern timetable.",
+"faq_q": "Which station is best for Gatwick Airport trains?",
+"faq_a": "Gatwick Airport station is directly under the South Terminal and has the fastest Thameslink and Gatwick Express services to London, around 30-40 minutes to St Pancras or Victoria. Three Bridges and Horley are useful for local connections but require a shuttle or taxi to the terminals."
+},
+"gatwick-venues": {
+"guide": "Venue work around Gatwick covers Crawley Town FC, the Hawth Theatre, Tilgate Park and events at the Gatwick Airport hotels. Crawley Town's Broadfield Stadium sits off the A23 and A2220, with match-day parking restrictions and a tight approach road, so drivers agree a pickup point on the A23 or at the nearby retail park rather than the ground perimeter. The Hawth Theatre has a dedicated drop-off off the A2220. Tilgate Park means the A23 and A2220, with event parking to navigate. Professional drivers pre-plan egress before the final whistle and know the one-way system around Crawley town centre. Allow 10-15 minutes for the last half-mile on event days.",
+"faq_q": "Where should we meet after a match at Crawley Town?",
+"faq_a": "Agree a point on the A23 or at the nearby retail park away from the ground, where drivers can wait legally. The streets around Broadfield Stadium close to vehicles after the final whistle, so walking five minutes out saves considerable time."
+},
+"gatwick-boroughs": {
+"guide": "Runs from Crawley, Horley and Redhill into other London boroughs are long-haul and motorway-dependent. The M23 northbound is the spine, feeding the A23, A217 and A24. To Croydon and Sutton, 30-50 minutes via the M23 and A23/A232; to Bromley and Lewisham, 45-65 minutes via the M23 and A23/A21; to central Westminster, 55-80 minutes. The M23 J8 to J7 and the A23 Purley bottleneck are the recurring delays. Professional drivers know the A23 through Horley and Redhill clogs at peak and will route via the A217 or A24 where sensible. Drop-offs in outer boroughs need a pre-agreed side street.",
+"faq_q": "How long does it take from Crawley to Croydon?",
+"faq_a": "Typically 30-50 minutes via the M23 and A23, depending on traffic. In the morning peak allow 55-65 minutes. The A23 at Purley and the M23 J8 interchange are the usual bottlenecks, and drivers often check the M23 before leaving."
+},
+"gatwick-kent": {
+"guide": "Kent runs from Crawley, Horley and Redhill use the M23 north to the M25 clockwise, then the M20 or M2. Sevenoaks and Tonbridge are 40-60 minutes; Maidstone 55-75; Canterbury and the coast 90-120 minutes. The M25 anti-clockwise around Godstone and the Dartford Crossing toll and queue are the recurring delays. Professional drivers check the M25 before leaving and will route via the A217 and A25 for Surrey-fringe Kent towns. Drop-offs in medieval centres like Canterbury and Rochester need a named point because parking is restricted. Allow 20 minutes contingency for any Kent run beyond 60 minutes.",
+"faq_q": "Do you use the Dartford Crossing for Kent from Gatwick?",
+"faq_a": "Only for Dartford, Gravesend and north Kent. For most of Kent, the M23 north to the M25 clockwise and then the M20 or M26 is quicker and avoids the toll and crossing queues. Drivers check the M25 anti-clockwise before committing to either route."
+},
+"gatwick-se-london": {
+"guide": "South-east London runs from Crawley, Horley and Redhill use the M23 north to the A23 and A232/A21. Croydon and Sutton are 30-50 minutes; Bromley and Lewisham 45-65; Greenwich and Bexleyheath 55-75. The A23 at Purley and the A232 at Croydon are the persistent bottlenecks, and the Blackwall Tunnel adds 15-30 minutes at peak for Greenwich and beyond. Professional drivers often prefer the M23 to the A23 and then the A232 or A214 rather than cutting through Croydon town centre. Drop-offs around the O2 and Greenwich Peninsula need pre-agreed points because event closures leave no casual stopping.",
+"faq_q": "What is the quickest route from Crawley to Greenwich?",
+"faq_a": "The M23 north to the A23, then the A232 and A2 to Greenwich, usually takes 55-75 minutes. The Blackwall Tunnel is not needed for Greenwich itself. In the morning peak allow 85-95 minutes and check the A23 Purley queues before leaving."
+},
+"gatwick-counties": {
+"guide": "County runs from Crawley, Horley and Redhill cover Surrey, Sussex, Hampshire and Berkshire. Guildford and Woking are 35-55 minutes via the A24 and A3; Brighton 40-60 via the A23; Southampton 90-120 via the M23, M25 and M3; Reading 60-85 via the M23, M25 and M4. The A23 around Bolney and the A24 around Horsham are the usual delays, and the M23 J8 to J7 roadworks can add 10-20 minutes. Professional drivers know that race days at Goodwood and Brighton Pride transform journey times and will pre-book drop-off points. Allow 20 minutes contingency for any county run beyond 60 minutes.",
+"faq_q": "How long to Brighton from Gatwick area?",
+"faq_a": "Usually 40-60 minutes via the A23, depending on traffic. In the summer and on race days allow 75-90 minutes. The A23 around Bolney and the Brighton bypass can queue badly, and drivers often check the A23 before leaving."
+}
+}
