@@ -40,6 +40,17 @@ def slugify(n):
     return None
 
 
+BADRX = re.compile(r'\+44\s?\d|£|\b0\d{3} ?\d{3} ?\d{4}')
+def clean(v):
+    if isinstance(v, dict): return {k: clean(x) for k, x in v.items()}
+    if isinstance(v, list):
+        out = [clean(x) for x in v]
+        return [x for x in out if x not in ('', [], None) and not (isinstance(x, list) and len(x) < 2 and v and isinstance(v[0], list))]
+    if isinstance(v, str) and BADRX.search(v):
+        return ' '.join(x for x in re.split(r'(?<=[.!?])\s+', v) if not BADRX.search(x))
+    return v
+
+
 AIRWORDS = ('airport', 'terminal')
 def design_sections(o, dd, po, pd, oslug='', h='h2', wrap=lambda s: s):
     e = H.escape
@@ -120,7 +131,7 @@ def main():
                 mp = re.match(r'(.+?)-to-(.+?)(?:-(?:airport-)?(?:taxi|taxis|transfer|transfers|cab|minicab))?$', base)
                 if not mp: continue
                 o, dd = (mp.group(1).replace('-', ' ').title(), mp.group(2).replace('-', ' ').title())
-            po, pd = PROF.get(slugify(o) or '', {}), PROF.get(slugify(dd) or '', {})
+            po, pd = clean(PROF.get(slugify(o) or '', {})), clean(PROF.get(slugify(dd) or '', {}))
             if not po and not pd: miss += 1; print('NOPROF', rel, o, '|', dd); continue
             hlt = SITE == 'hlt' and 'class="hd2"' in t
             out, faqs = design_sections(o, dd, po, pd, slugify(o) or '', wrap=hltwrap() if hlt else (lambda s: s))
