@@ -20,6 +20,9 @@ def head(h):
     h = re.sub(r'\s+in General Terms\b', '', h, flags=re.I)
     return h.strip()
 P = ' style="margin:0 0 1em"'
+# Policy: no short local runs (journeys of about 15 miles or more only).
+LOCALH = re.compile(r'short run|into banbury|banbury town|local destinations|into banbury and the villages|nights? out|pubs?\b|local events|school runs?|horton', re.I)
+LOCALP = re.compile(r'short (drive|run|hop|journey|trip|distance)|town centre|castle quay|banbury gateway|horton|\bpubs?\b|nights? out|school run|into banbury|into town|evening out|quiz night|village hall|local runs?|walking is not practical', re.I)
 tot = 0
 for f in sorted(glob.glob(f'{SRC}/*.json')):
     slug = os.path.basename(f)[:-5]
@@ -34,14 +37,15 @@ for f in sorted(glob.glob(f'{SRC}/*.json')):
     if MARK in h: print('already', slug); continue
     body = ''; words = 0
     for s in d['sections']:
-        ps = [clean(x) for x in s.get('p', [])]; ps = [x for x in ps if len(x.split()) >= 12]
+        if LOCALH.search(s['h']) and not re.search(r'airport|oxford|london|radcliffe', s['h'], re.I): continue
+        ps = [clean(x) for x in s.get('p', [])]; ps = [x for x in ps if len(x.split()) >= 12 and not LOCALP.search(x)]
         if not ps: continue
         words += sum(len(x.split()) for x in ps)
         body += f'<h3>{esc(head(s["h"]))}</h3>' + ''.join(f'<p{P}>{esc(x)}</p>' for x in ps)
     faqs = []
     for q in d.get('faqs', []):
         a = clean(q['a'])
-        if len(a.split()) >= 6 and not DROP.search(q['q']): faqs.append((q['q'].strip(), a))
+        if len(a.split()) >= 6 and not DROP.search(q['q']) and not LOCALP.search(q['q'] + ' ' + a): faqs.append((q['q'].strip(), a))
     m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
     name = re.sub(r'\s*[\u2014|–-].*$', '', txt(m.group(1))) if m else slug.replace('-', ' ').title()
     sec = f'{MARK}<section class="sec sec--white" id="localguide"><div class="wrap"><h2>{esc(name)}: local guide</h2>{body}</div></section>'
