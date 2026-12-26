@@ -1,0 +1,21 @@
+{
+"euston": "euston-station",
+"london-euston": "euston-station",
+"paddington": "paddington-station",
+"waterloo": "waterloo-station",
+"victoria": "victoria-station",
+"the-o2": "the-o2-arena",
+"staines": "staines-upon-thames",
+"sunbury": "sunbury-on-thames",
+"walton": "walton-on-thames",
+"richmond-upon-thames": "richmond",
+"wembley": "wembley-stadium",
+"london-southend-airport": "southend-airport",
+"king-s-cross": "kings-cross-station",
+"kings-cross-and-st-pancras": "kings-cross-station",
+"legoland-windsor-resort": "legoland-windsor",
+"hyde-park-bst-and-events": "hyde-park",
+"wimbledon-all-england-club": "wimbledon-tennis",
+"london-stadium": "london-stadium",
+"hammersmith-and-fulham": "hammersmith"
+}
