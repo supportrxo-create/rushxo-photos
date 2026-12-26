@@ -7,8 +7,8 @@
 import json, os, re, subprocess, shutil, sys, urllib.request
 APPLY='--apply' in sys.argv
 BK='/root/px/rxunredir1226'; os.makedirs(BK, exist_ok=True)
-plan=json.load(open('/root/px/rxbuild1226/plan.json'))
-keep=sorted(set(plan['built'])|set(plan['kept']))
+plan=json.load(open(sys.argv[sys.argv.index('--plan')+1] if '--plan' in sys.argv else '/root/px/rxbuild1226/plan.json'))
+keep=sorted(set(plan['built'])|set(plan.get('kept',[])))
 def origin(u):
     req=urllib.request.Request('http://127.0.0.1:8080'+u, headers={'Host':'rushxo.co.uk','User-Agent':'Mozilla/5.0'})
     try:
