@@ -6,10 +6,15 @@ for f in sorted(glob.glob('/root/px/prof/*.json')):
     t = open(f, encoding='utf-8', errors='replace').read().strip()
     t = re.sub(r'^```(?:json)?|```$', '', t, flags=re.M).strip()
     i, j = t.find('{'), t.rfind('}')
-    try:
-        d = json.loads(t[i:j + 1])
-    except Exception as ex:
-        print('BAD', f, ex); continue
+    t = t[i:j + 1]
+    d = None
+    for cand in (t, re.sub(r'"\]\}\}(,"[a-z0-9-]+":\{"overview")', r'"]]}\1', re.sub(r'"\]\}\}\}$', '"]]}}', t))):
+        try:
+            d = json.loads(cand); break
+        except Exception as ex:
+            err = ex
+    if d is None:
+        print('BAD', f, err); continue
     for k, v in d.items():
         if isinstance(v, dict) and v.get('overview'):
             out[k] = v
