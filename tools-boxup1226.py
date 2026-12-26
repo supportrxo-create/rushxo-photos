@@ -383,3 +383,119 @@ def main():
 
 if __name__ == '__main__':
     main()
+
+# ================= v2: axchips strip (deep-1224) and ATH ax-facts =================
+CHIP_RE = re.compile(r'<div class="axchips">((?:\s*<span>.*?</span>)+)\s*</div>', re.S)
+DETAIL = {
+ 'fixed': 'The price we quote is the price you pay &mdash; locked when you book, whatever the traffic does.',
+ 'track': 'We watch your flight and live traffic, and move your pickup to the real landing time.',
+ '24': 'Pre-book for any hour of any day &mdash; 3am flights and bank holidays included.',
+}
+def detail_for(t):
+    tl = t.lower()
+    if 'track' in tl: return DETAIL['track']
+    if '24' in tl or 'any time' in tl: return DETAIL['24']
+    return DETAIL['fixed']
+CHIPSTYLES = ['slant', 'round', 'line']
+def chips_html(key, S, titles, pic):
+    A, I = S['accent'], S['ink']
+    st = CHIPSTYLES[hval(key) % 3]
+    items = ''.join('<button type="button" class="ax2c"><b>%s</b><span>%s</span></button>'
+                    % (esc(t.upper()), detail_for(t)) for t in titles)
+    bg = ("background-image:linear-gradient(100deg,%s 45%%,rgba(0,0,0,.55)),url('%s');background-size:cover;background-position:center" % (I + 'f0' if len(I) == 7 else I, pic)) if pic else ('background:' + I)
+    skew = 'transform:skewX(-6deg);' if st == 'slant' else ''
+    unskew = 'transform:skewX(6deg);' if st == 'slant' else ''
+    radius = '999px' if st == 'round' else '10px'
+    line = ('border:0;border-bottom:4px solid %s;border-radius:0;background:transparent' % A) if st == 'line' else ''
+    return '''<div class="axchips axchips2" style="%s;border-radius:14px;padding:18px 16px;display:flex;flex-wrap:wrap;gap:12px;align-items:stretch">
+<style>.axchips2 .ax2c{font:inherit;color:#fff;text-align:left;cursor:pointer;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:%s;padding:12px 18px;flex:1 1 200px;min-width:180px;transition:transform .2s,background .2s;%s%s}
+.axchips2 .ax2c:hover{transform:translateY(-3px)%s;background:rgba(255,255,255,.22)}
+.axchips2 .ax2c>*{display:block;%s}
+.axchips2 .ax2c b{font-size:clamp(1.05rem,2.6vw,1.45rem);font-weight:900;letter-spacing:.02em;line-height:1.15}
+.axchips2 .ax2c span{font-size:.9rem;opacity:0;max-height:0;overflow:hidden;transition:all .3s ease;margin-top:0}
+.axchips2 .ax2c.on span,.axchips2 .ax2c:hover span{opacity:.95;max-height:80px;margin-top:6px}
+.axchips2 .ax2c b:after{content:'+';color:%s;margin-left:8px;font-weight:900}
+.axchips2 .ax2c.on b:after{content:'\\2212'}
+@media(prefers-reduced-motion:reduce){.axchips2 *{transition:none!important}}</style>%s
+<script>document.currentScript.closest('.axchips2').querySelectorAll('.ax2c').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('on')})});</script></div>''' % (
+        bg, radius, line, skew, (' skewX(-6deg)' if st == 'slant' else ''), unskew, A, items)
+
+AXSEC = re.compile(r'<section id="ax[0-9a-f]{6}" class="ax-facts">.*?</section>', re.S)
+def ax_html(S, sec, pic):
+    A, I = S['accent'], S['ink']
+    h2 = re.search(r'<h2>(.*?)</h2>', sec)
+    chips = re.findall(r'<b data-ax="(\d+)">0</b><span>(.*?)</span>', sec)
+    note = re.search(r'<p class="axnote">(.*?)</p>', sec, re.S)
+    dets = re.findall(r'<details><summary>(.*?)</summary><p>(.*?)</p></details>', sec, re.S)
+    rel = re.search(r'<h3>More routes like this</h3><div class="ax-rel">(.*?)</div>', sec, re.S)
+    sid = 'ax2' + hashlib.md5(sec[:80].encode()).hexdigest()[:6]
+    stat = ''.join('<div class="a2s"><b data-n="%s">0</b><span>%s</span></div>' % (n, esc(strip_tags(l))) for n, l in chips)
+    stat += '<div class="a2s"><b>24/7</b><span>pre-book any time</span></div>' if 'pre-book' in sec else ''
+    faqs = ''.join('<details><summary>%s</summary><p>%s</p></details>' % (q, a) for q, a in dets)
+    relh = ('<h3>More routes like this</h3><div class="a2rel">%s</div>' % rel[1]) if rel else ''
+    bg = ("background-image:linear-gradient(rgba(26,26,46,.78),rgba(26,26,46,.92)),url('%s');background-size:cover;background-position:center" % pic) if pic else ('background:' + I)
+    return '''<section id="%s" class="ax-facts ax-facts2" style="%s;color:#fff;padding:30px 16px;font-family:system-ui,Arial,sans-serif"><!--boxup1226--><style>
+#%s .a2w{max-width:960px;margin:0 auto}
+#%s h2{font-size:clamp(1.4rem,3.6vw,2.2rem);font-weight:900;text-transform:uppercase;margin:0 0 14px;border-left:6px solid %s;padding-left:12px}
+#%s .a2g{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:0 0 14px}
+#%s .a2s{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:14px 10px;text-align:center;transition:transform .2s}
+#%s .a2s:hover{transform:translateY(-4px);border-color:%s}
+#%s .a2s b{display:block;font-size:2.7rem;font-weight:900;color:%s;line-height:1}
+#%s .a2s span{font-size:.85rem;opacity:.9}
+#%s .a2note{background:rgba(230,126,34,.14);border-left:4px solid %s;border-radius:0 10px 10px 0;padding:12px 14px;margin:0 0 14px;font-size:1rem}
+#%s details{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:10px;margin:0 0 8px}
+#%s summary{cursor:pointer;font-weight:800;padding:12px 14px;list-style:none;position:relative}
+#%s summary:after{content:'+';position:absolute;right:14px;color:%s;font-weight:900}
+#%s details[open] summary:after{content:'\\2212'}
+#%s details p{margin:0;padding:0 14px 12px;opacity:.95}
+#%s h3{font-size:1.05rem;margin:16px 0 8px;text-transform:uppercase}
+#%s .a2rel{display:flex;flex-wrap:wrap;gap:8px}
+#%s .a2rel a{background:%s;color:#fff;text-decoration:none;font-size:.88rem;font-weight:700;padding:9px 15px;border-radius:999px;transition:background .2s}
+#%s .a2rel a:hover{background:#fff;color:%s}
+@media(prefers-reduced-motion:reduce){#%s *{transition:none!important}}
+</style><div class="a2w"><h2>%s</h2><div class="a2g">%s</div>
+%s%s%s</div>
+<script>(function(){var s=document.getElementById('%s');if(!s)return;var ns=s.querySelectorAll('[data-n]');function run(el){var t=+el.dataset.n,v=0,st=Math.max(1,Math.round(t/28));var iv=setInterval(function(){v+=st;if(v>=t){v=t;clearInterval(iv)}el.textContent=v},34)}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver'in window)){ns.forEach(function(e){e.textContent=e.dataset.n});return}
+var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){ns.forEach(run);o.disconnect()}})},{threshold:.3});o.observe(s)})();</script></section>''' % (
+        sid, bg, sid, sid, A, sid, sid, sid, A, sid, A, sid, sid, A, sid, sid, sid, A, sid, sid, sid, sid, sid, A, sid, I, sid,
+        (h2[1] if h2 else 'At a glance'), stat,
+        ('<p class="a2note">%s</p>' % note[1]) if note else '', faqs, relh, sid)
+
+def main2():
+    pools = {k: photos(S['root']) for k, S in SITES.items() if os.path.isdir(S['root'])}
+    nc = na = 0
+    for key, S in SITES.items():
+        if ONLY and key != ONLY: continue
+        if not os.path.isdir(S['root']): continue
+        pool = pools.get(key, [])
+        for p in glob.glob(S['root'] + '/**/*.html', recursive=True):
+            if '/px/' in p or '.bak' in p or 'backup' in p: continue
+            try: s = open(p, encoding='utf-8', errors='replace').read()
+            except OSError: continue
+            out, hit = s, False
+            if 'axchips' in out and 'axchips2' not in out:
+                m = CHIP_RE.search(out)
+                if m and '<b' not in m[1]:
+                    titles = [strip_tags(x) for x in re.findall(r'<span>(.*?)</span>', m[1], re.S)]
+                    if 1 < len(titles) <= 5:
+                        slug = os.path.relpath(p, S['root'])
+                        pic = pick(pool, slug, 1)
+                        out = out[:m.start()] + chips_html(key, S, titles, pic[0] if pic else '') + out[m.end():]
+                        hit = True; nc += 1
+            if key == 'ath' and 'ax-facts' in out and 'ax-facts2' not in out:
+                m = AXSEC.search(out)
+                if m:
+                    slug = os.path.relpath(p, S['root'])
+                    pic = pick(pool, 'ax' + slug, 1)
+                    out = out[:m.start()] + ax_html(S, m[0], pic[0] if pic else '') + out[m.end():]
+                    hit = True; na += 1
+            if hit and APPLY:
+                d = os.path.join(BK, key); os.makedirs(d, exist_ok=True)
+                b = os.path.join(d, hashlib.md5(p.encode()).hexdigest()[:10] + '-' + os.path.basename(p))
+                if not os.path.exists(b): shutil.copy2(p, b)
+                open(p, 'w', encoding='utf-8').write(out)
+            if hit and (nc + na) % 500 == 1: print(('APPLY ' if APPLY else 'DRY '), key, p.split('/')[-2:])
+    print('DONE2 chips=%d axfacts=%d' % (nc, na))
+
+if '--v2' in sys.argv: main2()
