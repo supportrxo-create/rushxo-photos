@@ -15,14 +15,8 @@ SITES = {
    exemplar='/docker/getlondontransfer/html/poplar-to-heathrow-taxi.html'),
  'hlt': dict(root='/docker/heathrowlicensedtaxis/html', flat=False,
    exemplar='/docker/heathrowlicensedtaxis/html/heathrow-taxi-prices/index.html'),
- 'lt247': dict(root='/docker/lutontaxi247/html', flat=False,
-   exemplar='/docker/lutontaxi247/html/24-hour-taxi-luton/index.html'),
- 'ltt': dict(root='/docker/lutontaxitransfers/html', flat=False,
-   exemplar='/docker/lutontaxitransfers/html/airports/index.html'),
- 'gat': dict(root='/docker/gatwick-airporttaxis/site', flat=False,
-   exemplar_candidates=['/docker/gatwick-airporttaxis/site/bromley-to-gatwick/index.html',
-                        '/docker/gatwick-airporttaxis/site/fleet.html',
-                        '/docker/gatwick-airporttaxis/site/index.html']),
+ # lt247 / ltt / gat have no breadcrumb in the shell (detector would hit the main
+ # nav's last item and corrupt the menu) -> no residue, nothing to fix there.
 }
 
 def crumb_block(head):
@@ -63,11 +57,13 @@ for site, S in SITES.items():
         if not m: continue
         label = '%s to %s' % (pretty(m.group(1)), pretty(m.group(2)))
         changed = False
+        pm = re.match(r'^([^A-Za-z]*)', L or '')
+        newL = (pm.group(1) if pm else '') + H.escape(label)
         if B and L and B in txt:
-            txt = txt.replace(B, B.replace(L, H.escape(label)), 1); changed = True
+            txt = txt.replace(B, B.replace(L, newL), 1); changed = True
         elif L and ('>%s<' % L) in txt.split(RSK)[0]:
             pre, post = txt.split(RSK, 1)
-            pre = pre.replace('>%s<' % L, '>%s<' % H.escape(label))
+            pre = pre.replace('>%s<' % L, '>%s<' % newL)
             txt = pre + RSK + post; changed = True
         if changed:
             if APPLY: open(f, 'w', encoding='utf-8').write(txt)
