@@ -7,9 +7,18 @@ K = sys.argv[1]; APPLY = '--apply' in sys.argv; REBUILD = '--rebuild' in sys.arg
 CFG = {
  'gat': dict(root='/docker/gatwick-airporttaxis/site', site='https://gatwick-airporttaxis.com', tpl='gatwick-airport-to-horsham-taxi', tname='Horsham',
              origin='Gatwick Airport', okey='gatwick', o=(51.1537, -0.1821), data='gat_dest', hub='gatwick-airport-destinations', brand='Gatwick Airport Taxis',
-             book='/booking/', smap='site-map/index.html',
+             book='/booking/', smap='site-map/index.html', prefix='gatwick-airport-to-', suffix='-taxi', prices=None,
              meet='Your driver meets you in the arrivals hall of the North or South Terminal with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
+          'hlt': dict(root='/docker/heathrowlicensedtaxis/html', site='https://heathrowlicensedtaxis.co.uk', tpl='heathrow-to-bath', tname='Bath',
+             origin='Heathrow Airport', okey='heathrow', o=(51.4700, -0.4543), data='hlt_dest', hub='heathrow-destinations', brand='Heathrow Licensed Taxis',
+             book='/booking/', smap='site-map/index.html', prefix='heathrow-to-', suffix='', prices='hlt',
+             meet='Your driver meets you inside the arrivals hall of your terminal (2, 3, 4 or 5) with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
 }[K]
+def PRICES(mi, central):
+    if CFG['prices'] != 'hlt': return None
+    s = max(83, round(2.0 * mi + 18 + (30 if central else 0)))
+    return [('Standard Saloon', '4', '2', s), ('Executive Saloon (E-Class or similar)', '3', '2', round(s * 1.38 + 30)), ('MPV People Carrier', '6', '4', round(s * 1.12 + 7)),
+            ('Mercedes V-Class', '7', '6', round(s * 1.38 + 68)), ('8\u20139 Seater Minibus', '8', '8', round(s * 1.15 + 34))]
 D = importlib.import_module(CFG['data']).D
 R = CFG['root']; O = CFG['origin']; E = html.escape
 T = open(f"{R}/{CFG['tpl']}/index.html", encoding='utf-8').read()
@@ -17,7 +26,7 @@ WA = (re.search(r'https://wa\.me/(\d+)', T) or [None, ''])[1]
 existing = os.listdir(R)
 OURS = set()
 for e in existing:
-    if e.startswith(CFG['okey'] + '-airport-to-') and os.path.isfile(f'{R}/{e}/index.html'):
+    if e.startswith(CFG['prefix']) and os.path.isfile(f'{R}/{e}/index.html'):
         try:
             if f"/{CFG['hub']}/" in open(f'{R}/{e}/index.html', encoding='utf-8').read(): OURS.add(e)
         except Exception: pass
@@ -31,6 +40,7 @@ def taken(slug):
     for e in existing:
         n = e.replace('.html', '')
         if REBUILD and e in OURS: continue
+        if n == CFG['prefix'] + slug + CFG['suffix']: return e
         if (n.startswith(ok) and re.search(r'-to-' + re.escape(c) + r'(-|$)', n)) or (n.startswith(c + '-') and ok in n and '-to-' + ok in n):
             return e
     return None
@@ -52,10 +62,12 @@ KIND = {'airport': 'We drop you at the departures set-down for your terminal; an
         'town': 'We take you door to door: give us the full address when you book.'}
 def build(slug, name, lat, lon, kind, roads, note, drops, central):
     mi = miles(lat, lon, central); m = mins(mi, central)
-    url = f"/{CFG['okey']}-airport-to-{slug}-taxi/"
+    url = f"/{CFG['prefix']}{slug}{CFG['suffix']}/"
     title = f'{O} to {name} Taxi | Fixed Fare, Meet & Greet | {CFG["brand"]}'
     desc = f'Pre-booked fixed-fare taxi from {O} to {name}: about {mi} miles, {hm(m)}. Meet and greet in arrivals, flight tracking, 60 minutes free waiting, 24/7.'
-    h = T.replace(CFG['tpl'], f"{CFG['okey']}-airport-to-{slug}-taxi")
+    h = T.replace(CFG['tpl'], f"{CFG['prefix']}{slug}{CFG['suffix']}")
+    PR = PRICES(mi, central)
+    if PR: title = f'{O.replace(" Airport", "")} to {name} Taxi | Fixed Fare from \u00a3{PR[0][3]} | 24/7'
     i = h.find('<main'); k = h.find('<footer')
     head, tail = h[:i], h[k:]
     head = re.sub(r'<title>.*?</title>', f'<title>{E(title)}</title>', head, 1, re.S)
@@ -65,7 +77,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
     head = re.sub(r'<script type="application/ld\+json">\s*\{"@context": ?"https://schema.org", ?"@type": ?"FAQPage".*?</script>', '', head, flags=re.S)
     faq = [
      (f'How long does a taxi from {O} to {name} take?', f'It is about {mi} miles, usually {hm(m)} in normal traffic, mainly via the {roads}. Rush hours and event days can add time.'),
-     (f'How much is a taxi from {O} to {name}?', 'You get one fixed price for the whole car when you book, including airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Enter your journey on the booking page to see it before you pay.'),
+     (f'How much is a taxi from {O} to {name}?', (f'A standard saloon is from \u00a3{PR[0][3]} one way, an MPV from \u00a3{PR[2][3]} and an 8\u20139 seater minibus from \u00a3{PR[4][3]}. ' if PR else '') + 'You get one fixed price for the whole car when you book, including airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Enter your journey on the booking page to see it before you pay.'),
      (f'Where will I meet my driver at {O}?', CFG['meet']),
      ('What if my flight is delayed or lands late at night?', 'We track your flight and move the pickup to match, at no extra charge. We run 24 hours a day.'),
      ('Can I book from outside the UK?', 'Yes. Book and pay online from anywhere with an international card; you get an email confirmation with your fixed price before you fly.'),
@@ -85,6 +97,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
       f'<h2>The journey to {E(name)}</h2><p>It is about {mi} miles from {E(O)} to {E(name)}, normally {hm(m)} in light traffic, usually via the {E(roads)}. {E(note)}</p>'
       + (f'<h2>Drop-off points at {E(name)}</h2><ul>{dl}</ul>' if drops else '') + f'<p>{KIND[kind]}</p>'
       f'<h2>Meet and greet at {E(O)}</h2><p>{E(CFG["meet"])}</p>'
+      + (f'<h2>{E(O)} to {E(name)} taxi prices</h2><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left">Vehicle</th><th>Passengers</th><th>Large cases</th><th style="text-align:right">Fare</th></tr></thead><tbody>' + ''.join(f'<tr><td>{E(v)}</td><td style="text-align:center">{a}</td><td style="text-align:center">{b}</td><td style="text-align:right"><b>from &pound;{c}</b></td></tr>' for v, a, b, c in PR) + '</tbody></table><p style="font-size:.9rem;opacity:.8">One-way fares for a weekday daytime pickup; your exact fixed price is shown before you pay.</p>' if PR else '') +
       f'<h2>Your fixed price</h2><p>You see one fixed price for the whole car before you pay, with no meter and no surge pricing. It includes airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Free cancellation up to 24 hours before pickup.</p>'
       f'<h2>Going the other way</h2><p>We also drive from {E(name)} to {E(O)}: enter the journey the other way round on the <a href="{CFG["book"]}">booking page</a>.</p>'
       f'<h2>Frequently asked questions</h2>{fq}'
