@@ -36,11 +36,16 @@ for site, root, flat, restore in JOBS:
         if not m: continue
         label = H.escape('%s to %s' % (pretty(m.group(1)), pretty(m.group(2))))
         shell, rest = txt.split(RSK, 1)
-        tgt = '>%s<' % label
-        if tgt not in shell:
-            miss += 1; continue
-        rep = ('>/ %s<' % label) if restore == 'sep' else ('>%s<' % restore)
-        shell = shell.replace(tgt, rep, 1)
+        if restore == 'sep':
+            pat = re.compile(r'>(\s*)' + re.escape(label) + r'(\s*)<')
+            if not pat.search(shell):
+                miss += 1; continue
+            shell = pat.sub(lambda mm: '>%s/ %s%s<' % (mm.group(1), label, mm.group(2)), shell, count=1)
+        else:
+            tgt = '>%s<' % label
+            if tgt not in shell:
+                miss += 1; continue
+            shell = shell.replace(tgt, '>%s<' % restore, 1)
         if APPLY:
             open(f, 'w', encoding='utf-8').write(shell + RSK + rest)
         fixed += 1
