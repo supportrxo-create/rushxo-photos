@@ -2130,5 +2130,41 @@
 "For one person travelling light from near Victoria, London Bridge or Farringdon, the train usually costs less than either car. We would rather you knew that before you book."
 ]
 ]
+},
+"brighton-to-heathrow-taxi": {
+"I": "Brighton to Heathrow is really two journeys joined together. The first is the easy A23 and M23 over the Downs, past Gatwick. The second is the south-west corner of the M25, which can take as long again for half the distance. People do it for long-haul flights and for airlines that do not use Gatwick.",
+"R": "The car passes the A27 at Patcham, Pease Pottage and Gatwick, and joins the M25 at Junction 7. It then runs clockwise by Reigate, Leatherhead, the A3 at Junction 10 and the M3 at Junction 12 to Junction 14 or 15. Reigate Hill and the A3 junction are the regular queues from 6.45am. When the M25 is badly blocked, the A24 from Horsham to Leatherhead cuts off one corner of it.",
+"P": [
+[
+"Marina and Kemptown",
+"on the east side, so the car crosses the city or goes up by the racecourse to the A27"
+],
+[
+"Brighton station area",
+"steep streets on every side, so agree which exit to use"
+],
+[
+"Hove and Portslade",
+"by Hangleton to the A27, which avoids the centre altogether"
+],
+[
+"University of Sussex and Falmer",
+"directly on the A27, and a quick start with student luggage"
+]
+],
+"Q": [
+[
+"Is there a coach from Brighton to Heathrow?",
+"Yes, National Express runs from Pool Valley, usually by way of Gatwick. It is direct and good value for one or two people. A car is quicker and starts from your own door."
+],
+[
+"How early for an 11am long-haul flight?",
+"At about 5.30am. That puts you on the M25 before the worst of the morning, and at the terminal three hours ahead."
+],
+[
+"Should I stay near the airport the night before?",
+"For a departure before 8am it is worth considering. The drive itself is reliable at 3am, but some people prefer the sleep."
+]
+]
 }
 }
