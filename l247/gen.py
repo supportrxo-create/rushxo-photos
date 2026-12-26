@@ -45,6 +45,7 @@ KIND_DROP = {
 def build(slug, name, lat, lon, kind, roads, note, drops, central):
     mi = miles(lat, lon, central); m = mins(mi, central); f = fares(mi, central); s = f['Saloon']
     url = f'/luton-airport-to-{slug}-taxi/'; E = html.escape
+    img = 'london.webp' if central else ('birmingham.webp' if 'birmingham' in slug else 'departures.webp' if kind == 'airport' else 'hero.webp')
     title = f'Luton Airport to {name} Taxi | Fixed Price from \u00a3{s} | Luton Taxi 247'
     desc = f'Fixed-price taxi from Luton Airport to {name}: about {mi} miles, {hm(m)}. Saloon from \u00a3{s}, MPV from \u00a3{f["MPV"]}. Meet and greet, flight tracking, 24/7.'
     h = T.replace('luton-airport-to-reading-taxi', f'luton-airport-to-{slug}-taxi')
@@ -58,6 +59,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
     # JSON-LD: drop template FAQ, rebuild Service + Breadcrumb names
     head = re.sub(r'<script type="application/ld\+json">\{"@context": ?"https://schema.org", ?"@type": ?"FAQPage".*?</script>', '', head, flags=re.S)
     tail = re.sub(r'<script type="application/ld\+json">\{"@context": ?"https://schema.org", ?"@type": ?"FAQPage".*?</script>', '', tail, flags=re.S)
+    tail = re.sub(r'<!--enrich1225-->\s*<section\b.*?</section>', '', tail, 1, re.S)
     tail = tail.replace('Reading', name)
     faq = [
      (f'How much is a taxi from Luton Airport to {name}?', f'A saloon costs from \u00a3{s} one way, an MPV from \u00a3{f["MPV"]} and a nine-seater (8 passengers plus driver) from \u00a3{f["9-Seater"]}. The price is fixed when you book and includes the airport charge' + (' and the Congestion Charge where it applies.' if central else '.')),
@@ -76,7 +78,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
     main = (f'<main id="top"><section class="page-hero band hasph" data-mark="LTN"><div class="wrap"><div class="ptxt"><div class="crumbs"><a href="/">Home</a> / <a href="/luton-airport-destinations/">Luton Airport destinations</a> / Luton Airport to {E(name)} taxi</div>'
       f'<h1>Luton Airport to {E(name)} taxi</h1><p class="lead">A fixed-price taxi from Luton Airport to {E(name)}, from \u00a3{s} one way. Your driver meets you in arrivals and tracks your flight.</p>'
       f'<div class="cta-row"><a class="btn btn-gold" href="{book}">Get my fixed price</a></div></div>'
-      f'<div class="hph"><img loading="lazy" src="/assets/img/london.webp" alt="Luton Airport to {E(name)} taxi" fetchpriority="high"><span class="hbadge">Luton Airport \u2192 {E(name)}</span></div></div></section>'
+      f'<div class="hph"><img loading="lazy" src="/assets/img/{img}" alt="Luton Airport to {E(name)} taxi" fetchpriority="high"><span class="hbadge">Luton Airport \u2192 {E(name)}</span></div></div></section>'
       f'<section class="s band"><div class="wrap"><div class="facts"><div><b>\u00a3{s}</b><span>Saloon, one way</span></div><div><b>\u00a3{f["9-Seater"]}</b><span>9-Seater (8 passengers + driver), one way</span></div><div><b>{mi} mi</b><span>Road distance</span></div><div><b>~{hm(m)}</b><span>Typical journey time</span></div></div>'
       f'<div class="two"><div class="prose"><h2>The journey to {E(name)}</h2><p>It is about {mi} miles from the terminal to {E(name)}, normally {hm(m)} in light traffic, usually via the {E(roads)}. {E(note)}</p>'
       + (f'<h2>Drop-off points at {E(name)}</h2><ul>{dl}</ul>' if drops else '') +
