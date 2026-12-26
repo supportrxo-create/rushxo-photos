@@ -21,7 +21,9 @@ for d in sorted(os.listdir(ROOT)):
     origin = d.split('-to-')[0]
     url = f'/{d}/'
     crumbs = [('Home', '/'), ('Gatwick-area routes', '/gatwick-area-taxis/')]
-    if origin in hubs: crumbs.append((f'Taxis from {txt(H.escape(origin.replace("-", " ").title()))}', f'/{hubs[origin]}/'))
+    dest = re.sub(r'-(taxis?|transfers?|cabs?)$', '', d.split('-to-', 1)[1])
+    town = origin if origin in hubs else dest if dest in hubs else None
+    if town: crumbs.append((f'Taxis from {town.replace("-", " ").title()}', f'/{hubs[town]}/'))
     crumbs.append((name, url))
     # hero label
     h = re.sub(r'(<span class="tag">)[^<]*(</span>)', lambda mo: mo.group(1) + H.escape(route) + mo.group(2), h, count=1)
