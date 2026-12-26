@@ -1,0 +1,354 @@
+{
+"luton": {
+"blurb": "Luton taxi work is dominated by London Luton Airport, five minutes from the town centre via the A505 and Airport Way, plus runs down the M1 to London and Milton Keynes. Town-centre pickups cover Luton station and the Mall, with Kenilworth Road busy on match days. Locals book early-morning airport transfers, hospital runs to the Luton and Dunstable, and station drops for Thameslink services. The A505 and A6 are the main arteries, with the M1 J10 and J11 junctions the usual pinch points.",
+"tip": "Confirm airline and terminal before leaving, and use the designated airport drop-off zone rather than the approach road."
+},
+"dunstable": {
+"blurb": "Dunstable sits on the A505 with the M1 J11 and J11a close by, making it a quick launch point for Luton Airport and longer M1 runs south to London and north to Milton Keynes. The Quadrant shopping area and Dunstable station are the local pickups, with the Chilterns and Whipsnade Zoo popular leisure runs. Locals book airport transfers, hospital trips to Luton and Dunstable, and station drops for Thameslink. The A5 and A505 junction is the main bottleneck at peak times.",
+"tip": "Agree a pickup point away from the A505 junction if you are travelling in the morning peak."
+},
+"harpenden": {
+"blurb": "Harpenden is an affluent commuter town with a busy Thameslink station on the B653, sending locals to St Pancras and Luton Airport Parkway. The A1081 and A505 link to Luton Airport in 15 to 25 minutes, while the M1 J9 and J10 serve longer runs to London, St Albans and Hemel Hempstead. Locals book station transfers, airport runs and school and golf club trips. Harpenden's high street and station forecourt get congested at commuter peaks.",
+"tip": "Use the marked station drop-off bay rather than the high street, which is congested at commuter times."
+},
+"hitchin": {
+"blurb": "Hitchin's station on the A505 gives fast Thameslink services to London, and the A1(M) J8 and A602 link to Stevenage, Letchworth and Luton. Airport runs to Luton take around 25 minutes, with Stansted and Heathrow booked for longer trips. Locals book station transfers, airport runs and hospital trips to Lister in Stevenage. Hitchin town centre's one-way system and the A505 roundabouts slow things at peak, especially on market days.",
+"tip": "Wait at the station side road off the A505, as the forecourt fills quickly at commuter peaks."
+},
+"letchworth": {
+"blurb": "Letchworth, the garden city, sits on the A505 and A1(M) J9, with a station offering direct trains to London and Cambridge. Airport runs to Luton take around 25 minutes and Stansted around 40, while the A1(M) serves Stevenage, Hitchin and London. Locals book station transfers, airport runs and trips to Lister Hospital. The A505 and A1(M) junction is the main pinch point, and the town's wide boulevards make pickups easy compared with older towns.",
+"tip": "Use the station forecourt or the Broadway side streets, which are quieter than the A505 at peak."
+},
+"stevenage": {
+"blurb": "Stevenage is a fast-growing commuter town on the A1(M) J7 and J8, with direct trains to London and Cambridge and Lister Hospital a major local destination. Airport runs to Luton take around 25 minutes, Stansted around 35 and Heathrow around an hour. Locals book hospital trips, station transfers and airport runs. The A1(M) and A602 are the main routes, with the town centre's one-way gyratory and the station forecourt busy at commuter peaks.",
+"tip": "Agree a pickup point at the station's side entrance or the nearby leisure park to avoid gyratory congestion."
+},
+"welwyn-garden-city": {
+"blurb": "Welwyn Garden City sits on the A1(M) J4 and A6129, with fast trains to London and a busy town centre. Airport runs to Luton take around 30 minutes, Stansted around 40 and Heathrow around an hour. Locals book station transfers, airport runs and trips to the QEII Hospital. The A1(M) and A414 are the main routes, with the town centre's one-way system and the station approach congested at peak. The Howard Centre and Campus West are common local pickups.",
+"tip": "Use the station's dedicated drop-off or the Campus West car park rather than the town centre one-way loop."
+},
+"hemel-hempstead": {
+"blurb": "Hemel Hempstead sits on the A41 and M1 J8, with fast trains to London and Luton Airport around 25 minutes away. The A41 and A414 serve St Albans, Watford and Berkhamsted, while the M1 handles longer runs. Locals book airport transfers, station drops and hospital trips to Hemel Hempstead Hospital and Watford General. The A414 and the Plough Roundabout are the main bottlenecks, and the town centre's one-way system slows pickups at peak.",
+"tip": "Agree a pickup away from the Plough Roundabout, which queues badly in the morning and evening peaks."
+},
+"leighton-buzzard": {
+"blurb": "Leighton Buzzard sits on the A505 and A4012, with fast trains to London and Milton Keynes a short run up the A4146. Airport runs to Luton take around 30 minutes, with Heathrow and Stansted booked for longer trips. Locals book station transfers, airport runs and trips to Milton Keynes Hospital. The A505 and the town centre's one-way system are the main pinch points, while the station forecourt is small and busy at commuter peaks.",
+"tip": "Use the station's marked bays rather than the A505, which is congested at commuter times."
+},
+"ampthill": {
+"blurb": "Ampthill is a small market town off the A507 and A418, with Flitwick station a few minutes away for Thameslink services to London. Airport runs to Luton take around 30 minutes, with Milton Keynes and Bedford common local trips. Locals book station transfers, airport runs and trips to Bedford Hospital. The A507 and A418 are the main routes, and Ampthill's narrow streets and parked cars make pickups best agreed at a named point rather than a casual kerbside stop.",
+"tip": "Agree a named pickup point on the A418 or near the town centre car park, as the side streets are narrow."
+},
+"flitwick": {
+"blurb": "Flitwick sits on the A507 and A5120, with a busy Thameslink station sending locals to London and Bedford. Airport runs to Luton take around 25 to 30 minutes, and Milton Keynes is a short M1 run. Locals book station transfers, airport runs and hospital trips to Bedford. The A507 and the station approach are the main pinch points, and the town centre's level crossing and one-way system slow pickups at peak.",
+"tip": "Use the station side road rather than the A507, which queues at the level crossing in peak hours."
+},
+"berkhamsted": {
+"blurb": "Berkhamsted is an affluent commuter town on the A41 and A4251, with fast trains to London and the Chilterns on its doorstep. Airport runs to Luton take around 35 minutes, Heathrow around 45 and Stansted around an hour. Locals book station transfers, airport runs and trips to Hemel Hempstead and Watford hospitals. The A41 bypass and the high street's one-way system are the main routes, with the station forecourt busy at commuter peaks.",
+"tip": "Use the station's marked bays or the nearby side streets, as the high street is congested at commuter times."
+},
+"hatfield": {
+"blurb": "Hatfield sits on the A1(M) J3 and J4, with fast trains to London and the University of Hertfordshire a major local destination. Airport runs to Luton take around 25 minutes, Stansted around 35 and Heathrow around an hour. Locals book station transfers, airport runs and university and hospital trips. The A1(M) and A414 are the main routes, with the town centre's one-way system and the Galleria retail park busy at peak.",
+"tip": "Agree a pickup at the station's side entrance or the Galleria, which are easier than the town centre loop."
+},
+"potters-bar": {
+"blurb": "Potters Bar sits on the A1000 and M25 J24, with fast trains to London and easy access to the A1(M) and M11. Airport runs to Luton take around 40 minutes, Stansted around 35 and Heathrow around an hour. Locals book station transfers, airport runs and trips to Barnet and Enfield hospitals. The M25 J24 and the A1000 are the main pinch points, and the station forecourt is small and busy at commuter peaks.",
+"tip": "Use the station's marked bays rather than the A1000, which queues badly in the morning peak."
+},
+"watford": {
+"blurb": "Watford is a major transport hub on the M1 J5 and J6, with fast trains to London and Watford General Hospital a key local destination. Airport runs to Luton take around 30 minutes, Heathrow around 40 and Stansted around an hour. Locals book station transfers, airport runs and hospital trips, plus match-day runs to Vicarage Road. The A41, A411 and M1 are the main routes, with the town centre's one-way system and the ring road congested at peak.",
+"tip": "Agree a pickup away from the ring road and Vicarage Road on match days, when closures slow access."
+},
+"bushey": {
+"blurb": "Bushey sits on the A411 and A41, with fast trains to London and easy access to Watford, Hemel Hempstead and the M1. Airport runs to Luton take around 35 minutes, Heathrow around 40 and Stansted around an hour. Locals book station transfers, airport runs and hospital trips to Watford General. The A411 and A41 are the main routes, with Bushey's narrow high street and the station approach congested at commuter peaks.",
+"tip": "Use the station side road or the A411 rather than the high street, which is narrow and congested at peak."
+},
+"bedford": {
+"blurb": "Bedford sits on the A6 and A421, with fast trains to London and the A1(M) and M1 within easy reach. Airport runs to Luton take around 35 minutes, Stansted around an hour and Heathrow around 80 minutes. Locals book station transfers, airport runs and hospital trips to Bedford Hospital. The A421 and the town centre's one-way system are the main pinch points, while the station forecourt is busy at commuter peaks.",
+"tip": "Use the station's marked bays or the nearby side streets, as the A6 approach queues at peak."
+},
+"st-albans": {
+"blurb": "St Albans is an affluent commuter city on the A1(M) J21a and A414, with fast trains to London and Luton Airport around 25 minutes away. The A414 and A1081 serve Hemel Hempstead, Hatfield and Watford, while the M25 handles longer runs. Locals book station transfers, airport runs and trips to St Albans City Hospital. The A414 and the city centre's one-way system are the main bottlenecks, with the station forecourt busy at commuter peaks.",
+"tip": "Use the station's marked bays or the nearby side streets, as the A414 and city centre queue at peak."
+},
+"crawley": {
+"blurb": "Crawley is the town at Gatwick's door, with the airport ten minutes away via the A23 and Airport Way and Three Bridges station serving Thameslink and Southern. Locals book early-morning Gatwick transfers, London runs up the M23, and hospital trips to East Surrey in Redhill. The A23, A2220 and M23 J10 are the main routes, with Manor Royal business park and the town centre ring road busy at peak. County Mall and Crawley station are regular pickups.",
+"tip": "Confirm terminal before leaving and use the designated airport drop-off zone rather than circling Airport Way."
+},
+"horley": {
+"blurb": "Horley is the closest town to Gatwick, five to ten minutes from the terminals via the A23, with its own station on the Brighton main line. Locals book Gatwick transfers constantly, plus London runs up the M23 and trips to East Surrey Hospital. The A23 through Horley and the Massetts Road area are the main pinch points, and the station forecourt is small and busy at commuter peaks. Victoria Road and the high street are common local pickups.",
+"tip": "Use the station side road or a named high street point, as the A23 through Horley queues at peak."
+},
+"redhill": {
+"blurb": "Redhill sits on the A23 and A25, with fast trains to London and Gatwick ten to fifteen minutes north up the A23. East Surrey Hospital is a major local destination, and the M25 J8 at Merstham serves longer runs. Locals book Gatwick transfers, London station drops and hospital trips. The A23 and A25 junction and Redhill's one-way system are the main bottlenecks, with the station forecourt busy at commuter peaks.",
+"tip": "Agree a pickup at the station's marked bays rather than the A23, which queues at the A25 junction."
+},
+"reigate": {
+"blurb": "Reigate sits on the A217 and A25, with fast trains to London and Gatwick fifteen to twenty minutes north via the A23. The M25 J8 at Merstham and the A217 serve Surrey and London runs, while East Surrey Hospital is a short run. Locals book Gatwick transfers, station drops and school and golf club trips. Reigate's narrow high street and the one-way system are the main pinch points, with Bell Street busy at peak.",
+"tip": "Use the high street's marked bays or a named side street, as Reigate's one-way system congests quickly."
+},
+"east-grinstead": {
+"blurb": "East Grinstead sits on the A22 and A264, with trains to London and Gatwick twenty to thirty minutes north via the A22 and A23. The M23 J10 and A264 serve Crawley and Horsham, while East Grinstead's Bluebell Railway and Queen Victoria Hospital are local destinations. Locals book Gatwick transfers, station drops and hospital trips. The A22 through the town and the station approach are the main pinch points, with the high street busy at peak.",
+"tip": "Use the station's marked bays or a named high street point, as the A22 through town queues at peak."
+},
+"haywards-heath": {
+"blurb": "Haywards Heath sits on the A272 and A273, with fast trains to London and Gatwick twenty to twenty-five minutes north via the A23. The A272 serves Burgess Hill and Uckfield, while the Princess Royal Hospital is a major local destination. Locals book Gatwick transfers, London station drops and hospital trips. The A272 and the town centre's one-way system are the main bottlenecks, with the station forecourt busy at commuter peaks.",
+"tip": "Use the station's marked bays rather than the A272, which queues at the town centre junctions."
+},
+"horsham": {
+"blurb": "Horsham sits on the A24 and A264, with trains to London and Gatwick twenty to thirty minutes north via the A264 and A23. The A24 and A281 serve Dorking, Crawley and Brighton, while Horsham Hospital and the town centre are local destinations. Locals book Gatwick transfers, station drops and school and race-day trips. The A24 bypass and the town centre's one-way system are the main pinch points, with the station approach busy at peak.",
+"tip": "Agree a pickup at the station's marked bays or the A24 bypass, which are easier than the town centre loop."
+},
+"dorking": {
+"blurb": "Dorking sits on the A24 and A25, with trains to London and Gatwick twenty-five to thirty minutes north-east via the A24 and A217. The A25 serves Reigate and Guildford, while Dorking's narrow high street and stations are local pickups. Locals book Gatwick transfers, station drops and leisure trips to Box Hill and Denbies. The A24 and A25 junction and Dorking's one-way system are the main bottlenecks, with the high street congested at peak.",
+"tip": "Use the station's marked bays or a named side street, as Dorking's high street is narrow and congested."
+},
+"oxted": {
+"blurb": "Oxted sits on the A25 and A22, with fast trains to London and Gatwick twenty to twenty-five minutes west via the A25 and A22. The M25 J6 at Godstone serves longer runs, while Oxted's high street and station are local pickups. Locals book Gatwick transfers, station drops and school and golf club trips. The A25 through Oxted and the one-way system are the main pinch points, with the station approach busy at commuter peaks.",
+"tip": "Use the station's marked bays or a named high street point, as the A25 through Oxted queues at peak."
+},
+"caterham": {
+"blurb": "Caterham sits on the A22 and A23, with trains to London and Gatwick twenty to thirty minutes south via the A22 and M23. The M25 J6 at Godstone serves longer runs, while Caterham's high street and station are local pickups. Locals book Gatwick transfers, station drops and trips to East Surrey Hospital. The A22 through Caterham and the one-way system are the main pinch points, with the high street busy at peak.",
+"tip": "Use the station's marked bays or a named side street, as the A22 through Caterham congests quickly."
+},
+"godstone": {
+"blurb": "Godstone sits on the A22 and A25, with the M25 J6 close by and Gatwick twenty minutes south via the A22 and M23. The village's narrow high street and the A22 are local pickups, with Oxted and Redhill common short runs. Locals book Gatwick transfers, station drops to Oxted and Redhill, and school trips. The A22 and M25 J6 roundabout are the main pinch points, with the village high street slow at peak.",
+"tip": "Agree a pickup on the A22 or at the village green rather than the narrow high street."
+},
+"lingfield": {
+"blurb": "Lingfield sits on the A22 and B2028, with trains to London and Gatwick fifteen to twenty minutes north-west via the A22 and A23. Lingfield Park racecourse is a major local destination, and East Grinstead and Oxted are common short runs. Locals book Gatwick transfers, station drops and race-day trips. The A22 through the village and the racecourse approach are the main pinch points, with the station forecourt small and busy.",
+"tip": "On race days use the racecourse's designated drop-off rather than the A22, which queues badly."
+},
+"burgess-hill": {
+"blurb": "Burgess Hill sits on the A273 and A2300, with fast trains to London and Gatwick twenty minutes north via the A23. The A2300 links to the A23 and Brighton, while Burgess Hill's station and town centre are local pickups. Locals book Gatwick transfers, station drops and hospital trips to Haywards Heath. The A273 and the town centre's one-way system are the main pinch points, with the station approach busy at commuter peaks.",
+"tip": "Use the station's marked bays rather than the A273, which queues at the town centre junctions."
+},
+"copthorne": {
+"blurb": "Copthorne sits on the A2220 and A264, with the M23 J10 close by and Gatwick five to ten minutes north. The village is a hotel cluster, so early-morning airport transfers and crew runs are the staple, alongside Crawley and East Grinstead short trips. Locals book Gatwick transfers, hotel pickups and station drops to Three Bridges and Horley. The A2220 and M23 J10 roundabout are the main pinch points, with Copthorne Bank busy at peak.",
+"tip": "Agree a pickup at the hotel entrance or the village green, as Copthorne Bank is narrow and busy at peak."
+},
+"acton": {
+"blurb": "Acton sits on the A40 Western Avenue and A4020, with the A406 North Circular close by and fast Piccadilly and Central line trains from Acton Town and North Acton. Heathrow is twenty to thirty minutes west via the A40 and M4, while central London is twenty-five to forty via the A40 and A4. Locals book Heathrow transfers, station drops and Westfield shopping trips. The A40 Gypsy Corner and A406 Acton junctions are the main pinch points, with the high street busy at peak.",
+"tip": "Agree a pickup on a side street off the A4020 rather than the high street, which is bus-lane heavy."
+},
+"barking-and-dagenham": {
+"blurb": "Barking and Dagenham sits on the A13 and A406, with the District and Hammersmith and City lines serving Barking and fast c2c trains to Fenchurch Street. London City Airport is fifteen to twenty-five minutes west via the A13, Stansted forty-five to sixty via the A406 and M11, and Heathrow around an hour. Locals book City Airport transfers, station drops and school runs. The A13 and the A406 Barking junction are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A124, as the A13 and town centre queue at peak."
+},
+"barnes": {
+"blurb": "Barnes sits on the A306 and A205, with trains to Waterloo and easy access to the A3 and M4. Heathrow is twenty-five to thirty-five minutes west via the A205 and M4, while central London is twenty-five to forty via the A316 and A4. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A205 South Circular at Barnes and the level crossing near Barnes Bridge are the main pinch points, with the high street narrow and busy.",
+"tip": "Use the station side road rather than the high street, which is narrow and slow at commuter peaks."
+},
+"barnet": {
+"blurb": "Barnet sits on the A1000 and A41, with the M1 J4 close by and Northern line trains to central London. Heathrow is forty-five to sixty minutes south-west via the M1, M25 and M4, Luton thirty-five to fifty north via the M1, and Stansted forty-five to sixty via the M25 and M11. Locals book airport transfers, station drops and hospital trips to Barnet and Chase Farm. The A1000 and A41 are the main pinch points, with the town centre busy at peak.",
+"tip": "Agree a pickup at the station's marked bays or a side street off the A1000, which queues at peak."
+},
+"bexley": {
+"blurb": "Bexley sits on the A2 and A223, with trains to London Bridge and easy access to the M25 J2 and Dartford Crossing. London City Airport is twenty to thirty minutes west via the A2, Gatwick forty to fifty-five via the M25, and Heathrow around an hour. Locals book City and Gatwick transfers, station drops and school runs. The A2 and Bexley's one-way system are the main pinch points, with the high street busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A223, as the A2 and high street queue at peak."
+},
+"brent": {
+"blurb": "Brent covers Wembley, Harlesden and Willesden, sitting on the A406 and A404 with the M1 J1 close by and fast Jubilee and Bakerloo line trains. Heathrow is thirty to forty-five minutes west via the A406 and M4, Luton forty to sixty via the M1, and central London twenty-five to forty. Locals book airport transfers, Wembley event runs and station drops. The A406 Neasden and A404 Harrow Road are the main pinch points, with Wembley event days transforming traffic.",
+"tip": "On Wembley event days agree a pickup away from the stadium perimeter and the A406 junction."
+},
+"brentford": {
+"blurb": "Brentford sits on the A4 and A315, with the M4 J2 and J3 close by and fast South Western trains from Brentford station. Heathrow is fifteen to twenty-five minutes west via the A4 and M4, while central London is twenty-five to forty via the A4. Locals book Heathrow transfers, station drops and trips to Kew and Richmond. The A4 Brentford High Street and the M4 elevated section are the main pinch points, with the high street one-way system busy.",
+"tip": "Use the station's marked bays or a side street off the A315, as the A4 Brentford queues at peak."
+},
+"bromley": {
+"blurb": "Bromley sits on the A21 and A232, with fast trains to London Victoria and easy access to the M25 J4. Gatwick is thirty to forty-five minutes south via the A21 and M25, Heathrow around an hour via the M25 and M4, and London City twenty-five to forty via the A20. Locals book Gatwick transfers, station drops and shopping trips to the Glades. The A21 Bromley Common and the town centre's one-way system are the main pinch points.",
+"tip": "Use the station's marked bays or a side street off the A21, as the town centre one-way loop congests."
+},
+"camden": {
+"blurb": "Camden sits on the A501 and A400, with the Northern and Victoria lines at King's Cross and Euston, and the A40 Westway close by. Heathrow is forty to sixty minutes west via the A40 and M4, Luton forty-five to seventy via the M1, and Gatwick fifty to seventy via the M23. Locals book airport transfers, station drops and theatre and market runs. The A501 Euston Road and Camden High Street are the main pinch points, with the market area busy at weekends.",
+"tip": "Agree a pickup at a side street off the A501 rather than Camden High Street, which is pedestrianised at weekends."
+},
+"chiswick": {
+"blurb": "Chiswick sits on the A4 and A316, with the M4 J1 and J2 close by and fast District line trains from Turnham Green. Heathrow is fifteen to twenty-five minutes west via the A4 and M4, while central London is twenty-five to forty via the A4. Locals book Heathrow transfers, station drops and school runs. The A4 Chiswick High Road and the Hogarth Roundabout are the main pinch points, with the high street busy at peak and weekends.",
+"tip": "Use a side street off Chiswick High Road rather than the A4, which queues at the Hogarth Roundabout."
+},
+"city-of-london": {
+"blurb": "The City sits on the A4, A10 and A501, with Liverpool Street, Fenchurch Street and Blackfriars stations and the A13 to London City. Heathrow is forty-five to sixty-five minutes west via the A4 and M4, Gatwick fifty to seventy-five via the A23 and M23, and Luton fifty to seventy-five via the M1. Locals book airport transfers, station drops and event runs. The A501 and A3211 are the main pinch points, with the congestion charge and road closures complicating pickups.",
+"tip": "Agree a named pickup point off the red routes, as the City's bus lanes and closures leave little stopping space."
+},
+"croydon": {
+"blurb": "Croydon sits on the A23 and A232, with fast trains to London Victoria and London Bridge from East Croydon. Gatwick is twenty-five to forty minutes south via the A23 and M23, Heathrow around an hour via the M25 and M4, and London City thirty-five to fifty via the A232 and A20. Locals book Gatwick and Heathrow transfers, station drops and hospital trips. The A23 Purley and the A232 flyover are the main pinch points, with East Croydon station busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A232, as the A23 Purley queues at peak."
+},
+"ealing": {
+"blurb": "Ealing sits on the A40 and A4020, with the A406 close by and fast Central and District line trains from Ealing Broadway. Heathrow is twenty to thirty minutes west via the A40 and M4, while central London is twenty-five to forty via the A40. Locals book Heathrow transfers, station drops and shopping trips. The A40 Hanger Lane gyratory and Ealing Broadway are the main pinch points, with the town centre busy at peak.",
+"tip": "Use a side street off the A4020 rather than Ealing Broadway, which is congested at commuter peaks."
+},
+"east-sheen": {
+"blurb": "East Sheen sits on the A205 South Circular and A305, with easy access to the A316 and Richmond Park. Heathrow is twenty-five to thirty-five minutes west via the A205 and M4, while central London is thirty to forty-five via the A316 and A4. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A205 Upper Richmond Road and the Mortlake level crossing are the main pinch points, with the high street busy at peak.",
+"tip": "Agree a pickup on a side street off the A205, as Upper Richmond Road queues at commuter peaks."
+},
+"enfield": {
+"blurb": "Enfield sits on the A10 and A110, with the M25 J25 close by and fast trains to London Liverpool Street and Moorgate. Stansted is thirty-five to fifty minutes north-east via the A10 and M11, Luton forty to sixty via the M25 and M1, and Heathrow around an hour. Locals book airport transfers, station drops and hospital trips. The A10 and the M25 J25 roundabout are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A10, which queues at the M25 junction."
+},
+"esher": {
+"blurb": "Esher sits on the A3 and A244, with fast trains to Waterloo and easy access to the M25 J10. Heathrow is thirty to forty-five minutes north-west via the A3 and M25, Gatwick forty to fifty-five south via the M25, and central London thirty to forty-five via the A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A3 Esher bypass and the A244 are the main routes, with the high street and station approach busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A244, as the A3 Esher bypass queues at peak."
+},
+"feltham": {
+"blurb": "Feltham sits on the A312 and A244, with the M4 J3 and A30 close by and fast trains to Waterloo. Heathrow is ten to twenty minutes west via the A312 and A30, while central London is thirty-five to fifty via the A312 and M4. Locals book Heathrow transfers, station drops and school runs. The A312 and the A30 Hatton Cross junction are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A244, as the A312 queues at peak."
+},
+"fulham": {
+"blurb": "Fulham sits on the A219 and A308, with the A4 and A40 close by and fast District line trains from Fulham Broadway. Heathrow is twenty-five to forty minutes west via the A4 and M4, while central London is twenty to thirty-five via the A308 and A3212. Locals book Heathrow transfers, station drops and Chelsea match-day runs. The A219 Fulham Palace Road and the A308 King's Road are the main pinch points, with Stamford Bridge event days transforming traffic.",
+"tip": "On Chelsea match days agree a pickup away from Fulham Broadway and the A219, which close or queue."
+},
+"greenwich": {
+"blurb": "Greenwich sits on the A206 and A2, with fast trains to London Bridge and the DLR to Canary Wharf. London City Airport is fifteen to twenty-five minutes east via the A102 and A13, Heathrow around an hour via the A2 and M25, and Gatwick fifty to seventy via the A2 and M25. Locals book City Airport transfers, station drops and O2 event runs. The A206 and the A102 Blackwall approach are the main pinch points, with O2 event nights busy.",
+"tip": "On O2 event nights agree a pickup away from the Peninsula and the A102, which queue after shows."
+},
+"hackney": {
+"blurb": "Hackney sits on the A10 and A107, with fast trains to Liverpool Street and London Fields and the A12 close by. London City Airport is twenty to thirty-five minutes east via the A12 and A13, Stansted forty-five to sixty via the A12 and M11, and Heathrow around an hour. Locals book City and Stansted transfers, station drops and nightlife runs. The A10 and A12 are the main pinch points, with Hackney's one-way streets and bus lanes complicating pickups.",
+"tip": "Agree a named pickup point off the A10, as Hackney's bus lanes and one-way streets leave little stopping space."
+},
+"hammersmith": {
+"blurb": "Hammersmith sits on the A4 and A315, with the A40 Westway close by and fast District and Piccadilly line trains. Heathrow is twenty to thirty minutes west via the A4 and M4, while central London is twenty to thirty-five via the A4. Locals book Heathrow transfers, station drops and event runs to the Apollo and Eventim. The A4 Hammersmith gyratory and the A315 are the main pinch points, with the bus station and gyratory busy at peak.",
+"tip": "Use the bus station side or a side street off the A315, as the A4 gyratory queues at peak."
+},
+"hampton-court": {
+"blurb": "Hampton Court sits on the A308 and A309, with trains to Waterloo and Bushy Park and the palace on its doorstep. Heathrow is twenty to thirty minutes north-west via the A308 and M4, while central London is thirty-five to fifty via the A308 and A316. Locals book Heathrow transfers, station drops and palace and flower show runs. The A308 and the palace gates are the main pinch points, with show days transforming traffic.",
+"tip": "On flower show days use the designated palace drop-off rather than the A308, which queues badly."
+},
+"hampton": {
+"blurb": "Hampton sits on the A308 and A311, with trains to Waterloo and Bushy Park and Hampton Court close by. Heathrow is twenty to thirty minutes north-west via the A308 and M4, while central London is thirty-five to fifty via the A308 and A316. Locals book Heathrow transfers, station drops and school runs. The A308 through Hampton and the A311 are the main pinch points, with the village and station approach busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A308, which queues at commuter peaks."
+},
+"haringey": {
+"blurb": "Haringey covers Wood Green, Tottenham and Hornsey, sitting on the A10 and A406 with the Victoria line at Seven Sisters and Finsbury Park. Stansted is forty to fifty-five minutes north via the A10 and M11, Luton forty-five to sixty-five via the A406 and M1, and Heathrow around an hour. Locals book airport transfers, station drops and Spurs match-day runs. The A10 and A406 are the main pinch points, with Tottenham match days transforming traffic.",
+"tip": "On Spurs match days agree a pickup away from the stadium perimeter and the A1010, which close or queue."
+},
+"harrow": {
+"blurb": "Harrow sits on the A40 and A312, with the M1 J1 and A406 close by and fast Metropolitan line trains from Harrow-on-the-Hill. Heathrow is twenty-five to forty minutes south via the A312 and M4, Luton thirty-five to fifty via the M1, and central London thirty to forty-five via the A40. Locals book airport transfers, station drops and school runs. The A40 Northolt Road and the A312 are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A312, as the A40 queues at peak."
+},
+"havering": {
+"blurb": "Havering covers Romford, Hornchurch and Upminster, sitting on the A12 and A127 with the M25 J28 and J29 close by and fast Elizabeth line trains from Romford. London City Airport is twenty to thirty-five minutes west via the A12 and A13, Stansted thirty-five to fifty via the M25 and M11, and Gatwick fifty to seventy via the M25. Locals book City and Stansted transfers, station drops and school runs. The A12 and A127 are the main pinch points, with Romford town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A118, as the A12 and Romford ring road queue at peak."
+},
+"hillingdon": {
+"blurb": "Hillingdon covers Uxbridge, Ruislip and Hayes, sitting on the A40 and A312 with the M4 J3 and M25 J16 close by and fast Metropolitan and Piccadilly line trains. Heathrow is ten to twenty-five minutes south via the A312 and M4, while central London is thirty-five to fifty via the A40. Locals book Heathrow transfers, station drops and school runs. The A40 Western Avenue and the A312 are the main pinch points, with Uxbridge town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A4020, as the A40 and Uxbridge one-way system queue."
+},
+"hounslow": {
+"blurb": "Hounslow sits on the A315 and A30, with the M4 J3 and A312 close by and fast Piccadilly line trains from Hounslow Central. Heathrow is ten to twenty minutes west via the A30 and A312, while central London is thirty-five to fifty via the A4 and M4. Locals book Heathrow transfers, station drops and school runs. The A315 Hounslow High Street and the A30 are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A315, as Hounslow High Street queues at peak."
+},
+"isleworth": {
+"blurb": "Isleworth sits on the A315 and A316, with the M4 J2 and J3 close by and fast Piccadilly line trains from Hounslow East. Heathrow is fifteen to twenty-five minutes west via the A315 and A30, while central London is thirty-five to fifty via the A316 and A4. Locals book Heathrow transfers, station drops and school runs. The A315 London Road and the A316 are the main pinch points, with the high street busy at peak.",
+"tip": "Use a side street off the A315 rather than London Road, which queues at commuter peaks."
+},
+"islington": {
+"blurb": "Islington sits on the A1 and A501, with fast Northern line trains from Angel and Highbury and Islington and the A1 to the A406 close by. Heathrow is forty-five to sixty-five minutes west via the A501 and A40, Luton forty-five to seventy via the A1 and M1, and Stansted forty-five to sixty via the A1 and M11. Locals book airport transfers, station drops and Arsenal match-day runs. The A1 Upper Street and A501 are the main pinch points, with match days transforming traffic.",
+"tip": "On Arsenal match days agree a pickup away from the stadium perimeter and the A1, which close or queue."
+},
+"kensington-and-chelsea": {
+"blurb": "Kensington and Chelsea sits on the A4 and A315, with fast District and Circle line trains from South Kensington and Earl's Court. Heathrow is twenty-five to forty minutes west via the A4 and M4, while central London is fifteen to thirty via the A4 and A3218. Locals book Heathrow transfers, station drops and museum and Chelsea match-day runs. The A4 Cromwell Road and the A315 are the main pinch points, with red routes and bus lanes leaving little stopping space.",
+"tip": "Agree a named pickup point off the A4, as Cromwell Road and the King's Road have no casual stopping."
+},
+"kew": {
+"blurb": "Kew sits on the A205 and A307, with fast District line trains from Kew Gardens and the M4 J1 close by. Heathrow is twenty to thirty minutes west via the A205 and M4, while central London is thirty to forty-five via the A316 and A4. Locals book Heathrow transfers, station drops and Kew Gardens visitor runs. The A205 South Circular at Kew and the Kew Bridge level crossing are the main pinch points, with the gardens busy at weekends.",
+"tip": "On busy garden days use the designated visitor drop-off rather than the A205, which queues badly."
+},
+"kingston-upon-thames": {
+"blurb": "Kingston sits on the A3 and A308, with fast trains to Waterloo and the A3 to the M25 at Wisley. Heathrow is twenty-five to forty minutes north-west via the A308 and A316 and M4, Gatwick forty-five to sixty via the A3 and M25, and central London thirty to forty-five via the A3. Locals book Heathrow and Gatwick transfers, station drops and shopping trips. The A308 and Kingston's one-way system are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A308, as Kingston's one-way system congests."
+},
+"lambeth": {
+"blurb": "Lambeth covers Brixton, Streatham and Vauxhall, sitting on the A23 and A3 with fast Victoria and Northern line trains. Heathrow is forty-five to sixty-five minutes west via the A3 and M4, Gatwick fifty to seventy via the A23 and M23, and London City thirty to forty-five via the A2 and A13. Locals book airport transfers, station drops and event runs to the O2 and Brixton Academy. The A23 and A3 are the main pinch points, with Vauxhall and the South Circular busy.",
+"tip": "Agree a named pickup point off the A23, as Brixton and Streatham high roads queue at peak."
+},
+"lewisham": {
+"blurb": "Lewisham sits on the A20 and A21, with fast trains to London Bridge and the DLR to Canary Wharf. London City Airport is twenty to thirty-five minutes east via the A20 and A13, Gatwick forty-five to sixty-five via the A20 and M25, and Heathrow around an hour. Locals book City and Gatwick transfers, station drops and school runs. The A20 Lewisham and A21 are the main pinch points, with the town centre one-way system busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A20, as Lewisham town centre congests quickly."
+},
+"merton": {
+"blurb": "Merton covers Wimbledon, Mitcham and Morden, sitting on the A24 and A3 with the A298 and fast District and Northern line trains. Heathrow is thirty-five to fifty minutes west via the A3 and M4, Gatwick thirty-five to fifty south via the A24 and M23, and central London thirty to forty-five via the A24. Locals book Heathrow and Gatwick transfers, station drops and Wimbledon tennis runs. The A24 and A3 are the main pinch points, with tennis fortnight transforming traffic.",
+"tip": "On Wimbledon tennis days use the designated shuttle drop-off rather than the A24, which queues badly."
+},
+"mortlake": {
+"blurb": "Mortlake sits on the A205 and A3003, with fast trains to Waterloo and the A316 close by. Heathrow is twenty-five to thirty-five minutes west via the A205 and M4, while central London is thirty to forty-five via the A316 and A4. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A205 Upper Richmond Road and the Mortlake level crossing are the main pinch points, with the high street busy at peak.",
+"tip": "Use the station side road rather than the A205, which queues at the level crossing in peak hours."
+},
+"new-malden": {
+"blurb": "New Malden sits on the A3 and A2043, with fast trains to Waterloo and the A3 to the M25 at Wisley. Heathrow is thirty to forty-five minutes north-west via the A3 and A316 and M4, Gatwick forty-five to sixty via the A3 and M25, and central London thirty to forty-five via the A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A3 Malden and A2043 are the main pinch points, with the high street busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A2043, as the A3 Malden junction queues at peak."
+},
+"newham": {
+"blurb": "Newham covers Stratford, East Ham and Canning Town, sitting on the A11 and A13 with the Elizabeth line and Jubilee line at Stratford and London City Airport ten to twenty minutes south. Stansted is forty-five to sixty via the A12 and M11, Heathrow around an hour via the A13 and M25, and Gatwick fifty to seventy via the A13 and M25. Locals book City Airport transfers, station drops and Westfield shopping runs. The A11 and A13 are the main pinch points, with Stratford event days busy.",
+"tip": "On Stratford event days agree a pickup away from Westfield and the A11, which queue after shows."
+},
+"putney": {
+"blurb": "Putney sits on the A205 and A219, with fast trains to Waterloo and the A3 close by. Heathrow is twenty-five to forty minutes west via the A205 and M4, while central London is twenty-five to forty via the A219 and A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A205 Putney High Street and Putney Bridge are the main pinch points, with the high street and station busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A205, as Putney High Street queues at peak."
+},
+"redbridge": {
+"blurb": "Redbridge covers Ilford, Wanstead and Woodford, sitting on the A12 and A406 with the Central line at Ilford and Woodford and the M11 J4 close by. Stansted is thirty-five to fifty minutes north via the A406 and M11, London City twenty-five to forty via the A12 and A13, and Heathrow around an hour. Locals book Stansted and City transfers, station drops and school runs. The A12 and A406 are the main pinch points, with Ilford town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A118, as the A12 and Ilford one-way system queue."
+},
+"richmond": {
+"blurb": "Richmond sits on the A305 and A316, with fast District line trains to central London and the A316 to the M3 at Sunbury. Heathrow is twenty to thirty-five minutes west via the A316 and M4, Gatwick fifty to seventy via the A3 and M23, and central London thirty to forty-five via the A316 and A4. Locals book Heathrow and Gatwick transfers, station drops and Twickenham match-day runs. The A316 and Richmond's one-way system are the main pinch points, with the station forecourt busy.",
+"tip": "Use the station's marked bays or a side street off the A305, as Richmond's one-way system congests."
+},
+"southwark": {
+"blurb": "Southwark covers Peckham, Camberwell and Borough, sitting on the A2 and A201 with fast trains to London Bridge and the Jubilee line at Canada Water. London City Airport is twenty to thirty-five minutes east via the A2 and A13, Heathrow around an hour via the A2 and M25, and Gatwick fifty to seventy via the A2 and M25. Locals book City and Gatwick transfers, station drops and Borough Market runs. The A2 and A201 are the main pinch points, with the Old Kent Road busy at peak.",
+"tip": "Agree a named pickup point off the A2, as the Old Kent Road and Borough High Street queue at peak."
+},
+"staines-upon-thames": {
+"blurb": "Staines sits on the A308 and A30, with the M25 J13 close by and fast trains to Waterloo. Heathrow is ten to twenty minutes north-east via the A30 and M25, while central London is thirty-five to fifty via the A308 and M3. Locals book Heathrow transfers, station drops and school runs. The A308 and A30 are the main pinch points, with the town centre and Two Rivers shopping area busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A308, as the A30 and town centre queue at peak."
+},
+"sunbury-on-thames": {
+"blurb": "Sunbury sits on the A308 and A244, with the M3 J1 close by and fast trains to Waterloo. Heathrow is fifteen to twenty-five minutes north via the A308 and A30, while central London is thirty-five to fifty via the A308 and M3. Locals book Heathrow transfers, station drops and school runs. The A308 and the M3 J1 roundabout are the main pinch points, with the village and station approach busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A244, as the A308 and M3 J1 queue at peak."
+},
+"surbiton": {
+"blurb": "Surbiton sits on the A240 and A243, with fast trains to Waterloo and the A3 close by. Heathrow is thirty to forty-five minutes north-west via the A3 and A316 and M4, Gatwick forty-five to sixty via the A3 and M25, and central London twenty-five to forty via the A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A240 and A243 are the main pinch points, with the station forecourt busy at commuter peaks.",
+"tip": "Use the station's marked bays or a side street off the A243, as the A240 queues at commuter peaks."
+},
+"sutton": {
+"blurb": "Sutton sits on the A217 and A232, with fast trains to London Victoria and London Bridge and the A24 close by. Gatwick is thirty to forty-five minutes south via the A217 and M23, Heathrow around an hour via the A3 and M25, and central London thirty-five to fifty via the A24. Locals book Gatwick and Heathrow transfers, station drops and hospital trips. The A217 and A232 are the main pinch points, with the town centre one-way system busy.",
+"tip": "Use the station's marked bays or a side street off the A232, as Sutton's one-way system congests."
+},
+"teddington": {
+"blurb": "Teddington sits on the A313 and A309, with fast trains to Waterloo and Bushy Park close by. Heathrow is twenty to thirty minutes north-west via the A308 and A316 and M4, while central London is thirty to forty-five via the A309 and A316. Locals book Heathrow transfers, station drops and school runs. The A313 and Teddington High Street are the main pinch points, with the station and high street busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A313, as Teddington High Street is narrow and busy."
+},
+"tower-hamlets": {
+"blurb": "Tower Hamlets covers Whitechapel, Canary Wharf and Bow, sitting on the A11 and A13 with the Elizabeth line and DLR at Canary Wharf and London City Airport ten to twenty minutes east. Stansted is forty-five to sixty via the A12 and M11, Heathrow around an hour via the A13 and M25, and Gatwick fifty to seventy via the A13 and M25. Locals book City Airport transfers, station drops and Canary Wharf business runs. The A11 and A13 are the main pinch points.",
+"tip": "Agree a named pickup point off the A13, as Canary Wharf and the Blackwall approach queue at peak."
+},
+"twickenham": {
+"blurb": "Twickenham sits on the A316 and A310, with fast trains to Waterloo and the A316 to the M3 at Sunbury. Heathrow is fifteen to twenty-five minutes west via the A316 and M4, while central London is thirty to forty-five via the A316 and A4. Locals book Heathrow transfers, station drops and stadium match-day runs. The A316 and Whitton Road are the main pinch points, with match days transforming traffic around the stadium.",
+"tip": "On match days agree a pickup away from Whitton Road and the stadium perimeter, which close or queue."
+},
+"waltham-forest": {
+"blurb": "Waltham Forest covers Walthamstow, Leyton and Chingford, sitting on the A12 and A406 with the Victoria line at Walthamstow Central and the M11 J4 close by. Stansted is thirty-five to fifty minutes north via the A406 and M11, London City twenty-five to forty via the A12 and A13, and Heathrow around an hour. Locals book Stansted and City transfers, station drops and school runs. The A12 and A406 are the main pinch points, with Walthamstow town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A112, as the A12 and town centre queue at peak."
+},
+"walton-on-thames": {
+"blurb": "Walton-on-Thames sits on the A244 and A3050, with fast trains to Waterloo and the A3 close by. Heathrow is twenty-five to forty minutes north-east via the A244 and A3 and M4, Gatwick forty-five to sixty via the A3 and M25, and central London thirty to forty-five via the A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A244 and the A3 Hersham junction are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A244, as the A3 Hersham junction queues at peak."
+},
+"wandsworth": {
+"blurb": "Wandsworth covers Battersea, Tooting and Putney, sitting on the A3 and A205 with fast trains to Waterloo and Clapham Junction close by. Heathrow is thirty to forty-five minutes west via the A3 and A205 and M4, Gatwick forty-five to sixty-five via the A3 and M23, and central London twenty-five to forty via the A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A3 and A205 South Circular are the main pinch points, with Clapham Junction busy at peak.",
+"tip": "Use Clapham Junction's marked bays or a side street off the A3, as the South Circular queues at peak."
+},
+"westminster": {
+"blurb": "Westminster covers the West End, Marylebone and Victoria, sitting on the A4 and A40 with fast Tube and rail links from Victoria, Paddington and Charing Cross. Heathrow is thirty-five to fifty-five minutes west via the A4 and M4, Luton forty-five to seventy via the A40 and M1, and Gatwick fifty to seventy-five via the A23 and M23. Locals book airport transfers, station drops and theatre runs. The A4 and A40 are the main pinch points, with the congestion charge and closures complicating pickups.",
+"tip": "Agree a named pickup point off the red routes, as the West End's bus lanes and closures leave little stopping space."
+},
+"weybridge": {
+"blurb": "Weybridge sits on the A317 and A3050, with fast trains to Waterloo and the A3 and M25 J10 and J11 close by. Heathrow is twenty-five to forty minutes north-east via the A317 and M25, Gatwick forty to fifty-five via the M25, and central London thirty to forty-five via the A3. Locals book Heathrow and Gatwick transfers, station drops and school runs. The A317 and the A3 Wisley junction are the main pinch points, with the town centre busy at peak.",
+"tip": "Use the station's marked bays or a side street off the A317, as the A3 Wisley junction queues at peak."
+},
+"wimbledon": {
+"blurb": "Wimbledon sits on the A219 and A24, with fast District line and South Western trains and the A3 close by. Heathrow is thirty to forty-five minutes west via the A3 and M4, Gatwick thirty-five to fifty south via the A24 and M23, and central London thirty to forty-five via the A24. Locals book Heathrow and Gatwick transfers, station drops and tennis fortnight runs. The A219 and A24 are the main pinch points, with the tennis transforming traffic in late June and July.",
+"tip": "On Wimbledon tennis days use the designated shuttle drop-off rather than the A219, which queues badly."
+}
+}
