@@ -226,7 +226,7 @@ def build_route(slug, a, b, geo, fares, live):
     rl = rel_links(slug, a, b, live)
     if rl:
         parts.append(sec(' alt', '<h2>Related journeys</h2><ul>%s</ul>' % ''.join('<li><a href="/%s.html">%s</a></li>' % (s, esc(pretty(re.sub(r'-(taxi|transfers?)$','',s)).replace(' To ',' to '))) for s in rl)))
-    parts.append(sec(' dark', '<h2>Book your %s to %s transfer</h2><p>Fares are per vehicle with everything included. Enter your pickup and destination to see your fixed fare \u2014 no account needed.</p><p><a class="btn" href="/rushxo-booking.html" style="display:inline-block;background:#F5C518;color:#0b1026;font-weight:800;padding:13px 26px;border-radius:8px;text-decoration:none">Book now \u2192</a></p>'))
+    parts.append(sec(' dark', '<h2>Book your %s to %s transfer</h2><p>Fares are per vehicle with everything included. Enter your pickup and destination to see your fixed fare \u2014 no account needed.</p><p><a class="btn" href="/rushxo-booking.html" style="display:inline-block;background:#F5C518;color:#0b1026;font-weight:800;padding:13px 26px;border-radius:8px;text-decoration:none">Book now \u2192</a></p>' % (esc(A), esc(B))))
     return title, desc, '<main>' + ''.join(parts) + '</main>'
 
 def build_area(slug, a, live):
