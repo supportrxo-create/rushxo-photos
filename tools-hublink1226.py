@@ -23,7 +23,7 @@ for k, (root, hubs, label) in S.items():
         f = root + hp + ('index.html' if hp.endswith('/') else '')
         if not os.path.exists(f): continue
         h = open(f, encoding='utf-8').read()
-        seg = h[h.find('wfcnew1226'):] if k == 'wfc' else h
+        seg = h[h.find('wfcnew1226'):h.find('</section>', h.find('wfcnew1226'))] if k == 'wfc' else h
         links = re.findall(r'<li><a href="(/[^"]+)">([^<]+)</a>', seg)
         groups.append(links)
     sib = {}
