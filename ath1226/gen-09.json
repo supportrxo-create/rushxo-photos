@@ -1,0 +1,114 @@
+{
+  "southampton-central-to-cruise-terminal-taxi": {
+    "miles": 2,
+    "time": "8-15 min",
+    "intro1": "This short transfer serves cruise passengers arriving at Southampton Central by train from London Waterloo, Birmingham, Bristol and the north, then heading straight to their ship. It also carries passengers arriving by coach at the nearby stops, and crew members reporting to vessels in the Eastern or Western Docks. On a busy embarkation morning the station rank queues, and the walk to the dock gates with several cases is impractical, so a pre-booked car is the simplest link.",
+    "intro2": "Southampton's cruise terminals are split between two dock areas. The Mayflower, City and Horizon terminals are in the Western Docks, the closest to the station, reached from West Quay Road and Mountbatten Way. The Ocean and QEII terminals are in the Eastern Docks via Dock Gate 4, near Ocean Village and Canute Road, a little further from the station along the waterfront.",
+    "intro3": "Summer Saturdays and Sundays are the heaviest turnaround days, with several ships in port and the station rank queuing from late morning. Bank holiday weekends and school holiday departures add pressure, and Christmas and New Year sailings bring a winter peak. When two or three ships are boarding, the dock approaches slow considerably, so allow extra time.",
+    "pickup": "Your driver meets you outside Southampton Central on the Blechynden Terrace side, by the pick-up area, and helps load your cases. Give us your train time and the driver follows any delay. You are dropped at your ship's terminal in the Eastern or Western Docks.",
+    "journey": "For the Western Docks, drivers take West Quay Road or Mountbatten Way to the dock gates for the Mayflower, City and Horizon terminals. For the Eastern Docks, the route runs along the waterfront via Platform Road to Dock Gate 4 for Ocean and QEII. On turnaround days the A33 and the dock gates queue from late morning.",
+    "faqs": [
+      {"q": "Which terminals are closest to Southampton Central station?", "a": "The Western Docks terminals, Mayflower, City and Horizon, are the closest, around a mile from the station. Ocean and QEII in the Eastern Docks are slightly further along the waterfront via Dock Gate 4. All are a short drive."},
+      {"q": "Why not just use the station taxi rank?", "a": "On a busy cruise morning the rank at Southampton Central can queue for a long time, and not every taxi takes large amounts of luggage. A pre-booked car is waiting when your train arrives and is sized for your cases."},
+      {"q": "How long does the transfer take on a busy cruise Saturday?", "a": "Allow fifteen to twenty minutes on summer Saturdays when several ships are turning around, compared with under ten minutes on a quiet day. The dock gates queue from late morning."},
+      {"q": "Can you collect us from the ship and take us to the station?", "a": "Yes. On disembarkation morning the driver waits at the terminal pick-up area and takes you to Southampton Central for your train. Give us the ship and your train time so there is a sensible margin."},
+      {"q": "Can my train be late without losing the booking?", "a": "Yes. Give us the train service and the driver tracks the arrival. If a connection is missed and you arrive on a later train, tell us and the pickup moves with you."}
+    ]
+  },
+  "stansted-to-cambridge-taxi": {
+    "miles": 28,
+    "time": "30-45 min",
+    "intro1": "Stansted is Cambridge's nearest major airport, and the route carries a large share of the city's international visitors: academics arriving for conferences and sabbaticals, students starting at the university and Anglia Ruskin, and staff at AstraZeneca, the Wellcome Genome Campus at Hinxton and the Biomedical Campus. Families returning from holidays to Cambridge and the villages south of the city also use it.",
+    "intro2": "Coming up the M11 from Stansted, the Wellcome Genome Campus at Hinxton and the Babraham Research Campus are passed before Cambridge, and Addenbrooke's and the Biomedical Campus are the first part of the city reached from Junction 11. The colleges and the city centre follow via Trumpington Road, while West Cambridge and the Science Park are reached from Junctions 13 and 14.",
+    "intro3": "Early-morning departures from Stansted mean many Cambridge pickups leave before 05:00, when the M11 is empty. Weekday mornings slow the M11 near Cambridge, and the start of the academic year in late September and early October brings a wave of international arrivals. Graduation days and May Week add summer demand.",
+    "pickup": "Your driver meets you at the arrivals exit of Stansted's terminal with a name board and walks you to the pick-up area. You are dropped at your college porters' lodge, department, hotel or home in Cambridge, or at Hinxton, Babraham or the Biomedical Campus.",
+    "journey": "The main route is the M11 north from Junction 8 to Junction 11 for Addenbrooke's and the south of the city, or Junction 13 for the colleges and West Cambridge. When the M11 is closed, drivers use the A1301 through Great Shelford or the A11 and A1307. Worst times are weekday mornings and Friday afternoons near Cambridge.",
+    "faqs": [
+      {"q": "Can you take me to the Wellcome Genome Campus at Hinxton?", "a": "Yes. Hinxton is just off the M11 at Junction 10, about twenty minutes from Stansted. Give the building and reception so the driver uses the right gate."},
+      {"q": "How long is the drive from Stansted to central Cambridge?", "a": "Around thirty to forty-five minutes off-peak via the M11. The train from Stansted to Cambridge takes a similar time but drops at the station, south-east of the colleges."},
+      {"q": "Can international students be taken straight to their college?", "a": "Yes. At the start of the academic year we carry many students from Stansted to their colleges and halls with all their luggage. Give the college name and luggage count so a suitable vehicle is sent."},
+      {"q": "Do you serve Babraham and the AstraZeneca site?", "a": "Yes. The Babraham Research Campus is just south-east of the city off the A1307, and AstraZeneca is on the Biomedical Campus by Addenbrooke's. Give the building name when booking."},
+      {"q": "Can you collect from Cambridge for an early Stansted flight?", "a": "Yes. For a 06:00 departure a pickup around 03:30 to 04:00 is typical, and the M11 is clear at that hour. Tell us your flight time so the driver plans a comfortable margin."}
+    ]
+  },
+  "stansted-to-chelmsford-taxi": {
+    "miles": 22,
+    "time": "30-40 min",
+    "intro1": "This route serves passengers arriving at Stansted and heading to Chelmsford, Essex's county city, for business at the county council, the courts and the professional services firms around the centre. It also carries students and staff at Anglia Ruskin University's Chelmsford campus, patients at Broomfield Hospital, and racegoers heading for Chelmsford City Racecourse at Great Leighs.",
+    "intro2": "From Stansted, the drive arrives in the north of Chelmsford, so Broomfield Hospital and the racecourse at Great Leighs are reached first on the A131. The city centre around the High Street, Shire Hall and the cathedral follows, with Chelmsford station on Duke Street on the north-west side of the centre. Anglia Ruskin's campus is on Bishop Hall Lane near the river.",
+    "intro3": "Weekday mornings see congestion on the A120 at Braintree and on the A131 into Chelmsford. Race meetings at Great Leighs bring evening traffic on the A131, and summer events at Hylands Park fill the west of the city. Early-morning Stansted departures make pre-dawn pickups common.",
+    "pickup": "Your driver meets you at the arrivals exit of Stansted's terminal and walks you to the pick-up area. You are dropped at your office, hotel, Broomfield Hospital, the university or your home in Chelmsford and the surrounding villages.",
+    "journey": "The main route is the A120 east from the airport towards Braintree, then the A131 south past Great Leighs and Broomfield into Chelmsford. When the A120 is congested, drivers use the B1008 through Great Dunmow and Ford End, or the M11 to Harlow and the A414. Worst times are weekday mornings and Friday afternoons around Braintree.",
+    "faqs": [
+      {"q": "Can you take me to Broomfield Hospital?", "a": "Yes. Broomfield Hospital is on the north side of Chelmsford, on the A131, so it is reached before the city centre. The driver drops at the main entrance or the department you name."},
+      {"q": "Do you drop at Chelmsford City Racecourse?", "a": "Yes. The racecourse is at Great Leighs, north of Chelmsford on the A131, directly on the route from Stansted. On race evenings the approach road is busy, so allow extra time."},
+      {"q": "Do you serve Anglia Ruskin's Chelmsford campus?", "a": "Yes. The campus is on Bishop Hall Lane, close to the city centre and the River Chelmer. Give the building or residence so the driver uses the right entrance."},
+      {"q": "Is the train via Liverpool Street an alternative?", "a": "There is no direct train between Stansted and Chelmsford, and the rail route means changing in London or at Bishop's Stortford and Shenfield. A car takes about half an hour off-peak."},
+      {"q": "Do you cover the villages around Chelmsford?", "a": "Yes. We cover Great Waltham, Writtle, Danbury, Great Baddow and the villages along the A131 and A130. Give the postcode so the driver chooses the best approach."}
+    ]
+  },
+  "stansted-to-colchester-taxi": {
+    "miles": 35,
+    "time": "40-55 min",
+    "intro1": "This route serves passengers arriving at Stansted and heading to Colchester, Britain's oldest recorded town, for family homes, business and study. It carries students and staff at the University of Essex's Wivenhoe Park campus, military personnel and families at Colchester Garrison, and visitors to Colchester Castle and Colchester Zoo. Staff and patients at Colchester Hospital also use it.",
+    "intro2": "Colchester drop-offs span the town centre around the High Street and Castle Park, the hotels near Colchester station on the north side of the centre, and the University of Essex campus at Wivenhoe Park to the south-east. The garrison is south of the centre around Abbey Field, Colchester Hospital is to the north off Turner Road, and Colchester Zoo is at Stanway on the western edge.",
+    "intro3": "Weekday mornings see congestion on the A120 at Braintree and on the A12 into Colchester. University term starts in late September bring student arrivals with luggage, and postings at the garrison create their own moves. Colchester Zoo is busiest in school holidays, slowing the A1124 at Stanway.",
+    "pickup": "Your driver meets you at the arrivals exit of Stansted's terminal with a name board. You are dropped at your home, hotel, university building, the garrison gate or Colchester Hospital; for the university the driver uses the Wivenhoe Park entrance.",
+    "journey": "The main route is the A120 east from Stansted past Braintree to the A12 at Marks Tey, then the A12 north-east to the Colchester junctions. For the university, drivers continue round the town on the A12 and A133. When the A120 is congested, drivers use the A1124 through Halstead. Worst times are weekday mornings and Friday afternoons.",
+    "faqs": [
+      {"q": "Do you drop at the University of Essex Wivenhoe Park campus?", "a": "Yes. The campus is south-east of Colchester, reached from the A133. Give the building or accommodation block so the driver uses the right entrance, as the campus is spread out."},
+      {"q": "Can you take me to Colchester Garrison?", "a": "Yes. The garrison is south of the town centre around Abbey Field. Give the barracks or gate name at booking, as visitors are often directed to a specific entrance."},
+      {"q": "Can you take us to Colchester Zoo?", "a": "Yes. Colchester Zoo is at Stanway on the western edge of the town, reached from the A12 and A1124 before the town centre. In school holidays the approach is busy in the morning."},
+      {"q": "Is there a train from Stansted to Colchester?", "a": "There is no direct train; the rail route means changing in London or at several stations. A car takes under an hour off-peak and goes straight to your address."},
+      {"q": "Do you cover Wivenhoe, Mersea and Tiptree?", "a": "Yes. Wivenhoe, West Mersea, Tiptree and the villages around Colchester are all covered. Give the postcode so the driver chooses the right A12 junction."}
+    ]
+  },
+  "stansted-to-ipswich-taxi": {
+    "miles": 52,
+    "time": "55-1h15",
+    "intro1": "This route serves passengers arriving at Stansted and heading to Ipswich and east Suffolk, including staff at BT's Adastral Park at Martlesham, the insurance and financial firms in the town centre, and workers at the Port of Felixstowe. It also carries students at the University of Suffolk, patients at Ipswich Hospital and fans heading to Portman Road for Ipswich Town matches.",
+    "intro2": "Ipswich drop-offs span the town centre around the Cornhill, the regenerated Waterfront with its hotels and the University of Suffolk, and the station on the west side of the centre. Portman Road stadium is a short walk from the station, and Ipswich Hospital is to the east on Heath Road. Adastral Park, Martlesham and Woodbridge are reached from the A14 and A12 east of the town.",
+    "intro3": "Weekday mornings see congestion on the A12 and at the Copdock interchange with the A14. Ipswich Town home matches bring crowds around Portman Road, and Felixstowe port traffic keeps the A14 busy with lorries throughout the week. Summer weekends add holiday traffic heading for the Suffolk coast.",
+    "pickup": "Your driver meets you at the arrivals exit of Stansted's terminal with a name board and walks you to the car. You are dropped at your office, hotel, the Waterfront, Ipswich Hospital or your home, or continue to Adastral Park, Woodbridge or Felixstowe.",
+    "journey": "The main route is the A120 east to the A12 at Marks Tey, then the A12 north past Colchester to the A14 at Copdock and into Ipswich. When the A12 is congested, drivers use the M11 and A14 via Cambridge and Bury St Edmunds, which is longer but all dual carriageway. Worst times are weekday mornings and Friday afternoons.",
+    "faqs": [
+      {"q": "Can you take me to BT Adastral Park at Martlesham?", "a": "Yes. Adastral Park is east of Ipswich off the A12 at Martlesham. Drivers bypass the town centre on the A14 and A12. Give the building or reception so the drop is precise."},
+      {"q": "Do you go on to Felixstowe or Woodbridge?", "a": "Yes. Felixstowe and its port are at the end of the A14, and Woodbridge is just north of Martlesham on the A12. Both are around twenty minutes beyond Ipswich."},
+      {"q": "Do you drop at Portman Road on match days?", "a": "Yes. Portman Road is west of the town centre near the station. On match days the surrounding streets close or fill, so the driver uses the nearest permitted drop-off."},
+      {"q": "Do you serve the University of Suffolk and the Waterfront?", "a": "Yes. The University of Suffolk is on the Waterfront, south of the town centre, along with several hotels. Give the building name so the driver uses the right approach along the quay."},
+      {"q": "Is there a train from Stansted to Ipswich?", "a": "There is no direct train; rail journeys usually change at Cambridge or in London. A car takes around an hour off-peak and goes straight to your address."}
+    ]
+  },
+  "stansted-to-luton-taxi": {
+    "miles": 45,
+    "time": "55-1h20",
+    "intro1": "This route serves passengers transferring between Stansted and Luton airports, whether connecting between low-cost flights, switching to a different departure after a cancellation, or repositioning for a cheaper fare. Airline crew and engineering staff moving between the two airports also use it. With no direct public transport link, the alternatives involve going into London and out again.",
+    "intro2": "At Luton, the single terminal is reached from the M1 at Junction 10 and the A1081, with a drop-off zone on the terminal approach road. Luton Airport Parkway station and the airport hotels, including the Holiday Inn Express and Hampton by Hilton, are close by. Hitchin, Stevenage and Harpenden are passed or reached easily on the cross-country route.",
+    "intro3": "Many connections happen early in the morning, when both airports run their first departure waves and the roads are clear. Weekday peaks slow the A505 at Hitchin and the M25 between Junctions 27 and 21. Summer Saturdays bring heavy traffic around both terminals.",
+    "pickup": "Your driver meets you at the arrivals exit of Stansted's terminal with a name board, following your arrival time. At Luton you are dropped at the terminal drop-off zone, an airport hotel or Luton Airport Parkway station.",
+    "journey": "The usual route is cross-country on the A120 west to Bishop's Stortford, the A1184 and A10, and the A505 past Hitchin to Luton and the A1081. When the A505 is congested, drivers use the M11 south to the M25 at Junction 27, then the M25 anticlockwise to Junction 21 and the M1 north to Junction 10. Worst times are weekday mornings and Friday afternoons.",
+    "faqs": [
+      {"q": "How long should I allow for a connection from Stansted to Luton?", "a": "Allow time to clear arrivals at Stansted, around an hour on the road, and the check-in deadline at Luton. In practice four hours between landing and departure is comfortable; less is possible but tight."},
+      {"q": "Is the cross-country route or the M25 quicker?", "a": "The cross-country route via the A120 and A505 is shorter and usually quicker. The M25 and M1 route is longer but all motorway, and drivers switch to it when the A505 is blocked or queuing."},
+      {"q": "Are there tolls between Stansted and Luton?", "a": "No. Neither route has a toll. Luton Airport charges for its drop-off zone, which the driver handles."},
+      {"q": "Can you take me to a Luton airport hotel instead of the terminal?", "a": "Yes. The Holiday Inn Express and Hampton by Hilton are close to the terminal. Passengers with an early Luton flight often transfer the evening before and stay overnight."},
+      {"q": "Can you drop at Luton Airport Parkway station?", "a": "Yes. The station is off the A1081 near the airport, separate from the terminal. Give it as the destination if you are continuing by Thameslink or East Midlands Railway."}
+    ]
+  },
+  "stansted-to-norwich-taxi": {
+    "miles": 80,
+    "time": "1h25-1h50",
+    "intro1": "This route serves passengers arriving at Stansted and heading to Norwich and Norfolk, as Norwich's own airport has a limited schedule. It carries staff and students at the University of East Anglia and the Norwich Research Park, patients and clinicians at the Norfolk and Norwich University Hospital, and employees of Aviva and the city's other insurance and financial firms. Families heading for the Norfolk Broads and the coast also use it.",
+    "intro2": "The drive from Stansted arrives on the south-west side of Norwich, so the Norfolk and Norwich University Hospital, the Research Park and the UEA campus at Colney and Earlham are reached first from the A11 and the southern bypass. The city centre around the Market Place, the Cathedral and the Forum follows, with Norwich station on the east side of the centre near Carrow Road.",
+    "intro3": "Weekday mornings slow the A11 near Thetford and the Norwich southern bypass. Norwich City home matches bring crowds around Carrow Road and the station, and summer Saturdays fill the A11 with holiday traffic heading for the Broads and the coast. UEA's term start in late September brings student arrivals with luggage.",
+    "pickup": "Your driver meets you at the arrivals exit of Stansted's terminal with a name board and walks you to the car. You are dropped at your office, hotel, the hospital, the UEA campus or your home in Norwich and Norfolk.",
+    "journey": "The main route is the M11 north from Junction 8 to its end near Cambridge, then the A11 north-east past Newmarket, Thetford and Wymondham to the Norwich southern bypass. The A11 is dual carriageway throughout. When it is closed, drivers use the A14 and A140 via Stowmarket. Worst times are summer Saturdays and Friday afternoons on the A11.",
+    "faqs": [
+      {"q": "Why fly into Stansted rather than Norwich Airport?", "a": "Norwich Airport has a limited schedule, so many passengers use Stansted's wider choice of flights. The drive to Norwich is around an hour and a half on the A11, which is dual carriageway all the way."},
+      {"q": "Can you take me to the Norfolk and Norwich University Hospital?", "a": "Yes. The hospital is at Colney, on the south-west edge of the city beside the Research Park, and is reached from the A11 before the city centre. The driver drops at the main entrance or the department you name."},
+      {"q": "Do you serve the UEA campus and the Norwich Research Park?", "a": "Yes. Both are on the south-west side of the city, off the A11 and the southern bypass. Give the building or institute so the driver uses the right entrance."},
+      {"q": "Can you take us on to the Norfolk Broads or the coast?", "a": "Yes. Wroxham, Cromer, Sheringham and Great Yarmouth are all reachable beyond Norwich. Give us your holiday address and we quote the full journey from Stansted."},
+      {"q": "Do you drop near Carrow Road on match days?", "a": "Yes. Carrow Road is by Norwich station on the east side of the centre. On match days the surrounding roads are busy, so the driver uses the nearest permitted drop-off."}
+    ]
+  }
+}
