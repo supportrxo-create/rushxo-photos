@@ -48,7 +48,7 @@ def classify(rel):
     if top in ('executive-routes', 'routes'): return 'airport', None
     if re.search(r'cruise|port-of|-port\b|harwich|tilbury|dover-|portsmouth-cruise|southampton-to-|getting-to-southampton|qeii|mayflower|horizon-cruise|ocean-cruise|pre-cruise|fly-cruise', s):
         return 'cruise', ('southampton-cruise' if 'southampton' in s else None)
-    if s.startswith('site-index') or s in ('index', 'about', 'privacy', 'terms', 'contact', 'whatsapp', 'site-index'):
+    if s.startswith('site-index') or s in ('404', '50x', 'index', 'about', 'privacy', 'terms', 'contact', 'whatsapp', 'site-index'):
         return None, None
     if re.search(GUIDE, s): return 'guide', None
     if re.search(r'hotels-airport-transfer|-chauffeur-cars$|loughton|minicabs-near-me', s): return 'area', None
@@ -62,6 +62,16 @@ def url_of(rel):
     if rel.endswith('/index.html'): return '/' + rel[:-len('index.html')]
     return '/' + rel
 
+SMALL = {'to', 'and', 'of', 'the', 'for', 'in', 'on', 'vs', 'at'}
+def short_name(h, rel):
+    s = os.path.basename(rel[:-11] if rel.endswith('/index.html') else rel[:-5])
+    if '-to-' in s:
+        s2 = re.sub(r'-(taxi|transfer|transfers|chauffeur|cab|car|cars)$', '', s)
+        w = s2.split('-')
+        return ' '.join(x if x in SMALL else x.capitalize() for x in w).replace('Excel', 'ExCeL')[:60]
+    t = title_of(h, rel)
+    t = re.split(r'\s[\u2013\u2014|-]\s|:\s|,\s', t)[0].strip()
+    return (t[:57] + '...') if len(t) > 60 else t
 def title_of(h, rel):
     m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
     t = re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', '', m.group(1)))).strip() if m else ''
@@ -87,7 +97,7 @@ for rel in pages:
     dist[(cat, hub)] += 1
     if not cat: continue
     cname, curl = CATS[cat]
-    name = title_of(h, rel)
+    name = short_name(h, rel)
     trail = [('Home', '/'), (cname, curl)]
     if hub and HUBS[hub][1] != u: trail.append((HUBS[hub][0] + (' cruise transfers' if hub == 'southampton-cruise' else ' airport transfers'), HUBS[hub][1]))
     if u != curl: trail.append((name, u))
