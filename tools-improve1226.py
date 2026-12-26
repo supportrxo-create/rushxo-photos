@@ -61,6 +61,8 @@ elif MODE == 'rxsmap':
     R = '/var/www/rushxo.co.uk'; HOST = 'rushxo.co.uk'
     idx = rd(R + '/sitemap-index.xml')
     maps = [R + '/' + os.path.basename(u) for u in re.findall(r'<loc>\s*([^<]+?)\s*</loc>', idx)]
+    maps += [R + '/' + os.path.basename(u) for u in re.findall(r'(?im)^sitemap:\s*(\S+)', rd(R + '/robots.txt'))]
+    maps = [m for m in dict.fromkeys(maps) if not m.endswith('sitemap-index.xml')]
     if R + '/sitemap.xml' not in maps and os.path.isfile(R + '/sitemap.xml'):
         maps.append(R + '/sitemap.xml')
     urls = {}
