@@ -43,3 +43,11 @@
 - Green "WhatsApp us" button added beside each box's main CTA, matching the design's button shape, using each page's own /whatsapp.html link (200 on all sites; Luton pair 308->wa.me, fine). ATH's 63 ax-facts boxes got a Book + WhatsApp CTA row.
 - Applied: rushxo, HLT, LT247, LTT, Gatwick, WFC, ATH, Banbury, Doncaster(file only). GLT skipped - its box was replaced by the parallel "GLT hero redesign". CF purged: rushxo, ATH.
 - CORRECTION: the Doncaster site is taxidoncaster.com (live on this VPS, box + WhatsApp confirmed). taxidoncaster.co.uk is a separate site (Heart Internet registrar, Rackspace DNS/hosting/email) with no evidence it is ours - left alone. Temporary .co.uk traefik hosts were added then reverted (compose restored from /root/px/boxfix1226/taxidoncaster-compose.yml.bak).
+
+## Sitewide SEO pass (afternoon)
+- tools-rxcrawl1226.py: read-only crawl via local origin. Structure was sound: 5,023 x 200, all reachable from / within <=3 clicks (2 at depth 4), 0 orphans, all 5,020 sitemap URLs 200. Main hubs: /all-journeys.html (1,848 links), /city-to-city-transfers.html, /london-borough-transfers.html, airport + routes-to-* hubs.
+- tools-rxseofix1226.py (5,022 files, backups /root/px/rxseofix1226/): 18,848 internal links repointed from 88 redirecting URLs to final targets (nav /booking-app/, /airports/, /blog/, /routes/, /book/ ...); 982 descriptions trimmed; 737 titles shortened (price segments kept); 72 dup titles fixed (origin added); 58 canonicals; 31 missing descriptions; 12 H1 fixes; 273 BreadcrumbList schema; 6 utility pages noindex,follow.
+- tools-rxthin1226.py + data-thinfix1226.json: 198 thin pages deepened with 2 DeepSeek sections each (~180 words), no prices/stats invented. Backups /root/px/rxthin1226/.
+- tools-rxdesc1226.py: 373 short (<90) descriptions rebuilt from whole sentences of the page's own text.
+- Re-crawl after: redirect links 10,448 -> 0; desc >165 979 -> 0; canon/H1/schema issues -> 0; thin 215 -> 12; dup title groups 9 -> 1; long titles 774 -> 50 (kept for prices).
+- CF purged; sitemap.xml + sitemap-1226.xml resubmitted in GSC (both Success).
