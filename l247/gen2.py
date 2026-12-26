@@ -13,6 +13,10 @@ CFG = {
              origin='Heathrow Airport', okey='heathrow', o=(51.4700, -0.4543), data='hlt_dest', hub='heathrow-destinations', brand='Heathrow Licensed Taxis',
              book='/booking/', smap='site-map/index.html', prefix='heathrow-to-', suffix='', prices='hlt', top='130px',
              meet='Your driver meets you inside the arrivals hall of your terminal (2, 3, 4 or 5) with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
+          'ltt': dict(root='/docker/lutontaxitransfers/html', site='https://lutontaxitransfers.co.uk', tpl='luton-airport-to-ampthill-taxi', tname='Ampthill',
+             origin='Luton Airport', okey='luton', o=(51.8747, -0.3683), data='dest', hub='luton-airport-destinations', brand='Luton Taxi Transfers',
+             book='/booking', smap='site-map/index.html', prefix='luton-airport-to-', suffix='-taxi', prices=None,
+             meet='Your driver meets you in the arrivals area with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
 }[K]
 def PRICES(mi, central):
     if CFG['prices'] != 'hlt': return None
