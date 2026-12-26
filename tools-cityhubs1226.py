@@ -100,7 +100,49 @@ for a, b in SWAP.items():
 LIVE -= DROP
 for g in FIXED:
     FIXED[g] = list(dict.fromkeys(SWAP.get(x, x) for x in FIXED[g] if x not in DROP))
-print('live urls', len(LIVE))
+print('live urls (sitemap)', len(LIVE))
+
+# 2026-12-26: route pages that serve 200 but are missing from the sitemap ---------
+import subprocess, concurrent.futures
+HOSTNAME = HOST.split('//')[1]
+def disk_pages():
+    out = set()
+    for f in glob.glob(ROOT + '/**/*.html', recursive=True):
+        rel = f[len(ROOT):]
+        if re.search(r'/(_|\.)|/cities/|/amp/|bak|backup|/blog/|/(ar|de|es|fr|it|nl|pl|ro|tr|ur|hi|ru|zh)/', rel) or re.search(r'\.(bak|orig)', rel):
+            continue
+        out.add(rel[:-len('index.html')] if rel.endswith('/index.html') else rel)
+    return out
+def page_ok(p):
+    f = ROOT + (p + 'index.html' if p.endswith('/') else p)
+    try:
+        h = open(f, encoding='utf-8', errors='replace').read(60000)
+    except OSError:
+        return False
+    if re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', h, re.I):
+        return False
+    c = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', h) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]*rel=["\']canonical', h)
+    if c and path_of(c.group(1)) != p:
+        return False
+    r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code} %{redirect_url}', '--max-time', '20',
+                        '--resolve', HOSTNAME + ':443:127.0.0.1', 'https://' + HOSTNAME + p], capture_output=True, text=True)
+    return r.stdout.strip() == '200'
+EXTRA = set()
+def find_extra():
+    cand = []
+    hubslugs = [c for c in CITIES] + [a for v in ALIAS.values() for a in v]
+    for p in disk_pages() - LIVE:
+        st = stem(p); parts = st.split('-to-')
+        if len(parts) == 2 and any(city_match(parts[0], c) or city_match(parts[1], c) for c in hubslugs):
+            cand.append(p)
+        elif len(parts) == 1 and any(st.startswith(c + '-') or re.fullmatch(r'[a-z]+-' + re.escape(c) + r'-(taxi|transfers|chauffeur)', st) for c in hubslugs):
+            cand.append(p)
+    with concurrent.futures.ThreadPoolExecutor(12) as ex:
+        for p, ok in zip(cand, ex.map(page_ok, cand)):
+            if ok:
+                EXTRA.add(p)
+    print('off-sitemap candidates', len(cand), '-> verified live', len(EXTRA))
+
 
 def stem(p):
     s = p.rstrip('/').split('/')[-1]
@@ -130,6 +172,11 @@ def title_of(p):
     s = re.sub(r'\b(lhr|lgw|stn|ltn|lcy|o2|qeii|mk|uk|bst|ac|nec)\b', lambda m: m.group(0).upper(), s)
     return ' '.join(w if w.isupper() else w.capitalize() for w in s.split()).replace(' To ', ' to ').replace(' And ', ' and ').replace(' Of ', ' of ')
 
+find_extra()
+LIVE |= EXTRA
+LIVE -= DROP
+print('live urls (with verified off-sitemap pages)', len(LIVE))
+
 def links_for(slug):
     slugs = [slug] + ALIAS.get(slug, [])
     groups = collections.OrderedDict((k, []) for k in ('Airports', 'Cruise ports', 'London stations', 'Events & venues', 'Other towns & cities', 'Local pages'))
@@ -146,6 +193,8 @@ def links_for(slug):
                     hit = ('route', parts[1])
                 elif city_match(parts[1], s):
                     hit = ('route', parts[0])
+            elif len(parts) == 1 and re.fullmatch(r'[a-z]+-' + re.escape(s) + r'-(taxi|transfers|chauffeur)', st):
+                hit = ('local', '')
             elif len(parts) == 1 and (st.startswith(s + '-') or st.endswith('-' + s) and st.startswith(('chauffeur-', 'chauffeur-day-trip-'))):
                 hit = ('local', '')
             elif st in (s + '-taxi', s + '-transfers', 'chauffeur-' + s, s + '-chauffeur-cars', s + '-chauffeur-service', s + '-airport-taxi', 'taxis-from-' + s, s + '-area-taxi'):
@@ -391,7 +440,11 @@ if SITE == 'rx':
 sm = ROOT + ('/sitemap.xml' if SITE == 'wfc' else '/sitemap-1226.xml')
 s = rd(sm)
 shutil.copy2(sm, os.path.join(BK, os.path.basename(sm) + '.bak-' + ts))
-add = ''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (HOST, p, time.strftime('%Y-%m-%d')) for p, _ in pages if (HOST + p) not in s)
+linked = set()
+for _, h in pages:
+    linked |= set(re.findall(r'href="(/[^"#?]*)"', h))
+extra_add = sorted(p for p in EXTRA if p in linked)
+add = ''.join('<url><loc>%s%s</loc><lastmod>%s</lastmod></url>\n' % (HOST, p, time.strftime('%Y-%m-%d')) for p in [x for x, _ in pages] + extra_add if ('<loc>%s%s</loc>' % (HOST, p)) not in s)
 s = s.replace('</urlset>', add + '</urlset>')
 open(sm, 'w', encoding='utf-8').write(s)
 print('sitemap', os.path.basename(sm), '+%d urls' % add.count('<url>'))
