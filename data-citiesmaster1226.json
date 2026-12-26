@@ -1,0 +1,77 @@
+{
+"intro": [
+"Our cities and towns directory is built around hubs. Each hub gathers the routes that matter from that place: transfers to London airports, to cruise terminals at Southampton, Dover, Tilbury, Harwich and Portsmouth, to London rail termini, and to event venues. Choose the hub closest to you and you will find the journeys we are asked for most often from that area.",
+"Every journey is pre-booked and private, with a professional chauffeur. Use the hubs to see how we cover your part of the country, then send us your details for a tailored quotation. If your town is not listed, the wider regions hub and our coverage FAQ explain how we can still help."
+],
+"home": "Our home patch covers Woodford, Woodford Green, South Woodford, Chigwell, Buckhurst Hill, Loughton, Wanstead, Chingford and Ilford. From here we use the M11, the A406 North Circular and the M25 to reach London airports, cruise terminals and central London venues. Local pickups are arranged with the same care as long-distance journeys.",
+"regions": {
+"Greater London": "From Greater London we provide chauffeur transfers to Heathrow, Gatwick, Stansted and Luton, and to the cruise terminals at Tilbury, Southampton, Dover, Harwich and Portsmouth. The M25, M11, A406 and A13 are the main roads we use, with central London rail termini and event venues also covered.",
+"Essex": "From Essex, Stansted and Southend airports are the usual choices, with Heathrow and Gatwick also served. Cruise transfers run to Harwich, Tilbury and Dover, using the M11, A12, A120 and M25.",
+"Kent": "Kent journeys often start with Gatwick or Heathrow, and cruise transfers to Dover are a regular request. The M20, M2, A2 and M25 connect the county to London airports and the ports.",
+"Surrey": "Surrey is well placed for Gatwick and Heathrow, and for cruise departures from Southampton and Portsmouth. The M25, M3 and A3 are the main motorways and trunk roads we use.",
+"Hertfordshire": "From Hertfordshire, Luton and Stansted are the nearest airports, with Heathrow also served. Cruise transfers typically use the M1, A1(M) and M25 to reach Tilbury, Harwich, Dover and Southampton.",
+"Berkshire": "Berkshire travellers usually use Heathrow, with Gatwick also an option. Cruise transfers to Southampton run via the M4 and M3, and the M25 links to other terminals.",
+"Buckinghamshire": "From Buckinghamshire, Heathrow and Luton are the main airports, with Stansted also served. The M40, M1 and M25 are the principal routes for airport and cruise transfers.",
+"Oxfordshire": "Oxfordshire journeys commonly head to Heathrow or Gatwick, and to Southampton for cruises. The M40, A34 and M4 are the main roads we use.",
+"Hampshire": "Hampshire is close to Southampton and Portsmouth cruise terminals, and Heathrow and Gatwick are the usual airports. The M3, M27 and A3(M) are the key routes.",
+"West Sussex": "West Sussex is convenient for Gatwick, with Heathrow also served. Cruise transfers to Southampton and Portsmouth use the A23, A27 and M23.",
+"East Sussex": "From East Sussex, Gatwick is the usual airport, with Heathrow also served. Cruise transfers to Dover and Southampton use the A27, A23 and M20.",
+"Bedfordshire": "Bedfordshire is close to Luton, with Heathrow and Stansted also served. The M1 and A1(M) are the main routes for airport and cruise transfers.",
+"Cambridgeshire": "From Cambridgeshire, Stansted and Luton are the usual airports, with Heathrow also served. The M11, A1(M) and A14 are the main roads for transfers and cruise departures via Harwich or Tilbury.",
+"Suffolk": "Suffolk journeys often use Stansted, with Heathrow also served. Harwich is the local cruise port, and the A14, A12 and M11 are the main routes.",
+"Norfolk": "From Norfolk, Stansted and Heathrow are the main airports, and Harwich is the usual cruise terminal. The A11, A47 and M11 are the key roads.",
+"Dorset": "Dorset travellers usually use Southampton or Bournemouth airports, with Heathrow also served. Cruise transfers to Southampton and Portsmouth use the A31, A35 and M27.",
+"Wiltshire": "From Wiltshire, Heathrow and Bristol airports are the usual choices. Cruise transfers to Southampton use the M4, A34 and M3.",
+"Somerset": "Somerset journeys commonly use Bristol or Heathrow, with Southampton for cruises. The M5, A303 and M4 are the main routes.",
+"Gloucestershire": "From Gloucestershire, Bristol and Heathrow are the main airports, with Southampton for cruises. The M5, M4 and A417 are the key roads.",
+"Warwickshire": "Warwickshire travellers usually use Birmingham or Heathrow, with Luton also an option. The M6, M42 and M40 are the main motorways for airport and cruise transfers.",
+"West Midlands": "From the West Midlands, Birmingham and Heathrow are the main airports, with Luton and Stansted also served. The M6, M5, M42 and M40 are the principal routes.",
+"Nottinghamshire": "Nottinghamshire journeys often use East Midlands or Birmingham, with Heathrow also served. The M1, A1 and A46 are the main roads.",
+"Leicestershire": "From Leicestershire, East Midlands and Birmingham are the usual airports, with Heathrow also served. The M1, M69 and A46 are the key routes.",
+"Northamptonshire": "Northamptonshire is convenient for Luton and Birmingham, with Heathrow also served. The M1, A45 and A14 are the main roads.",
+"Greater Manchester": "From Greater Manchester, Manchester airport is the usual choice, with Heathrow also served. The M60, M6 and M62 are the main motorways.",
+"Merseyside": "Merseyside travellers usually use Liverpool or Manchester airports, with Heathrow also served. The M62, M6 and M53 are the key routes.",
+"West Yorkshire": "From West Yorkshire, Leeds Bradford and Manchester are the main airports, with Heathrow also served. The M62, M1 and A1(M) are the principal motorways.",
+"North Yorkshire": "North Yorkshire journeys often use Leeds Bradford or Manchester, with Heathrow also served. The A1(M), A64 and M62 are the main roads.",
+"East Riding of Yorkshire": "From East Riding, Humberside and Leeds Bradford are the usual airports, with Heathrow also served. The A63, A1(M) and M62 are the key routes.",
+"Tyne and Wear": "From Tyne and Wear, Newcastle airport is the usual choice, with Heathrow also served. The A1, A19 and A69 are the main roads.",
+"Devon": "Devon travellers usually use Exeter or Bristol airports, with Heathrow also served. The M5, A30 and A38 are the main routes.",
+"Cornwall": "From Cornwall, Newquay and Exeter airports are the usual choices, with Heathrow also served. The A30, A38 and M5 are the key roads.",
+"Wales": "From Wales, Cardiff and Bristol airports are the main choices, with Heathrow also served. The M4, A470 and M5 are the principal routes.",
+"Scotland": "From Scotland, Glasgow, Edinburgh and Aberdeen airports are the usual choices, with Heathrow also served. The M8, M9, M74 and A1 are the main motorways and trunk roads.",
+"Wider regions": "For towns and counties not listed individually, we still arrange transfers to London airports, cruise terminals and rail termini. The M25, M1, M6, M4, M5 and A1 are the main routes we use to connect with our wider coverage."
+},
+"intl": "We also arrange transfers abroad for travellers starting or ending in the UK. This includes European airports, worldwide cruise ports and US cities, with a chauffeur meeting you at the other end.",
+"how": [
+"Choose the hub closest to your town or city.",
+"Review the typical airport, cruise and rail routes listed for that area.",
+"Send us your journey details, including pickup address, date and time.",
+"We confirm your tailored quotation and booking by email."
+],
+"faq": [
+{
+"q": "Which areas do you cover?",
+"a": "We cover the whole of the UK, with hubs for cities and towns across England, Wales and Scotland. Our home patch is in north-east London, and we also arrange transfers abroad."
+},
+{
+"q": "Do you take long-distance journeys?",
+"a": "Yes. We regularly arrange long-distance transfers between any UK location and London airports, cruise terminals, rail termini and event venues. Send us your details for a quotation."
+},
+{
+"q": "How do cruise day transfers work?",
+"a": "On cruise days we plan your pickup around your terminal arrival time. We monitor your ship and adjust the pickup if needed, so you are met when you disembark."
+},
+{
+"q": "Can you handle very early flights?",
+"a": "Yes. We schedule early-morning airport pickups to suit your flight time, with your chauffeur arriving before your agreed departure."
+},
+{
+"q": "What is meet and greet?",
+"a": "Meet and greet means your chauffeur waits for you in the arrivals hall or at the terminal exit, holding a name board. They help with luggage and walk you to the car."
+},
+{
+"q": "What if my town is not listed?",
+"a": "Use the nearest hub, or contact us with your pickup address. We often travel beyond the towns listed here and will confirm the arrangements for your journey."
+}
+]
+}

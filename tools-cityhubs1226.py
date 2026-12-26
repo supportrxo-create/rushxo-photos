@@ -33,8 +33,10 @@ if SITE == 'wfc':
     SHELL = ROOT + '/routes-to-heathrow.html'
     BOOK = '/booking/'
     SITEMAPS = [ROOT + '/sitemap.xml']
-    CITIES = """abingdon alton amersham andover ashford aylesbury banbury barnet basildon basingstoke beaconsfield bedford bedfordshire berkshire bexhill bicester biggleswade bishops-stortford bognor-regis bracknell brentwood brighton bromley buckinghamshire burgess-hill camberley canterbury chatham chelmsford chesham chichester colchester crawley crowborough croydon dartford didcot dorking dover dunstable ealing east-london east-of-england east-sussex eastbourne eastleigh enfield epsom essex fareham farnham folkestone gillingham gravesend grays greenwich guildford hailsham hampshire harlow harrow hastings hatfield haywards-heath hemel-hempstead henley-on-thames hertford hertfordshire high-wycombe horsham hounslow kent kingston leatherhead leighton-buzzard lewes luton maidenhead maidstone marlow milton-keynes newbury north-london oxford oxfordshire portsmouth princes-risborough reading redhill reigate richmond rochester romford sandhurst sevenoaks sittingbourne slough south-london southampton southend st-albans stevenage surrey thame tonbridge tunbridge-wells uckfield watford welwyn west-london west-of-england west-sussex weybridge wimbledon winchester windsor witney woking wokingham worthing birmingham bournemouth bristol-bath cambridge canary-wharf cardiff city-of-london covent-garden-strand-soho hampstead islington-kings-cross kensington-chelsea mayfair-westminster poole salisbury south-bank-london-bridge weymouth""".split()
-    ALIAS = {'kingston': ['kingston-upon-thames']}
+    CITIES = """abingdon alton amersham andover ashford aylesbury banbury barnet basildon basingstoke beaconsfield bedford bedfordshire berkshire bexhill bicester biggleswade bishops-stortford bognor-regis bracknell brentwood brighton bromley buckinghamshire burgess-hill camberley canterbury chatham chelmsford chesham chichester colchester crawley crowborough croydon dartford didcot dorking dover dunstable ealing east-london east-of-england east-sussex eastbourne eastleigh enfield epsom essex fareham farnham folkestone gillingham gravesend grays greenwich guildford hailsham hampshire harlow harrow hastings hatfield haywards-heath hemel-hempstead henley-on-thames hertford hertfordshire high-wycombe horsham hounslow kent kingston leatherhead leighton-buzzard lewes luton maidenhead maidstone marlow milton-keynes newbury north-london oxford oxfordshire portsmouth princes-risborough reading redhill reigate richmond rochester romford sandhurst sevenoaks sittingbourne slough south-london southampton southend st-albans stevenage surrey thame tonbridge tunbridge-wells uckfield watford welwyn west-london west-of-england west-sussex weybridge wimbledon winchester windsor witney woking wokingham worthing birmingham bournemouth bristol-bath cambridge canary-wharf cardiff city-of-london covent-garden-strand-soho hampstead islington-kings-cross kensington-chelsea mayfair-westminster poole salisbury south-bank-london-bridge weymouth
+        woodford-green south-woodford chigwell buckhurst-hill loughton wanstead chingford ilford manchester leeds liverpool york edinburgh exeter norwich nottingham cheltenham stratford-upon-avon harwich tilbury plymouth falmouth hull newcastle""".split()
+    ALIAS = {'kingston': ['kingston-upon-thames'], 'loughton': ['loughton-epping'], 'ilford': ['ilford-redbridge'], 'newcastle': ['newcastle-port-of-tyne'], 'woodford-green': ['woodford']}
+    HOME = ['woodford-green', 'south-woodford', 'chigwell', 'buckhurst-hill', 'loughton', 'wanstead', 'chingford', 'ilford']
     FIXED = {
         'Airports': ['/heathrow-airport-chauffeur.html', '/gatwick-airport-chauffeur.html', '/stansted-airport-chauffeur.html', '/luton-airport-chauffeur.html', '/london-city-airport-chauffeur.html', '/southend-airport-chauffeur.html', '/southampton-airport-chauffeur.html', '/farnborough-airport-chauffeur.html', '/airport-transfers/biggin-hill-airport-chauffeur/', '/airport-transfers/'],
         'Cruise ports': ['/southampton-cruise-terminals.html', '/ocean-cruise-terminal-southampton.html', '/mayflower-cruise-terminal-southampton.html', '/city-cruise-terminal-southampton.html', '/horizon-cruise-terminal-southampton.html', '/qeii-cruise-terminal-southampton.html', '/dover-cruise-terminal-transfers.html', '/tilbury-london-cruise-terminal-transfers.html', '/portsmouth-cruise-terminal-transfers.html', '/harwich-cruise-terminal-transfers.html'],
@@ -52,6 +54,7 @@ else:
     SITEMAPS = sorted(glob.glob(ROOT + '/sitemap*.xml'))
     CITIES = "milton-keynes cheltenham canterbury cambridge brighton reading portsmouth oxford dartford winchester salisbury leicester coventry swindon northampton ipswich bath woking windsor watford warwick tunbridge-wells stevenage st-albans slough sevenoaks peterborough norwich newbury margate maidstone horsham high-wycombe hastings guildford folkestone eastbourne dover colchester chelmsford bristol bedford basingstoke aylesbury ashford bournemouth manchester birmingham".split()
     ALIAS = {}
+    HOME = []
     FIXED = {
         'Airports': ['/heathrow-airport-transfers.html', '/gatwick-airport-transfer.html', '/stansted-airport-transfer.html', '/luton-airport-transfer.html', '/london-city-airport-transfer.html', '/southend-airport-transfer.html', '/airport-transfers.html'],
         'Cruise ports': ['/southampton-cruise-transfer.html', '/southampton-cruise-port-transfers.html', '/dover-transfers.html', '/tilbury-cruise-terminal-transfers.html', '/portsmouth-cruise-port-transfers.html', '/harwich-cruise-port-airport-transfers.html', '/cruise-transfers.html'],
@@ -141,6 +144,8 @@ def links_for(slug):
                     hit = ('route', parts[1])
                 elif city_match(parts[1], s):
                     hit = ('route', parts[0])
+            elif len(parts) == 1 and (st.startswith(s + '-') or st.endswith('-' + s) and st.startswith(('chauffeur-', 'chauffeur-day-trip-'))):
+                hit = ('local', '')
             elif st in (s + '-taxi', s + '-transfers', 'chauffeur-' + s, s + '-chauffeur-cars', s + '-chauffeur-service', s + '-airport-taxi', 'taxis-from-' + s, s + '-area-taxi'):
                 hit = ('local', '')
             if hit:
@@ -179,6 +184,10 @@ CSS = """<style id="cityhub1226">.ch-wrap{max-width:1120px;margin:0 auto;padding
 def ul(paths, own=False):
     return '<ul class="ch-grid">' + ''.join('<li><a%s href="%s">%s</a></li>' % (' class="ch-own"' if own else '', p, E(title_of(p))) for p in paths) + '</ul>'
 
+LABEL = {'South Glamorgan': 'Wales', 'Region': 'Wider regions'}
+def lab(c):
+    return LABEL.get(c, c)
+
 def county_slug(c):
     return re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')
 
@@ -214,7 +223,7 @@ def hub(slug):
         desc = desc[:162].rsplit(' ', 1)[0] + '…'
     m = [CSS, '<div class="ch-wrap">']
     m.append('<p class="ch-crumb"><a href="/">Home</a> › <a href="/cities/">Cities &amp; towns</a> › %s</p>' % E(name))
-    m.append('<div class="ch-hero"><p class="ch-kick">%s · %s</p><h1>%s</h1>%s<div>%s</div></div>' % (E(county if county != 'Region' else 'Region'), 'City hub', E('%s: airports, cruise ports, stations and events' % name), intro, cta))
+    m.append('<div class="ch-hero"><p class="ch-kick">%s · %s</p><h1>%s</h1>%s<div>%s</div></div>' % (E(lab(county)), 'City hub', E('%s: airports, cruise ports, stations and events' % name), intro, cta))
     m.append('<div class="ch-facts">' + ''.join('<div class="ch-fact"><h3>%s</h3><p>%s</p></div>' % (E(a), E(b)) for a, b in facts) + '</div>')
     m.append('<section class="ch-sec"><h2>Pickup areas around %s</h2><ul class="ch-pills">%s</ul></section>' % (E(name), ''.join('<li>%s</li>' % E(a) for a in d['areas'])))
     if own_n:
@@ -232,7 +241,7 @@ def hub(slug):
     if cslug in HUBS and cslug != slug:
         near = [cslug] + [c for c in near if c != cslug]
     if near:
-        m.append('<section class="ch-sec"><h2>Nearby towns in %s</h2><ul class="ch-grid">%s</ul></section>' % (E(county if county != 'Region' else 'the region'), ''.join('<li><a href="/cities/%s/">%s</a></li>' % (c, E(D[c]['name'])) for c in near)))
+        m.append('<section class="ch-sec"><h2>Nearby towns in %s</h2><ul class="ch-grid">%s</ul></section>' % (E(lab(county) if county != 'Region' else 'the wider region'), ''.join('<li><a href="/cities/%s/">%s</a></li>' % (c, E(D[c]['name'])) for c in near)))
     m.append('<section class="ch-sec ch-faq"><h2>%s: common questions</h2>%s</section>' % (E(name), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (E(f['q']), E(f['a'])) for f in faq)))
     m.append('<section class="ch-sec"><p><a href="/cities/">← All cities and towns we cover</a></p></section></div>')
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
@@ -242,18 +251,60 @@ def hub(slug):
           {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f['q'], "acceptedAnswer": {"@type": "Answer", "text": f['a']}} for f in faq]}]
     return path, build_page(path, title, desc, ''.join(m), ld), own_n
 
+MD = json.load(open(os.path.join(HERE, 'data-citiesmaster1226.json'), encoding='utf-8')) if SITE == 'wfc' else None
+
+def intl_links():
+    out = []
+    for p in sorted(LIVE):
+        st = stem(p)
+        if re.fullmatch(r'/[a-z-]+-airport-transfer\.html', p) and st not in ('heathrow-airport-transfer',):
+            out.append((p, st.replace('-airport-transfer', '').replace('-', ' ').title() + ' airport transfers'))
+        elif p.startswith('/cruise-transfers/') and p.count('/') == 4:
+            out.append((p, 'Cruise transfers: ' + p.split('/')[3].replace('-', ' ').title()))
+        elif p.startswith('/us-cities/') and p.endswith('.html'):
+            out.append((p, 'US cities: ' + st.replace('-', ' ').title()))
+        elif p in ('/cruise-transfers/', '/cruise-transfers/worldwide-cruise-transfers/', '/cruise-transfers/international/', '/us-cities/', '/miami-cruise-transfers/'):
+            out.append((p, {'/cruise-transfers/': 'Cruise transfers worldwide', '/cruise-transfers/worldwide-cruise-transfers/': 'Worldwide cruise transfers', '/cruise-transfers/international/': 'International cruise transfers', '/us-cities/': 'US city transfers', '/miami-cruise-transfers/': 'Miami cruise transfers'}[p]))
+    return out
+
 def master():
     path = '/cities/'
-    title = 'Cities & Towns We Cover | %s' % BRAND
-    desc = 'Browse every city and town we pick up from: each hub links its airport, cruise port, London station and event routes.'
-    m = [CSS, '<div class="ch-wrap"><div class="ch-hero"><p class="ch-kick">Directory</p><h1>Cities and towns we cover</h1><p class="ch-lead">Pick your city or town to see every journey we run from there: the airports, cruise terminals, London stations and event venues, plus nearby towns.</p><div><a class="ch-cta" href="%s">Book now</a></div></div>' % BOOK]
-    for county in sorted(by_county, key=lambda c: (c == 'Region', c)):
-        cs = sorted(by_county[county], key=lambda c: D[c]['name'])
-        m.append('<section class="ch-sec ch-county"><h2>%s</h2><ul class="ch-grid">%s</ul></section>' % (E(county if county != 'Region' else 'Regions'), ''.join('<li><a href="/cities/%s/">%s</a></li>' % (c, E(D[c]['name'])) for c in cs)))
-    m.append('</div>')
+    if SITE != 'wfc':
+        title = 'Cities & Towns We Cover | %s' % BRAND
+        desc = 'Browse every city and town we pick up from: each hub links its airport, cruise port, London station and event routes.'
+        m = [CSS, '<div class="ch-wrap"><div class="ch-hero"><p class="ch-kick">Directory</p><h1>Cities and towns we cover</h1><p class="ch-lead">Pick your city or town to see every journey we run from there: the airports, cruise terminals, London stations and event venues, plus nearby towns.</p><div><a class="ch-cta" href="%s">Book now</a></div></div>' % BOOK]
+        for county in sorted(by_county, key=lambda c: (c == 'Region', lab(c))):
+            cs = sorted(by_county[county], key=lambda c: D[c]['name'])
+            m.append('<section class="ch-sec ch-county"><h2>%s</h2><ul class="ch-grid">%s</ul></section>' % (E(lab(county)), ''.join('<li><a href="/cities/%s/">%s</a></li>' % (c, E(D[c]['name'])) for c in cs)))
+        m.append('</div>')
+        faq = []
+    else:
+        title = 'Cities & Towns We Cover: Chauffeur Hubs | Woodford Chauffeur Cars'
+        desc = 'Chauffeur hubs for %d UK cities and towns, from Woodford and Chigwell to Edinburgh: airports, cruise terminals, London stations and event venues.' % len(HUBS)
+        md = MD; faq = md['faq']
+        nav = ''.join('<a href="#%s">%s</a> · ' % (county_slug(lab(c)), E(lab(c))) for c in sorted(by_county, key=lambda c: (c == 'Region', lab(c))))
+        m = [CSS, '<style>.ch-jump{font-size:.92rem;line-height:2}.ch-jump a{text-decoration:none;white-space:nowrap}.ch-steps{counter-reset:s;list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.ch-steps li{border:1px solid rgba(127,127,127,.25);border-radius:12px;padding:14px 16px 14px 52px;position:relative}.ch-steps li:before{counter-increment:s;content:counter(s);position:absolute;left:14px;top:12px;width:28px;height:28px;border-radius:50%;background:#c9a24a;color:#111;font-weight:800;display:flex;align-items:center;justify-content:center}.ch-blurb{max-width:860px;margin:.2em 0 .8em;line-height:1.6}.ch-home{background:rgba(201,162,74,.10);border-radius:14px;padding:18px 20px;border-top:0}</style>',
+             '<div class="ch-wrap"><div class="ch-hero"><p class="ch-kick">Directory · %d cities and towns</p><h1>Cities and towns we cover</h1>' % len(HUBS)]
+        m.append(''.join('<p class="ch-lead">%s</p>' % E(x) for x in md['intro']))
+        m.append('<div><a class="ch-cta" href="%s">Book a chauffeur</a><a class="ch-cta alt" href="/enquiry.html">Ask for a quote</a></div></div>' % BOOK)
+        m.append('<section class="ch-sec"><h2>How it works</h2><ol class="ch-steps">%s</ol></section>' % ''.join('<li>%s</li>' % E(x) for x in md['how']))
+        hs = [c for c in HOME if c in HUBS]
+        m.append('<section class="ch-sec ch-home" id="home-patch"><h2>Our home patch: Woodford and Epping Forest</h2><p class="ch-blurb">%s</p><ul class="ch-grid">%s</ul></section>' % (E(md['home']), ''.join('<li><a class="ch-own" href="/cities/%s/">%s</a></li>' % (c, E(D[c]['name'])) for c in hs)))
+        m.append('<section class="ch-sec"><h2>Jump to a county</h2><p class="ch-jump">%s</p></section>' % nav.rstrip(' · '))
+        for county in sorted(by_county, key=lambda c: (c == 'Region', lab(c))):
+            cs = sorted(by_county[county], key=lambda c: D[c]['name'])
+            bl = md['regions'].get(lab(county), '')
+            m.append('<section class="ch-sec ch-county" id="%s"><h2>%s</h2>%s<ul class="ch-grid">%s</ul></section>' % (county_slug(lab(county)), E(lab(county)), '<p class="ch-blurb">%s</p>' % E(bl) if bl else '', ''.join('<li><a href="/cities/%s/">%s</a></li>' % (c, E(D[c]['name'])) for c in cs)))
+        il = intl_links()
+        if il:
+            m.append('<section class="ch-sec" id="beyond-the-uk"><h2>Beyond the UK</h2><p class="ch-blurb">%s</p><ul class="ch-grid">%s</ul></section>' % (E(md['intl']), ''.join('<li><a href="%s">%s</a></li>' % (p, E(t)) for p, t in il)))
+        m.append('<section class="ch-sec ch-faq"><h2>Questions about our coverage</h2>%s</section>' % ''.join('<details><summary>%s</summary><p>%s</p></details>' % (E(f['q']), E(f['a'])) for f in faq))
+        m.append('</div>')
     ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": HOST + "/"},
             {"@type": "ListItem", "position": 2, "name": "Cities & towns", "item": HOST + path}]}]
+    if faq:
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": f['q'], "acceptedAnswer": {"@type": "Answer", "text": f['a']}} for f in faq]})
     return path, build_page(path, title, desc, ''.join(m), ld)
 
 # ---------------------------------------------------------------- run
