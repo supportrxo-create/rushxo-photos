@@ -13,7 +13,7 @@ SITES = {'glt': ('/docker/getlondontransfer/html', 'getlondontransfer.co.uk'),
          'ban': ('/docker/banburytaxis/site', 'banburytaxis.com')}
 A = dict(a[2:].split('=', 1) if '=' in a else (a[2:], '1') for a in sys.argv[1:] if a.startswith('--'))
 APPLY = 'apply' in A
-ALLOW_EXT = ('tel:', 'mailto:', 'sms:', 'whatsapp:', '#', 'javascript:')
+ALLOW_EXT = ('/cdn-cgi/', 'tel:', 'mailto:', 'sms:', 'whatsapp:', '#', 'javascript:')
 SOCIAL = ('wa.me', 'whatsapp.com')  # booking/contact channels kept
 def exists(root, href):
     p = href.split('#')[0].split('?')[0]
