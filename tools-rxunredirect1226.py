@@ -28,7 +28,7 @@ CONFS=[p for p in
   +['/var/www/rushxo.co.uk/.htaccess','/etc/apache2/sites-enabled/zz-rushxo.co.uk.conf']
   +[os.path.join('/etc/apache2/conf-available',f) for f in ('rushxo-410.conf','cleanup-410-rushxo.conf') if os.path.exists('/etc/apache2/conf-available/'+f)]
   +[p for p in ('/etc/apache2/cleanup-410-rushxo.conf','/etc/apache2/cleanup-410-security.conf') if os.path.exists(p)]]
-MAPS=[os.path.join('/etc/apache2/rushxo-couk',f) for f in os.listdir('/etc/apache2/rushxo-couk') if f.endswith('.map') and 'rescue' not in f and 'restored-pages' not in f]
+MAPS=[os.path.join('/etc/apache2/rushxo-couk',f) for f in os.listdir('/etc/apache2/rushxo-couk') if f.endswith('.map') and 'rescue' not in f and 'restored' not in f]
 MAPS+=[p for p in ('/etc/apache2/rushxo-gone.map','/etc/apache2/consol/rushxo.co.uk.txt','/etc/apache2/consol/cleanup-gone.txt') if os.path.exists(p)]
 slugs={s for s,_,_ in bad}
 touched=set(); nline=0; nmap=0
