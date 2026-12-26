@@ -19,8 +19,8 @@ for dp, dn, fn in os.walk(R):
         p = os.path.join(dp, f)
         h = open(p, encoding='utf-8', errors='ignore').read()
         if 'svc-hub' not in h or 'svc1226' in h: continue
-        h2 = re.sub(r'(<nav\b[^>]*class="svc-hub")', CSS + r'\1', h, 1)
-        if h2 == h: h2 = re.sub(r'(<nav\b[^>]*aria-label="Book by service")', CSS + r'\1', h, 1)
+        h2 = re.sub(r'(<nav\b[^>]*class="svc-hub")', lambda m: CSS + m.group(1), h, 1)
+        if h2 == h: h2 = re.sub(r'(<nav\b[^>]*aria-label="Book by service")', lambda m: CSS + m.group(1), h, 1)
         if h2 != h: ch.append((p, h2))
 print('pages', len(ch))
 if APPLY:
