@@ -73,10 +73,11 @@ js = ("const F=require('%s/fare-engine.js');const I=require('%s/fare-in.json');c
 FARES = json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=True, check=True).stdout)
 
 # ---------- copy helpers ----------
-ROADWORDS = re.compile(r'\b(on|for|along|via|using|down|up|onto|towards|through|by) the ((?:[AM]\d+[A-Z]?(?:\(M\))?)(?:,\s*|\s+and\s+|\s+or\s+|\s+then\s+)?)+', re.I)
-def neutral(s):
-    s = ROADWORDS.sub(lambda m: {'via': 'by road', 'by': 'by road'}.get(m.group(1).lower(), m.group(1) + ' the way'), s)
-    return re.sub(r'\s+([,.])', r'\1', s)
+ROAD = re.compile(r'\b[AM]\d{1,4}\b')
+def neutral(s, fallback=''):
+    """Drop every sentence that names a road (road names on the page come only from OSRM)."""
+    keep = [x for x in re.split(r'(?<=[.!?])\s+', s.strip()) if x and not ROAD.search(x)]
+    return ' '.join(keep) if keep else fallback
 def roadlist(rs):
     return rs[0] if len(rs) == 1 else ', '.join(rs[:-1]) + ' and ' + rs[-1]
 
@@ -129,8 +130,8 @@ for t in towns:
          '<p class="cr-lead">A pre-booked, fixed-price chauffeur from your door in %s to your ship at Southampton, about %d miles by road.%s %s</p>' % (E(name), mi, E(via), E(c['exec'].split('. ')[0].rstrip('.') + '.')),
          '<p class="cr-price">Saloon from \u00a3%d one way</p><div><a class="cr-cta" href="%s">Book this transfer</a><a class="cr-cta alt" href="/enquiry.html">Ask for a quote</a></div></div>' % (sal, E(book)),
          '<section class="cr-sec"><h2>Fixed fares from %s</h2><table class="cr-tbl"><thead><tr><th>Vehicle</th><th>One way</th><th>Return</th></tr></thead><tbody>%s</tbody></table><p class="cr-note">Standard fares from our booking engine for a pickup in %s. Your exact price for your address and date is confirmed before you pay.</p></section>' % (E(name), rows, E(name)),
-         '<section class="cr-sec"><h2>Embarkation day from %s</h2><p>%s</p><p><strong>Local tip:</strong> %s</p></section>' % (E(name), E(neutral(d['embark'])), E(c['tip'])),
-         '<section class="cr-sec"><h2>Coming home from the ship</h2><p>%s</p></section>' % E(neutral(d['back'])),
+         '<section class="cr-sec"><h2>Embarkation day from %s</h2><p>%s</p><p><strong>Local tip:</strong> %s</p></section>' % (E(name), E(neutral(d['embark'], 'Have luggage packed and travel documents to hand the night before, and allow a generous margin before your check-in window. Some guests prefer to travel the day before and stay near Southampton.')), E(c['tip'])),
+         '<section class="cr-sec"><h2>Coming home from the ship</h2><p>%s</p></section>' % E(neutral(d['back'], 'Your chauffeur meets you at the terminal on disembarkation day and drives you home to %s.' % name)),
          '<section class="cr-sec"><h2>Pickup areas around %s</h2><ul class="cr-pills">%s</ul></section>' % (E(name), ''.join('<li>%s</li>' % E(a) for a in c['areas'])),
          '<section class="cr-sec"><h2>Which Southampton terminal?</h2><p>Your ship\u2019s terminal is set by the port for each sailing. We confirm it with you when you book.</p><ul class="cr-grid">%s</ul></section>' % ''.join('<li><a href="%s">%s</a></li>' % (p, E(l)) for p, l in TERM if live(p)),
          '<section class="cr-sec cr-faq"><h2>%s to Southampton: questions</h2>%s</section>' % (E(name), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (E(f['q']), E(neutral(f['a']))) for f in faq)),
