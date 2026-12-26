@@ -47,9 +47,11 @@ def trim_desc(d, lim=158):
     if len(d) <= lim: return d
     cut = d[:lim]
     m = max(cut.rfind('. '), cut.rfind('! '), cut.rfind('? '))
-    if m >= 90: return cut[:m + 1]
+    if m >= 70: return cut[:m + 1]
+    c = cut.rfind(', ')
+    if c >= 90: return cut[:c] + '.'
     cut = cut[:cut.rfind(' ')].rstrip(' ,;:-\u2014\u2013')
-    return cut + '.'
+    return cut + '\u2026'
 SUFFIX_DROP = [r'\s*\|\s*Rushxo\s*$', r'\s*\|\s*Fixed[- ]Fare[^|]*$', r'\s*\|\s*Pre-?Book[^|]*$', r'\s*\|\s*24/7[^|]*$', r'\s*\|\s*Rushxo[^|]*$']
 def short_title(t, lim=65):
     t = re.sub(r'\s+', ' ', t).strip()
