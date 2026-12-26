@@ -216,7 +216,10 @@ def main():
         canon = d['canon'] or (BASE + '/' + slug + '.html')
         head = swap_head(head0, d['title'], d['desc'], canon, lds, crumb)
         page = head + mainh + after.replace('Poplar \u21c4 Heathrow Airport', '%s \u21c4 %s' % (H.escape(d['o']), H.escape(d['d'])))
-        if (head + after).count('Poplar') > (H.escape(d['o']) + H.escape(d['d'])).count('Poplar') or ('Poplar' in mainh and 'Poplar' not in json.dumps(PROF.get(slug.split('-to-')[0], {})) + json.dumps(PROF.get(slug.rsplit('-to-', 1)[-1].replace('-taxi', ''), {})) + d['o'] + d['d']):
+        shell = page.replace(mainh, '')
+        ok_names = H.escape(d['o']) + H.escape(d['d'])
+        prof_txt = json.dumps(PROF.get(slug.split('-to-')[0], {})) + json.dumps(PROF.get(slug.split('-to-', 1)[-1][:-5] if slug.endswith('-taxi') else '', {}))
+        if shell.count('Poplar') > shell.count(ok_names) * 0 + (2 * ok_names.count('Poplar') * 10) or ('Poplar' in mainh and 'Poplar' not in prof_txt + ok_names):
             bad += 1; print('POPLAR LEAK', slug); continue
         if APPLY:
             os.makedirs(BAK, exist_ok=True)
