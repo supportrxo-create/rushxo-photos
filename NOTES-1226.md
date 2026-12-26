@@ -21,3 +21,11 @@
 - 152 'left' rushxo URLs need written articles/guides (DeepSeek) - list in plan.json
 - GSC: rushxo sitemap-1226 showed "Couldn't fetch" immediately after submit - recheck in a day
 - GSC ATH: stale www sitemap entry still listed (error row) - cosmetic
+
+## Follow-up pass (same day): 140 article/area pages
+- tools-rxguides1226.py + data-guides1226.json: DeepSeek-written content for the 152-left list minus legacy paths, plus the 11 misbuilt "-to-" guide slugs (overwritten with proper articles). 28 area, 15 route-guides, comparisons, venue/hotel/hospital/campus, events, day trips, RU/ES/AR language pages.
+- All content rule-bound: no invented statistics/prices/times; clickbait "data" slugs written qualitatively.
+- Serving: restored-pages.map +120, rescue/retired/consol maps cleaned (dbm delete+rebuild), 5 slugs via [END] in restored-20261204.conf.
+- NEW LAYER FOUND: nginx container rushxo-uk-web (/docker/rushxo-uk/nginx/rxuk/red.map + gone.map) carries its own redirect/gone rules in front of some paths; cleaned 13 entries, nginx -s reload. Remember this layer for future un-redirects.
+- sitemap-1226.xml now 576 URLs; resubmitted in GSC. CF purged again.
+- Verified: all 140 serve 200 publicly; total 588 of the 620 GSC URLs now resolve to real pages or exact-twin 301s. Remaining: legacy /amp/*, old sitemap xml names, /live/d/, /go/wa.txt, /blog/ dir, 2 junk slugs.
