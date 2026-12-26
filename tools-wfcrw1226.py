@@ -87,14 +87,21 @@ for slug, d in R.items():
     h2, rh = take_block(h2, '<!--relhub1226-->')
     h2, nold = OLD.subn('', h2)
     ci = h2.find('<h2>Common questions</h2>')
-    si = h2.rfind('<section class="sc"', 0, ci) if ci > 0 else -1
+    if ci < 0: ci = h2.find('<h2>Useful links')
+    si = h2.rfind('<section', 0, ci) if ci > 0 else -1
     if si < 0: print('NOANCHOR', slug); continue
-    h2 = h2[:si] + build(slug, d, a, b) + h2[si:]
     fq = faqs(slug, d, a, b)
-    ui = h2.find('<ul class="fq">'); ue = h2.find('</ul>', ui)
-    have = {txt(x).lower() for x in re.findall(r'<div class="fq"[^>]*>(.*?)</div>', h2[ui:ue], re.S)}
+    sec = build(slug, d, a, b)
+    if '<ul class="fq">' not in h2:
+        extra = '<h3>Questions about this route</h3>' + ''.join(f'<p><strong>{esc(q)}</strong> {esc(ans)}</p>' for q, ans in fq)
+        sec = sec.replace('</div></section>', extra + '</div></section>')
+        fq = []
+    h2 = h2[:si] + sec + h2[si:]
+    ui = h2.find('<ul class="fq">'); ue = h2.find('</ul>', ui) if ui >= 0 else -1
+    if ui < 0: ui = ue = 0
+    have = set() if not fq else {txt(x).lower() for x in re.findall(r'<div class="fq"[^>]*>(.*?)</div>', h2[ui:ue], re.S)}
     add = [(q, ans) for q, ans in fq if q.lower() not in have]
-    h2 = h2[:ue] + ''.join(f'<li><div class="fq" onclick="{ONC}">{esc(q)}</div><div class="fa">{esc(ans)}</div></li>' for q, ans in add) + h2[ue:]
+    if add: h2 = h2[:ue] + ''.join(f'<li><div class="fq" onclick="{ONC}">{esc(q)}</div><div class="fa">{esc(ans)}</div></li>' for q, ans in add) + h2[ue:]
     def addld(mo):
         try: o = json.loads(mo.group(2))
         except Exception: return mo.group(0)
@@ -105,7 +112,7 @@ for slug, d in R.items():
                     c.setdefault('mainEntity', []).extend({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q, ans in add)
                     hit = True
         return mo.group(1) + json.dumps(o, ensure_ascii=False) + '</script>' if hit else mo.group(0)
-    h2 = re.sub(r'(<script type="application/ld\+json">)(.*?)</script>', addld, h2, flags=re.S)
+    if add: h2 = re.sub(r'(<script type="application/ld\+json">)(.*?)</script>', addld, h2, flags=re.S)
     mi = h2.rfind('</main>')
     if mi > 0 and (rm or rh): h2 = h2[:mi] + rm + rh + h2[mi:]
     w0 = len(txt(re.sub(r'<script.*?</script>|<style.*?</style>', ' ', h, flags=re.S)).split())
