@@ -13,11 +13,10 @@ def balance(t):
         if ch=='"': ins=True
         elif ch in '[{': st.append(ch)
         elif ch in ']}':
-            want=']' if ch==']' else '}'
-            while st and (st[-1]=='[' and want=='}' or st[-1]=='{' and want==']'):
-                out.append(']' if st.pop()=='[' else '}')
-            if st: st.pop()
-            else: continue
+            if not st: continue
+            top = st.pop()
+            out.append(']' if top == '[' else '}')
+            continue
         out.append(ch)
     while st: out.append(']' if st.pop()=='[' else '}')
     return ''.join(out)
