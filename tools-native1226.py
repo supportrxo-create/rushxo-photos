@@ -111,6 +111,37 @@ def img_for(dslug, oslug):
             if os.path.exists(ROOT + p): return p
     return ''
 
+
+AIRWORDS = ('airport', 'terminal')
+def design_sections(o, dd, po, pd, oslug='', h='h2', wrap=lambda s: s):
+    e = H.escape
+    out = []
+    def sec(title, body): out.append(wrap('<%s>%s</%s>%s' % (h, title, h, body)))
+    def ul(xs): return '<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in xs if isinstance(x, str))
+    def place(n, p_, side, slug):
+        if p_.get('overview'): sec('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'history', 'character') if p_.get(k)))
+        if p_.get('transport'): sec('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
+        if side == 'o' and p_.get('pickups'):
+            pk = [x for x in p_['pickups'] if isinstance(x, str) and ('airport' in slug or not any(w in x.lower() for w in AIRWORDS))]
+            if pk: sec('Pickup points in %s' % e(n), ul(pk))
+        if side == 'd' and p_.get('dropoffs'): sec('Drop-off points at %s' % e(n), ul(p_['dropoffs']))
+        if side == 'd' and p_.get('landmarks'): sec('Popular places in %s' % e(n), ul(p_['landmarks']))
+        for k, t in (('hotels', 'Hotels in %s we serve'), ('healthcare', 'Hospitals and clinics near %s'), ('education', 'Schools and universities in %s'), ('shopping', 'Shopping in %s')):
+            if p_.get(k): sec(t % e(n), ul(p_[k]))
+        if p_.get('events'): sec('Events and busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
+        if p_.get('airport_notes'): sec('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
+        if p_.get('parking'): sec('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
+        if p_.get('local_tips'): sec('Local tips for %s' % e(n), ul(p_['local_tips']))
+    place(o, po, 'o', oslug); place(dd, pd, 'd', '')
+    tm = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['timing'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('timing'))
+    if tm: sec('Best times to travel', tm)
+    ac = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['access'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('access'))
+    if ac: sec('Accessibility and stopping rules', ac)
+    if po.get('luggage'): sec('Luggage and vehicle advice', '<p>%s</p>' % e(po['luggage']))
+    faqs = [qa for p_ in (po, pd) for qa in p_.get('faqs', []) if len(qa) == 2]
+    if faqs: sec('Frequently asked questions', ''.join('<h3>%s</h3><p>%s</p>' % (e(q), e(a)) for q, a in faqs))
+    return out, faqs
+
 def build(d, slug):
     e = H.escape
     o, dd = d['o'], d['d']
@@ -156,27 +187,12 @@ def build(d, slug):
     if d['arr']: sec('<h2>Arriving at %s</h2><p>%s</p>%s' % (e(dd), d['arr'], ('<p><strong>Driver tip:</strong> %s</p>' % e(d['arr_tip'])) if d['arr_tip'] else ''))
     po = PROF.get(oslug, {}); pd = PROF.get(dslug, {})
     def ul(xs): return '<ul class="ticks">%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in xs)
-    if po.get('pickups'): sec('<h2>Pickup points in %s</h2>' % e(o) + ul(po['pickups']))
-    if pd.get('dropoffs'): sec('<h2>Drop-off points at %s</h2>' % e(dd) + ul(pd['dropoffs']))
-    g = []
-    def gp(h, body): g.append('<h3>%s</h3>%s' % (h, body))
-    for n, p_ in ((o, po), (dd, pd)):
-        if p_.get('overview'): gp('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'character') if p_.get(k)))
-        if p_.get('transport'): gp('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
-        if p_.get('airport_notes'): gp('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
-        if p_.get('parking'): gp('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
-        if p_.get('timing'): gp('Best times to travel in %s' % e(n), '<p>%s</p>' % e(p_['timing']))
-        if p_.get('access'): gp('Accessibility in %s' % e(n), '<p>%s</p>' % e(p_['access']))
-        if p_.get('events'): gp('Busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
-        if p_.get('local_tips'): gp('Local tips for %s' % e(n), ul(p_['local_tips']))
-    if pd.get('landmarks'): gp('Popular places in %s' % e(dd), ul(pd['landmarks']))
-    if g: sec('<details class="local-guide"><summary><h2 style="display:inline">Local guide to %s and %s</h2></summary>%s</details>' % (e(o), e(dd), ''.join(g)))
-    extra = [qa for p_ in (po, pd) for qa in p_.get('faqs', [])[:2] if len(qa) == 2]
-    for qa in extra:
-        if qa[0] not in [q for q, _ in d['faq']]: d['faq'].append((qa[0], qa[1]))
+    pout, pf = design_sections(o, dd, po, pd, oslug)
+    for x in pout: sec(x)
+    d['faq_profile'] = pf
+    if d['faq']: sec('<h2>Good to know</h2>%s' % (''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in d['faq'])))
     if d['incl']: sec('<h2>What the fare includes</h2><ul class="ticks">%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in d['incl']))
     if d['why']: sec('<h2>Why pre-book</h2><ul class="ticks">%s</ul>' % ''.join('<li><strong>%s</strong> %s</li>' % (e(a), e(b)) for a, b in d['why']))
-    if d['faq']: sec('<h2>%s to %s: common questions</h2>%s' % (e(o), e(dd), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in d['faq'])))
     pills = ''.join('<a href="%s">%s</a>' % (u, e(H.unescape(t))) for u, t in d['rel'])
     if d['rev']: pills = '<a href="%s">%s</a>' % (d['rev'][0], e(d['rev'][1])) + pills
     if pills: sec('<h2>More routes from %s</h2><div class="pills">%s</div>' % (e(o), pills))
@@ -189,7 +205,7 @@ def build(d, slug):
         e(o), e(dd))
     crumb = crumb.replace(' /  / ', ' / ')
     faqld = json.dumps({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
-        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d['faq']]})
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d['faq'] + d.get('faq_profile', [])]})
     items = [{"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"}]
     for k, (u, t) in enumerate(d['crumb'][:2]):
         items.append({"@type": "ListItem", "position": k + 2, "name": H.unescape(t), "item": BASE + u})

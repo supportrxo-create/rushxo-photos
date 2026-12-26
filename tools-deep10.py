@@ -32,28 +32,50 @@ def slugify(n):
         if k in PROF: return k
     return None
 
-def render(o, dd, po, pd):
+
+AIRWORDS = ('airport', 'terminal')
+def design_sections(o, dd, po, pd, oslug='', h='h2', wrap=lambda s: s):
     e = H.escape
     out = []
+    def sec(title, body): out.append(wrap('<%s>%s</%s>%s' % (h, title, h, body)))
     def ul(xs): return '<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in xs if isinstance(x, str))
-    if po.get('pickups'): out.append('<h2>Pickup points in %s</h2>%s' % (e(o), ul(po['pickups'])))
-    if pd.get('dropoffs'): out.append('<h2>Drop-off points at %s</h2>%s' % (e(dd), ul(pd['dropoffs'])))
-    g = []
-    def gp(h, body): g.append('<h3>%s</h3>%s' % (h, body))
-    for n, p_ in ((o, po), (dd, pd)):
-        if p_.get('overview'): gp('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'character') if p_.get(k)))
-        if p_.get('transport'): gp('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
-        if p_.get('airport_notes'): gp('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
-        if p_.get('parking'): gp('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
-        if p_.get('timing'): gp('Best times to travel in %s' % e(n), '<p>%s</p>' % e(p_['timing']))
-        if p_.get('access'): gp('Accessibility in %s' % e(n), '<p>%s</p>' % e(p_['access']))
-        if p_.get('events'): gp('Busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
-        if p_.get('local_tips'): gp('Local tips for %s' % e(n), ul(p_['local_tips']))
-    if pd.get('landmarks'): gp('Popular places in %s' % e(dd), ul(pd['landmarks']))
-    if g: out.append('<details class="local-guide"><summary><h2 style="display:inline">Local guide to %s and %s</h2></summary>%s</details>' % (e(o), e(dd), ''.join(g)))
-    faqs = [qa for p_ in (po, pd) for qa in p_.get('faqs', [])[:2] if len(qa) == 2]
-    if faqs: out.append('<h2>More questions about %s to %s</h2>%s' % (e(o), e(dd), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in faqs)))
+    def place(n, p_, side, slug):
+        if p_.get('overview'): sec('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'history', 'character') if p_.get(k)))
+        if p_.get('transport'): sec('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
+        if side == 'o' and p_.get('pickups'):
+            pk = [x for x in p_['pickups'] if isinstance(x, str) and ('airport' in slug or not any(w in x.lower() for w in AIRWORDS))]
+            if pk: sec('Pickup points in %s' % e(n), ul(pk))
+        if side == 'd' and p_.get('dropoffs'): sec('Drop-off points at %s' % e(n), ul(p_['dropoffs']))
+        if side == 'd' and p_.get('landmarks'): sec('Popular places in %s' % e(n), ul(p_['landmarks']))
+        for k, t in (('hotels', 'Hotels in %s we serve'), ('healthcare', 'Hospitals and clinics near %s'), ('education', 'Schools and universities in %s'), ('shopping', 'Shopping in %s')):
+            if p_.get(k): sec(t % e(n), ul(p_[k]))
+        if p_.get('events'): sec('Events and busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
+        if p_.get('airport_notes'): sec('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
+        if p_.get('parking'): sec('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
+        if p_.get('local_tips'): sec('Local tips for %s' % e(n), ul(p_['local_tips']))
+    place(o, po, 'o', oslug); place(dd, pd, 'd', '')
+    tm = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['timing'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('timing'))
+    if tm: sec('Best times to travel', tm)
+    ac = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['access'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('access'))
+    if ac: sec('Accessibility and stopping rules', ac)
+    if po.get('luggage'): sec('Luggage and vehicle advice', '<p>%s</p>' % e(po['luggage']))
+    faqs = [qa for p_ in (po, pd) for qa in p_.get('faqs', []) if len(qa) == 2]
+    if faqs: sec('Frequently asked questions', ''.join('<h3>%s</h3><p>%s</p>' % (e(q), e(a)) for q, a in faqs))
+    return out, faqs
+
+def render(o, dd, po, pd, oslug=''):
+    out, faqs = design_sections(o, dd, po, pd, oslug)
     return MARK + ''.join(out), faqs
+
+def reorder(page):
+    # drop off-topic corridor guide section
+    page = re.sub(r'\s*<!--deep1226-->\s*<section[^>]*>.*?</section>', '', page, count=1, flags=re.S)
+    m = re.search(r'<h2>More routes from[^<]*</h2>\s*<p class="rel">.*?</p>(\s*<p class="sm">.*?</p>)?', page, re.S)
+    if not m: return page
+    more = m.group(0); page = page[:m.start()] + page[m.end():]
+    en = re.search(r'<!--enrich1225-->\s*<section[^>]*>.*?</section>', page, re.S)
+    if en: return page[:en.end()] + '<section>' + more + '</section>' + page[en.end():]
+    return page[:m.start()] + more + page[m.start():]
 
 def add_faq_ld(page, faqs):
     m = re.search(r'(<script[^>]*ld\+json[^>]*>)(\s*\{[^<]*?"FAQPage".*?)(</script>)', page, re.S)
@@ -86,14 +108,14 @@ def main():
             o, dd = mm.group(1).strip(), re.sub(r'\s*[\u2014-].*$', '', mm.group(2)).strip()
             po, pd = PROF.get(slugify(o) or '', {}), PROF.get(slugify(dd) or '', {})
             if not po and not pd: miss += 1; print('NOPROF', rel, o, '|', dd); continue
-            block, faqs = render(o, dd, po, pd)
+            block, faqs = render(o, dd, po, pd, slugify(o) or '')
             i = t.find('<h2>Good to know</h2>', t.find('class="rx1226"'))
             if i < 0:
                 m = re.search(r'</div>\s*(?:<footer|<div class="max-clicks-cta|<div class="glt-mobile|<div class="mbar|<div class="bk1224|</body>)', t[t.find('class="rx1226"'):], re.S)
                 if not m: miss += 1; print('NOSPOT', rel); continue
                 i = t.find('class="rx1226"') + m.start()
             page = t[:i] + block + t[i:]
-            page = add_faq_ld(page, faqs)
+            page = reorder(add_faq_ld(page, faqs))
             if re.search(r'\+44\s?\d|£\d', block): miss += 1; print('UNSAFE', rel); continue
             if APPLY:
                 bp = os.path.join(BAK, rel); os.makedirs(os.path.dirname(bp), exist_ok=True)
