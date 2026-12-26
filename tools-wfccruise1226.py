@@ -76,7 +76,7 @@ FARES = json.loads(subprocess.run(['node', '-e', js], capture_output=True, text=
 ROAD = re.compile(r'\b[AM]\d{1,4}\b')
 def neutral(s, fallback=''):
     """Drop every sentence that names a road (road names on the page come only from OSRM)."""
-    keep = [x for x in re.split(r'(?<=[.!?])\s+', s.strip()) if x and not ROAD.search(x)]
+    keep = [x for x in re.split(r'(?<=[.!?])\s+', s.strip()) if x and not ROAD.search(x) and not re.search(r'(?i)\b(monitor|track|guarantee|always|never late|free)', x)]
     return ' '.join(keep) if keep else fallback
 def roadlist(rs):
     return rs[0] if len(rs) == 1 else ', '.join(rs[:-1]) + ' and ' + rs[-1]
