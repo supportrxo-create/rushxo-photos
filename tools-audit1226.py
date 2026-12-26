@@ -38,9 +38,8 @@ for site, (root, dom) in SITES.items():
             if '<h1' not in t: noh1 += 1
             if 'name="description"' not in t: nodesc += 1
             if re.search(r'<meta[^>]+robots[^>]+noindex', t, re.I): noidx.append(rel)
-            bad = False
+            bad = [False]
             def chk(a):
-                nonlocal bad
                 h = a.group(2).strip()
                 if not h or h.startswith(SKIP): return a.group(0)
                 mm = re.match(r'(?:https?:)?//([^/]+)(/.*)?', h)
@@ -54,10 +53,10 @@ for site, (root, dom) in SITES.items():
                         return a.group(0)
                 tgt = h if h.startswith('/') else '/' + os.path.normpath(os.path.join(os.path.dirname(rel), h)).lstrip('/')
                 if exists(root, tgt): return a.group(0)
-                brk[tgt.split('#')[0].split('?')[0]] += 1; bad = True
+                brk[tgt.split('#')[0].split('?')[0]] += 1; bad[0] = True
                 return a.group(0)
             t2 = re.sub(r'(<a\b[^>]*?href\s*=\s*["\'])([^"\']*)(["\'][^>]*>)', lambda a: chk(a) if True else '', t)
-            if bad:
+            if bad[0]:
                 brkpages += 1
                 if FIX:
                     def unwrap(a):
