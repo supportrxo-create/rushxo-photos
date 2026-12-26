@@ -105,50 +105,67 @@ for key, (root, brand, acc) in SITES.items():
     flat = sum(1 for r in files if not r.endswith('index.html')) > sum(1 for r in files if r.endswith('/index.html'))
     smap_rel = 'site-map.html' if flat else 'site-map/index.html'
     smap_url = url_of(smap_rel)
-    pages = {}
+    meta = {}
+    groups = collections.defaultdict(list)
+    hubs_routes = collections.defaultdict(list)
     for rel in files:
         if rel == smap_rel: continue
-        try: h = open(f'{root}/{rel}', encoding='utf-8', errors='surrogateescape').read()
+        try:
+            with open(f'{root}/{rel}', encoding='utf-8', errors='surrogateescape') as fh: h = fh.read(400000)
         except Exception: continue
         if '<body' not in h or 'noindex' in h[:3000].lower(): continue
-        pages[rel] = h
-    changed = {}
-    rm = cm = fl = 0
-    hubs_routes = collections.defaultdict(list)
-    groups = collections.defaultdict(list)
-    for rel, h in pages.items():
         slug = slug_of(rel); u = url_of(rel)
         m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
         name = re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', '', m.group(1)))).strip()[:70] if m else slug.replace('-', ' ').title()
         if slug in ('', 'index', 'site') or u == '/': name = 'Home'
         groups[group_of(slug, rel)].append((name, u))
         r = None if (rel.startswith('blog/') or EXCL.search(slug)) else parse_route(slug)
-        if r and 'rmap1226' not in h:
+        meta[rel] = (r, hub_key(slug), 'rmap1226' in h, 'cmap1226' in h, 'smap1226' in h)
+        if r:
+            disp = lambda x: x.replace(', UK', '')
+            for k in AIR:
+                b = k.replace('-airport', '')
+                if re.search(rf'(^|-){b}(-|$)', slug):
+                    fr, to = r
+                    hubs_routes[k].append((disp(fr) if b not in fr.lower() else disp(to), u))
+        del h
+    rm = cm = fl = 0
+    if APPLY:
+        os.makedirs('/root/px/maps1226', exist_ok=True)
+        tf = tarfile.open(f'/root/px/maps1226/{key}.tgz', 'w:gz')
+    for rel, (r, hk, hasr, hasc, hass) in meta.items():
+        if hasr and hasc and hass: continue
+        if not r and not hk and hass: continue
+        with open(f'{root}/{rel}', encoding='utf-8', errors='surrogateescape') as fh: h = fh.read()
+        orig = h
+        disp = lambda x: x.replace(', UK', '')
+        if r and not hasr:
             fr, to = r
             src = 'https://maps.google.com/maps?saddr=' + U.quote_plus(fr) + '&daddr=' + U.quote_plus(to) + '&output=embed'
-            disp = lambda x: x.replace(', UK', '')
             inner = (f'<h2 style="color:{acc};font-size:1.2rem;margin:0 0 .6rem">Route map: {H.escape(disp(fr))} to {H.escape(disp(to))}</h2>'
                      + iframe(src, f'Map of the route from {disp(fr)} to {disp(to)}')
                      + '<p style="font-size:.85rem;opacity:.75;margin:.5rem 0 0">Map for guidance; your driver follows live traffic on the day.</p>')
-            new = insert(h, wrap('rmap1226', acc, inner))
-            if new: changed[rel] = new; rm += 1
-            for k in AIR:
-                b = k.replace('-airport', '')
-                if re.search(rf'(^|-){b}(-|$)', slug): hubs_routes[k].append((disp(fr) if b not in fr.lower() else disp(to), u))
-    for rel, h in pages.items():
-        k = hub_key(slug_of(rel))
-        if not k: continue
-        h = changed.get(rel, h)
-        if 'cmap1226' in h: continue
-        src = 'https://maps.google.com/maps?q=' + U.quote_plus(AIR[k]) + '&z=9&output=embed'
-        areas = sorted(set(hubs_routes.get(k, [])))
-        lis = ''.join(f'<li><a href="{u}">{H.escape(n)}</a></li>' for n, u in areas)
-        inner = (f'<h2 style="color:{acc};font-size:1.2rem;margin:0 0 .6rem">Where we cover from {AIR[k]}</h2>'
-                 + iframe(src, f'Map of {AIR[k]} and the areas {brand} covers')
-                 + (f'<h3 style="font-size:1rem;margin:1rem 0 .4rem">Areas and routes we serve ({len(areas)})</h3>'
-                    f'<ul style="columns:3 200px;column-gap:2rem;list-style:none;padding:0;line-height:1.8">{lis}</ul>' if areas else ''))
-        new = insert(h, wrap('cmap1226', acc, inner))
-        if new: changed[rel] = new; cm += 1
+            n = insert(h, wrap('rmap1226', acc, inner))
+            if n: h = n; rm += 1
+        if hk and not hasc:
+            src = 'https://maps.google.com/maps?q=' + U.quote_plus(AIR[hk]) + '&z=9&output=embed'
+            areas = sorted(set(hubs_routes.get(hk, [])))
+            lis = ''.join(f'<li><a href="{u}">{H.escape(nm)}</a></li>' for nm, u in areas)
+            inner = (f'<h2 style="color:{acc};font-size:1.2rem;margin:0 0 .6rem">Where we cover from {AIR[hk]}</h2>'
+                     + iframe(src, f'Map of {AIR[hk]} and the areas {brand} covers')
+                     + (f'<h3 style="font-size:1rem;margin:1rem 0 .4rem">Areas and routes we serve ({len(areas)})</h3>'
+                        f'<ul style="columns:3 200px;column-gap:2rem;list-style:none;padding:0;line-height:1.8">{lis}</ul>' if areas else ''))
+            n = insert(h, wrap('cmap1226', acc, inner))
+            if n: h = n; cm += 1
+        if not hass:
+            link = f'<!--smap1226--><p style="text-align:center;font-size:.85rem;margin:.8rem 0"><a href="{smap_url}">Site map: all airports, routes and areas</a></p>'
+            i = h.rfind('</footer>')
+            n = h[:i] + link + h[i:] if i > 0 else (h.replace('</body>', link + '</body>', 1) if '</body>' in h else None)
+            if n: h = n; fl += 1
+        if APPLY and h != orig:
+            tf.add(f'{root}/{rel}', arcname=rel)
+            with open(f'{root}/{rel}', 'w', encoding='utf-8', errors='surrogateescape') as fh: fh.write(h)
+        del h, orig
     # C. sitemap page
     order = ['Airports'] + sorted(g for g in groups if g.endswith('airport routes')) + ['Other routes', 'Cruise and ports', 'Areas and services', 'Guides and advice', 'Company']
     body = ''
@@ -170,21 +187,10 @@ for key, (root, brand, acc) in SITES.items():
                  f'<header><a href="/">{brand}</a></header><main><p style="font-size:.9rem"><a href="/">Home</a> › Site map</p>'
                  f'<h1 style="margin:.3rem 0 0">{brand}: site map</h1><p>All {total} pages, grouped by airport, route, cruise port, area and guide.</p>'
                  f'{body}</main></body></html>')
-    # footer link everywhere
-    for rel, h in pages.items():
-        h = changed.get(rel, h)
-        if 'smap1226' in h: continue
-        link = f'<!--smap1226--><p style="text-align:center;font-size:.85rem;margin:.8rem 0"><a href="{smap_url}">Site map: all airports, routes and areas</a></p>'
-        i = h.rfind('</footer>')
-        new = h[:i] + link + h[i:] if i > 0 else (h.replace('</body>', link + '</body>', 1) if '</body>' in h else None)
-        if new: changed[rel] = new; fl += 1
-    report.append(f'{key:6} pages {len(pages):4} flat={flat} routemaps {rm:4} hubs {cm:2} footerlinks {fl:4} sitemap {smap_url} ({total} links)')
+    report.append(f'{key:6} pages {len(meta):4} flat={flat} routemaps {rm:4} hubs {cm:2} footerlinks {fl:4} sitemap {smap_url} ({total} links)')
     if APPLY:
-        os.makedirs('/root/px/maps1226', exist_ok=True)
-        with tarfile.open(f'/root/px/maps1226/{key}.tgz', 'w:gz') as tf:
-            for rel in changed: tf.add(f'{root}/{rel}', arcname=rel)
-        for rel, n in changed.items(): open(f'{root}/{rel}', 'w', encoding='utf-8', errors='surrogateescape').write(n)
+        tf.close()
         os.makedirs(os.path.dirname(f'{root}/{smap_rel}') or root, exist_ok=True)
-        open(f'{root}/{smap_rel}', 'w', encoding='utf-8').write(smap_html)
-for r in report: print(r)
+        with open(f'{root}/{smap_rel}', 'w', encoding='utf-8') as fh: fh.write(smap_html)
+    print(report[-1], flush=True)
 print('APPLIED' if APPLY else 'DRY')
