@@ -216,7 +216,7 @@ def main():
         canon = d['canon'] or (BASE + '/' + slug + '.html')
         head = swap_head(head0, d['title'], d['desc'], canon, lds, crumb)
         page = head + mainh + after.replace('Poplar \u21c4 Heathrow Airport', '%s \u21c4 %s' % (H.escape(d['o']), H.escape(d['d'])))
-        if 'Poplar' in page and not d['o'].startswith('Poplar') and not d['d'].startswith('Poplar'):
+        if (head + after).count('Poplar') > (H.escape(d['o']) + H.escape(d['d'])).count('Poplar') or ('Poplar' in mainh and 'Poplar' not in json.dumps(PROF.get(slug.split('-to-')[0], {})) + json.dumps(PROF.get(slug.rsplit('-to-', 1)[-1].replace('-taxi', ''), {})) + d['o'] + d['d']):
             bad += 1; print('POPLAR LEAK', slug); continue
         if APPLY:
             os.makedirs(BAK, exist_ok=True)
