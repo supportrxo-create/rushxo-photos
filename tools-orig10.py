@@ -65,6 +65,23 @@ def design_sections(o, dd, po, pd, oslug='', h='h2', wrap=lambda s: s):
     return out, faqs
 
 
+def add_faq_ld(page, faqs):
+    m = re.search(r'(<script[^>]*ld\+json[^>]*>)(\s*\{[^<]*?"FAQPage".*?)(</script>)', page, re.S)
+    if not m:
+        ld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": []}
+        pre, post = None, None
+    else:
+        try: ld = json.loads(m.group(2))
+        except Exception: return page
+    ents = ld.setdefault('mainEntity', [])
+    have = {x.get('name') for x in ents if isinstance(x, dict)}
+    for q, a in faqs:
+        if q not in have: ents.append({"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}})
+    js = json.dumps(ld, ensure_ascii=False)
+    if m: return page[:m.start(2)] + js + page[m.end(2):]
+    return page.replace('</head>', '<script type="application/ld+json">%s</script></head>' % js, 1)
+
+
 GEN = ('class="rx1226"', 'native1226', 'hltnative1226', '<!--deep10-->')
 CSS = '<style>.o10{max-width:1100px;margin:0 auto;padding:8px 20px}.o10 h2{margin:28px 0 10px}.o10 ul{padding-left:20px}.o10 li{margin:4px 0}.o10 h3{font-size:1.05em;margin:16px 0 4px}</style>'
 def hltwrap():
