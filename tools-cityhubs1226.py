@@ -88,10 +88,12 @@ LIVE.discard('/')
 SWAP = {'/canterbury-to-southampton-cruise-terminal-taxi.html': '/canterbury-to-southampton-cruise-port-taxi.html',
         '/heathrow-airport-transfers.html': '/heathrow-airport-transfer.html',
         '/southampton-cruise-port-transfers.html': '/southampton-cruise-transfers.html'}
-DROP = {'/cruise-transfers.html', '/dartford-to-gatwick-taxi.html', '/dartford-to-heathrow-taxi.html', '/dartford-to-luton-taxi.html',
+DROP = {'/routes/woodford-to-kings-cross-chauffeur/', '/routes/woodford-to-liverpool-street-chauffeur/'} if SITE == 'wfc' else {
+        '/cruise-transfers.html', '/dartford-to-gatwick-taxi.html', '/dartford-to-heathrow-taxi.html', '/dartford-to-luton-taxi.html',
         '/dartford-to-stansted-taxi.html', '/maidstone-to-gatwick-taxi.html', '/milton-keynes-to-stansted-taxi.html',
-        '/sevenoaks-to-gatwick-taxi.html', '/tunbridge-wells-to-gatwick-taxi.html',
-        '/routes/woodford-to-kings-cross-chauffeur/', '/routes/woodford-to-liverpool-street-chauffeur/'}
+        '/sevenoaks-to-gatwick-taxi.html', '/tunbridge-wells-to-gatwick-taxi.html'}
+if SITE == 'wfc':
+    SWAP = {}
 for a, b in SWAP.items():
     if a in LIVE:
         LIVE.discard(a); LIVE.add(b)
