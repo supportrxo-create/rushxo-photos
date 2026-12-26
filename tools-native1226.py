@@ -72,7 +72,7 @@ def parse(page):
     if not mm: return None
     d['o'], d['d'] = mm.group(1), mm.group(2)
     d['miles'] = int(rx(r'~(\d+) miles', rxb) or 0)
-    d['mins'] = int(rx(r'around (\d+) minutes', rxb) or 0)
+    d['mins'] = int(rx(r'around (\d+) minutes', rxb) or rx(r'[Aa]round (\d+) min', page) or 0)
     d['price'] = int(rx(r'from <b>\u00a3(\d+)</b>', rxb) or 0)
     d['rows'] = [(strip_tags(a), int(b)) for a, b in re.findall(r'<tr><td>(.*?)</td><td><b>\u00a3(\d+)</b></td></tr>', rxb)]
     pk = re.search(r'Picking up in [^<]*</h2><p>(.*?)</p><p class="sm">(.*?)</p>', rxb, re.S)
@@ -129,15 +129,15 @@ def build(d, slug):
             '<p class="eyebrow">Private transfers \u00b7 fixed fares</p>'
             '<h1>%s to %s Taxi \u2014 %s</h1>'
             '<p class="glt-ai-summary"><strong>Door-to-door private hire.</strong> Licensed driver, fixed fare per car, meet &amp; greet and luggage help. Pre-book online, by phone or on WhatsApp.</p>'
-            '<p class="lead">From %s to %s for %s per car. About %d miles, usually around %d minutes door to door.</p>'
-            '<div class="chips">%s</div>'
+            '<p class="lead">From %s to %s for %s per car. About %d miles%s.</p>'
+            '<div class="chips" style="display:flex;flex-wrap:wrap;gap:8px">%s</div>'
             '<div class="cta"><a class="btn primary" href="/booking.html">Book this transfer</a><a class="btn ghost" href="tel:+442088889988">Call +44 20 8888 9988</a><a class="btn ghost" href="https://wa.me/442088889988" rel="nofollow noopener" target="_blank">WhatsApp</a></div>'
             '%s</div><div class="rxh-r"></div></div></div></section>'
-            % (e(o), e(dd), ('Fixed Fare from \u00a3%d' % price) if price else 'Fixed Fare', e(o), e(dd), pr_txt, d['miles'], d['mins'],
+            % (e(o), e(dd), ('Fixed Fare from \u00a3%d' % price) if price else 'Fixed Fare', e(o), e(dd), pr_txt, d['miles'], (', usually around %d minutes door to door' % d['mins']) if d['mins'] else '',
                ''.join('<span class="chip">%s</span>' % c for c in chips), fig))
     answer = ('<section><div class="wrap"><div class="answer"><span class="tag">In short</span>'
-              '<p>A pre-booked private car from %s to %s costs %s per car, not per person. The trip is about %d miles and usually takes around %d minutes; allow extra at peak times.</p></div></div></section>'
-              % (e(o), e(dd), pr_txt, d['miles'], d['mins']))
+              '<p>A pre-booked private car from %s to %s costs %s per car, not per person. The trip is about %d miles%s; allow extra at peak times.</p></div></div></section>'
+              % (e(o), e(dd), pr_txt, d['miles'], (' and usually takes around %d minutes' % d['mins']) if d['mins'] else ''))
     secs = [hero, answer]
     alt = [True]
     def sec(inner):
@@ -147,35 +147,33 @@ def build(d, slug):
     if d['rows']:
         rows = ''.join('<tr><td>%s</td><td>%s</td><td><b>\u00a3%d</b></td></tr>' % (e(vname(n)), CAP.get(n.lower(), '<a href="/fleet.html">see our fleet</a>'), v) for n, v in d['rows'])
         sec('<h2>%s to %s pricing</h2><div class="tablewrap"><table><thead><tr><th>Vehicle</th><th>Capacity</th><th>%s \u2192 %s</th></tr></thead><tbody>%s</tbody></table></div>'
-            '<p class="note">Per car, not per person. The fare is fixed when you book: no meter, no surge.</p>' % (e(o), e(dd), e(o), e(dd), rows))
+            '<p class="note">Per car, not per person. The fare is fixed when you book: no meter, no surge.</p>'
+            '<div class="cta"><a class="btn primary" href="/booking.html">Book %s to %s now</a><a class="btn ghost" href="tel:+442088889988">Call +44 20 8888 9988</a></div>' % (e(o), e(dd), e(o), e(dd), rows, e(o), e(dd)))
     # journey para = origin blurb + destination blurb, already shown under pickup/arrival
-    route = ''.join('<p>%s</p>' % e(x) for x in ((d['guide'],) if (d['pick'] or d['arr']) else (d['guide'], d['journey'])) if x)
+    route = '' if (d['pick'] or d['arr']) else ''.join('<p>%s</p>' % e(x) for x in (d['journey'],) if x)
     if route: sec('<h2>The route from %s to %s</h2>%s' % (e(o), e(dd), route))
     if d['pick']: sec('<h2>Where we collect you in %s</h2><p>%s</p>%s' % (e(o), d['pick'], ('<p><strong>Pickup tip:</strong> %s</p>' % e(d['pick_tip'])) if d['pick_tip'] else ''))
     if d['arr']: sec('<h2>Arriving at %s</h2><p>%s</p>%s' % (e(dd), d['arr'], ('<p><strong>Driver tip:</strong> %s</p>' % e(d['arr_tip'])) if d['arr_tip'] else ''))
     po = PROF.get(oslug, {}); pd = PROF.get(dslug, {})
     def ul(xs): return '<ul class="ticks">%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in xs)
-    def place(n, p_, side):
-        if p_.get('overview'): sec('<h2>About %s</h2><p>%s</p>' % (e(n), e(p_['overview'])) + ''.join('<p>%s</p>' % e(p_[k]) for k in ('history', 'character') if p_.get(k)))
-        if p_.get('transport'): sec('<h2>Getting around %s</h2><p>%s</p>' % (e(n), e(p_['transport'])))
-        if side == 'o' and p_.get('pickups'): sec('<h2>Pickup points in %s</h2>' % e(n) + ul(p_['pickups']))
-        if side == 'd' and p_.get('dropoffs'): sec('<h2>Drop-off points at %s</h2>' % e(n) + ul(p_['dropoffs']))
-        if side == 'd' and p_.get('landmarks'): sec('<h2>Popular places in %s</h2>' % e(n) + ul(p_['landmarks']))
-        for k, t in (('hotels', 'Hotels in %s we serve'), ('healthcare', 'Hospitals and clinics near %s'), ('education', 'Schools and universities in %s'), ('shopping', 'Shopping in %s')):
-            if p_.get(k): sec('<h2>%s</h2>' % (t % e(n)) + ul(p_[k]))
-        if p_.get('events'): sec('<h2>Events and busy days in %s</h2><p>%s</p>' % (e(n), e(p_['events'])))
-        if p_.get('airport_notes'): sec('<h2>Airport runs from %s</h2><p>%s</p>' % (e(n), e(p_['airport_notes'])))
-        if p_.get('parking'): sec('<h2>Parking and waiting in %s</h2><p>%s</p>' % (e(n), e(p_['parking'])))
-        if p_.get('local_tips'): sec('<h2>Local tips for %s</h2>' % e(n) + ul(p_['local_tips']))
-    place(o, po, 'o'); place(dd, pd, 'd')
-    tm = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['timing'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('timing'))
-    if tm: sec('<h2>Best times to travel</h2>' + tm)
-    ac = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['access'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('access'))
-    if ac: sec('<h2>Accessibility and stopping rules</h2>' + ac)
-    if po.get('luggage'): sec('<h2>Luggage and vehicle advice</h2><p>%s</p>' % e(po['luggage']))
-    for p_ in (po, pd):
-        for qa in p_.get('faqs', []):
-            if len(qa) == 2 and qa[0] not in [q for q, _ in d['faq']]: d['faq'].append((qa[0], qa[1]))
+    if po.get('pickups'): sec('<h2>Pickup points in %s</h2>' % e(o) + ul(po['pickups']))
+    if pd.get('dropoffs'): sec('<h2>Drop-off points at %s</h2>' % e(dd) + ul(pd['dropoffs']))
+    g = []
+    def gp(h, body): g.append('<h3>%s</h3>%s' % (h, body))
+    for n, p_ in ((o, po), (dd, pd)):
+        if p_.get('overview'): gp('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'character') if p_.get(k)))
+        if p_.get('transport'): gp('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
+        if p_.get('airport_notes'): gp('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
+        if p_.get('parking'): gp('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
+        if p_.get('timing'): gp('Best times to travel in %s' % e(n), '<p>%s</p>' % e(p_['timing']))
+        if p_.get('access'): gp('Accessibility in %s' % e(n), '<p>%s</p>' % e(p_['access']))
+        if p_.get('events'): gp('Busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
+        if p_.get('local_tips'): gp('Local tips for %s' % e(n), ul(p_['local_tips']))
+    if pd.get('landmarks'): gp('Popular places in %s' % e(dd), ul(pd['landmarks']))
+    if g: sec('<details class="local-guide"><summary><h2 style="display:inline">Local guide to %s and %s</h2></summary>%s</details>' % (e(o), e(dd), ''.join(g)))
+    extra = [qa for p_ in (po, pd) for qa in p_.get('faqs', [])[:2] if len(qa) == 2]
+    for qa in extra:
+        if qa[0] not in [q for q, _ in d['faq']]: d['faq'].append((qa[0], qa[1]))
     if d['incl']: sec('<h2>What the fare includes</h2><ul class="ticks">%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in d['incl']))
     if d['why']: sec('<h2>Why pre-book</h2><ul class="ticks">%s</ul>' % ''.join('<li><strong>%s</strong> %s</li>' % (e(a), e(b)) for a, b in d['why']))
     if d['faq']: sec('<h2>%s to %s: common questions</h2>%s' % (e(o), e(dd), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in d['faq'])))

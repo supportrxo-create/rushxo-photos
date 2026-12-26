@@ -35,28 +35,24 @@ def slugify(n):
 def render(o, dd, po, pd):
     e = H.escape
     out = []
-    def sec(h, body): out.append('<h2>%s</h2>%s' % (h, body))
     def ul(xs): return '<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in xs if isinstance(x, str))
-    def place(n, p_, side):
-        if p_.get('overview'): sec('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'history', 'character') if p_.get(k)))
-        if p_.get('transport'): sec('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
-        if side == 'o' and p_.get('pickups'): sec('Pickup points in %s' % e(n), ul(p_['pickups']))
-        if side == 'd' and p_.get('dropoffs'): sec('Drop-off points at %s' % e(n), ul(p_['dropoffs']))
-        if side == 'd' and p_.get('landmarks'): sec('Popular places in %s' % e(n), ul(p_['landmarks']))
-        for k, t in (('hotels', 'Hotels in %s we serve'), ('healthcare', 'Hospitals and clinics near %s'), ('education', 'Schools and universities in %s'), ('shopping', 'Shopping in %s')):
-            if p_.get(k): sec(t % e(n), ul(p_[k]))
-        if p_.get('events'): sec('Events and busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
-        if p_.get('airport_notes'): sec('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
-        if p_.get('parking'): sec('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
-        if p_.get('local_tips'): sec('Local tips for %s' % e(n), ul(p_['local_tips']))
-    place(o, po, 'o'); place(dd, pd, 'd')
-    tm = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['timing'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('timing'))
-    if tm: sec('Best times to travel', tm)
-    ac = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['access'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('access'))
-    if ac: sec('Accessibility and stopping rules', ac)
-    if po.get('luggage'): sec('Luggage and vehicle advice', '<p>%s</p>' % e(po['luggage']))
-    faqs = [qa for p_ in (po, pd) for qa in p_.get('faqs', []) if len(qa) == 2]
-    if faqs: sec('More questions about %s to %s' % (e(o), e(dd)), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in faqs))
+    if po.get('pickups'): out.append('<h2>Pickup points in %s</h2>%s' % (e(o), ul(po['pickups'])))
+    if pd.get('dropoffs'): out.append('<h2>Drop-off points at %s</h2>%s' % (e(dd), ul(pd['dropoffs'])))
+    g = []
+    def gp(h, body): g.append('<h3>%s</h3>%s' % (h, body))
+    for n, p_ in ((o, po), (dd, pd)):
+        if p_.get('overview'): gp('About %s' % e(n), ''.join('<p>%s</p>' % e(p_[k]) for k in ('overview', 'character') if p_.get(k)))
+        if p_.get('transport'): gp('Getting around %s' % e(n), '<p>%s</p>' % e(p_['transport']))
+        if p_.get('airport_notes'): gp('Airport runs from %s' % e(n), '<p>%s</p>' % e(p_['airport_notes']))
+        if p_.get('parking'): gp('Parking and waiting in %s' % e(n), '<p>%s</p>' % e(p_['parking']))
+        if p_.get('timing'): gp('Best times to travel in %s' % e(n), '<p>%s</p>' % e(p_['timing']))
+        if p_.get('access'): gp('Accessibility in %s' % e(n), '<p>%s</p>' % e(p_['access']))
+        if p_.get('events'): gp('Busy days in %s' % e(n), '<p>%s</p>' % e(p_['events']))
+        if p_.get('local_tips'): gp('Local tips for %s' % e(n), ul(p_['local_tips']))
+    if pd.get('landmarks'): gp('Popular places in %s' % e(dd), ul(pd['landmarks']))
+    if g: out.append('<details class="local-guide"><summary><h2 style="display:inline">Local guide to %s and %s</h2></summary>%s</details>' % (e(o), e(dd), ''.join(g)))
+    faqs = [qa for p_ in (po, pd) for qa in p_.get('faqs', [])[:2] if len(qa) == 2]
+    if faqs: out.append('<h2>More questions about %s to %s</h2>%s' % (e(o), e(dd), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in faqs)))
     return MARK + ''.join(out), faqs
 
 def add_faq_ld(page, faqs):
