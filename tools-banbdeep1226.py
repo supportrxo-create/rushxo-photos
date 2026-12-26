@@ -8,7 +8,7 @@ import os, re, sys, json, glob, shutil, html as H
 SITE = '/docker/banburytaxis/site'; SRC = '/root/px/banbdeep'; MARK = '<!--banbdeep1226-->'
 APPLY = '--apply' in sys.argv; SHOW = '--show' in sys.argv
 os.makedirs(f'{SRC}/bak', exist_ok=True)
-DROP = re.compile(r'citation|£|\bthis page\b|we do not\b|we don\'t\b|route (planning )?data|other (local )?estimates|local operators|according to|Authorised Vehicle Area|Junction 1A|which is the anti|search results|as of 20\d\d|in general terms', re.I)
+DROP = re.compile(r'citation|£|\bthis page\b|we do not\b|we don\'t\b|route (planning )?data|other (local )?estimates|local operators|according to|has called|described (it|the)|describes itself|Authorised Vehicle Area|Junction 1A|which is the anti|search results|as of 20\d\d|in general terms', re.I)
 esc = lambda s: H.escape(s, quote=False)
 txt = lambda s: re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', s))).strip()
 def clean(p):
