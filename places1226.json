@@ -1,0 +1,1934 @@
+{
+"richmond": {
+"blurb": "Richmond is a busy spot for theatre and riverside trips, with the station and the town centre always drawing fares. Expect short hops around the centre and longer runs out towards the surrounding hills and villages.",
+"tip": "Pick up from the station forecourt rather than the main road, where stopping is limited and traffic backs up quickly."
+},
+"twickenham": {
+"blurb": "Twickenham means rugby weekends and stadium crowds, plus plenty of residential work around the town centre. Match days change the whole rhythm of the place, so plan for diverted routes and heavy pedestrian traffic.",
+"tip": "On event days, arrange a meeting point away from the stadium approaches and let passengers walk out to you."
+},
+"teddington": {
+"blurb": "Teddington is a quiet, leafy town with a strong high street and riverside walks nearby. Most fares here are local runs to stations, schools and the surrounding residential roads.",
+"tip": "The high street is narrow with limited stopping, so use the station side for waiting and pickups."
+},
+"kingston-upon-thames": {
+"blurb": "Kingston is a major shopping and civic centre, so you'll get everything from station runs to evening leisure trips. The one-way system and pedestrianised core mean you need to know your approach roads.",
+"tip": "Use the designated station pickup area rather than the shopping streets, which are restricted and congested."
+},
+"hampton": {
+"blurb": "Hampton is a villagey pocket with the green, the river and Bushy Park close by. Fares tend to be local and residential, with occasional longer runs into Kingston or Richmond.",
+"tip": "The village centre is tight for stopping, so agree a pickup on a quieter side road near the green."
+},
+"hampton-court": {
+"blurb": "Hampton Court brings palace visitors and riverside diners, with a steady flow of tourist and leisure fares. Expect seasonal peaks and slow traffic along the approach roads in summer.",
+"tip": "Drop and collect at the palace car park or the nearby station rather than blocking the narrow bridge approach."
+},
+"surbiton": {
+"blurb": "Surbiton is a commuter town with a fast rail link, so station runs are the bread and butter here. The residential streets around the centre also generate school and shopping trips.",
+"tip": "Wait in the station forecourt or nearby side streets; the main road outside is busy and stopping is restricted."
+},
+"new-malden": {
+"blurb": "New Malden has a strong high street and a large residential spread, with plenty of local shopping and station fares. It's a straightforward area for short runs between the centre and surrounding estates.",
+"tip": "Use the station approach for pickups, as the high street itself is congested and has limited stopping."
+},
+"wimbledon": {
+"blurb": "Wimbledon covers everything from the town centre and station to the tennis fortnight, which transforms the area. Outside the tournament it's mostly commuter, shopping and residential work.",
+"tip": "During the championships, use the signed taxi arrangements and expect road closures around the grounds."
+},
+"putney": {
+"blurb": "Putney is a busy riverside hub with a major station and high street, so you'll see commuter and evening leisure fares. The bridge and main roads can be slow at peak times.",
+"tip": "Pick up from the station side rather than the high street, where bus stops and loading bays leave little room."
+},
+"barnes": {
+"blurb": "Barnes is a village-like area with a pond, common and riverside lanes, popular for local and leisure trips. Fares are mostly residential and short, with occasional runs into central London.",
+"tip": "The narrow village roads make stopping awkward, so arrange pickups near the station or on a wider side street."
+},
+"east-sheen": {
+"blurb": "East Sheen is a residential area with a compact high street and easy access to Richmond Park. Most work is local shopping, school and station runs.",
+"tip": "The high street is tight with restricted stopping, so use side streets off the main parade for pickups."
+},
+"kew": {
+"blurb": "Kew draws visitors to the gardens and the village, with a steady mix of tourist and local fares. The narrow roads and bridge approaches can be slow when it's busy.",
+"tip": "For garden visitors, agree a pickup at the station or a quieter side road rather than the main gate approach."
+},
+"mortlake": {
+"blurb": "Mortlake is a riverside residential area with a station and a compact high street. Fares are mostly local, with some commuter runs and riverside leisure trips.",
+"tip": "Use the station side for waiting, as the high street has limited stopping and bus stops."
+},
+"brentford": {
+"blurb": "Brentford is a busy town with a strong local high street and growing residential and business traffic. Expect a mix of station runs, shopping trips and longer cross-town fares.",
+"tip": "The high street is congested with restricted stopping, so use the station area or side streets for pickups."
+},
+"isleworth": {
+"blurb": "Isleworth is a residential town with a high street and good links towards Hounslow and Richmond. Most fares are local shopping, school and station runs.",
+"tip": "Agree a pickup on a side street off the main road, where stopping is easier and traffic moves."
+},
+"hounslow": {
+"blurb": "Hounslow is a major town centre with a busy high street and strong transport links, so fares are varied and frequent. Expect shopping, station and airport-related runs at all hours.",
+"tip": "Use the station or designated taxi ranks rather than the high street, which is congested and restricted."
+},
+"feltham": {
+"blurb": "Feltham is a busy town with a station and plenty of residential streets, plus easy access towards the airport. Fares range from local shopping runs to longer airport and commuter trips.",
+"tip": "Pick up from the station forecourt or a side street; the main road is busy with limited stopping."
+},
+"chiswick": {
+"blurb": "Chiswick is a leafy, affluent area with a busy high street and good links into central London. Fares are a mix of commuter, shopping and evening leisure trips.",
+"tip": "The high street is slow and restricted, so use the station side or quieter residential streets for pickups."
+},
+"ealing": {
+"blurb": "Ealing is a major town centre with a busy shopping and night-time economy, so fares run late. Expect station runs, shopping trips and evening leisure work.",
+"tip": "Use the station forecourt or designated ranks rather than the pedestrianised shopping streets."
+},
+"acton": {
+"blurb": "Acton is a busy residential and commercial area with several stations and a steady flow of local fares. Expect short shopping and commuter runs plus longer cross-town trips.",
+"tip": "Agree a pickup near the station or on a wider side road, as the main roads are congested with restricted stopping."
+},
+"hammersmith": {
+"blurb": "Hammersmith is a major transport and business hub, so you'll get commuter, shopping and evening fares. The bus station and main roads are always busy, so plan your approach.",
+"tip": "Use the designated taxi rank or bus station area rather than stopping on the main roads."
+},
+"fulham": {
+"blurb": "Fulham is a busy residential and leisure area with a strong high street and riverside links. Fares are mostly local, with evening and weekend leisure work.",
+"tip": "The main road is congested with restricted stopping, so use side streets or the station area for pickups."
+},
+"wandsworth": {
+"blurb": "Wandsworth is a busy town centre with a major one-way system and plenty of shopping and residential traffic. Expect local runs, station trips and longer cross-town fares.",
+"tip": "Use the station or designated ranks rather than the one-way main roads, where stopping is limited."
+},
+"sunbury-on-thames": {
+"blurb": "Sunbury is a residential riverside town with a station and a compact centre. Most fares are local, with some commuter and leisure runs.",
+"tip": "Use the station side or a quieter side street, as the main road through the centre is busy and restricted."
+},
+"walton-on-thames": {
+"blurb": "Walton is a busy town with a station and a strong high street, drawing commuter and shopping fares. Expect local runs plus longer trips towards London and Surrey.",
+"tip": "Pick up from the station forecourt rather than the high street, which is congested with limited stopping."
+},
+"weybridge": {
+"blurb": "Weybridge is an affluent town with a station and a busy high street, so fares are a mix of commuter and shopping trips. Expect longer runs towards London and Surrey.",
+"tip": "Use the station side or a side street off the high street, where stopping is easier."
+},
+"esher": {
+"blurb": "Esher is a residential town with a high street and good links towards London and Surrey. Fares are mostly local shopping, school and commuter runs.",
+"tip": "The high street is narrow and restricted, so agree a pickup on a side street or near the station."
+},
+"staines-upon-thames": {
+"blurb": "Staines is a busy town with a station and a strong high street, plus easy access towards the airport. Expect shopping, commuter and airport-related fares.",
+"tip": "Use the station forecourt or designated ranks rather than the high street, which is congested and restricted."
+},
+"heathrow-airport": {
+"blurb": "A private transfer drops you at the terminal forecourt, with the driver handling luggage from the car to the departures entrance. Travellers are usually there for long-haul departures, connections or arrivals into London and the Thames Valley.",
+"tip": "Give your terminal number when booking, as Heathrow's terminals are spread across the airport and drop-off is charged at the terminal forecourt. For arrivals, agree a meeting point inside the arrivals hall rather than at the kerbside."
+},
+"gatwick-airport": {
+"blurb": "Drop-off is at the terminal forecourt, a short walk from check-in and arrivals. Most passengers are heading for short-haul flights or meeting family and friends coming into the South East.",
+"tip": "North and South terminals are separate, so confirm which one your flight uses before booking. The forecourt has a strict no-waiting rule, so time your pickup to your flight's landing rather than arriving early."
+},
+"luton-airport": {
+"blurb": "The transfer sets you down at the terminal entrance, close to the check-in desks and the shuttle link to the long-stay car parks. It is a common choice for budget short-haul flights and for passengers travelling to and from Bedfordshire and north London.",
+"tip": "The airport's drop-off zone is a short walk from the terminal, so allow a few minutes with luggage. For pickups, wait in the designated pickup area rather than on the approach road, which is camera-enforced."
+},
+"stansted-airport": {
+"blurb": "You are dropped at the terminal forecourt, steps from the departures hall and the railway station. Passengers are typically on budget short-haul flights or connecting to and from Essex and Cambridge.",
+"tip": "The forecourt is for immediate drop-off only, so have luggage ready before you arrive. Pickups should use the designated pickup zone; agree a meeting point by the terminal entrance if you are collecting someone."
+},
+"london-city-airport": {
+"blurb": "The drop-off is right at the terminal, which is compact and quick to walk through. It suits business travellers and short-haul passengers wanting fast access to Canary Wharf and the City.",
+"tip": "The airport has a small forecourt with limited waiting, so arrive close to your flight time. For arrivals, meet inside the terminal rather than at the kerb, as the approach roads are tight."
+},
+"southend-airport": {
+"blurb": "A private transfer drops you at the terminal entrance, a short walk from check-in. It is used mainly for short-haul flights and by passengers from south Essex who prefer a smaller airport.",
+"tip": "The terminal forecourt is small, so confirm your pickup time in advance. Allow extra time on the approach roads at peak periods, as the airport sits close to local residential streets."
+},
+"southampton-cruise-port": {
+"blurb": "Drop-off is at the cruise terminal entrance, where porters usually take luggage from the car. Passengers are there to board or disembark cruise ships, often with several cases and a need for a smooth handover.",
+"tip": "Confirm your terminal and ship before booking, as Southampton has several cruise terminals. Give the driver your boarding time so the drop-off is timed for when the terminal opens for your sailing."
+},
+"dover-cruise-port": {
+"blurb": "The transfer takes you to the cruise terminal building, with luggage handled at the drop-off point. Travellers are usually boarding or leaving cruise ships, or connecting with cross-Channel ferry services nearby.",
+"tip": "Dover has separate cruise and ferry terminals, so check which one your booking refers to. Allow extra time on the approach roads during ferry peak periods, and confirm the terminal's opening time for your ship."
+},
+"portsmouth-international-port": {
+"blurb": "Drop-off is at the port terminal entrance, close to check-in for ferries and cruise sailings. Passengers are typically catching cross-Channel ferries or joining cruise ships, often with vehicles or heavy luggage.",
+"tip": "The port has several terminals, so confirm your operator and terminal before booking. If you are travelling by ferry, give the driver your sailing time and allow for check-in, which closes before departure."
+},
+"tilbury-cruise-terminal": {
+"blurb": "You are dropped at the cruise terminal building, where luggage is handed over before boarding. It is used mainly by cruise passengers sailing from the Thames, with many arriving from London and the Home Counties.",
+"tip": "Confirm your ship and terminal before booking, and give your boarding time so the drop-off is timed for terminal opening. The approach roads are industrial, so allow extra time at busy sailing times."
+},
+"harwich-international-port": {
+"blurb": "The transfer drops you at the port terminal, close to ferry check-in and cruise facilities. Passengers are usually taking North Sea ferries or joining cruise sailings, often with luggage for a longer trip.",
+"tip": "Confirm which terminal and operator you are using, as ferry and cruise facilities are separate. Give your sailing time when booking and allow for check-in, which closes well before departure."
+},
+"kings-cross-station": {
+"blurb": "A private transfer drops you at the station forecourt, a short walk from the main concourse and platforms. Travellers are usually catching long-distance trains north or connecting to Eurostar at the adjacent terminal.",
+"tip": "The forecourt is busy and has limited waiting, so have luggage ready before arrival. Agree a pickup point away from the main taxi rank, and allow extra time during peak hours."
+},
+"st-pancras-international": {
+"blurb": "Drop-off is at the station forecourt, with the Eurostar terminal and domestic platforms a short walk away. Passengers are typically travelling to Europe or catching high-speed trains to the Midlands and north.",
+"tip": "Eurostar check-in closes before departure, so time your drop-off with that in mind. The forecourt is congested, so arrange pickups at a quieter point nearby rather than at the kerb."
+},
+"paddington-station": {
+"blurb": "The transfer sets you down at the station forecourt, close to the main concourse and the Heathrow Express platforms. Travellers are usually catching trains to the West Country, Wales or Heathrow.",
+"tip": "The forecourt has limited space, so be ready to alight promptly. For pickups, agree a meeting point inside the concourse rather than on the approach road."
+},
+"waterloo-station": {
+"blurb": "Drop-off is at the station forecourt, a short walk from the main concourse and the Underground. Passengers are typically catching trains to Surrey, Hampshire and the south coast, or connecting across London.",
+"tip": "The forecourt is busy throughout the day, so have luggage ready before arrival. Arrange pickups at a side entrance or nearby quiet point rather than the main taxi rank."
+},
+"victoria-station": {
+"blurb": "You are dropped at the station forecourt, close to the main concourse and the Gatwick Express platforms. Travellers are usually heading to Gatwick, the south coast or connecting to Victoria coach station.",
+"tip": "The forecourt is congested, so time your drop-off to allow a few minutes to walk in with luggage. For pickups, agree a meeting point inside the station rather than at the kerb."
+},
+"euston-station": {
+"blurb": "A private transfer drops you at the station forecourt, a short walk from the concourse and platforms. Passengers are typically catching trains to the Midlands, north-west England and Scotland.",
+"tip": "The forecourt has limited waiting and is busy at peak times, so be ready to alight promptly. For pickups, agree a point inside the concourse rather than on the approach road."
+},
+"liverpool-street-station": {
+"blurb": "Drop-off is at the station forecourt, close to the main concourse and the Elizabeth line platforms. Travellers are usually commuting into the City or catching trains to Essex and east London.",
+"tip": "The station is in a dense part of the City with tight approach roads, so allow extra time at peak hours. Agree a pickup point away from the main taxi rank to avoid congestion."
+},
+"clapham-junction-station": {
+"blurb": "The transfer sets you down at the station entrance, close to the concourse and platforms. Passengers are typically commuting or connecting between south London and the south coast.",
+"tip": "The station sits on a busy junction with limited kerbside space, so be ready to alight quickly. For pickups, agree a quieter side street nearby rather than the main entrance."
+},
+"wembley-stadium": {
+"blurb": "A private transfer drops you at the designated stadium drop-off point, a short walk from the turnstiles. Passengers are usually there for football matches, concerts and major events.",
+"tip": "Roads around the stadium close or become one-way before and after events, so confirm the drop-off point with your driver in advance. Allow extra time after events, as traffic is heavy and pickups are often moved to agreed points away from the ground."
+},
+"twickenham-stadium": {
+"blurb": "Drop-off is at the designated stadium point, a short walk from the entrances. Travellers are typically there for rugby internationals, club matches and concerts.",
+"tip": "Traffic management is in place on match days, so confirm the drop-off and pickup points before booking. Allow extra time after the final whistle, as nearby roads are congested and some are closed."
+},
+"the-o2-arena": {
+"blurb": "The transfer drops you at the arena's designated drop-off point, close to the main entrances. Passengers are usually there for concerts, comedy shows and sporting events.",
+"tip": "The arena has a strict drop-off and pickup system on event nights, so confirm the point with your driver in advance. Allow extra time after shows, as traffic is heavy and pickups are often moved to agreed points."
+},
+"excel-london": {
+"blurb": "Drop-off is at the venue's designated entrance, close to the exhibition halls. Travellers are typically attending trade shows, conferences and exhibitions.",
+"tip": "The venue is large with several entrances, so confirm which hall or entrance you need before booking. Allow extra time on event days, as the approach roads and drop-off areas are busy."
+},
+"olympia-london": {
+"blurb": "A private transfer drops you at the venue entrance, close to the exhibition halls. Passengers are usually there for exhibitions, conferences and events.",
+"tip": "The venue sits in a busy part of west London with limited kerbside space, so be ready to alight promptly. Confirm your entrance and allow extra time on event days."
+},
+"wimbledon-aeltc": {
+"blurb": "Drop-off is at the designated point near the grounds, a short walk from the entrances. Travellers are usually there for the Championships or other tennis events.",
+"tip": "During the Championships, traffic management and drop-off restrictions are in place, so confirm the point with your driver in advance. Allow extra time, as nearby roads are busy and some are closed to general traffic."
+},
+"ascot-racecourse": {
+"blurb": "The transfer drops you at the designated racecourse point, close to the entrances. Passengers are usually there for race days and other events.",
+"tip": "Traffic management is in place on race days, so confirm the drop-off and pickup points before booking. Allow extra time after the last race, as nearby roads are congested."
+},
+"sandown-park-racecourse": {
+"blurb": "Drop-off is at the designated racecourse point, a short walk from the entrances. Travellers are typically there for race days and other events.",
+"tip": "Confirm the drop-off and pickup points before booking, as arrangements can change on race days. Allow extra time after the last race, as nearby roads are busy."
+},
+"hampton-court-palace": {
+"blurb": "A private transfer drops you at the palace's designated visitor point, close to the main entrance. Passengers are usually there for palace visits, gardens and events.",
+"tip": "The palace has limited kerbside space, so confirm the drop-off point with your driver in advance. Allow extra time on busy visitor days, as the approach roads are narrow."
+},
+"westminster": {
+"blurb": "Journeys from south-west London into Westminster are common for shopping, theatre, and central business meetings, with the West End and Victoria both drawing regular taxi traffic. The borough is dense and heavily pedestrianised in parts, so drop-offs often need planning around the destination rather than the street.",
+"tip": "Both the Congestion Charge and ULEZ apply across the borough; expect slow traffic around the major shopping and theatre districts, and check your drop-off point in advance where pedestrianisation limits vehicle access."
+},
+"city-of-london": {
+"blurb": "Taxis from south-west London into the City are typically for office work, court appearances, or events at the Guildhall and surrounding venues. Weekday mornings and evenings are the busiest, while weekends are quieter and easier to navigate.",
+"tip": "The Congestion Charge and ULEZ apply throughout; many streets are restricted to buses or pedestrians at peak times, so confirm a legal drop-off before setting off."
+},
+"camden": {
+"blurb": "Camden draws travellers for its markets, music venues, and the hospitals and universities around Bloomsbury and Hampstead. Journeys from south-west London often head for Euston, King's Cross, or the shopping streets of the south of the borough.",
+"tip": "ULEZ applies borough-wide and the Congestion Charge covers the southern part; the market areas and station approaches are congested at weekends, so allow extra time for the final stretch."
+},
+"islington": {
+"blurb": "Islington journeys are usually for the restaurants and theatres around Angel and Highbury, or for the business districts near Old Street. The borough's narrow residential streets and busy high roads make the last mile the slowest part of the trip.",
+"tip": "ULEZ applies throughout and the Congestion Charge covers the southern edge; the main high roads are slow at peak times, so agree a specific drop-off point rather than a general area."
+},
+"hackney": {
+"blurb": "Hackney attracts travellers for its restaurants, bars, and creative venues, with Dalston, Shoreditch, and London Fields among the common destinations. Journeys from south-west London cross the river and typically take longer than the distance suggests.",
+"tip": "ULEZ applies borough-wide and the Congestion Charge covers the southern part; many side streets are one-way or restricted, so give the driver a full postcode and expect slow traffic on the main routes."
+},
+"tower-hamlets": {
+"blurb": "Tower Hamlets is a frequent destination for Canary Wharf business travel, Docklands events, and the markets around Whitechapel and Spitalfields. Cross-river journeys from south-west London are common, particularly for weekday commuters and evening events.",
+"tip": "ULEZ applies throughout and the Congestion Charge covers the western part; the approach roads to Canary Wharf and the river crossings are busy at peak times, so build in extra time."
+},
+"greenwich": {
+"blurb": "Greenwich draws visitors for the maritime heritage sites, the park, and the O2 arena, with events at the arena creating surges in demand. Journeys from south-west London usually cross the river and can be slow through the Blackwall and Rotherhithe approaches.",
+"tip": "ULEZ applies borough-wide; on arena event nights the approach roads and drop-off areas are heavily congested, so arrive early or arrange a pick-up point away from the main venue."
+},
+"lewisham": {
+"blurb": "Lewisham journeys are typically local trips for shopping, healthcare, and connections at the station, with Catford and Deptford also common destinations. The borough is straightforward to reach from south-west London but the main roads are slow at rush hour.",
+"tip": "ULEZ applies throughout; the town centre and station approach are busy at peak times, so a drop-off on a side street or at a designated bay is usually quicker."
+},
+"southwark": {
+"blurb": "Southwark is a common destination for the South Bank, Borough Market, and the offices around London Bridge. Journeys from south-west London are frequent, and the riverside area is especially busy at weekends and evenings.",
+"tip": "ULEZ applies borough-wide and the Congestion Charge covers the northern part; the riverside and market areas have restricted access and heavy pedestrian traffic, so confirm a legal drop-off in advance."
+},
+"lambeth": {
+"blurb": "Lambeth draws travellers for the South Bank, the Oval, and the restaurants and venues around Brixton and Clapham. Journeys from south-west London are short and frequent, though the main roads into Waterloo and Vauxhall are congested at peak times.",
+"tip": "ULEZ applies throughout and the Congestion Charge covers the northern part; the Waterloo and Vauxhall approaches are slow at rush hour, so allow extra time for the final stretch."
+},
+"kensington-and-chelsea": {
+"blurb": "Journeys into Kensington and Chelsea are usually for shopping, museums, and events in the west of central London. The borough is dense and residential in parts, with restricted parking and slow traffic around the main shopping streets.",
+"tip": "Both the Congestion Charge and ULEZ apply; many streets have restricted access or residents' parking, so agree a specific drop-off point and expect slow traffic around the museums and shopping districts."
+},
+"merton": {
+"blurb": "Merton is a local destination for shopping in Wimbledon and healthcare and business trips around Colliers Wood and Morden. Journeys from south-west London are short and direct, though the Wimbledon area is busy on match days and at peak times.",
+"tip": "ULEZ applies borough-wide; on tennis tournament days the Wimbledon approach roads are heavily congested, so allow extra time or arrange a drop-off away from the station and centre."
+},
+"sutton": {
+"blurb": "Sutton journeys are mostly local trips for shopping, healthcare, and station connections, with Cheam and Carshalton also common destinations. The borough is straightforward to reach from south-west London and traffic is generally lighter than in inner London.",
+"tip": "ULEZ applies throughout; the town centre and station approach are busy at peak times, so a drop-off at a designated bay or side street is usually quicker."
+},
+"croydon": {
+"blurb": "Croydon is a major destination for shopping, business, and healthcare, with the town centre and the Purley and Coulsdon areas drawing regular taxi traffic. Journeys from south-west London are common and the main roads into the centre are busy at rush hour.",
+"tip": "ULEZ applies borough-wide; the town centre has restricted access and heavy traffic at peak times, so confirm a legal drop-off point before arrival."
+},
+"bromley": {
+"blurb": "Bromley journeys are typically for shopping in the town centre, healthcare, and connections at the station, with Orpington and Beckenham also common destinations. The borough is large and suburban, so journey times vary considerably by destination.",
+"tip": "ULEZ applies throughout; the town centre and station approach are congested at peak times, so a drop-off on a side street or at a designated bay is usually quicker."
+},
+"bexley": {
+"blurb": "Bexley is a local destination for shopping in Bexleyheath, healthcare, and station connections, with Sidcup and Erith also common. Journeys from south-west London are longer than for inner boroughs, so allow generous time.",
+"tip": "ULEZ applies borough-wide; the main shopping streets and station approaches are busy at peak times, so agree a specific drop-off point rather than a general area."
+},
+"newham": {
+"blurb": "Newham draws travellers for the Stratford shopping and transport hub, events at the Olympic Park, and business trips to the Royal Docks. Journeys from south-west London are common and the approach roads to Stratford are busy at peak times.",
+"tip": "ULEZ applies throughout; on event days at the Olympic Park the approach roads and drop-off areas are heavily congested, so arrive early or arrange a pick-up point away from the main venue."
+},
+"redbridge": {
+"blurb": "Redbridge journeys are typically for shopping in Ilford, healthcare, and station connections, with Woodford and Wanstead also common destinations. The borough is suburban and straightforward to reach, though the main roads are slow at rush hour.",
+"tip": "ULEZ applies borough-wide; the Ilford town centre and station approach are congested at peak times, so a drop-off on a side street or at a designated bay is usually quicker."
+},
+"waltham-forest": {
+"blurb": "Waltham Forest is a destination for shopping in Walthamstow, the William Morris Gallery, and station connections, with Leyton and Chingford also common. Journeys from south-west London are longer than for inner boroughs, so allow generous time.",
+"tip": "ULEZ applies throughout; the Walthamstow town centre and station approach are busy at peak times, so confirm a legal drop-off point before arrival."
+},
+"haringey": {
+"blurb": "Haringey draws travellers for events at Alexandra Palace, shopping in Wood Green, and station connections at Finsbury Park and Tottenham. Journeys from south-west London are common and the main roads are busy at peak times.",
+"tip": "ULEZ applies borough-wide; on event days at Alexandra Palace the approach roads are congested, so arrive early or arrange a drop-off away from the main venue."
+},
+"enfield": {
+"blurb": "Enfield is a local destination for shopping in the town centre, healthcare, and station connections, with Southgate and Edmonton also common. Journeys from south-west London are longer than for inner boroughs, so allow generous time.",
+"tip": "ULEZ applies throughout; the town centre and station approach are busy at peak times, so a drop-off on a side street or at a designated bay is usually quicker."
+},
+"barnet": {
+"blurb": "Barnet journeys are typically for shopping in Finchley and Hendon, healthcare, and station connections, with Edgware and Golders Green also common. The borough is large and suburban, so journey times vary considerably by destination.",
+"tip": "ULEZ applies borough-wide; the main shopping streets and station approaches are congested at peak times, so agree a specific drop-off point rather than a general area."
+},
+"harrow": {
+"blurb": "Harrow is a destination for shopping in the town centre, healthcare, and station connections, with Wealdstone and Pinner also common. Journeys from south-west London are longer than for inner boroughs, so allow generous time.",
+"tip": "ULEZ applies throughout; the town centre and station approach are busy at peak times, so confirm a legal drop-off point before arrival."
+},
+"brent": {
+"blurb": "Brent draws travellers for events at Wembley Stadium and the OVO Arena, shopping in Harlesden and Kilburn, and station connections. Journeys from south-west London are common, and event days create significant congestion around Wembley.",
+"tip": "ULEZ applies borough-wide; on event days at Wembley the approach roads and drop-off areas are heavily congested, so arrive early or arrange a pick-up point away from the main venue."
+},
+"hillingdon": {
+"blurb": "Hillingdon journeys are typically for Heathrow Airport, business travel around Uxbridge, and station connections. Journeys from south-west London are common and airport runs need generous time for the approach roads.",
+"tip": "ULEZ applies throughout; Heathrow approaches and the Uxbridge town centre are busy at peak times, so allow extra time and confirm the terminal or drop-off point in advance."
+},
+"havering": {
+"blurb": "Havering is a local destination for shopping in Romford, healthcare, and station connections, with Hornchurch and Upminster also common. Journeys from south-west London are longer than for inner boroughs, so allow generous time.",
+"tip": "ULEZ applies borough-wide; the Romford town centre and station approach are congested at peak times, so a drop-off on a side street or at a designated bay is usually quicker."
+},
+"barking-and-dagenham": {
+"blurb": "Barking and Dagenham journeys are typically for shopping in Barking, healthcare, and station connections, with Dagenham also common. Journeys from south-west London are longer than for inner boroughs, so allow generous time.",
+"tip": "ULEZ applies throughout; the Barking town centre and station approach are busy at peak times, so confirm a legal drop-off point before arrival."
+},
+"surrey": {
+"blurb": "Private transfers from London to Surrey are commonly booked by commuters who prefer door-to-door service over a train, and by families heading to weddings or weekends away. The journey is short enough to be comfortable but long enough that motorway traffic can vary considerably.",
+"tip": "Most routes use the M25 or A3; drop-offs are usually kerbside at the address, so confirm parking or access arrangements in advance."
+},
+"kent": {
+"blurb": "Long-distance private transfers to Kent are typically booked by families and groups travelling to countryside stays, weddings and events. The drive from London is straightforward but can slow considerably around the M25 and Dartford Crossing at peak times.",
+"tip": "The M20 and A2 are the main corridors; drop-offs at rural venues often mean narrow lanes, so share the exact postcode with your driver."
+},
+"essex": {
+"blurb": "Private transfers from London to Essex are often booked by business travellers and groups heading to events or airport-adjacent destinations. Journeys are generally short and direct, though the A12 and M11 can be busy during commuter hours.",
+"tip": "The M11 and A12 are the main routes; drop-offs are usually kerbside, and for airport-related trips confirm the terminal or building in advance."
+},
+"hampshire": {
+"blurb": "Transfers to Hampshire are commonly booked by families visiting relatives, groups heading to countryside events, and travellers connecting with Southampton or Portsmouth. The journey is a longer motorway run, so timing around rush hour makes a noticeable difference.",
+"tip": "The M3 is the main corridor; drop-offs at rural addresses may involve private lanes, so confirm access and parking with the driver beforehand."
+},
+"berkshire": {
+"blurb": "Private transfers from London to Berkshire are often booked by business travellers and families attending events or visiting relatives. The route is a straightforward motorway or dual-carriageway run, though the M4 can be congested near London and Reading.",
+"tip": "The M4 is the principal corridor; drop-offs are typically kerbside, and for Windsor or Maidenhead confirm whether the address has restricted access."
+},
+"buckinghamshire": {
+"blurb": "Long-distance transfers to Buckinghamshire are typically booked by families, wedding parties and business travellers heading to market towns and countryside venues. The drive is generally a comfortable motorway run, with traffic building around the M25 and M40 interchanges.",
+"tip": "The M40 and M25 are the main routes; rural venue drop-offs often require precise directions, so share the full postcode and any gate instructions."
+},
+"hertfordshire": {
+"blurb": "Private transfers from London to Hertfordshire are commonly booked by commuters, business travellers and families attending events. Journeys are relatively short, but the M25 and A1(M) can be slow at peak times.",
+"tip": "The M25 and A1(M) are the main corridors; drop-offs are usually kerbside, and for St Albans or Hertford confirm any pedestrianised or restricted streets."
+},
+"oxfordshire": {
+"blurb": "Transfers to Oxfordshire are often booked by academics, business travellers and families visiting the city or countryside. The journey is a steady motorway and dual-carriageway run, with the M40 carrying most of the traffic.",
+"tip": "The M40 is the main corridor; central Oxford has restricted driving and parking, so agree a drop-off point such as a designated rank or hotel entrance."
+},
+"west-sussex": {
+"blurb": "Private transfers from London to West Sussex are typically booked by families heading to the coast, event-goers and travellers connecting with Gatwick. The drive is a longer motorway run, and the M23 and A23 can be busy around commuting hours.",
+"tip": "The M23 and A23 are the main corridors; drop-offs at coastal towns and rural venues are usually kerbside, so confirm the exact address and any access restrictions."
+},
+"east-sussex": {
+"blurb": "Long-distance transfers to East Sussex are commonly booked by families, groups heading to events, and travellers visiting the coast or countryside. The journey is a longer run via the M23 and A23, with traffic varying considerably around Brighton and Lewes.",
+"tip": "The M23 and A23 are the principal routes; for Brighton and coastal towns, agree a drop-off point in advance because of restricted and pedestrianised streets."
+},
+"oxford": {
+"blurb": "Private transfers from London to Oxford are often booked by academics, business travellers and visitors attending events or university functions. The journey is a straightforward M40 run, though central Oxford traffic and restrictions can affect the final stretch.",
+"tip": "The M40 is the main corridor; central Oxford has restricted driving, so arrange a drop-off at a designated rank, hotel or agreed point outside the pedestrian zone."
+},
+"cambridge": {
+"blurb": "Transfers to Cambridge are typically booked by academics, business travellers and families attending events or visiting the university. The drive is a longer motorway and dual-carriageway run via the M11, with the final approach affected by city traffic.",
+"tip": "The M11 is the main corridor; central Cambridge has restricted and pedestrianised streets, so confirm a drop-off point such as a hotel entrance or designated rank."
+},
+"brighton": {
+"blurb": "Private transfers from London to Brighton are commonly booked by groups heading to the coast, event-goers and weekend visitors. The journey is a longer run via the M23 and A23, and the final approach can be slow in holiday and event traffic.",
+"tip": "The M23 and A23 are the main corridors; Brighton has restricted and pedestrianised streets, so agree a drop-off point in advance."
+},
+"bath": {
+"blurb": "Long-distance transfers to Bath are typically booked by visitors, wedding parties and business travellers. The journey is a longer motorway run via the M4, with the final approach through city streets that can be slow at peak times.",
+"tip": "The M4 is the main corridor; central Bath has restricted driving and parking, so arrange a drop-off at a hotel, designated rank or agreed point."
+},
+"bristol": {
+"blurb": "Private transfers from London to Bristol are commonly booked by business travellers, families and groups heading to events or the airport. The journey is a longer M4 run, and traffic around the city and motorway junctions can add time.",
+"tip": "The M4 is the main corridor; for central Bristol or the airport, confirm the exact drop-off point and terminal or building in advance."
+},
+"birmingham": {
+"blurb": "Transfers to Birmingham are typically booked by business travellers, event-goers and families visiting relatives. The journey is a longer motorway run via the M1 and M6, and traffic around the city and motorway interchanges can be heavy.",
+"tip": "The M1 and M6 are the main corridors; central Birmingham has restricted streets and designated drop-off points, so confirm the location beforehand."
+},
+"reading": {
+"blurb": "Private transfers from London to Reading are often booked by business travellers and commuters. The journey is a straightforward M4 run, though traffic around Reading and the motorway junctions can slow the final stretch.",
+"tip": "The M4 is the main corridor; central Reading has restricted and pedestrianised streets, so agree a drop-off point such as a station rank or hotel entrance."
+},
+"guildford": {
+"blurb": "Transfers to Guildford are commonly booked by business travellers, families and event-goers. The drive is a relatively short A3 run, with traffic varying around the M25 interchange and town centre.",
+"tip": "The A3 is the main corridor; central Guildford has restricted streets, so confirm a drop-off point such as a designated rank or hotel entrance."
+},
+"winchester": {
+"blurb": "Private transfers from London to Winchester are typically booked by visitors, business travellers and families attending events. The journey is a longer M3 run, with the final approach through city streets that can be slow at peak times.",
+"tip": "The M3 is the main corridor; central Winchester has restricted and pedestrianised streets, so arrange a drop-off at a hotel, rank or agreed point."
+},
+"canterbury": {
+"blurb": "Long-distance transfers to Canterbury are commonly booked by visitors, groups and families attending events or visiting the cathedral city. The journey is a longer M2 and A2 run, and the final approach can be slow in city traffic.",
+"tip": "The M2 and A2 are the main corridors; central Canterbury has restricted and pedestrianised streets, so confirm a drop-off point in advance."
+},
+"southampton": {
+"blurb": "Private transfers from London to Southampton are typically booked by cruise passengers, business travellers and families. The journey is a longer M3 run, and traffic around the city and port can affect the final stretch.",
+"tip": "The M3 is the main corridor; for cruise terminals or the airport, confirm the exact terminal or building and allow extra time for port traffic."
+},
+"portsmouth": {
+"blurb": "Transfers to Portsmouth are commonly booked by ferry passengers, business travellers and families. The journey is a longer run via the A3 and M27, with the final approach affected by city and port traffic.",
+"tip": "The A3 and M27 are the main corridors; for ferry terminals confirm the exact terminal in advance, as drop-off points differ between operators."
+},
+"bournemouth": {
+"blurb": "Private transfers from London to Bournemouth are typically booked by families, holidaymakers and event-goers. The journey is a longer M3 and A31 run, and the final approach can be slow in holiday traffic.",
+"tip": "The M3 and A31 are the main corridors; coastal and town-centre drop-offs are usually kerbside, so confirm the exact address and any access restrictions."
+},
+"milton-keynes": {
+"blurb": "Transfers to Milton Keynes are commonly booked by business travellers and commuters. The journey is a straightforward M1 run, though traffic around the motorway junctions and city grid can slow the final stretch.",
+"tip": "The M1 is the main corridor; Milton Keynes has a grid-road layout, so share the full postcode and confirm the drop-off point in advance."
+},
+"windsor": {
+"blurb": "Private transfers from London to Windsor are typically booked by visitors, families and event-goers. The journey is a relatively short M4 run, with the final approach through town streets that can be busy at peak times.",
+"tip": "The M4 is the main corridor; central Windsor has restricted and pedestrianised streets, so agree a drop-off point such as a hotel entrance or designated rank."
+},
+"st-albans": {
+"blurb": "Transfers to St Albans are commonly booked by commuters, business travellers and families attending events. The drive is a relatively short M1 and A1(M) run, with the final approach through city streets that can be slow at peak times.",
+"tip": "The M1 and A1(M) are the main corridors; central St Albans has restricted streets, so confirm a drop-off point such as a designated rank or hotel entrance."
+},
+"luton": {
+"blurb": "Passengers head to Luton for London Luton Airport and the town's busy retail parks, while others are coming home from flights or commuting to London. The station and airport are the two big draws for taxi bookings.",
+"tip": "Allow extra time for the airport drop-off loop and the A505/A1081 junction at peak times, and note the short-stay charge if you're waiting."
+},
+"dunstable": {
+"blurb": "Dunstable passengers are often heading to the town centre, the Quadrant shopping area or nearby industrial estates, with some travelling on to Luton Airport. It's a straightforward local run with good road links via the A5.",
+"tip": "The A5 through town gets congested at school times; use the A505 bypass for cross-town trips."
+},
+"harpenden": {
+"blurb": "Harpenden's affluent commuters rely on taxis to the station for Thameslink trains to London, and locals book cars for the High Street and nearby Rothamsted. Weekend bookings often involve restaurants and the common.",
+"tip": "Station Hill is a no-stopping zone, so use the designated taxi bay on Station Road for pick-ups."
+},
+"hitchin": {
+"blurb": "Hitchin passengers are usually heading to the station for London trains, or to the town centre for its markets and restaurants. The town's position on the A1(M) also makes it a handy stop for longer journeys.",
+"tip": "The one-way system around the High Street and Bancroft is tight; drop at the station forecourt rather than attempting the town centre."
+},
+"letchworth": {
+"blurb": "Letchworth bookings centre on the station for commuter trains and the town centre's shops and businesses. The garden city's spread-out layout means taxis are often used for short local hops as well as station runs.",
+"tip": "The station has a small forecourt; if it's full, use the nearby side streets rather than blocking the drop-off."
+},
+"stevenage": {
+"blurb": "Stevenage passengers are typically commuting to London from the fast rail station or visiting the town centre and retail parks. The A1(M) junction also brings bookings from business travellers and those heading to nearby attractions.",
+"tip": "The station's taxi rank fills quickly at commuter peaks; arrange pick-ups on Lytton Way or the nearby retail park."
+},
+"welwyn-garden-city": {
+"blurb": "Welwyn Garden City taxis mostly serve commuters heading to the station for London, plus shoppers and workers in the town centre. The Howard Centre and business parks generate steady local demand.",
+"tip": "The station approach is one-way and busy; pick up from the Howard Centre car park entrance if the rank is full."
+},
+"hemel-hempstead": {
+"blurb": "Hemel Hempstead bookings cover the station for London trains, the town centre's Marlowes shopping and the large industrial estates. The A41 and M1 make it a common hub for business travel and airport runs.",
+"tip": "The Magic Roundabout can be slow at peak times; allow extra minutes when heading to the station or M1."
+},
+"leighton-buzzard": {
+"blurb": "Leighton Buzzard passengers often need taxis to the station for London-bound trains, or to the town centre for shopping and services. Its position on the A505 and near the M1 also makes it a useful stop for longer trips.",
+"tip": "Station Road is narrow and busy at commuter times; use the station car park drop-off if possible."
+},
+"ampthill": {
+"blurb": "Ampthill's historic centre and its position between Bedford and Milton Keynes generate bookings for local shopping, dining and business trips. Passengers also use taxis to reach Flitwick station for London trains.",
+"tip": "The town centre streets are narrow with limited parking; confirm a precise pick-up point on the High Street or at the Waitrose car park."
+},
+"flitwick": {
+"blurb": "Flitwick is a key station stop for Thameslink commuters, so many bookings are short runs to and from the railway. Local retail and business parks also generate steady demand.",
+"tip": "The station forecourt is small and congested at peak times; use the nearby Tesco car park for pick-ups if needed."
+},
+"berkhamsted": {
+"blurb": "Berkhamsted passengers are often commuting to London from the station or visiting the High Street's shops and restaurants. The town's canal-side setting and schools also bring local taxi bookings.",
+"tip": "The High Street is one-way and parking is restricted; use the station approach or the Canal Fields car park for pick-ups."
+},
+"hatfield": {
+"blurb": "Hatfield bookings include the station for London trains, the University of Hertfordshire and the town centre's retail parks. The A1(M) and A414 make it a convenient base for business and airport travel.",
+"tip": "The station is a short walk from the town centre; if the forecourt is busy, use the nearby Asda car park."
+},
+"potters-bar": {
+"blurb": "Potters Bar passengers typically need taxis to the station for fast London trains, or to the town centre's shops and services. Its position on the A1000 and near the M25 makes it handy for longer journeys.",
+"tip": "Station approach is tight and busy at commuter peaks; use the Darkes Lane side for drop-offs if the rank is full."
+},
+"watford": {
+"blurb": "Watford generates diverse bookings: commuters to Watford Junction, shoppers to the Harlequin and Atria centres, and football fans on match days. The town's hospitals and business parks also drive demand.",
+"tip": "Match days and shopping peaks can gridlock the ring road; use the station's designated taxi rank or agreed side-street pick-ups."
+},
+"bushey": {
+"blurb": "Bushey passengers often head to Bushey station for London trains or to the nearby schools and residential areas. The town's proximity to Watford means many bookings are short local hops.",
+"tip": "The station is on a busy road with limited stopping; use the side streets off High Street for safe pick-ups."
+},
+"bedford": {
+"blurb": "Bedford bookings cover the station for fast trains to London, the town centre's shops and the large hospital and college sites. The A421 and A6 make it a hub for local and regional journeys.",
+"tip": "The station forecourt is often congested; use the short-stay car park or Ashburnham Road for pick-ups."
+},
+"crawley": {
+"blurb": "Crawley passengers are often heading to Gatwick Airport, the town centre's shopping or the nearby business parks. The station and Manor Royal industrial area generate steady commuter and business demand.",
+"tip": "Allow extra time for Gatwick's drop-off zones and the A23 at peak times; know the airport's pick-up charges."
+},
+"horley": {
+"blurb": "Horley is a popular base for Gatwick Airport travellers, with many bookings for early flights or late arrivals. The town centre and station also serve commuters and local residents.",
+"tip": "For airport runs, confirm terminal and allow for the airport's one-way system; use the designated pick-up area if meeting arrivals."
+},
+"redhill": {
+"blurb": "Redhill passengers use taxis for the station's London trains, the town centre and the nearby East Surrey Hospital. The A23 and M25 make it a convenient stop for longer trips.",
+"tip": "The station forecourt is busy at peak times; use the nearby Sainsbury's car park for pick-ups if the rank is full."
+},
+"reigate": {
+"blurb": "Reigate bookings often involve the town centre's shops and restaurants, local schools and the station for London commuters. Its position on the A217 and near the M25 makes it a useful base for business travel.",
+"tip": "The High Street is partly pedestrianised; agree a pick-up point on Bell Street or the Morrison's car park."
+},
+"east-grinstead": {
+"blurb": "East Grinstead is a historic market town on the Surrey-Sussex border, popular for its medieval architecture and the nearby Bluebell Railway. Passengers often travel here for leisure visits, shopping, or commuting to London via the train station.",
+"tip": "The town centre has restricted parking, so use the designated taxi rank near the station for pickups."
+},
+"haywards-heath": {
+"blurb": "Haywards Heath is a bustling commuter town with excellent rail links to London and Brighton, making it a common starting point for business travellers. It also attracts visitors for its proximity to the South Downs and local events.",
+"tip": "The station forecourt can get congested during peak hours; arrange pickups at the nearby side streets for smoother access."
+},
+"horsham": {
+"blurb": "Horsham is a vibrant market town with a rich history, offering a mix of shopping, dining, and cultural attractions. Taxi passengers often head here for business meetings, shopping trips, or to explore the surrounding countryside.",
+"tip": "The town centre has a one-way system; familiarise yourself with the main taxi ranks on Carfax and East Street."
+},
+"dorking": {
+"blurb": "Dorking is a charming town nestled in the Surrey Hills, known for its antique shops and proximity to Box Hill. Visitors frequently take taxis here for walking holidays, wine tours, and access to the North Downs.",
+"tip": "During summer weekends, traffic around Box Hill can be heavy; allow extra time for journeys to and from the town."
+},
+"oxted": {
+"blurb": "Oxted is a picturesque commuter town with a strong community feel, surrounded by beautiful countryside. Passengers often travel here for its good schools, local amenities, and easy access to London.",
+"tip": "The station approach is narrow; consider using the nearby Morrisons car park for waiting if you arrive early."
+},
+"caterham": {
+"blurb": "Caterham is a town on the edge of the Surrey Hills, famous for the Caterham School and its motorsport heritage. Taxi users include commuters, shoppers, and visitors to the nearby racetrack.",
+"tip": "The high street has limited stopping options; use the designated bays near the station for pickups and drop-offs."
+},
+"godstone": {
+"blurb": "Godstone is a quiet village with a picturesque green and historic church, often used as a stopover for travellers on the A22. Passengers may be visiting local businesses, attending events at the village hall, or exploring the North Downs.",
+"tip": "The village centre has narrow roads; be mindful of parked cars and use the lay-by near the green for safe pickups."
+},
+"lingfield": {
+"blurb": "Lingfield is best known for its racecourse and historic buildings, attracting visitors for horse racing and leisure breaks. Taxi passengers often travel here for race days, weddings, and visits to the nearby golf clubs.",
+"tip": "On race days, traffic around the racecourse can be heavy; pre-book pickups from the designated taxi rank to avoid delays."
+},
+"burgess-hill": {
+"blurb": "Burgess Hill is a thriving town with excellent transport links, popular with commuters and families. Passengers often use taxis for shopping trips, school runs, and connections to the nearby Brighton and Gatwick.",
+"tip": "The town centre has a one-way system; the main taxi rank is located near the Market Place for easy access."
+},
+"copthorne": {
+"blurb": "Copthorne is a village near Gatwick Airport, making it a convenient base for travellers and airport staff. Taxi passengers frequently travel here for airport transfers, hotel stays, and local business visits.",
+"tip": "Many hotels are along the A2220; confirm the exact pickup point as some have dedicated taxi bays."
+},
+"dartford": {
+"blurb": "Dartford is a major town in Kent with a rich industrial heritage and excellent shopping facilities, including Bluewater. Taxi passengers often travel here for business, shopping, and connections to the Dartford Crossing.",
+"tip": "Traffic around the Dartford Crossing can be unpredictable; check live traffic updates before setting off."
+},
+"gravesend": {
+"blurb": "Gravesend is a historic port town on the Thames, with a vibrant waterfront and good rail links. Passengers often use taxis for commuting, shopping, and visits to the nearby Cyclopark.",
+"tip": "The town centre has a pedestrianised area; use the taxi rank at the station or the designated bays on King Street."
+},
+"maidstone": {
+"blurb": "Maidstone is the county town of Kent, offering a mix of history, shopping, and entertainment. Taxi passengers travel here for business, leisure, and to access the nearby Leeds Castle and Kent Showground.",
+"tip": "The town centre has several one-way streets; the main taxi ranks are at the Mall and the station."
+},
+"folkestone": {
+"blurb": "Folkestone is a coastal town with a creative quarter and ferry links to France, making it a hub for travellers. Passengers often take taxis to the Eurotunnel terminal, the harbour, and local attractions.",
+"tip": "For Eurotunnel transfers, allow extra time for check-in; the terminal is a short drive from the town centre."
+},
+"ashford-kent": {
+"blurb": "Ashford is a major transport hub with international rail links, making it a key stop for business and leisure travellers. Taxi passengers often travel here for the Designer Outlet, Eurostar connections, and local events.",
+"tip": "The station forecourt can be busy; use the designated taxi rank or arrange pickups at the nearby International House."
+},
+"tonbridge": {
+"blurb": "Tonbridge is a historic market town with a castle and good schools, popular with commuters and families. Taxi passengers often travel here for shopping, school runs, and leisure visits to the nearby countryside.",
+"tip": "The high street has restricted access; use the taxi rank near the station or the Castle Street car park for pickups."
+},
+"tunbridge-wells": {
+"blurb": "Tunbridge Wells is a genteel spa town known for its historic Pantiles and independent shops. Visitors frequently take taxis for dining, theatre trips, and exploring the nearby High Weald.",
+"tip": "The Pantiles area is pedestrianised; arrange pickups at the nearby Neville Street or the station."
+},
+"sevenoaks": {
+"blurb": "Sevenoaks is an affluent commuter town with excellent schools and a picturesque deer park. Taxi passengers often travel here for business, shopping, and leisure visits to Knole House and the surrounding countryside.",
+"tip": "The station has a dedicated taxi rank; for town centre pickups, use the bays on London Road."
+},
+"rochester": {
+"blurb": "Rochester is a historic city with a cathedral and castle, popular for its Dickens connections and independent shops. Taxi passengers often visit for tourism, events, and dining.",
+"tip": "The high street is often pedestrianised; use the taxi rank at the station or the nearby Corporation Street."
+},
+"chatham": {
+"blurb": "Chatham is a town with a rich naval history, home to the Historic Dockyard and a vibrant shopping area. Taxi passengers frequently travel here for business, leisure, and connections to the Medway towns.",
+"tip": "The Pentagon shopping centre has a taxi rank; be aware of one-way systems in the town centre."
+},
+"gillingham-kent": {
+"blurb": "Passengers head to Gillingham for its lively high street, the historic dockyard and easy links to the Medway towns, while others are coming home from work or a day out at the nearby retail parks. It's a key stop for commuters using the station and for families visiting the Great Lines Heritage Park.",
+"tip": "The one-way system around the high street gets congested at school run times, so allow extra minutes for drop-offs near the station."
+},
+"margate": {
+"blurb": "Margate is a popular seaside destination for its sandy beach, the Turner Contemporary gallery and the vintage amusement park Dreamland. Taxi passengers often arrive for a day trip or a weekend away, or are leaving after a stay in the town's growing creative quarter.",
+"tip": "Parking near the seafront is limited and expensive, so drop passengers on the Marine Drive side and let them walk to the beach."
+},
+"ramsgate": {
+"blurb": "Ramsgate attracts visitors for its royal harbour, marina and sandy main sands, as well as its ferry port for crossings to France. Locals and tourists alike use taxis to reach the town centre or to connect with the port for early-morning sailings.",
+"tip": "If you're picking up from the ferry terminal, check the arrival time online first as sailings can be delayed and the holding area is small."
+},
+"deal": {
+"blurb": "Deal is a charming coastal town known for its historic castle, pebble beach and independent shops, drawing day-trippers and those visiting family. Passengers also use taxis to connect with nearby Sandwich or to reach the town's two stations.",
+"tip": "The seafront road is narrow with limited turning points, so use the marked drop-off bays near the pier rather than stopping on the double yellows."
+},
+"whitstable": {
+"blurb": "Whitstable is famous for its oysters, working harbour and shingle beach, making it a magnet for foodies and day-trippers from London and Canterbury. Taxi passengers often arrive for a meal or a weekend break, or are heading back to the station after a day by the sea.",
+"tip": "Harbour Street is pedestrianised for much of the day, so drop passengers at the top of the high street and let them walk down."
+},
+"faversham": {
+"blurb": "Faversham is a historic market town with a rich brewing heritage and a popular street market, attracting visitors for its independent shops and nearby countryside. Taxis are often used to reach the town centre from the station or to connect with the A2 for onward travel.",
+"tip": "The town centre has a one-way system and restricted parking, so confirm the exact drop-off point with passengers before setting off."
+},
+"sittingbourne": {
+"blurb": "Sittingbourne is a busy commuter town with good rail links and a growing retail park, so many taxi journeys are to and from the station or the town centre. Passengers also travel here for work at the nearby industrial estates and paper mills.",
+"tip": "The station forecourt is a designated taxi rank with limited space, so be prepared to circle if it's busy at peak times."
+},
+"swanley": {
+"blurb": "Swanley is a commuter hub with fast trains to London, so many passengers are heading to or from the station for work. Others are visiting the town's shopping centre or using it as a base for the nearby Brands Hatch race circuit.",
+"tip": "The station approach gets very congested during rush hour, so pick up from the side streets if you can to avoid blocking traffic."
+},
+"orpington": {
+"blurb": "Orpington is a large suburban town with a bustling high street and excellent rail connections, making it a popular base for commuters. Taxi passengers often travel to the station, the nearby Princess Royal University Hospital or the town's many schools and shops.",
+"tip": "The high street is partly pedestrianised, so use the designated taxi bays near the War Memorial or the station for pick-ups and drop-offs."
+},
+"woolwich": {
+"blurb": "Woolwich is a historic riverside town with a ferry crossing and a growing cultural scene, including the Woolwich Works creative district. Passengers use taxis to reach the Elizabeth line station, the town centre or the nearby Royal Arsenal development.",
+"tip": "The ferry terminal and station forecourt are busy at peak times, so arrange a clear meeting point away from the main road if possible."
+},
+"eltham": {
+"blurb": "Eltham is a suburban town with a rich royal history, including Eltham Palace, and a busy high street serving local residents. Taxi passengers often travel to the station, the shops or to nearby schools and leisure centres.",
+"tip": "The high street has a one-way system and limited stopping, so use the side roads off the main road for a safe drop-off."
+},
+"blackheath": {
+"blurb": "Blackheath is an affluent village-style area with a famous heath, independent boutiques and great views over London. Passengers are often heading to the heath for events, the station for commuting, or the many restaurants and pubs along the high street.",
+"tip": "The heath is a popular event space, so check for road closures on match days or festivals before accepting a job there."
+},
+"catford": {
+"blurb": "Catford is a vibrant south London town with a busy shopping centre and good transport links, attracting locals for work and leisure. Taxi passengers often travel to the town hall, the station or the nearby Catford Mews entertainment venue.",
+"tip": "The one-way system around the town centre can be tricky, so follow the signs carefully and use the designated taxi rank near the station."
+},
+"deptford": {
+"blurb": "Deptford is a creative and diverse area known for its market, art scene and riverside location, with easy access to Greenwich. Taxi passengers often visit for the market, the Albany theatre or to connect with Deptford station.",
+"tip": "Deptford High Street is pedestrianised during market hours, so drop passengers at the Broadway end and let them walk through."
+},
+"peckham": {
+"blurb": "Peckham is a lively south London neighbourhood famous for its food scene, rooftop bars and creative venues like the Bussey Building. Taxis are frequently used to reach Peckham Rye station or to explore the area's nightlife and markets.",
+"tip": "Rye Lane is busy with pedestrians and buses, so use the side streets off Peckham High Street for a quicker drop-off."
+},
+"camberwell": {
+"blurb": "Camberwell is a bustling area with a strong community feel, home to the South London Gallery and a range of independent shops and cafes. Passengers often travel to King's College Hospital or to the nearby Camberwell College of Arts.",
+"tip": "The area around the hospital is congested with ambulances and limited parking, so use the designated drop-off zone and keep clear of the emergency bays."
+},
+"bermondsey": {
+"blurb": "Bermondsey is a revitalised riverside district with markets, galleries and a growing food and drink scene, plus easy access to London Bridge. Taxi passengers often head to Bermondsey Street for its restaurants or to the tube station for onward travel.",
+"tip": "Bermondsey Street is narrow with restricted parking, so drop passengers at the corner of Tooley Street and let them walk up."
+},
+"new-cross": {
+"blurb": "New Cross is a busy south London hub with a strong student population and lively music venues, plus good rail links. Taxi passengers often travel to Goldsmiths University, the station or the nearby Deptford and Peckham areas.",
+"tip": "The one-way system around New Cross Road can be slow at peak times, so allow extra time for journeys through the area."
+},
+"brockley": {
+"blurb": "Brockley is a charming south London village with a strong community spirit, independent shops and a popular farmers' market. Taxi passengers often visit for the high street, the station or to attend events at the Brockley Max festival.",
+"tip": "Brockley Road is a busy through-route, so use the side streets for pick-ups and drop-offs to avoid blocking traffic."
+},
+"forest-hill": {
+"blurb": "Forest Hill is a leafy south London suburb with a vibrant high street, independent cinema and easy access to the Horniman Museum. Taxi passengers often travel to the station, the museum or the nearby schools and parks.",
+"tip": "The station forecourt is small and often full, so arrange to meet passengers on the nearby side streets if possible."
+},
+"sydenham": {
+"blurb": "Sydenham is a friendly south London area with a bustling high street, a historic station and the nearby Crystal Palace Park. Taxi passengers often visit for the shops, the station or to attend events at the Sydenham Arts Festival.",
+"tip": "The high street has a one-way system and limited stopping, so use the designated bays near the station for pick-ups."
+},
+"crystal-palace": {
+"blurb": "Crystal Palace is famous for its park, sports centre and the iconic transmitter tower, attracting visitors for events and leisure. Taxi passengers often head to the park for concerts or to the triangle of shops and cafes at the top of the hill.",
+"tip": "The roads around the triangle are steep and narrow with limited parking, so drop passengers at the top of the hill and let them walk down."
+},
+"beckenham": {
+"blurb": "Beckenham is an affluent suburban town with a charming high street, good schools and fast trains to London, making it popular with commuters and families. Taxi passengers often travel to the station, the town centre or the nearby Beckenham Place Park.",
+"tip": "The high street is partly pedestrianised, so use the designated taxi rank near the station or the side streets for drop-offs."
+},
+"chislehurst": {
+"blurb": "Chislehurst is a picturesque suburb with a historic high street, beautiful commons and the famous Chislehurst Caves. Taxi passengers often visit for the caves, the local pubs or to commute from the station.",
+"tip": "The caves are a popular attraction, so expect busy periods at weekends and drop passengers at the main entrance car park."
+},
+"thamesmead": {
+"blurb": "Thamesmead is a large riverside development with a growing cultural scene, including The Exchange and the Lakeside Centre. Taxi passengers often travel to the town centre, the station or to explore the area's unique architecture and waterways.",
+"tip": "Some roads are cul-de-sacs with limited turning, so check the exact address and use the main arterial roads for pick-ups."
+},
+"abbey-wood": {
+"blurb": "Abbey Wood is a suburban area with a major station offering Elizabeth line and National Rail services, making it a key commuter hub. Taxi passengers often travel to the station or to the nearby Lesnes Abbey ruins and woodland.",
+"tip": "The station forecourt is busy at peak times, so use the designated taxi rank or arrange to meet on the nearby side streets."
+},
+"plumstead": {
+"blurb": "Plumstead is a historic area with a busy high street and good transport links, including the Elizabeth line at Woolwich nearby. Taxi passengers often travel to the station, the shops or to the nearby Plumstead Common.",
+"tip": "The high street has a one-way system and limited parking, so use the side streets off Plumstead High Street for drop-offs."
+},
+"heathrow": {
+"blurb": "The UK's busiest airport, with passengers heading to and from Terminals 2, 3, 4 and 5 for long-haul holidays, business trips and connections. Taxis are the go-to for early-morning departures, late-night arrivals and anyone with heavy luggage or a family in tow.",
+"tip": "Use the designated taxi pick-up ranks at each terminal and factor in the \u00a35 drop-off charge and the perimeter road tunnel system when quoting times."
+},
+"gatwick": {
+"blurb": "London's second airport, serving short-haul leisure routes from both the North and South Terminals. Passengers book taxis for pre-dawn flights, cruise connections and when rail strikes or engineering works make the train unreliable.",
+"tip": "The drop-off zone sits directly outside each terminal but charges a fee, so confirm whether the fare includes it before the passenger gets in."
+},
+"southampton-airport": {
+"blurb": "A compact regional airport handling domestic and European flights, popular with cruise passengers flying in to join ships at nearby terminals. Taxis are the quickest link between the airport and the city's cruise ports, just a short drive away.",
+"tip": "The airport is only about 15 minutes from the cruise terminals, so expect short, frequent runs on embarkation days and keep the boot clear for luggage."
+},
+"southampton-cruise-terminal": {
+"blurb": "One of the UK's busiest cruise ports, with passengers arriving for embarkation and disembarking after Caribbean, Mediterranean and Northern Europe itineraries. Taxis handle the heavy luggage and tight check-in windows that make public transport impractical.",
+"tip": "Check which of the four terminals the ship is using before setting off, as they are spread along the waterfront and drop-off points differ."
+},
+"henley-royal-regatta": {
+"blurb": "The famous five-day rowing regatta on the Thames draws spectators, rowers and hospitality guests to a small town that swells far beyond its road capacity. Taxis are essential for getting guests to riverside enclosures and back to hotels or stations.",
+"tip": "Road closures and one-way systems around the bridge and Phyllis Court make the final approach slow, so build extra time into every regatta-week job."
+},
+"leeds-bradford-airport": {
+"blurb": "West Yorkshire's main airport, serving holiday and business routes across Europe. Passengers use taxis for early departures from Leeds, Bradford and surrounding towns where the rail link involves a change.",
+"tip": "The airport sits on a hill off the A658 with a single terminal loop, so drop-offs are quick but pick-ups should use the short-stay car park."
+},
+"liverpool-cruise-terminal": {
+"blurb": "Liverpool's waterfront cruise terminal at the Pier Head handles turnaround calls and transatlantic departures from the iconic Three Graces setting. Passengers arrive by taxi with luggage for embarkation or head onward to Lime Street station and local hotels after disembarking.",
+"tip": "The terminal forecourt is tight and marshalled on turnaround days, so follow steward directions and expect a queue on disembarkation mornings."
+},
+"slough": {
+"blurb": "A large Berkshire town and major trading estate hub, sitting just west of Heathrow. Taxis carry commuters to the Elizabeth line station, business travellers to industrial parks and airport staff to early shifts.",
+"tip": "The Trading Estate's numbered roads confuse satnavs, so confirm the building name and road number before departing."
+},
+"moorgate-station": {
+"blurb": "A busy City of London station serving the Northern line and Great Northern services into Moorgate, surrounded by banks and offices. Taxi passengers are mostly City workers, rail commuters and visitors to nearby corporate headquarters.",
+"tip": "Moorgate is on the congestion charge boundary with restricted turning on Moorgate itself, so use the Ropemaker Street or Finsbury Square side for pick-ups."
+},
+"farnborough-airport": {
+"blurb": "A business aviation airport in Hampshire handling private jets and executive travel, plus some scheduled leisure flights. Taxis bring corporate clients to the private terminal and collect arriving executives heading to London or the M3 corridor.",
+"tip": "The private jet terminal has its own access road separate from the main terminal, so confirm which one the passenger means."
+},
+"emirates-stadium": {
+"blurb": "Arsenal's 60,000-seat home in Islington, hosting Premier League matches, concerts and events. Taxis bring fans who want to avoid packed Tube trains and drop hospitality guests close to the ground.",
+"tip": "Holloway Road and Drayton Park are closed to traffic on matchdays, so agree a drop-off point on Hornsey Road or Highbury Corner in advance."
+},
+"liverpool-lime-street": {
+"blurb": "Liverpool's main railway station, the terminus for intercity services from London, Manchester and beyond. Taxi passengers arrive with luggage for onward journeys to the cruise terminal, hotels and football grounds.",
+"tip": "The station taxi rank is on Skelhorne Street at the side, not the main Lime Street frontage, which is pedestrianised."
+},
+"cannon-street-station": {
+"blurb": "A City of London rail terminus for southeastern commuter services, surrounded by law firms and financial institutions. Taxis collect commuters and take business visitors to meetings across the Square Mile.",
+"tip": "Cannon Street is one-way and heavily restricted for vehicles, so use the Dowgate Hill or Queen Street side for pick-ups."
+},
+"craven-cottage": {
+"blurb": "Fulham's historic riverside ground, home of Fulham FC, hosting Premier League football in a picturesque setting by the Thames. Taxis bring fans, hospitality guests and visitors to the ground's listed cottage and riverside stands.",
+"tip": "Stevenage Road closes to traffic on matchdays, so drop off on Fulham Palace Road or the Bishops Park side and let passengers walk in."
+},
+"stamford-bridge": {
+"blurb": "Chelsea's 40,000-capacity home in west London, hosting Premier League and European nights plus concerts. Taxis carry fans, corporate hospitality guests and tourists visiting the stadium tour and museum.",
+"tip": "Fulham Road is closed to vehicles on matchdays, so use the Fulham Broadway or West Brompton approach and agree a walking drop-off."
+},
+"harlow": {
+"blurb": "An Essex new town with a large industrial and business base, sitting between London and Stansted. Taxis serve commuters to the station, workers at the enterprise zones and passengers heading to the airport.",
+"tip": "The town's grid of numbered residential estates can be tricky at night, so confirm the postcode and estate name before setting off."
+},
+"richmond-upon-thames": {
+"blurb": "An affluent riverside town in southwest London, popular for its park, shops and riverside pubs. Taxis bring visitors from Heathrow, diners to riverside restaurants and residents heading to and from the station.",
+"tip": "Richmond Bridge and the town centre are congested at weekends, and the station forecourt is small, so pick up on The Quadrant."
+},
+"clerkenwell": {
+"blurb": "A creative and professional district in central London, home to design studios, agencies and converted warehouses. Taxis bring clients to office meetings and diners to the area's celebrated restaurants.",
+"tip": "Many streets are one-way with timed closures, so confirm the exact entrance rather than relying on the street name alone."
+},
+"stansted": {
+"blurb": "London's third airport, a major base for budget airlines serving European city breaks and holiday routes. Passengers use taxis for early flights from Essex, Hertfordshire and Cambridge when the Stansted Express isn't running or doesn't fit.",
+"tip": "The drop-off zone is a short walk from the terminal and charges a fee, while the mid-stay car park is better for pick-ups with waiting time."
+},
+"villa-park": {
+"blurb": "Aston Villa's historic home in Birmingham, hosting Premier League football and major concerts. Taxis bring fans from across the Midlands and collect hospitality guests after evening matches.",
+"tip": "Trinity Road and Witton Lane close around kick-off, so agree a drop-off on Aston Lane or near Witton station."
+},
+"derby": {
+"blurb": "A Midlands city with a strong manufacturing heritage, home to Rolls-Royce and rail engineering firms. Taxis serve business travellers, shoppers heading to the intu centre and passengers connecting to the station.",
+"tip": "The city centre's one-way ring road and pedestrianised streets mean satnav often routes badly, so confirm the exact door."
+},
+"bexleyheath": {
+"blurb": "A suburban town in southeast London with a busy shopping centre and commuter links to the City. Taxis serve shoppers, commuters and residents heading to nearby stations and hospitals.",
+"tip": "The Broadway is pedestrianised in sections, so use the taxi rank by the shopping centre or the Albion Road side for pick-ups."
+},
+"ashford-international": {
+"blurb": "Kent's international station on the High Speed 1 line, serving Eurostar trains to Paris and Brussels plus domestic high-speed services. Taxis bring passengers with luggage who want a door-to-platform journey without parking.",
+"tip": "The station sits well outside the town centre, so allow extra time and use the designated drop-off loop rather than the car park."
+},
+"victoria": {
+"blurb": "London Victoria is a major terminus for Southern and Gatwick Express trains plus the Victoria line, and a hub for coaches and the Gatwick airport link. Taxis serve commuters, airport passengers and visitors to nearby Westminster attractions.",
+"tip": "The station forecourt is busy and restricted, so use the taxi rank on Buckingham Palace Road or the Eccleston Bridge side."
+},
+"southampton-city-cruise-terminal": {
+"blurb": "Southampton's city-centre cruise terminal, handling turnaround calls for major lines within walking distance of the shops. Taxi passengers arrive with luggage for embarkation or head to hotels and the station after disembarking.",
+"tip": "The terminal is close to West Quay and the station, so short fares are common on turnaround days, but expect heavy traffic on the A33 approach."
+},
+"uxbridge": {
+"blurb": "A west London town with a large university and business parks, sitting at the end of the Piccadilly and Metropolitan lines. Taxis serve students, commuters and passengers heading to Heathrow just a short drive away.",
+"tip": "The town centre has a one-way gyratory and pedestrianised High Street, so use the station forecourt or the Civic Centre for pick-ups."
+},
+"leeds-station": {
+"blurb": "Leeds' main railway station, a major northern interchange for intercity and local services. Taxis collect business travellers, shoppers and football fans heading to Elland Road and the city's venues.",
+"tip": "The station's new southern entrance and taxi rank on Neville Street are separate, so confirm which side the passenger is on."
+},
+"east-midlands-airport": {
+"blurb": "The East Midlands' main airport, serving holiday and business routes from Derbyshire, Nottinghamshire and Leicestershire. Taxis are the practical choice for early departures and late arrivals where rail connections are limited.",
+"tip": "The airport sits between the M1 and A453 with a single terminal, so drop-offs are straightforward but allow for the short-stay barrier on pick-ups."
+},
+"reading-station": {
+"blurb": "A major rail hub on the Great Western main line, with Elizabeth line and cross-country services. Taxis serve commuters, business travellers and visitors heading to the town centre and nearby offices.",
+"tip": "The station has forecourts on both sides, and the Blagrave Street side is the main taxi rank, so check which entrance the passenger means."
+},
+"lords-cricket-ground": {
+"blurb": "The home of cricket in St John's Wood, hosting Test matches, county games and concerts. Taxis bring spectators and hospitality guests who want to avoid the crowded Jubilee line on matchdays.",
+"tip": "Wellington Road and St John's Wood Road close on matchdays, so drop off on Grove End Road or near Lord's Roundabout."
+},
+"whitehall": {
+"blurb": "The heart of British government, lined with ministries and close to Parliament and Downing Street. Taxis carry officials, journalists and visitors to meetings and protests in the area.",
+"tip": "Whitehall is closed to vehicles during ceremonies and protests, and security restrictions mean drop-offs are often on Parliament Street or Horse Guards."
+},
+"hatton-garden": {
+"blurb": "A historic diamond and jewellery district in central London, popular with trade buyers and tourists. Taxis bring visitors to the jewellery shops, restaurants and the nearby Leather Lane market.",
+"tip": "Hatton Garden is narrow and congested with delivery vans, so use the Holborn or Clerkenwell Road ends for drop-offs."
+},
+"oxford-station": {
+"blurb": "Oxford's main railway station, a gateway for tourists, students and commuters heading to London and Birmingham. Taxis serve visitors heading to the colleges, hotels and the city centre.",
+"tip": "The station forecourt is small and busy, so use the Botley Road taxi rank and be aware of the bridge height restriction nearby."
+},
+"newport": {
+"blurb": "A South Wales city and major transport hub on the M4, home to the Celtic Manor resort and the city's university. Taxis serve commuters, business travellers and visitors heading to Cardiff or the valleys.",
+"tip": "The city centre's one-way system and the station's two entrances can confuse, so confirm whether the pick-up is at Queensway or the High Street side."
+},
+"humberside-airport": {
+"blurb": "A small regional airport serving East Yorkshire and northern Lincolnshire with domestic and European flights. Taxis are the main ground transport for passengers from Hull, Grimsby and Scunthorpe.",
+"tip": "The airport is remote off the A15 with limited public transport, so pre-booked taxis are the norm and drivers should confirm flight times."
+},
+"paddington": {
+"blurb": "London Paddington is the terminus for Great Western services to the West Country and Wales, plus the Heathrow Express and Elizabeth line. Taxis serve business travellers, holidaymakers and airport passengers.",
+"tip": "The station has taxi ranks on Praed Street and at the Paddington Basin side, so confirm which exit the passenger is using."
+},
+"stoke-newington": {
+"blurb": "A north London suburb with a busy high street and strong transport links into the City. Taxis serve commuters, shoppers and residents heading to nearby stations and hospitals.",
+"tip": "Stoke Newington High Street is congested and has bus lane cameras, so use side streets like Church Street for drop-offs."
+},
+"mayfair": {
+"blurb": "One of London's most exclusive districts, home to luxury hotels, private members' clubs and high-end shops. Taxis bring hotel guests, diners and business visitors to discreet addresses across the area.",
+"tip": "Many Mayfair streets are one-way with restricted access and hotel forecourts are tight, so confirm the exact entrance and expect to wait."
+},
+"northolt": {
+"blurb": "A west London suburb and home to RAF Northolt, a military airfield used for government and VIP flights. Taxis serve residents, commuters and personnel attending the airfield.",
+"tip": "RAF Northolt has controlled access with security checks at the gate, so drivers need passenger details and photo ID for airside-side drop-offs."
+},
+"elland-road": {
+"blurb": "Leeds United's 37,000-capacity stadium, hosting Championship and Premier League football plus concerts. Taxis bring fans from across Yorkshire and collect hospitality guests after matches.",
+"tip": "Elland Road and the surrounding streets close to traffic before and after games, so agree a drop-off on Beeston Road or near the park."
+},
+"ebbsfleet-international": {
+"blurb": "A Kent station on the High Speed 1 line with Eurostar stops and domestic high-speed services, plus a large park-and-ride. Taxis serve passengers connecting to London, Kent towns and cross-Channel journeys.",
+"tip": "The station is in a cutting with limited road access, so use the designated drop-off loop and allow time for the walk to the platforms."
+},
+"soho": {
+"blurb": "London's entertainment district, packed with theatres, restaurants, bars and media offices. Taxis bring diners, theatregoers and nightlife visitors who want a door-to-door journey late at night.",
+"tip": "Most Soho streets are one-way and pedestrianised after certain hours, so agree a drop-off on Shaftesbury Avenue or Charing Cross Road."
+},
+"old-trafford": {
+"blurb": "Manchester United's 74,000-seat stadium, hosting Premier League and European football plus concerts and events. Taxis bring fans and hospitality guests from across the northwest.",
+"tip": "Sir Matt Busby Way and the surrounding roads close on matchdays, so drop off on Chester Road or near the cricket ground."
+},
+"neasden": {
+"blurb": "A northwest London suburb with a busy retail park and industrial estates, sitting between Wembley and Cricklewood. Taxis serve shoppers, workers and residents heading to nearby stations.",
+"tip": "The North Circular and Neasden Lane are often congested, and the retail park has a one-way loop, so confirm the store entrance."
+},
+"birmingham-new-street": {
+"blurb": "Birmingham's main railway station, a major interchange for intercity, cross-country and local services. Taxis collect commuters, business travellers and visitors heading to the city centre and venues.",
+"tip": "The station has taxi ranks on Stephenson Street and Navigation Street, so confirm which side the passenger is waiting on."
+},
+"manchester-airport": {
+"blurb": "The UK's third-busiest airport, serving long-haul and European routes from three terminals. Taxis bring passengers from across Greater Manchester and the northwest for early departures and late arrivals.",
+"tip": "Terminals 1, 2 and 3 have separate drop-off areas with charges, so confirm the terminal and whether the fare includes the drop-off fee."
+},
+"richmond-hill": {
+"blurb": "Passengers come here for the village atmosphere, the famous view from the top, and the pubs and boutiques along the high street, or to reach nearby Richmond Park. It's also a sought-after residential area, so plenty of fares are residents heading out or returning home.",
+"tip": "The hill is steep and the high street is narrow with restricted parking, so drop on the main road rather than trying to turn into the side streets."
+},
+"bristol-airport": {
+"blurb": "Travellers use taxis for early-morning departures and late arrivals when buses aren't running, and for the run into Bristol city centre or the surrounding towns. It's also a base for business travellers heading to the Bristol and Bath area.",
+"tip": "The drop-off is right outside the terminal but the pick-up area is a short walk away, so agree a meeting point with arriving passengers."
+},
+"balham": {
+"blurb": "Balham is a busy residential and social hub with a strong nightlife scene around the high street, so many fares are people heading out for dinner and drinks or coming home late. It's also a commuter area, with residents taking taxis to stations and airports.",
+"tip": "The high street is one-way and congested at weekends, so approach from the side streets and keep the meter running in the queue."
+},
+"mitcham": {
+"blurb": "Mitcham is a residential area in south London, with fares mainly local residents going to work, shopping, or connecting to nearby stations and hospitals. It also sees trade from the industrial and commercial estates nearby.",
+"tip": "The commons and the one-way system around the town centre can slow you down, so check your route before setting off."
+},
+"marylebone": {
+"blurb": "Marylebone is a major transport and shopping hub, with the station serving Chiltern lines and the high street full of boutiques and restaurants. Passengers come for the station, the medical and professional offices nearby, and the hotels around Baker Street.",
+"tip": "The station forecourt is busy and has limited waiting, so use the designated taxi rank or arrange a pick-up on a side street."
+},
+"leicestershire-blaby": {
+"blurb": "Blaby is a village in Leicestershire, with fares mostly residents travelling to Leicester, local business parks, or the nearby motorway network. It's also a stop for people visiting family or attending events in the surrounding villages.",
+"tip": "The village centre has narrow streets and limited parking, so pick up and drop off on the main road where it's safe."
+},
+"crouch-end": {
+"blurb": "Crouch End is a lively north London neighbourhood known for its independent shops, cafes, and the ArtHouse cinema, drawing visitors for its village feel. Residents also rely on taxis for trips to stations and airports.",
+"tip": "The Broadway is a bottleneck at peak times, so use the back streets to avoid the worst of the traffic."
+},
+"the-four-wents": {
+"blurb": "This is a rural crossroads in Northamptonshire, with fares typically passing through or visiting nearby villages and farms. It's not a destination in itself but a waypoint for local journeys.",
+"tip": "The lanes are narrow and unlit at night, so watch for farm vehicles and take bends slowly."
+},
+"ruislip": {
+"blurb": "Ruislip is a suburban area with a mix of residential streets, the lido, and nearby RAF Northolt, so fares include residents commuting, airport runs, and leisure trips. The high street and station also generate local taxi demand.",
+"tip": "The station forecourt is small and busy, so use the nearby side streets for pick-ups at peak times."
+},
+"liverpool": {
+"blurb": "Liverpool is a major city destination for tourism, football, and business, with taxis serving the waterfront, the two cathedrals, and the Anfield and Goodison Park stadiums. Passengers also use taxis for transfers to Liverpool John Lennon Airport and the cruise terminal.",
+"tip": "Match days and cruise days cause heavy congestion around the city centre and docks, so allow extra time and know the diversion routes."
+},
+"silverstone": {
+"blurb": "Silverstone is home to the famous motor racing circuit, drawing huge crowds for the British Grand Prix and other events. Taxis are in demand for transfers from stations, hotels, and nearby towns, especially on race weekends.",
+"tip": "Event days bring severe traffic and road closures, so pre-book and agree a drop-off point well away from the circuit."
+},
+"bowers-gifford": {
+"blurb": "Bowers Gifford is a village in Essex, with fares mainly local residents travelling to Basildon, Southend, or London. It's a quiet residential area with limited public transport, so taxis are a practical option.",
+"tip": "The village is spread out along the main road, so confirm the exact address and postcode before setting off."
+},
+"southall": {
+"blurb": "Southall is a vibrant west London town with a strong South Asian community, known for its food and shopping, and it's a busy residential area. Taxis serve the station, local businesses, and Heathrow Airport nearby.",
+"tip": "The Broadway and station area are congested, so use the side streets and be aware of the bus lane cameras."
+},
+"battersea": {
+"blurb": "Battersea is a regenerated area with the Power Station development, parks, and riverside flats, attracting residents and visitors. Taxis are used for trips to the station, nearby Clapham Junction, and central London.",
+"tip": "The one-way system around Battersea Park and the Power Station can be confusing, so check your route on the map first."
+},
+"flemings-mayfair": {
+"blurb": "Flemings Mayfair is a luxury hotel in the heart of Mayfair, so fares are typically hotel guests arriving or departing, and business travellers attending meetings nearby. The area is also a destination for shopping and dining.",
+"tip": "Mayfair's streets are narrow and congested, and the hotel entrance is on a side street, so pull up carefully and avoid blocking the road."
+},
+"burstow": {
+"blurb": "Burstow is a rural village in Surrey, with fares mostly residents travelling to nearby towns like Horley and Crawley, or to Gatwick Airport. It's a quiet area with limited public transport, so taxis are a lifeline.",
+"tip": "The lanes are narrow and often muddy, so drive carefully and be prepared for passing places."
+},
+"staines": {
+"blurb": "Staines-upon-Thames is a town in Surrey with a riverside location and good transport links, so fares include residents commuting, shopping trips, and airport runs to Heathrow. It's also a base for business parks and the nearby film studios.",
+"tip": "The town centre has a one-way system and pedestrian zones, so use the designated drop-off points."
+},
+"burnham-on-crouch": {
+"blurb": "Burnham-on-Crouch is a coastal town in Essex popular for sailing and its riverside walks, drawing visitors for leisure. Taxis serve the station, the marina, and local events, as well as residents travelling further afield.",
+"tip": "The town gets busy during sailing events and festivals, so expect delays and book ahead."
+},
+"fitzrovia": {
+"blurb": "Fitzrovia is a central London district with media and advertising offices, restaurants, and hotels, so fares are often business travellers and tourists. It's also a residential area with Georgian streets.",
+"tip": "The area is dense with one-way streets and pedestrian crossings, so allow extra time for short journeys."
+},
+"bristol-temple-meads": {
+"blurb": "Bristol Temple Meads is the city's main railway station, so taxis are in constant demand for transfers to and from trains, as well as to the airport and city centre. It's also a hub for business and leisure travellers.",
+"tip": "The station forecourt is busy and has a dedicated taxi rank, so join the queue rather than picking up on the approach road."
+},
+"st-james-park": {
+"blurb": "St James's Park is a central London park and the name also refers to the nearby Underground station and the football stadium, so fares include tourists, commuters, and match-day crowds. It's a key area for government and business too.",
+"tip": "Match days and events cause road closures around the stadium, so check the timetable and use alternative routes."
+},
+"durham": {
+"blurb": "Durham is a historic city with a cathedral and university, drawing tourists and students, and it's a key stop on the East Coast Main Line. Taxis serve the station, the university, and the surrounding villages.",
+"tip": "The city centre has steep hills and pedestrian zones, so confirm the drop-off point with passengers."
+},
+"dover-cruise-terminal": {
+"blurb": "The cruise terminal at Dover is a major embarkation point for cruises, so passengers need taxis for transfers from London, the stations, and local hotels. It's also a busy port for ferry travellers.",
+"tip": "Cruise days bring heavy traffic and security checks, so allow plenty of time and know the drop-off location for your terminal."
+},
+"river-dover": {
+"blurb": "This isn't a specific destination but refers to the River Dover, a small river in Kent, so fares are unlikely to be for the river itself. It may be a misdirection for Dover or a local landmark.",
+"tip": "If a passenger asks for the River Dover, clarify whether they mean Dover town or a specific spot along the river."
+},
+"exeter-airport": {
+"blurb": "Exeter Airport serves Devon and Cornwall, with taxis used for transfers to and from the city, nearby towns, and holiday destinations. It's a regional airport with flights to UK and European destinations.",
+"tip": "The airport is small and the drop-off is close to the terminal, but pick-ups should use the car park."
+},
+"turnpike-lane": {
+"blurb": "Turnpike Lane is a busy transport interchange in north London, with a Tube station and bus routes, so fares are often commuters and shoppers. It's also a residential area with a diverse high street.",
+"tip": "The station area is congested and has bus lanes, so use the side streets for pick-ups and drop-offs."
+},
+"preston": {
+"blurb": "Preston is a city in Lancashire with a university and a busy station, so taxis serve students, commuters, and shoppers. It's also a base for business and trips to the nearby coast and countryside.",
+"tip": "The city centre has a one-way system and pedestrian zones, so check your route and use designated taxi ranks."
+},
+"willesden": {
+"blurb": "Willesden is a residential area in north-west London with a busy high street and good transport links, so fares include local residents and commuters. It's also home to industrial estates and business parks.",
+"tip": "The high street is often congested, so use the back streets to avoid delays."
+},
+"darlington": {
+"blurb": "Darlington is a market town in County Durham with a major railway station on the East Coast Main Line, so taxis are used for station transfers and local journeys. It's also a base for business and tourism in the region.",
+"tip": "The station forecourt is busy, so use the taxi rank and avoid waiting on the double red lines."
+},
+"derbyshire-belper": {
+"blurb": "Belper is a historic mill town in Derbyshire, popular for its heritage and riverside walks, so fares include tourists and locals. It's also a commuter town for Derby and Nottingham.",
+"tip": "The town centre has narrow streets and limited parking, so drop off on the main road where possible."
+},
+"shepherds-bush": {
+"blurb": "Shepherd's Bush is a busy shopping and transport hub in west London, with the Westfield shopping centre and the station, so taxis are in demand for shoppers and commuters. It's also a residential area with a diverse community.",
+"tip": "Westfield has a dedicated taxi rank, so use that rather than picking up on the surrounding roads."
+},
+"heston": {
+"blurb": "Heston is a suburban area in west London, near Heathrow Airport, so fares include airport transfers and local residents. It's also home to business parks and hotels.",
+"tip": "The Great West Road is busy and has bus lanes, so use the side streets for pick-ups."
+},
+"ulcombe": {
+"blurb": "Ulcombe is a small village in Kent, with fares mainly local residents travelling to nearby towns like Maidstone and Ashford. It's a rural area with limited public transport.",
+"tip": "The lanes are narrow and winding, so drive carefully and be prepared for farm traffic."
+},
+"clapham": {
+"blurb": "Clapham is a popular residential and social area in south London, with a common, bars, and restaurants, so fares include nights out and commuters. It's also a hub for young professionals.",
+"tip": "The high street and common area are busy at weekends, so use the side streets for drop-offs."
+},
+"sussex-shoreham": {
+"blurb": "Shoreham-by-Sea is a coastal town in West Sussex with a harbour and airport, so fares include travellers using the airport and residents commuting. It's also a base for watersports and local events.",
+"tip": "The airport is small and the drop-off is close, but check flight times as it can be quiet at night."
+},
+"matching": {
+"blurb": "Matching is a village in Essex, with fares mainly local residents travelling to Harlow or Epping. It's a quiet residential area with limited public transport.",
+"tip": "The village is spread out, so confirm the exact address and use the postcode for navigation."
+},
+"etihad-stadium": {
+"blurb": "The Etihad Stadium is the home of Manchester City FC, drawing large crowds on match days and for concerts and events. Taxis are in demand for transfers to and from the stadium, especially from the city centre and stations.",
+"tip": "Match days bring road closures and heavy traffic, so pre-book and agree a drop-off point away from the ground."
+},
+"the-valley": {
+"blurb": "The Valley is the home of Charlton Athletic FC in south-east London, so fares are mostly match-day crowds and event attendees. It's also a landmark in the local area.",
+"tip": "Match days cause congestion around the ground, so use the designated drop-off points and allow extra time."
+},
+"kent-hythe": {
+"blurb": "Hythe is a coastal town in Kent with a historic canal and seafront, popular with tourists. Taxis serve the town centre, the station, and the nearby Romney, Hythe and Dymchurch Railway.",
+"tip": "The town centre has narrow streets and limited parking, so drop off on the main road."
+},
+"sussex-battle": {
+"blurb": "Battle is a historic town in East Sussex, famous for the Battle of Hastings and Battle Abbey, drawing tourists. Taxis serve the station and the abbey, as well as local residents.",
+"tip": "The abbey and high street are busy with tourists, so use the designated drop-off points."
+},
+"minster": {
+"blurb": "Minster is a village on the Isle of Sheppey in Kent, with fares mainly local residents travelling to Sheerness or the mainland. It's a residential area with limited public transport.",
+"tip": "The island is accessed by a bridge, so check for closures or congestion before setting off."
+},
+"upminster": {
+"blurb": "Upminster is a suburban town in east London, with a station at the end of the District line, so fares include commuters and shoppers. It's also a residential area with good schools.",
+"tip": "The station forecourt is busy, so use the side streets for pick-ups at peak times."
+},
+"farndish": {
+"blurb": "Farndish is a small hamlet in Bedfordshire, with fares mainly local residents travelling to nearby towns like Wellingborough and Bedford. It's a rural area with very limited public transport.",
+"tip": "The lanes are narrow and unlit, so drive slowly and watch for wildlife."
+},
+"seven-sisters": {
+"blurb": "Seven Sisters is a busy area in north London with a Tube station and market, so fares include commuters and shoppers. It's also a residential area with a diverse community.",
+"tip": "The station area is congested, so use the side streets for drop-offs and pick-ups."
+},
+"epsom-racecourse": {
+"blurb": "Epsom Racecourse is famous for the Derby, drawing large crowds on race days, so taxis are in demand for transfers from stations and hotels. It's also a venue for other events.",
+"tip": "Race days bring heavy traffic and road closures, so pre-book and agree a drop-off point away from the course."
+},
+"hendon": {
+"blurb": "Hendon is a suburban area in north London, home to the RAF Museum and Middlesex University, so fares include students and visitors. It's also a residential area with good transport links.",
+"tip": "The museum and university areas are busy, so use the designated drop-off points."
+},
+"benenden": {
+"blurb": "Benenden is a quiet Wealden village best known for Benenden School and Benenden Hospital, so passengers are usually parents visiting pupils, patients and relatives attending appointments, or locals heading to the village green. It sits deep in the Kent countryside with no station, making a taxi the practical door-to-door option.",
+"tip": "The lanes around Benenden are narrow and often blocked by school-run traffic at drop-off and pick-up times, so build in extra minutes."
+},
+"huntingdon": {
+"blurb": "Huntingdon is a Cambridgeshire market town on the Great Ouse, with passengers travelling to and from the town centre, the Hinchingbrooke Hospital and business parks, or connecting onward to the A1 and A14. It also serves as a base for the surrounding villages and the River Great Ouse marina.",
+"tip": "The one-way system around Huntingdon town centre and the A14 roadworks can add time, so approach from the ring road rather than cutting through the High Street."
+},
+"barnsley": {
+"blurb": "Barnsley is a South Yorkshire town whose passengers are typically heading to the town centre, Barnsley Hospital, the Glass Works shopping and leisure complex, or the football at Oakwell. Many journeys are short local hops between the station, the hospital and the surrounding Dearne Valley villages.",
+"tip": "Match days at Oakwell close the roads around Grove Street, so drop off on the Sheffield Road side and let passengers walk the last few minutes."
+},
+"peaslake": {
+"blurb": "Peaslake is a small Surrey Hills village popular with mountain bikers and walkers, so passengers often arrive with bikes or muddy boots for the trails around Holmbury Hill. Others are visiting the village shop, the Hurtwood Inn or staying in local cottages.",
+"tip": "The roads through Peaslake are single-track with passing places and get busy with cyclists at weekends, so allow extra time and watch for bikes on blind bends."
+},
+"bicester": {
+"blurb": "Bicester is an Oxfordshire town whose main draw is Bicester Village designer outlet, pulling in shoppers from across the country and overseas visitors arriving from Oxford, London and the airports. Passengers also travel to Bicester North and Bicester Village stations, the town centre and local business parks.",
+"tip": "Bicester Village has its own drop-off and pick-up points with strict waiting limits, so use the designated taxi bay rather than the main car park entrance."
+},
+"yeovil": {
+"blurb": "Yeovil is a Somerset town with passengers travelling to the town centre, Yeovil District Hospital, the Octagon Theatre, or the nearby Leonardo helicopter works and Westland industrial sites. It also acts as a hub for surrounding villages and for connections to the A303.",
+"tip": "Yeovil's one-way streets and the busy Hospital roundabout slow traffic at peak times, so pick up from the hospital's main entrance loop rather than the residential side roads."
+},
+"resorts-world-arena": {
+"blurb": "Resorts World Arena at the NEC near Birmingham hosts major concerts, arena tours and exhibitions, so passengers are usually gig-goers, event staff or conference delegates arriving from Birmingham International station and the airport. Late-night pickups after shows are a big part of the trade here.",
+"tip": "After a sell-out show the arena's official pick-up zone gets gridlocked, so agree a meeting point at the NEC car parks or the Resorts World car park instead."
+},
+"strand": {
+"blurb": "The Strand is a central London thoroughfare linking Trafalgar Square with Aldwych and Fleet Street, lined with hotels, theatres and the courts, so passengers are typically tourists, theatregoers and business travellers. Taxis also serve the Strand for Charing Cross station and the nearby Embankment and Covent Garden areas.",
+"tip": "The Strand is one-way and heavily congested with bus lanes and red routes, so use the licensed taxi ranks or pull into side streets like Southampton Street to drop off."
+},
+"badminton-horse-trials": {
+"blurb": "Badminton Horse Trials in Gloucestershire is one of the world's premier equestrian events, drawing riders, grooms, owners and spectators to the Badminton estate each May. Taxi passengers are usually event-goers staying locally or arriving from Chippenham, Bath and Bristol.",
+"tip": "During Horse Trials week the estate access roads are one-way and car parks are pre-booked, so use the official taxi drop-off point and expect long queues mid-morning."
+},
+"burghley-horse-trials": {
+"blurb": "Burghley Horse Trials near Stamford is a major equestrian fixture held in the grounds of Burghley House, attracting competitors, spectators and hospitality guests from across the region. Passengers typically travel from Stamford station, Peterborough and local hotels.",
+"tip": "Burghley House has designated event entrances during Horse Trials, so follow the signed taxi route rather than the normal visitor car park."
+},
+"wellingborough": {
+"blurb": "Wellingborough is a Northamptonshire town with passengers heading to the town centre, the railway station for London and Kettering services, and local business and industrial estates. It also serves the surrounding villages and the A45 corridor.",
+"tip": "The station forecourt is small and busy at commuter peaks, so wait in the nearby short-stay bays rather than blocking the drop-off lane."
+},
+"bicester-village": {
+"blurb": "Bicester Village is the designer outlet shopping destination in Oxfordshire, drawing shoppers, tour groups and international visitors who often arrive by taxi from Oxford, London and the airports. Passengers also use it as a convenient meeting point for onward travel.",
+"tip": "Use the dedicated taxi drop-off and pick-up area rather than the shopper car parks, and note that waiting is restricted so keep the vehicle moving."
+},
+"coventry": {
+"blurb": "Coventry is a major West Midlands city with passengers travelling to the city centre, Coventry University, the cathedral, the Belgrade Theatre and the Ricoh Arena, as well as the hospital and business parks. Taxis also connect the city to Birmingham Airport and the NEC.",
+"tip": "Coventry's ring road and pedestrianised city centre mean you should agree a specific drop-off point such as the station or a named street rather than 'the centre'."
+},
+"egerton": {
+"blurb": "Egerton is a small Kent village near Ashford, set in countryside between the North Downs, with passengers usually visiting local farms, cottages or the nearby golf and wedding venues. It is a car-dependent rural spot with no station, so taxis cover the last miles from Ashford and Maidstone.",
+"tip": "Many Egerton lanes are narrow with no lighting, so confirm the exact property name and postcode before setting off, especially after dark."
+},
+"hammersmith-and-fulham": {
+"blurb": "Hammersmith and Fulham is a west London borough covering Hammersmith, Fulham, Shepherd's Bush and Parsons Green, with passengers heading to offices, the Eventim Apollo, Craven Cottage and the riverside pubs. It is also a common residential taxi run for airport and station transfers.",
+"tip": "The Hammersmith gyratory and the A4 can be slow, so use the back streets through Fulham or the river crossings at Putney Bridge when heading south."
+},
+"st-jamess": {
+"blurb": "St James's is the upmarket central London district around Pall Mall and St James's Palace, home to gentlemen's clubs, art galleries, luxury shops and royal residences. Passengers are typically business travellers, tourists and hotel guests staying in the area.",
+"tip": "St James's has restricted parking and security cordons near the palaces, so drop off on Pall Mall or Piccadilly where stopping is permitted."
+},
+"huddersfield": {
+"blurb": "Huddersfield is a West Yorkshire town with passengers travelling to the town centre, the university, Huddersfield Royal Infirmary and the railway station for Leeds and Manchester services. It also serves the surrounding Holme Valley villages and the football at the John Smith's Stadium.",
+"tip": "The station approach and ring road get congested at commuter times, so use the station's designated taxi rank or the nearby short-stay bays."
+},
+"ashton-gate": {
+"blurb": "Ashton Gate is the home of Bristol City FC and Bristol Bears rugby, hosting football and rugby fixtures plus concerts and conferences. Passengers are match-goers, hospitality guests and event staff arriving from across Bristol and beyond.",
+"tip": "On match days the roads around Ashton Road and Winterstoke Road are closed or one-way, so drop off on the designated event routes and expect to walk a few minutes."
+},
+"north-yorkshire-whitby": {
+"blurb": "Whitby on the North Yorkshire coast is a popular seaside and Gothic heritage town, drawing visitors to the abbey, harbour, beach and Dracula connections, plus the Whitby Goth Weekend. Taxi passengers often arrive from the station, holiday cottages and the surrounding moors.",
+"tip": "Whitby's steep streets and the harbour area get gridlocked in summer, so use the designated drop-off points near the station or Marina car park."
+},
+"newbury-racecourse": {
+"blurb": "Newbury Racecourse hosts flat and jump racing plus concerts and conferences, drawing racegoers, owners and hospitality guests from across the south of England. Passengers typically arrive from Newbury station, local hotels and the A34 corridor.",
+"tip": "On race days the course has signed taxi routes and a dedicated drop-off, so follow the stewards rather than the normal station approach."
+},
+"hertford": {
+"blurb": "Hertford is the county town of Hertfordshire, with passengers travelling to the town centre, Hertford East and Hertford North stations, the castle and local schools and offices. It is also a base for the surrounding villages and the A10 corridor.",
+"tip": "Hertford's one-way system around the town centre and the narrow streets near the castle make drop-offs tricky, so agree a named street or the station forecourt."
+},
+"hickstead": {
+"blurb": "Hickstead in West Sussex is famous for the All England Jumping Course, hosting major showjumping events including the Longines Royal International Horse Show. Passengers are competitors, grooms, spectators and hospitality guests travelling from Brighton, Gatwick and local hotels.",
+"tip": "During Hickstead events the A2300 and course entrances are marshalled with one-way systems, so use the official taxi drop-off and allow extra time."
+},
+"brighton-station": {
+"blurb": "Brighton station is the main rail gateway to the city, with passengers connecting to the seafront, the Lanes, the i360 and the universities, or arriving from London and Gatwick. Taxis here also serve late-night revellers and theatregoers.",
+"tip": "The station forecourt is busy and has limited waiting, so use the official taxi rank on the Queens Road side rather than stopping on the approach."
+},
+"leigh-on-sea": {
+"blurb": "Leigh-on-Sea is a Southend-on-Sea coastal town known for its Old Town, cockle sheds and estuary views, drawing day-trippers and diners. Passengers also travel to the station for London services and to local residential streets.",
+"tip": "The Old Town's narrow streets and the Broadway get very busy at weekends, so drop off near the station or the designated car parks rather than on the High Street."
+},
+"stratford": {
+"blurb": "Stratford is a major East London transport and retail hub, home to Westfield Stratford City, the Olympic Park and Stratford station, with passengers travelling for shopping, events and onward rail to the continent. It is also a busy residential and business district.",
+"tip": "The station and Westfield have designated taxi ranks with strict queuing, so use the official pick-up points rather than the bus station approach."
+},
+"stroud-green": {
+"blurb": "Stroud Green is a residential area of north London between Finsbury Park and Crouch End, with passengers travelling to local homes, schools and the nearby stations. Taxis here are mostly local runs and airport transfers.",
+"tip": "The streets around Stroud Green Road are narrow and permit-controlled, so confirm the exact house number and use the main road for waiting."
+},
+"golders-green": {
+"blurb": "Golders Green in north London is a busy residential and shopping district with a major bus and Tube interchange, and a well-known Jewish community with kosher shops and restaurants. Passengers travel to local homes, schools and for airport transfers.",
+"tip": "The bus station and Tube forecourt are congested, so pick up on the side streets off Golders Green Road rather than the main junction."
+},
+"grosvenor-house": {
+"blurb": "Grosvenor House is a landmark hotel and events venue on Park Lane in Mayfair, hosting conferences, galas and weddings. Passengers are typically hotel guests, event attendees and business travellers arriving from Heathrow, Gatwick and central London stations.",
+"tip": "Park Lane is a red route with strict stopping rules, so use the hotel's dedicated forecourt entrance rather than pulling over on the main road."
+},
+"east-tilbury": {
+"blurb": "East Tilbury is a Thames-side village in Essex with a station on the c2c line, serving local residents and the nearby Tilbury industrial and port areas. Passengers often travel for work at the docks or to the riverside and nature reserve.",
+"tip": "The station approach is short and residential, so wait in the nearby side streets rather than blocking the level crossing."
+},
+"ripon": {
+"blurb": "Ripon is a historic North Yorkshire cathedral city with passengers visiting the cathedral, the town centre, the racecourse and local schools and businesses. It also serves as a base for the surrounding Dales and A1 corridor.",
+"tip": "Ripon's market place and narrow streets restrict stopping, so use the designated short-stay bays or the racecourse car park on race days."
+},
+"stone-street": {
+"blurb": "Stone Street is a rural road and hamlet area near Sevenoaks in Kent, with passengers typically visiting local farms, cottages and wedding or event venues. It is a car-dependent spot with no station, so taxis cover the last miles.",
+"tip": "Stone Street is a fast rural road with few safe stopping points, so agree a specific driveway or lay-by before setting off."
+},
+"southampton-mayflower-terminal": {
+"blurb": "Southampton's Mayflower Terminal is one of the city's main cruise terminals, handling embarkation and disembarkation for major cruise lines. Passengers are typically cruise guests with luggage arriving from Southampton Central station, hotels, Heathrow and Gatwick.",
+"tip": "On embarkation days the terminal approach is marshalled with set drop-off times, so arrive within your allocated slot and use the designated taxi lane."
+},
+"bournemouth-international-centre": {
+"blurb": "Bournemouth International Centre (BIC) is a major south coast venue hosting concerts, conferences, exhibitions and comedy, alongside the adjoining Pavilion Theatre. Passengers are event-goers, delegates and performers arriving from Bournemouth station and local hotels.",
+"tip": "The BIC has a dedicated drop-off on Exeter Road, so use that rather than the seafront approach which gets congested after shows."
+},
+"pimlico": {
+"blurb": "Pimlico is a residential area of central London between Victoria and Chelsea, with passengers travelling to local homes, the Tate Britain and the riverside, or connecting to Victoria station. It is a common residential taxi run for airport transfers.",
+"tip": "Pimlico's streets are mostly residential with parking controls, so confirm the exact address and use Vauxhall Bridge Road for waiting."
+},
+"motherwell": {
+"blurb": "Motherwell is a North Lanarkshire town with passengers travelling to the town centre, Motherwell station for Glasgow and Edinburgh services, and local hospitals and business parks. It also serves the surrounding villages and the M74 corridor.",
+"tip": "The station forecourt and the one-way system around Merry Street get busy at commuter peaks, so use the designated taxi rank."
+},
+"bishops-stortford": {
+"blurb": "Bishop's Stortford is a Hertfordshire market town with passengers travelling to the town centre, the station for Stansted Airport and London, and local schools and businesses. It is also a popular base for Stansted airport transfers.",
+"tip": "The station is a key Stansted interchange, so use the station forecourt taxi rank and allow extra time on airport-bound runs at peak times."
+},
+"gloucester": {
+"blurb": "Gloucester is a cathedral city with passengers travelling to the city centre, Gloucester Quays, the cathedral, the hospital and the station for Birmingham and London services. It also serves as a hub for the surrounding Cotswolds and Severn Vale.",
+"tip": "The one-way system around the Quays and the station approach can be slow, so agree a named drop-off such as the Quays car park or the station forecourt."
+},
+"barbican": {
+"blurb": "The Barbican in the City of London is a major arts centre and residential estate, hosting concerts, theatre, exhibitions and conferences. Passengers are typically arts-goers, delegates and residents arriving from across London and the airports.",
+"tip": "The Barbican has a dedicated taxi drop-off on Silk Street, so use that rather than the Beech Street tunnel which is restricted."
+},
+"woodham-ferrers": {
+"blurb": "Woodham Ferrers is a village in Essex near Chelmsford, with a station on the Crouch Valley line, serving local residents and commuters. Passengers often travel to local homes, schools and the nearby villages.",
+"tip": "The station approach is narrow and residential, so wait in the nearby side streets rather than blocking the level crossing."
+},
+"blackmore": {
+"blurb": "Blackmore is a village in Essex near Brentwood, set in countryside with local pubs, schools and the nearby Hanningfield Reservoir. Passengers are typically locals, visitors to local venues and wedding guests.",
+"tip": "The lanes around Blackmore are narrow and unlit at night, so confirm the exact property and postcode before setting off."
+},
+"chelmsford-station": {
+"blurb": "Chelmsford station is the main rail gateway for the Essex county town, with passengers connecting to the city centre, offices, Anglia Ruskin University and London Liverpool Street services. Taxis here also serve commuters and late-night travellers.",
+"tip": "The station forecourt is busy at commuter peaks, so use the official taxi rank on Duke Street rather than stopping on the approach."
+},
+"bristol-city": {
+"blurb": "Bristol City refers to Bristol City FC at Ashton Gate, drawing football fans, hospitality guests and event staff from across Bristol and the West Country. Passengers typically arrive from the city centre, Temple Meads station and local pubs.",
+"tip": "On match days the roads around Ashton Road are closed or one-way, so use the designated event routes and expect to walk a few minutes."
+},
+"highgate": {
+"blurb": "Highgate is a leafy north London village and residential area known for Highgate Cemetery, Kenwood House and its schools, with passengers travelling to local homes, visitors and airport transfers. It is also a popular spot for tourists visiting the cemetery.",
+"tip": "Highgate's steep, narrow streets and parking controls make stopping difficult, so agree a named street or the cemetery entrance for drop-off."
+},
+"st-pancras": {
+"blurb": "St Pancras International is London's Eurostar terminal and a major rail hub for the East Midlands, with passengers travelling to Paris and Brussels or connecting across the UK. Taxis here also serve the adjacent King's Cross and the British Library.",
+"tip": "The station has a dedicated taxi rank on the Midland Road side, so use that rather than the Euston Road approach which is congested and restricted."
+},
+"paisley": {
+"blurb": "Paisley is a Renfrewshire town with passengers travelling to the town centre, Paisley Gilmour Street station for Glasgow Airport and Glasgow Central services, and the university. It also serves local hospitals and residential areas.",
+"tip": "Gilmour Street station is the key airport interchange, so use the station taxi rank and allow extra time on airport-bound runs."
+},
+"regent-street": {
+"blurb": "Regent Street is a major shopping street in central London, curving from Oxford Circus to Piccadilly Circus, with passengers typically shopping, sightseeing or attending events. Taxis also serve the nearby theatres and hotels.",
+"tip": "Regent Street is a red route with bus lanes and strict stopping rules, so use the licensed taxi ranks or side streets like Savile Row for drop-off."
+},
+"reading-stadium": {
+"blurb": "Reading Stadium is a popular venue for greyhound racing, speedway and events, drawing spectators from across Berkshire. Taxis bring racegoers and event guests in and take them home after the last race or concert.",
+"tip": "The main car park fills quickly on race nights, so use the drop-off point on the stadium approach road rather than queuing for the car park."
+},
+"liverpool-airport": {
+"blurb": "Liverpool John Lennon Airport serves both business and leisure travellers heading to destinations across Europe. Passengers arrive for early-morning departures or land late at night and want a quick, reliable transfer to the city centre or Merseyside suburbs.",
+"tip": "Allow extra time for the M62 and A561 queues at peak times, and use the designated taxi pick-up zone rather than the forecourt."
+},
+"torquay": {
+"blurb": "Torquay is a classic English Riviera resort attracting holidaymakers, families and conference visitors. Taxis bring people from the station and airport and take them to seafront hotels, the harbour and attractions like Kents Cavern.",
+"tip": "Summer traffic on the Torquay seafront and Union Street can be slow, so plan drop-offs at the hotel entrance rather than the promenade."
+},
+"goudhurst": {
+"blurb": "Goudhurst is a picturesque Wealden village in Kent, popular with visitors exploring the High Weald and nearby National Trust properties. Taxi passengers arrive for country-house stays, weddings and dining at village pubs.",
+"tip": "The village's narrow high street has limited parking, so arrange pick-ups at the main crossroads or the village hall car park."
+},
+"lancashire-burnley": {
+"blurb": "Burnley in Lancashire is home to Burnley FC and a busy town centre serving the surrounding Pennine communities. Taxis carry football fans to Turf Moor and residents to and from the town's shops, colleges and hospital.",
+"tip": "Match days around Turf Moor cause heavy congestion on Harry Potts Way, so drop off on Belvedere Road and walk the last few minutes."
+},
+"mandarin-oriental-hyde-park": {
+"blurb": "The Mandarin Oriental Hyde Park is a five-star hotel on Knightsbridge overlooking Hyde Park. Guests arrive for luxury stays, afternoon tea and fine dining, and expect a discreet door-to-door service.",
+"tip": "Use the hotel's dedicated entrance on Knightsbridge rather than the main road, as the forecourt is often busy with other arrivals."
+},
+"aldgate": {
+"blurb": "Aldgate is a busy City of London district at the eastern edge of the Square Mile, mixing offices, hotels and the historic Aldgate Pump. Taxis bring City workers and visitors to offices, the nearby Tower of London and the Aldgate East area.",
+"tip": "Aldgate High Street is a red-route corridor with strict stopping rules, so use the marked bays or the hotel forecourts for pick-ups and drop-offs."
+},
+"gillingham": {
+"blurb": "Gillingham in Kent is home to Gillingham FC and serves the Medway towns with shopping, schools and riverside walks. Taxis carry fans to Priestfield Stadium and residents to the station and local amenities.",
+"tip": "Priestfield Stadium's surrounding streets are closed to traffic on match days, so drop off on Priestfield Road and walk in."
+},
+"crucible-sheffield": {
+"blurb": "The Crucible Theatre in Sheffield is world-famous as the home of the World Snooker Championship and hosts theatre, dance and comedy. Taxi passengers arrive for shows and tournaments and leave after evening performances.",
+"tip": "Norfolk Street and Tudor Square are pedestrianised, so use the Arundel Gate drop-off point and walk the short distance to the stage door."
+},
+"stockport": {
+"blurb": "Stockport is a large Greater Manchester town with a busy market, shopping and a growing cultural scene. Taxis connect residents and visitors to the railway station, the town centre and nearby venues like Edgeley Park.",
+"tip": "The M60 and A6 around Stockport can be congested at rush hour, so allow extra time when heading to the station for a train."
+},
+"hsbc-canary-wharf": {
+"blurb": "HSBC's Canary Wharf headquarters is a major financial hub in London's Docklands, drawing employees and business visitors daily. Taxis provide door-to-door transfers for meetings and events at the tower.",
+"tip": "Canary Wharf has strict vehicle access and security checks, so confirm the correct entrance and allow time for the security gate."
+},
+"rayleigh": {
+"blurb": "Rayleigh is a market town in Essex with a historic high street, Rayleigh Mount and good rail links to London. Taxis serve commuters heading to Rayleigh station and shoppers visiting the town centre.",
+"tip": "The High Street is partly pedestrianised and parking is tight, so use the station forecourt or the Sainsbury's car park for pick-ups."
+},
+"molineux": {
+"blurb": "Molineux Stadium is the home of Wolverhampton Wanderers FC and hosts football matches and concerts. Taxis bring fans from across the West Midlands and take them home after the final whistle.",
+"tip": "Waterloo Road and Jack Hayward Way close to traffic on match days, so drop off on Molineux Street and walk to the turnstiles."
+},
+"longfield": {
+"blurb": "Longfield is a village in Kent between Dartford and Gravesend, serving commuters and families in the surrounding area. Taxis connect residents to Longfield station and nearby towns for shopping and work.",
+"tip": "Longfield station has a small forecourt, so arrange pick-ups on Station Road rather than blocking the entrance."
+},
+"leamington-spa": {
+"blurb": "Leamington Spa is an elegant Warwickshire spa town known for its Regency architecture, parks and shopping. Taxis bring visitors to the town centre, the Royal Pump Rooms and nearby Warwick and Stratford.",
+"tip": "The Parade and Park Street are busy one-way routes, so use the marked taxi ranks near the town hall for pick-ups."
+},
+"alton-towers": {
+"blurb": "Alton Towers is one of the UK's biggest theme parks, attracting families and thrill-seekers from across the country. Taxis bring guests from local stations and hotels and collect them at the end of the day.",
+"tip": "Use the designated taxi drop-off in the resort car parks, as the main entrance road is closed to private vehicles during opening hours."
+},
+"corby": {
+"blurb": "Corby is a Northamptonshire town with a strong industrial heritage and a growing population. Taxis serve residents travelling to Corby station, the town centre and nearby Kettering and Peterborough.",
+"tip": "Corby station's forecourt is small and busy at peak times, so use the George Street side for drop-offs."
+},
+"wimbledon-championships": {
+"blurb": "The Wimbledon Championships at the All England Club are the world's most famous tennis tournament, drawing visitors from around the globe. Taxis bring guests, players and officials to the grounds throughout the fortnight.",
+"tip": "Church Road is closed to general traffic during the tournament, so use the official drop-off on Somerset Road and allow extra time."
+},
+"northampton": {
+"blurb": "Northampton is a large East Midlands town with a rich shoe-making heritage, busy shopping and good transport links. Taxis connect residents and visitors to the station, the town centre and venues like Franklin's Gardens.",
+"tip": "The town centre's one-way system and pedestrianised streets can be confusing, so confirm the exact drop-off point before setting off."
+},
+"e14": {
+"blurb": "E14 covers London's Docklands, including Canary Wharf, Poplar and the Isle of Dogs. Taxis serve the area's financial workers, residents and visitors to the O2 and ExCeL.",
+"tip": "Canary Wharf and the Isle of Dogs have strict access and congestion charges, so check the route and any security requirements in advance."
+},
+"manchester": {
+"blurb": "Manchester is a major northern city known for football, music, shopping and its vibrant nightlife. Taxis bring visitors to the city centre, Old Trafford, the Etihad Stadium and Manchester Airport.",
+"tip": "The city centre has a clean air zone and many bus gates, so use licensed taxis and confirm the drop-off point for pedestrianised areas."
+},
+"ec1": {
+"blurb": "EC1 covers Clerkenwell, Farringdon and parts of the City of London, a hub for offices, restaurants and creative businesses. Taxis bring workers and visitors to the area's many venues and transport links.",
+"tip": "Farringdon and Clerkenwell have congestion charges and restricted streets, so use the main roads and marked bays for pick-ups."
+},
+"llanelli": {
+"blurb": "Llanelli is a coastal town in Carmarthenshire, known for rugby, its wetland centre and nearby beaches. Taxis serve residents and visitors travelling to Parc y Scarlets and the town centre.",
+"tip": "Parc y Scarlets is on the edge of town with limited match-day access, so use the designated drop-off and allow time for crowds."
+},
+"tilbury": {
+"blurb": "Tilbury is a port town in Essex and a major cruise terminal on the Thames. Taxis bring cruise passengers to and from the terminal and serve residents travelling to London and the surrounding area.",
+"tip": "Cruise days cause heavy congestion at the port, so check the ship's arrival time and allow extra time for security checks at the terminal."
+},
+"brent-cross": {
+"blurb": "Brent Cross in north London is a major shopping destination and transport interchange. Taxis bring shoppers to the Brent Cross shopping centre and commuters to the nearby stations.",
+"tip": "The shopping centre has designated taxi ranks, so use those rather than the bus station forecourt."
+},
+"basildon": {
+"blurb": "Basildon is a large Essex town with a busy shopping centre, businesses and good rail links to London. Taxis serve commuters heading to Basildon station and shoppers visiting the town centre.",
+"tip": "The town centre's one-way system and bus lanes can be tricky, so use the station forecourt or the Eastgate car park for pick-ups."
+},
+"waterloo": {
+"blurb": "Waterloo is a major London transport hub and home to the Southbank arts scene. Taxis bring commuters to Waterloo station and visitors to the London Eye, Royal Festival Hall and nearby theatres.",
+"tip": "Waterloo station's taxi rank is busy at peak times, so use the York Road side or the Southbank drop-off for quicker pick-ups."
+},
+"kilburn": {
+"blurb": "Kilburn is a lively north-west London neighbourhood with a strong Irish heritage and busy high street. Taxis serve residents and visitors travelling to Kilburn High Road, the stations and nearby venues.",
+"tip": "Kilburn High Road is a red route with strict stopping restrictions, so use the side streets or marked bays for pick-ups."
+},
+"tadley-basingstoke": {
+"blurb": "Tadley is a village near Basingstoke in Hampshire, serving commuters and families in the surrounding area. Taxis connect residents to Basingstoke station and local amenities.",
+"tip": "Tadley's centre has limited parking, so arrange pick-ups at the village hall or the main shopping parade."
+},
+"first-direct-arena": {
+"blurb": "First Direct Arena in Leeds is a major entertainment venue hosting concerts, comedy and sporting events. Taxis bring audiences from across Yorkshire and take them home after shows.",
+"tip": "Clay Pit Lane and the surrounding roads close after events, so agree a pick-up point on Woodhouse Lane or the nearby car parks."
+},
+"shrewsbury": {
+"blurb": "Shrewsbury is a historic Shropshire town with a medieval centre, castle and riverside walks. Taxis bring visitors to the town centre, the station and nearby attractions.",
+"tip": "The town centre has pedestrianised streets and a one-way system, so use the station forecourt or the Darwin shopping centre for drop-offs."
+},
+"kennington-oval": {
+"blurb": "Kennington Oval is home to Surrey County Cricket Club and The Oval cricket ground. Taxis bring cricket fans to matches and events and serve residents of the surrounding area.",
+"tip": "Match days cause heavy congestion on Kennington Lane and Harleyford Road, so use the designated drop-off and allow extra time."
+},
+"kings-cross-st-pancras": {
+"blurb": "King's Cross St Pancras is one of London's busiest transport hubs, serving national rail, Eurostar and the Underground. Taxis bring travellers to and from the stations for trains to the north and Europe.",
+"tip": "The station forecourts are congested, so use the dedicated taxi rank on Pancras Road and allow extra time for drop-offs."
+},
+"hadleigh": {
+"blurb": "Hadleigh in Essex is a historic town near Southend, known for Hadleigh Castle and its country park. Taxis serve residents and visitors travelling to the town centre and nearby attractions.",
+"tip": "The High Street has limited parking, so use the London Road car park or the leisure centre for pick-ups."
+},
+"lympne": {
+"blurb": "Lympne is a village in Kent near Hythe, home to Lympne Castle and the Port Lympne wildlife park. Taxis bring visitors to the castle, the animal park and local accommodation.",
+"tip": "Port Lympne has its own access road and drop-off, so follow the signs rather than the village centre."
+},
+"weston-super-mare": {
+"blurb": "Weston-super-Mare is a seaside town in Somerset with a long beach, pier and family attractions. Taxis bring holidaymakers to the seafront and residents to the town centre and station.",
+"tip": "The seafront and Marine Parade get very busy in summer, so use the designated drop-off near the pier or the station forecourt."
+},
+"brighton-centre": {
+"blurb": "Brighton city centre is a vibrant seaside destination known for its pier, shopping and nightlife. Taxis bring visitors to the seafront, the Lanes and the station.",
+"tip": "The city centre has many pedestrianised streets and bus lanes, so use the station taxi rank or the seafront drop-off."
+},
+"aylesbury": {
+"blurb": "Aylesbury is a Buckinghamshire town with a historic market and good rail links to London. Taxis serve commuters heading to Aylesbury station and shoppers visiting the town centre.",
+"tip": "The town centre's one-way system and pedestrian zones can be confusing, so use the station forecourt or the Friars Square car park."
+},
+"the-oval": {
+"blurb": "The Oval is a famous cricket ground in Kennington, south London, home to Surrey CCC and England matches. Taxis bring cricket fans to matches and events throughout the season.",
+"tip": "Match days cause heavy congestion around the ground, so use the designated drop-off on Kennington Lane and allow extra time."
+},
+"stratford-upon-avon": {
+"blurb": "Stratford-upon-Avon is Shakespeare's birthplace and a major tourist destination in Warwickshire. Taxis bring visitors to the theatres, historic sites and the town centre.",
+"tip": "The town centre has pedestrianised streets and limited parking, so use the Bridgeway or Waterside drop-offs for theatres."
+},
+"primrose-hill": {
+"blurb": "Primrose Hill is an affluent north London neighbourhood known for its park and views over the city. Taxis serve residents and visitors travelling to the park, local restaurants and nearby Camden.",
+"tip": "Primrose Hill's residential streets have parking restrictions, so use the marked bays on Regent's Park Road for pick-ups."
+},
+"glasgow-central": {
+"blurb": "Glasgow Central is Scotland's busiest railway station, serving trains across Scotland and to England. Taxis bring travellers to and from the station for business and leisure journeys.",
+"tip": "The station's taxi rank on Gordon Street is busy at peak times, so use the Hope Street side for quicker pick-ups."
+},
+"knightsbridge": {
+"blurb": "Knightsbridge is a prestigious London district known for Harrods, luxury shopping and embassies. Taxis bring shoppers and visitors to the department stores and nearby hotels.",
+"tip": "Knightsbridge is a red route with strict stopping rules, so use the marked bays or the department store forecourts."
+},
+"kings-lynn": {
+"blurb": "King's Lynn is a historic Norfolk town with a medieval centre, port and good rail links. Taxis serve residents and visitors travelling to the town centre, the station and nearby attractions.",
+"tip": "The town centre has pedestrianised streets and a one-way system, so use the station forecourt or the Tuesday Market Place for drop-offs."
+},
+"principality-stadium": {
+"blurb": "Principality Stadium in Cardiff is Wales's national stadium, hosting rugby, football and concerts. Taxis bring fans from across Wales and the UK and take them home after events.",
+"tip": "The city centre closes to traffic on match days, so use the designated drop-off on Westgate Street and allow extra time for crowds."
+},
+"brenchley": {
+"blurb": "Brenchley is a picturesque village in Kent near Tunbridge Wells, popular for its historic buildings and country pubs. Taxis bring visitors to the village and nearby attractions.",
+"tip": "The village's narrow streets have limited parking, so arrange pick-ups at the village hall or the main crossroads."
+},
+"brentford-community-stadium": {
+"blurb": "Fans head to the Gtech Community Stadium for Brentford FC matchdays and rugby fixtures, while others arrive for concerts and events at the riverside venue. Passengers often come from nearby stations or hotels and want a quick drop at the designated taxi point rather than circling the ground.",
+"tip": "On matchdays use the official taxi drop-off on Lionel Road South and expect road closures around the stadium from about two hours before kick-off."
+},
+"kingston": {
+"blurb": "Kingston upon Thames draws shoppers to its market and Bentall Centre, students to Kingston University, and commuters connecting to the station. Taxis also serve riverside restaurants and the nearby Kingston Hospital.",
+"tip": "The town centre is largely pedestrianised, so use the taxi rank on Eden Street or the station forecourt rather than attempting to stop on the High Street."
+},
+"kia-oval": {
+"blurb": "The Kia Oval hosts Surrey cricket, England internationals and T20 finals, plus concerts and conferences, drawing passengers from across London and beyond. Many arrivals come from Waterloo or Vauxhall stations and want a direct drop at the ground.",
+"tip": "Use the Kennington Oval drop-off on the Harleyford Road side and avoid Vauxhall Bridge on matchdays, when the one-way system and closures cause long queues."
+},
+"bournemouth-airport": {
+"blurb": "Passengers use Bournemouth Airport for seasonal Jet2 and Ryanair flights to Europe, and for the airport's business and cargo operations. Taxis connect it with Bournemouth, Poole and the New Forest, often for early-morning departures.",
+"tip": "The airport sits off the A338 near Hurn, and the short-stay drop-off is directly outside the terminal; allow extra time in summer for the single access road."
+},
+"dagenham": {
+"blurb": "Dagenham passengers travel for work at the Ford engine plant and industrial estates, for Dagenham East and Dagenham Heathway stations, and for events at the nearby Barking Riverside. It is also a residential area with regular hospital and school runs.",
+"tip": "The A13 and A1306 are the main routes; avoid the Heathway at school-run times and use the station forecourts for pick-ups where stopping is restricted."
+},
+"southend": {
+"blurb": "Southend-on-Sea attracts day-trippers to its pier and Adventure Island, commuters to Southend Victoria and Central stations, and passengers flying from Southend Airport. Taxis also serve the seafront hotels and the Cliffs Pavilion theatre.",
+"tip": "The seafront and Pier Hill are congested in summer; use the designated ranks on Marine Parade and check the A127 for roadworks before heading to the airport."
+},
+"ilford": {
+"blurb": "Ilford is a busy shopping and commuter hub with Ilford station on the Elizabeth line, drawing passengers to the Exchange shopping centre and for hospital visits at King George and Barking hospitals. Taxis also serve the surrounding residential streets and local schools.",
+"tip": "The High Road is pedestrianised in parts and heavily congested; use the station forecourt or the Cranbrook Road side for pick-ups and drop-offs."
+},
+"tooting": {
+"blurb": "Tooting passengers travel to Tooting Broadway and Tooting Bec stations, St George's Hospital, and the bustling high street for shopping and restaurants. Many are commuters heading to the Northern line or visitors to the nearby lido and commons.",
+"tip": "Upper Tooting Road and Mitcham Road are slow at peak times; St George's Hospital has a dedicated drop-off on Blackshaw Road, which is quicker than the main entrance."
+},
+"newcastle-airport": {
+"blurb": "Newcastle Airport serves passengers flying with easyJet, Ryanair and Loganair to domestic and European destinations, plus the Metro connection to the city. Taxis link it with Newcastle, Sunderland and Northumberland for early flights and late arrivals.",
+"tip": "The airport is just off the A696 at Woolsington; use the short-stay car park drop-off outside the terminal and expect queues at the A1 roundabout during morning peaks."
+},
+"southampton-ocean-terminal": {
+"blurb": "Cruise passengers use Southampton Ocean Terminal for departures with lines such as P&O, Cunard and MSC, arriving from across the UK with luggage for embarkation. Others come off ships and need taxis to the city's hotels, stations or airports.",
+"tip": "The terminal sits at Dock Gate 4 off Platform Road; cruise days bring heavy congestion, so drop at the marked taxi bay and allow extra time for security checks at the gate."
+},
+"biggin-hill-airport": {
+"blurb": "Biggin Hill is a business aviation and private jet airport, so passengers are often executives, charter clients and crews heading to London or the South East. It also hosts airshows and events, drawing visitors from across the region.",
+"tip": "The airport is on Main Road in Biggin Hill; the terminal forecourt is small, so wait in the short-stay area rather than blocking the access road."
+},
+"fenchurch-street-station": {
+"blurb": "Fenchurch Street is a City of London terminus for c2c trains to Essex, used by commuters heading to the office and by visitors to the Tower of London and Leadenhall Market. Taxis also serve nearby offices and hotels in the Square Mile.",
+"tip": "The station sits on a busy one-way street with limited stopping; use the taxi rank on Fenchurch Street or Cooper's Row for a cleaner pick-up."
+},
+"blackfriars-station": {
+"blurb": "Blackfriars is a Thameslink and District line interchange serving City workers, lawyers at the nearby courts and visitors to the South Bank and Tate Modern. Passengers often need taxis to offices, hotels and the nearby hospitals.",
+"tip": "The station spans the river with entrances on both banks; confirm which side the passenger wants, as Blackfriars Road and Queen Victoria Street are not directly connected for vehicles."
+},
+"west-drayton": {
+"blurb": "West Drayton passengers travel to the Elizabeth line station for Heathrow and central London, and to local business parks and residential areas near the M4. Taxis also serve nearby schools and the Grand Union Canal area.",
+"tip": "The station is on Station Road near the A408; the forecourt is tight, so use the nearby High Street lay-by for pick-ups at peak times."
+},
+"sw1": {
+"blurb": "The SW1 postcode covers Westminster, Victoria, Belgravia and Pimlico, drawing passengers to government offices, embassies, theatres and hotels. Taxis here serve politicians, tourists and business travellers moving between Westminster, Victoria station and the West End.",
+"tip": "Westminster and Victoria are heavily restricted for stopping; use the Victoria station taxi rank or designated bays on Millbank and Horseferry Road."
+},
+"worthing": {
+"blurb": "Worthing draws day-trippers to its pier and seafront, commuters to Worthing station, and visitors to the town's theatres and restaurants. Taxis also connect the town with nearby hospitals and the South Downs.",
+"tip": "The seafront and Montague Street are busy in summer; use the station forecourt or the seafront ranks rather than stopping on the A259."
+},
+"ashford": {
+"blurb": "Ashford in Kent is a major stop on the High Speed line to London and Eurostar connections, and a hub for the Designer Outlet and local business parks. Taxis also serve Ashford's residential areas and the nearby William Harvey Hospital.",
+"tip": "Ashford International station has a dedicated taxi rank on Station Road; the outlet centre has its own drop-off, and the M20 junction 9 can back up at peak times."
+},
+"chelsea": {
+"blurb": "Chelsea passengers travel to the King's Road for shopping and restaurants, to Chelsea and Westminster Hospital, and to Stamford Bridge for Chelsea FC matches. Many are visitors staying in the area's hotels and serviced apartments.",
+"tip": "The King's Road and Sloane Square are congested and restricted; use the hospital drop-off on Fulham Road or designated bays near Sloane Square."
+},
+"coventry-building-society-arena": {
+"blurb": "The Coventry Building Society Arena hosts Coventry City FC, concerts, exhibitions and conferences, drawing large crowds from across the Midlands. Taxis bring fans and delegates from Coventry station, hotels and the M6.",
+"tip": "Use the official drop-off on Judds Lane and expect closures on the A444 and Phoenix Way on event days; post-event pick-ups are best arranged at the nearby retail park."
+},
+"chelmsford": {
+"blurb": "Chelmsford is a commuter town with fast trains to London, a busy high street and the Anglia Ruskin University campus. Taxis also serve Broomfield Hospital and the surrounding villages.",
+"tip": "Chelmsford station has a taxi rank on Duke Street; the high street is partly pedestrianised, and Broomfield Hospital has a dedicated drop-off at the main entrance."
+},
+"romford": {
+"blurb": "Romford draws shoppers to the Liberty and the Brewery, commuters to the Elizabeth line station, and patients to Queen's Hospital. Taxis also serve the night-time economy and local business parks.",
+"tip": "The town centre is pedestrianised around South Street; use the station forecourt or the Mercury Gardens drop-off, and expect heavy queues on the A118 at peak times."
+},
+"farnham": {
+"blurb": "Farnham in Surrey attracts visitors to its castle, the Maltings arts centre and the university, and commuters to Farnham station. Taxis also serve the surrounding villages and the nearby Hog's Back.",
+"tip": "The town centre has restricted access on Castle Street; use the station approach or the South Street car park for pick-ups."
+},
+"borough": {
+"blurb": "Borough in Southwark draws passengers to Borough Market, The Shard and Guy's and St Thomas' hospitals. It is also a busy commuter area near London Bridge station and the Tate Modern.",
+"tip": "Borough High Street is congested and partly restricted; use the London Bridge station taxi rank or the hospital drop-off on Great Maze Pond."
+},
+"goodison-park": {
+"blurb": "Goodison Park is the home of Everton FC, drawing fans from across Liverpool and beyond for matchdays. Taxis also serve the stadium for tours, events and the surrounding Walton residential area.",
+"tip": "Use the official matchday drop-off on Gwladys Street and expect road closures around the ground from about two hours before kick-off; post-match pick-ups are best on Walton Lane."
+},
+"manor-park": {
+"blurb": "Manor Park in east London is a residential and commuter area served by the Elizabeth line and District line, with passengers heading to local schools, shops and workplaces. Taxis also connect it with nearby Whipps Cross Hospital and the A12.",
+"tip": "Manor Park station is on Station Road with limited stopping; use the Romford Road side for pick-ups and avoid the A12 at peak times."
+},
+"norwich": {
+"blurb": "Norwich draws visitors to its cathedral, castle and market, students to UEA, and commuters to Norwich station. Taxis also serve the Norfolk and Norwich University Hospital and the city's business parks.",
+"tip": "The city centre has pedestrianised streets and a one-way system; use the station forecourt or designated ranks on Castle Meadow and St Stephens Street."
+},
+"brixton": {
+"blurb": "Brixton passengers travel to the Victoria line station, the O2 Academy for gigs, and the bustling market and restaurants. Taxis also serve King's College Hospital and the surrounding residential streets.",
+"tip": "Brixton Road and the tube station area are congested; use the designated bays on Effra Road or the hospital drop-off on Denmark Hill for pick-ups."
+},
+"king-power-stadium": {
+"blurb": "The King Power Stadium hosts Leicester City FC, concerts and events, drawing fans from across the East Midlands. Taxis bring passengers from Leicester station, hotels and the M1/M69.",
+"tip": "Use the official drop-off on Filbert Way and expect closures on Raw Dykes Road and Aylestone Road on matchdays; post-event pick-ups are best arranged at the nearby Freeman's Wharf."
+},
+"manchester-piccadilly": {
+"blurb": "Manchester Piccadilly is the city's main rail terminus, serving commuters, airport transfers and long-distance travellers from across the UK. Taxis also connect it with the Northern Quarter, the Etihad Stadium and city centre hotels.",
+"tip": "The station taxi rank is on Station Approach; the surrounding streets are busy, so use the Fairfield Street side for drop-offs and allow extra time on matchdays."
+},
+"iver": {
+"blurb": "Iver in Buckinghamshire is a residential village with a station on the Elizabeth line, used by commuters heading to London and Heathrow. Taxis also serve local business parks and the nearby M25.",
+"tip": "Iver station is on Thorney Lane with limited parking; use the village high street lay-bys for pick-ups and watch for level-crossing delays."
+},
+"wembley": {
+"blurb": "Wembley draws huge crowds to Wembley Stadium and the OVO Arena for football, concerts and events, plus visitors to the London Designer Outlet. Taxis also serve the SSE Arena and the surrounding hotels.",
+"tip": "On event days use the official taxi drop-off on Olympic Way and expect major road closures on the A406 and Harrow Road; post-event pick-ups are best at Wembley Park station."
+},
+"morden": {
+"blurb": "Morden is the southern terminus of the Northern line, drawing commuters and shoppers to its town centre. Taxis also serve nearby St Helier Hospital and the surrounding residential areas.",
+"tip": "The station forecourt on London Road is the main rank; the A24 and A297 are busy at peak times, and St Helier Hospital has a dedicated drop-off on Wrythe Lane."
+},
+"leeds": {
+"blurb": "Leeds draws business travellers to its financial and legal district, shoppers to Trinity Leeds, and students to its universities. Taxis also serve Leeds station, the First Direct Arena and the city's hospitals.",
+"tip": "Leeds station has a taxi rank on New Station Street; the city centre is heavily restricted, so use designated bays on The Headrow and Park Row."
+},
+"greenwich-ship-tier": {
+"blurb": "Greenwich Ship Tier is a cruise and event berth on the Thames, used by smaller cruise ships and for special events. Passengers arrive with luggage for embarkation or disembark needing taxis to hotels, stations and airports.",
+"tip": "Access is via the A206 and Greenwich town centre; cruise days bring congestion, so use the marked drop-off at the pier and allow time for security checks."
+},
+"horsmonden": {
+"blurb": "A Kent village near Tonbridge and Tunbridge Wells, used by residents for shopping, station and school trips. It is also a base for visitors exploring the Weald and nearby vineyards.",
+"tip": "The village lanes are narrow and often used by cyclists, so reduce speed and expect to wait at passing places."
+},
+"fratton-park": {
+"blurb": "Fratton Park is the home of Portsmouth FC, drawing fans from across the south coast for matchdays. Taxis also serve the stadium for tours and events, and the surrounding Milton and Fratton areas.",
+"tip": "Use the official matchday drop-off on Rodney Road and expect closures around the ground; Fratton station is the best post-match pick-up point."
+},
+"wakefield": {
+"blurb": "Wakefield draws visitors to the Hepworth gallery, the cathedral and the West Yorkshire History Centre, and commuters to its two stations. Taxis also serve the nearby Pinderfields Hospital and business parks.",
+"tip": "Wakefield Westgate has a taxi rank on Mulberry Way; the city centre is partly pedestrianised, and Pinderfields Hospital has a dedicated drop-off on Aberford Road."
+},
+"nottingham": {
+"blurb": "Nottingham draws shoppers to the Victoria Centre, students to its universities, and visitors to the castle and the Motorpoint Arena. Taxis also serve Nottingham station and the city's hospitals.",
+"tip": "The station taxi rank is on Station Street; the city centre has restricted streets, so use designated bays on Maid Marian Way and Upper Parliament Street."
+},
+"norwich-airport": {
+"blurb": "Norwich Airport serves domestic and European flights with airlines such as Loganair and KLM, plus business aviation. Taxis connect it with Norwich city centre and the surrounding Norfolk coast for early departures and late arrivals.",
+"tip": "The airport is off the A140 at Hellesdon; the short-stay drop-off is outside the terminal, and allow extra time on the A1270 Broadland Northway at peak times."
+},
+"chichester": {
+"blurb": "Chichester draws visitors to its cathedral, the Festival Theatre and the nearby Goodwood estate, and commuters to Chichester station. Taxis also serve the surrounding villages and the South Downs.",
+"tip": "The city centre is pedestrianised around North and East Streets; use the station forecourt or the designated bays on West Street for pick-ups."
+},
+"ipswich": {
+"blurb": "Ipswich draws shoppers to the town centre, commuters to Ipswich station, and football fans to Portman Road. Taxis also serve the university and Ipswich Hospital.",
+"tip": "Ipswich station has a taxi rank on Ranelagh Road; the town centre is partly pedestrianised, and Ipswich Hospital has a dedicated drop-off on Heath Road."
+},
+"maidenhead": {
+"blurb": "Maidenhead is a commuter town on the Elizabeth line, drawing passengers to its station and the nearby business parks. Taxis also serve the town centre, the Thames riverside and nearby villages.",
+"tip": "Maidenhead station has a taxi rank on Station Approach; the A308 and A4 are busy at peak times, and the town centre has restricted stopping on the High Street."
+},
+"bramall-lane": {
+"blurb": "Bramall Lane is the home of Sheffield United FC, drawing fans from across South Yorkshire for matchdays. Taxis also serve the stadium for tours and events, and the surrounding city centre area.",
+"tip": "Use the official matchday drop-off on Cherry Street and expect closures on Shoreham Street; Sheffield station is the best post-match pick-up point."
+},
+"sheffield": {
+"blurb": "Sheffield draws students to its universities, shoppers to Meadowhall and the city centre, and visitors to the Crucible and Utilita Arena. Taxis also serve Sheffield station and the city's hospitals.",
+"tip": "Sheffield station has a taxi rank on Sheaf Street; the city centre has restricted streets, so use designated bays on Arundel Gate and Paternoster Row."
+},
+"hillsborough": {
+"blurb": "Hillsborough is the home of Sheffield Wednesday FC, drawing fans from across the city for matchdays. The area also has a busy shopping street and residential streets served by taxis.",
+"tip": "Use the official matchday drop-off on Penistone Road and expect closures around the ground; post-match pick-ups are best on Leppings Lane."
+},
+"selhurst-park": {
+"blurb": "Selhurst Park is the home of Crystal Palace FC, drawing fans from across south London for matchdays. Taxis also serve the stadium for tours and events, and the surrounding Selhurst and Thornton Heath areas.",
+"tip": "Use the official matchday drop-off on Holmesdale Road and expect closures around the ground; Norwood Junction station is the best post-match pick-up point."
+},
+"spitalfields": {
+"blurb": "Passengers head to Spitalfields for its historic market, curry houses along Brick Lane and the City's eastern fringe offices, while locals and visitors alike use taxis for late-night returns after dining and bars.",
+"tip": "Commercial Street is often snarled with market traffic and road closures, so drop on Bishopsgate or Hanbury Street and let passengers walk in."
+},
+"covent-garden": {
+"blurb": "Covent Garden draws theatregoers, shoppers and diners into its piazza and Royal Opera House, and taxis are the go-to for late curtain-down pickups when the Tube has thinned out.",
+"tip": "The one-way system and pedestrianised piazza mean you should set down on Bow Street or Southampton Street rather than trying to reach the market building itself."
+},
+"loughton": {
+"blurb": "Loughton is a popular Essex commuter town on the Central line edge of Epping Forest, so passengers are often heading to or from the station for London, or out to forest walks and golf clubs.",
+"tip": "High Road and the station forecourt get congested at peak times, so use the Brook Road side for a quicker pickup."
+},
+"hayes": {
+"blurb": "Hayes in west London is a major employment and logistics hub near Heathrow, so taxis carry shift workers, business travellers and residents connecting to the Elizabeth line and airport.",
+"tip": "The Hayes & Harlington station approach is tight and busy at shift-change hours, so confirm a specific pickup point on Station Road."
+},
+"liverpool-john-lennon-airport": {
+"blurb": "Passengers use taxis to and from Liverpool John Lennon Airport for city breaks, business trips and connecting to Anfield and the city centre, often with early-morning or late-night flights.",
+"tip": "Use the official drop-off and pickup zone by the terminal rather than the short-stay car park, and allow extra time for the Speke Boulevard roundabouts at peak hours."
+},
+"basingstoke": {
+"blurb": "Basingstoke is a busy Hampshire commuter and business town, with passengers taking taxis to the station for London trains, to offices on Chineham Business Park, and to local hospitals.",
+"tip": "The station has a dedicated taxi rank on Alencon Link, but the town centre one-way system can add several minutes, so build that into pickup times."
+},
+"york-station": {
+"blurb": "York station is a major rail gateway for tourists visiting the Minster and city walls and for commuters heading to Leeds, London and Edinburgh, so taxis are in constant demand at the front.",
+"tip": "The station forecourt rank is short-stay and often queued, so for pre-booked pickups use the Station Rise side or the long-stay car park on Queen Street."
+},
+"cricklewood": {
+"blurb": "Cricklewood is a diverse north-west London neighbourhood where passengers travel to the Broadway shops, local businesses and onward to Brent Cross or central London.",
+"tip": "Cricklewood Broadway is a red-route bottleneck, so approach via Cricklewood Lane or shoot up to the A5 for a faster run south."
+},
+"cambridge-station": {
+"blurb": "Cambridge station handles commuters to London, students and tourists heading for the colleges and the city centre, with taxis especially busy on arrival trains from King's Cross.",
+"tip": "The station square is pedestrian-heavy and the rank is on Station Road, so pre-booked pickups are best arranged at the nearby car park exit."
+},
+"purley": {
+"blurb": "Purley is a south London suburb where passengers take taxis to the station for Victoria and London Bridge trains, to local schools and to the nearby Purley Way retail parks.",
+"tip": "Purley Cross and the Brighton Road junction are notoriously slow at rush hour, so use the back streets via Whytecliffe Road for pickups."
+},
+"stadium-of-light": {
+"blurb": "Sunderland's Stadium of Light hosts SAFC matchdays, concerts and events, so taxis bring and collect large crowds from across Wearside and beyond, especially after full-time.",
+"tip": "After matches the A1018 and Keir Hardie Way are closed or gridlocked, so arrange pickups at the Stadium Way retail park or a short walk away on the A1231."
+},
+"birmingham-airport": {
+"blurb": "Birmingham Airport serves the Midlands for leisure and business flights, with taxis carrying passengers from across the region and connecting to the NEC and Birmingham International station.",
+"tip": "Use the designated drop-off on the terminal forecourt and the pickup zone in the long-stay car park, and watch for the M42 junction 6 closures during event days at the NEC."
+},
+"dalston": {
+"blurb": "Dalston is a nightlife and creative hotspot in east London, so taxis carry revellers home from bars and clubs along Kingsland Road and bring shoppers to Dalston Junction and the market.",
+"tip": "Kingsland Road is bus-lane enforced and packed on weekend nights, so set down on side streets like Sandringham Road to avoid the queue."
+},
+"tottenham-hotspur-stadium": {
+"blurb": "Tottenham Hotspur Stadium hosts Premier League matches, NFL games and concerts, drawing huge crowds who rely on taxis for drop-offs and post-event pickups across north London.",
+"tip": "On event days the High Road and Worcester Avenue are closed to vehicles, so use the designated taxi drop-off on Park Lane or arrange pickups at Seven Sisters."
+},
+"portman-road": {
+"blurb": "Portman Road is Ipswich Town's home ground, so taxis bring matchday crowds and concertgoers from across Suffolk, and serve the surrounding town-centre streets on non-match days.",
+"tip": "Matchday road closures around Portman Road and Sir Alf Ramsey Way mean you should drop on Princes Street or Civic Drive and let fans walk in."
+},
+"stanmore": {
+"blurb": "Stanmore is a north-west London suburb on the Jubilee line, with passengers using taxis to the station, to the Royal National Orthopaedic Hospital and to nearby golf and country clubs.",
+"tip": "The station approach off Stanmore Hill is narrow and busy at commuter peaks, so use the bus turnaround or the nearby Sainsbury's car park for pre-booked pickups."
+},
+"alexandra-palace": {
+"blurb": "Alexandra Palace hosts concerts, exhibitions and ice events on its hilltop site, so taxis carry event crowds up the steep approach and bring visitors to the park and BBC studios.",
+"tip": "The Alexandra Palace Way approach is one-way and congested after events, so arrange pickups at the bottom of the hill on Muswell Hill or at Wood Green station."
+},
+"epsom": {
+"blurb": "Epsom is famous for its racecourse and the Derby, drawing huge crowds who use taxis to and from the downs, while locals rely on them for the station and town-centre shopping.",
+"tip": "On Derby day the racecourse roads are closed and one-way, so use the official taxi drop-off on Ashley Road and expect long queues afterwards."
+},
+"cardiff": {
+"blurb": "Cardiff is Wales's capital and a major destination for shopping, stadium events at the Principality and Millennium Centre shows, with taxis serving the city centre, Cardiff Bay and the airport run.",
+"tip": "The city centre has extensive pedestrian zones and bus gates, so set down on Greyfriars Road or Churchill Way rather than trying to reach Queen Street."
+},
+"portsmouth-cruise-port": {
+"blurb": "Passengers use taxis to and from Portsmouth International Port for cruise departures and arrivals, often with heavy luggage and tight check-in times, and for ferry crossings to France and Spain.",
+"tip": "The port has a dedicated taxi drop-off at the terminal, but allow extra time for the A3 and Mile End Road queues on cruise turnaround days."
+},
+"hampstead": {
+"blurb": "Hampstead attracts visitors to the Heath, Kenwood House and its Georgian village streets, while residents use taxis for the Northern line station and trips into central London.",
+"tip": "Hampstead High Street is narrow with restricted access, so drop on Heath Street or Rosslyn Hill and let passengers walk the last stretch."
+},
+"the-ridge": {
+"blurb": "The Ridge is a residential area on the edge of Hastings and St Leonards, so taxis carry residents to the town centre, the seafront and the station for London trains.",
+"tip": "The Ridge is a long, steep road with few safe stopping points, so confirm the exact house side and use driveways rather than stopping on the double yellows."
+},
+"shalford": {
+"blurb": "Shalford is a Surrey village near Guildford with a station on the North Downs line, so passengers use taxis for village homes, the nearby business parks and connections to Guildford town centre.",
+"tip": "Shalford station has a small forecourt, so larger vehicles should pick up on the Station Approach road rather than blocking the level crossing."
+},
+"felmersham": {
+"blurb": "Felmersham is a small Bedfordshire village near the River Great Ouse, so taxis serve residents heading to Bedford, Milton Keynes and local pubs and wedding venues.",
+"tip": "The village lanes are narrow and unlit, so take the address and a phone number in advance and use the village hall or pub car park for pickups."
+},
+"anfield": {
+"blurb": "Anfield is Liverpool FC's home ground, drawing matchday crowds from across the UK and beyond, with taxis handling drop-offs and post-match pickups around the stadium.",
+"tip": "On matchdays the roads around Anfield are closed to vehicles, so drop on Walton Breck Road or Priory Road and arrange pickups at a set point away from the ground."
+},
+"hindhead": {
+"blurb": "Hindhead is a Surrey village on the A3 near the Devil's Punch Bowl, so taxis carry residents and walkers to local homes, the National Trust site and onward to Haslemere and Guildford.",
+"tip": "The A3 Hindhead tunnel has restrictions on certain vehicles and the village is reached via the old road, so check the route before setting off."
+},
+"lancashire-haslingden": {
+"blurb": "Haslingden in Lancashire is a market town on the edge of the Rossendale Valley, so taxis serve residents heading to Blackburn, Burnley and Manchester, and visitors to the nearby Panopticon viewpoints.",
+"tip": "The A56 bypass and Haslingden town centre get busy at school and shift times, so use the Deardengate side for pickups rather than the main road."
+},
+"tilford": {
+"blurb": "Tilford is a Surrey village near Farnham with a green, cricket pitch and river walks, so taxis bring residents and visitors to local homes, pubs and wedding venues.",
+"tip": "The village roads are narrow with limited passing places, so confirm the exact address and use the village green or pub car park for pickups."
+},
+"wrestlingworth": {
+"blurb": "Wrestlingworth is a small Bedfordshire village near Sandy, so taxis carry residents to Sandy station for London trains, to Bedford and to local farms and venues.",
+"tip": "The village has few streetlights and narrow lanes, so take a phone number and use the village hall or pub car park for pickups."
+},
+"edmonton": {
+"blurb": "Edmonton in north London is a busy residential and retail area, with passengers using taxis to Edmonton Green shopping centre, the station and onward to Enfield and Tottenham.",
+"tip": "Edmonton Green bus station and the North Circular create heavy congestion, so use the side streets off Hertford Road for pickups."
+},
+"south-norwood": {
+"blurb": "South Norwood is a south London suburb with a station and the nearby Selhurst Park stadium, so taxis serve commuters, Crystal Palace fans and residents heading to Croydon.",
+"tip": "On Crystal Palace matchdays the roads around Selhurst Park are closed, so drop on Holmesdale Road or Norwood Junction and let fans walk."
+},
+"putnoe": {
+"blurb": "Putnoe is a residential area of Bedford, so taxis carry residents to Bedford town centre, the station for London trains and local schools and shops.",
+"tip": "Putnoe's residential roads are tight with parked cars, so confirm the exact house and use the nearby shops or school car park for pickups."
+},
+"cornish-hall-end": {
+"blurb": "Cornish Hall End is a small Essex village near Finchingfield, so taxis serve residents heading to Braintree, Saffron Walden and Stansted Airport.",
+"tip": "The village lanes are narrow and unlit, so take a phone number and use the village hall or pub car park for pickups."
+},
+"belgravia": {
+"blurb": "Belgravia is an affluent central London district of embassies, shops and townhouses, so taxis carry residents, visitors and shoppers to Eaton Square, Knightsbridge and Victoria.",
+"tip": "Many Belgravia streets are private or have restricted access, so confirm the exact address and use the main roads like Eaton Square or Sloane Street for pickups."
+},
+"streatham": {
+"blurb": "Streatham is a busy south London district with a high street and station, so taxis serve commuters to London, shoppers and revellers heading home from bars and restaurants.",
+"tip": "Streatham High Road is a red route and heavily congested, so use the side streets off the High Road for pickups and drop-offs."
+},
+"bulphan": {
+"blurb": "Bulphan is a small Essex village near Thurrock, so taxis carry residents to Grays, Basildon and Lakeside, and to local businesses and venues.",
+"tip": "The village is close to the A13 and A128, so check the route for roadworks and use the village hall car park for pickups."
+},
+"lindsell": {
+"blurb": "Lindsell is a small Essex village near Great Dunmow, so taxis serve residents heading to Stansted Airport, Braintree and Chelmsford.",
+"tip": "The village lanes are narrow and unlit, so take a phone number and use the village hall or pub car park for pickups."
+},
+"wood-green": {
+"blurb": "Wood Green is a busy north London shopping and entertainment district, so taxis carry shoppers to the High Road, revellers to the Alexandra Palace area and commuters to the Piccadilly line station.",
+"tip": "Wood Green High Road is a red route with bus lanes, so use the side streets off the High Road or the shopping centre car park for pickups."
+},
+"notting-hill": {
+"blurb": "Notting Hill is famous for Portobello Road market and its colourful streets, so taxis bring visitors, shoppers and residents to the area and onward to central London.",
+"tip": "Portobello Road is pedestrianised on market days and the surrounding streets are one-way, so set down on Ladbroke Grove or Westbourne Grove."
+},
+"silverstone-circuit": {
+"blurb": "Silverstone Circuit hosts the British Grand Prix and major motorsport and music events, so taxis carry huge crowds from across the country to and from the Northamptonshire venue.",
+"tip": "On event days the circuit access roads are one-way and heavily congested, so use the official taxi drop-off and arrange pickups at a set point away from the gates."
+},
+"hatch-end": {
+"blurb": "Hatch End is a residential suburb in north-west London with a station on the London Overground, so taxis carry commuters to the station and residents to local shops and schools.",
+"tip": "The station approach off Uxbridge Road is narrow and busy at peak times, so use the nearby car park or side streets for pickups."
+},
+"weymouth": {
+"blurb": "Weymouth is a Dorset seaside town with a beach, harbour and ferry port, so taxis carry holidaymakers, residents and ferry passengers to the town centre and station.",
+"tip": "The seafront and town centre have pedestrian zones and one-way streets, so set down on the Esplanade or King Street and let passengers walk."
+},
+"charing-cross-station": {
+"blurb": "Charing Cross station is a central London rail terminus for Kent and south-east commuters, so taxis carry passengers to and from the Strand and Trafalgar Square.",
+"tip": "The station forecourt is on the Strand with limited stopping, so use the taxi rank on the Strand or the nearby Craven Street for pickups."
+},
+"fareham": {
+"blurb": "Fareham is a Hampshire market town between Southampton and Portsmouth, so taxis carry commuters to the station, shoppers to the town centre and passengers to the nearby ports.",
+"tip": "The town centre one-way system and the A27 roundabouts get busy at peak times, so use the station forecourt or West Street for pickups."
+},
+"woking": {
+"blurb": "Woking is a busy Surrey commuter town with a major station for London trains, so taxis carry commuters, shoppers and business travellers to the town centre and nearby business parks.",
+"tip": "The station forecourt is busy and short-stay, so use the nearby Victoria Way car park or side streets for pre-booked pickups."
+},
+"the-savoy": {
+"blurb": "The Savoy is a landmark luxury hotel on the Strand, so taxis carry guests, diners and theatregoers to its entrance and onward to Covent Garden and the City.",
+"tip": "The Savoy's forecourt is on the Strand with limited stopping, so use the hotel's dedicated drop-off or the nearby Savoy Street for pickups."
+},
+"tottenham": {
+"blurb": "A busy north London district that draws taxi passengers to Tottenham Hotspur's stadium on matchdays, to the retail and market streets around Seven Sisters and Tottenham Hale, and to its many residential streets for door-to-door runs. Late-night arrivals from central London and the West End are common, as are hospital trips to North Middlesex University Hospital.",
+"tip": "Matchday and evening kick-offs close the roads around White Hart Lane, so agree a drop-off point on the High Road or near Tottenham Hale station in advance."
+},
+"sandy-park": {
+"blurb": "A quiet residential area on the eastern edge of Exeter, used mainly for home-to-door journeys by locals heading to the city centre, Exeter St David's or the airport. Passengers here are usually families and commuters rather than visitors.",
+"tip": "Many closes off Sandy Park are cul-de-sacs with tight turning, so confirm the exact house number and postcode before setting off."
+},
+"tebworth": {
+"blurb": "A small Bedfordshire village near the Cambridgeshire border, served mostly by residents travelling to Hitchin, Biggleswade or Bedford for work, shopping and rail connections. Taxis are a lifeline here given the limited bus service.",
+"tip": "Village lanes flood and turn muddy after rain, so allow extra time and watch for farm traffic on the approach roads."
+},
+"bessels-green": {
+"blurb": "A hamlet in the Kent countryside near Sevenoaks and Tonbridge, used by residents for station runs to Sevenoaks and Hildenborough and for trips into Tonbridge for shopping. It is also a base for countryside stays and wedding venues in the surrounding Weald.",
+"tip": "Sat-nav often routes via single-track lanes; check the postcode against the lane name and expect to reverse for oncoming cars."
+},
+"kelvedon": {
+"blurb": "A thriving Essex village on the A12 with a mainline station, popular for commuter runs to Kelvedon station and for trips to Colchester, Chelmsford and Braintree. Local attractions such as the Kelvedon Hatch area and nearby gardens also bring day visitors.",
+"tip": "The A12 junctions at Kelvedon are accident-prone at peak times, so build in buffer time for station pick-ups."
+},
+"langley": {
+"blurb": "A village in the Berkshire/Buckinghamshire border area near Slough, home to residents commuting to Slough, Heathrow and Maidenhead. Taxi demand is steady for airport runs and station transfers.",
+"tip": "Heathrow drop-offs from Langley are quick via the M4, but check the terminal and allow for the drop-off charge."
+},
+"potton": {
+"blurb": "A market town in Bedfordshire near Sandy and Biggleswade, used by locals for shopping trips, station runs to Sandy and Biggleswade, and journeys to Bedford and Cambridge. Its rural surrounds generate school and healthcare journeys too.",
+"tip": "The town centre has restricted parking and narrow streets, so pick up on the main square rather than blocking side roads."
+},
+"wendens-ambo": {
+"blurb": "A picturesque village of two halves in north-west Essex near Saffron Walden, popular with residents travelling to Audley End station, Saffron Walden and Cambridge. It also attracts visitors to nearby wedding venues and countryside pubs.",
+"tip": "The village is split into Great and Little Wendens Ambo, so confirm which end before setting off."
+},
+"plaistow": {
+"blurb": "An inner east London area in Newham, used for journeys to Plaistow station, West Ham, and the nearby Queen Elizabeth Olympic Park and Stratford. Passengers are mostly locals heading to work, hospital appointments at Newham University Hospital, or shopping in Stratford.",
+"tip": "Plaistow High Street is congested at school times, so use the back streets off Barking Road for quicker pick-ups."
+},
+"asheldham": {
+"blurb": "A small Dengie Peninsula village in Essex near Southminster and Burnham-on-Crouch, serving residents who rely on taxis for station runs, shopping and medical trips. It is also a quiet base for visitors exploring the Essex coast.",
+"tip": "The Dengie lanes are narrow and often used by cyclists, so reduce speed and expect to wait at passing places."
+},
+"mile-end": {
+"blurb": "A diverse inner east London district in Tower Hamlets, used for trips to Mile End station, Queen Mary University and the nearby Royal London Hospital. Students, hospital visitors and locals heading into the City are the main passengers.",
+"tip": "Mile End Road is heavily congested in rush hour, so consider the A11 or Bow Road as alternatives."
+},
+"hollingbourne": {
+"blurb": "A Kent village in the North Downs near Maidstone, used by residents for station runs to Hollingbourne and Harrietsham and for trips to Maidstone and Ashford. Nearby Leeds Castle brings tourist traffic too.",
+"tip": "Leeds Castle events cause long queues on the A20, so allow extra time for pick-ups around the castle entrance."
+},
+"park-royal": {
+"blurb": "A residential area in north-west London, used for journeys to Park Royal station, the nearby industrial and business estates, and to Wembley and central London. Workers on early and late shifts make up much of the trade.",
+"tip": "The industrial estates off the A40 have numbered gates, so ask for the gate number as well as the postcode."
+},
+"queenborough": {
+"blurb": "A town on the Isle of Sheppey in Kent, used for trips to Sheerness, the Sheppey Crossing and the mainland for work and shopping. It is also a base for visitors using the nearby marina and nature reserves.",
+"tip": "The Sheppey Crossing closes in high winds, so check the A249 status before committing to a mainland run."
+},
+"rawreth": {
+"blurb": "A small Essex village near Rayleigh and Wickford, serving residents travelling to Rayleigh station, Basildon and Southend. Its rural lanes and nearby golf and wedding venues generate occasional visitor trips.",
+"tip": "The A127 and A130 junctions nearby are fast but easy to miss, so confirm the exact turning before approaching."
+},
+"odell": {
+"blurb": "A Bedfordshire village near Bedford and Harrold, used by residents for shopping and station trips to Bedford and for school and healthcare journeys. It is also a stopping point for countryside walks and local pubs.",
+"tip": "Country lanes around Odell are prone to flooding after heavy rain, so check conditions before setting out."
+},
+"cooling": {
+"blurb": "A small village on the Hoo Peninsula in Kent, near Rochester and Cliffe, used by residents for trips to Rochester, Strood and Gravesend. Its remote marshland setting means taxis are often the only practical transport.",
+"tip": "The peninsula roads are narrow and poorly lit at night, so drive carefully and confirm the exact location of remote properties."
+},
+"woodland": {
+"blurb": "A village in County Durham near Barnard Castle and Bishop Auckland, used by residents for shopping, hospital and station journeys. Visitors to the surrounding dales also use taxis for local hops.",
+"tip": "The A688 and rural lanes can be icy in winter, so allow extra time for early-morning runs."
+},
+"st-james-park-newcastle": {
+"blurb": "Newcastle United's home ground and one of the UK's largest football stadiums, generating huge matchday taxi demand from across Tyneside. Passengers also arrive for concerts, rugby and corporate events at the stadium.",
+"tip": "Roads around St James' Boulevard close before and after events, so agree a drop-off on Gallowgate or near Central Station instead."
+},
+"stone-cross": {
+"blurb": "A small hamlet in East Sussex near Battle and Hastings, used by residents for station runs, shopping and medical trips. Its rural setting means taxis are the main link to larger towns.",
+"tip": "The lanes around Stone Cross are narrow with few passing places, so confirm the property name as well as the postcode."
+},
+"wilsley-pound": {
+"blurb": "A hamlet near Cranbrook in Kent, used by residents for trips to Cranbrook, Tunbridge Wells and Staplehurst station. It is also a base for visitors exploring the Weald and nearby gardens.",
+"tip": "The A229 and rural lanes can be busy with agricultural vehicles, so allow extra time for harvest-season runs."
+},
+"bradwell-on-sea": {
+"blurb": "A coastal village in Essex near Southminster and Burnham-on-Crouch, popular with residents and holidaymakers for seaside trips and station runs. It is also a base for sailing and Dengie Peninsula walks.",
+"tip": "The Dengie roads are single-track in places, so expect to reverse for oncoming traffic and allow extra time."
+},
+"small-hythe": {
+"blurb": "A small village in Essex near Colchester and Manningtree, used by residents for station runs to Manningtree and shopping trips to Colchester. Its rural setting makes taxis essential for many locals.",
+"tip": "The A120 and village lanes can be congested at school times, so build in buffer time for pick-ups."
+},
+"wilmington": {
+"blurb": "A village in East Sussex near Eastbourne and Polegate, used by residents for shopping, station and hospital trips. It is also a base for visitors walking the South Downs and visiting nearby gardens.",
+"tip": "The A27 and village lanes can be busy at weekends, so allow extra time for countryside pick-ups."
+},
+"stanford-rivers": {
+"blurb": "A village in Essex near Brentwood and Ingatestone, used by residents for station runs to Ingatestone and shopping trips to Brentwood and Chelmsford. Its rural setting makes taxis a practical option for many locals.",
+"tip": "The A12 and village lanes can be congested at peak times, so confirm the exact location before setting off."
+},
+"edgware": {
+"blurb": "A north-west London town at the end of the Northern line, used for trips to Edgware station, the shopping centre and nearby hospitals. Commuters and shoppers make up much of the trade.",
+"tip": "Edgware's bus station and high street are congested at peak times, so agree a pick-up point off the main road."
+},
+"barking": {
+"blurb": "An east London town in Barking and Dagenham, used for trips to Barking station, the town centre and nearby hospitals. Commuters and shoppers make up much of the trade.",
+"tip": "Barking's town centre is congested at peak times, so agree a pick-up point near the station rather than on the main road."
+},
+"dartford-stone": {
+"blurb": "A village in Kent near Dartford and Longfield, used by residents for station runs to Longfield and shopping trips to Dartford and Bluewater. Its rural setting makes taxis a practical option for many locals.",
+"tip": "The A2 and village lanes can be congested at peak times, so confirm the exact location before setting off."
+},
+"dover": {
+"blurb": "A Kent port town and major ferry terminal, used for trips to the Port of Dover, Dover Priory station and the town centre. Ferry passengers and cross-Channel travellers make up much of the trade.",
+"tip": "Ferry check-in closes well before sailing, so allow extra time for port traffic and confirm the terminal before setting off."
+}
+}
