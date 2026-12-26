@@ -70,15 +70,15 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
     ]
     ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
     head = head.replace('</head>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script></head>', 1)
-    wa = f'<a class="b2" href="https://wa.me/{WA}?text=' + E(f'Hi, I\'d like a fixed quote for {O} to {name}'.replace(' ', '%20')) + '" target="_blank" rel="noopener">WhatsApp quote</a>' if WA else ''
+    wa = f'<a style="display:inline-block;padding:.75rem 1.4rem;border-radius:999px;background:#25d366;color:#fff;font-weight:800;text-decoration:none" href="https://wa.me/{WA}?text=' + E(f'Hi, I\'d like a fixed quote for {O} to {name}'.replace(' ', '%20')) + '" target="_blank" rel="noopener">WhatsApp quote</a>' if WA else ''
     dl = ''.join(f'<li>{E(d)}</li>' for d in drops)
     fq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in faq)
     q = name.replace(' ', '+')
-    main = (f'<main id="top"><div class="wrap" style="max-width:960px;margin:0 auto;padding:1.5rem 1rem">'
+    main = (f'<main id="top"><style>.rt h2{{margin:1.6rem 0 .5rem}}.rt details{{margin:.4rem 0}}</style><div class="wrap rt" style="max-width:960px;margin:0 auto;padding:1.5rem 1rem">'
       f'<p class="sm"><a href="/">Home</a> › <a href="/{CFG["hub"]}/">{E(O)} destinations</a> › {E(O)} to {E(name)} Taxi</p>'
       f'<h1>{E(O)} to {E(name)} Taxi</h1><p class="meta">~{mi} miles · around {hm(m)} door to door</p>'
-      f'<div class="chips"><span>Fixed fare — no surge</span><span>Meet &amp; greet</span><span>Flight tracking</span><span>60-min free airport waiting</span></div>'
-      f'<p><a class="cta" href="{CFG["book"]}">Get your fixed price</a> {wa}</p>'
+      '<p style="display:flex;flex-wrap:wrap;gap:8px;margin:.8rem 0">' + ''.join(f'<span style="border:1px solid #c9a95c;border-radius:999px;padding:4px 12px;font-size:.9rem">{c}</span>' for c in ['Fixed fare, no surge', 'Meet &amp; greet', 'Flight tracking', '60 min free airport waiting']) + '</p>'
+      f'<p style="display:flex;gap:12px;flex-wrap:wrap;margin:1rem 0 1.5rem"><a href="{CFG["book"]}" style="display:inline-block;padding:.75rem 1.4rem;border-radius:999px;background:#c9a95c;color:#0f1a2e;font-weight:800;text-decoration:none">Get your fixed price</a> {wa}</p>'
       f'<h2>The journey to {E(name)}</h2><p>It is about {mi} miles from {E(O)} to {E(name)}, normally {hm(m)} in light traffic, usually via the {E(roads)}. {E(note)}</p>'
       + (f'<h2>Drop-off points at {E(name)}</h2><ul>{dl}</ul>' if drops else '') + f'<p>{KIND[kind]}</p>'
       f'<h2>Meet and greet at {E(O)}</h2><p>{E(CFG["meet"])}</p>'
