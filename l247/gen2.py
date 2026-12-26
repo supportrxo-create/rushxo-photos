@@ -55,7 +55,9 @@ def core(s):
     for x in SUF:
         if s.endswith(x): return s[:-len(x)]
     return s
+FORCE = set(next((a.split('=',1)[1].split(',') for a in sys.argv if a.startswith('--force=')), []))
 def taken(slug):
+    if slug in FORCE: return None
     c = core(slug); ok = CFG['okey']
     for e in existing:
         n = e.replace('.html', '')
@@ -160,6 +162,7 @@ if APPLY:
     with tarfile.open(f'/root/px/new_{K}/pre.tgz', 'w:gz') as t:
         for p in keep: t.add(f'{R}/{p}')
     for row, url, page, mi, m in new:
+        if os.path.exists(R + url + 'index.html') and f"/{CFG['hub']}/" not in open(R + url + 'index.html', encoding='utf-8').read(): print('KEEP existing', url); continue
         os.makedirs(R + url, exist_ok=True); open(R + url + 'index.html', 'w', encoding='utf-8').write(page)
     os.makedirs(f"{R}/{CFG['hub']}", exist_ok=True); open(f"{R}/{CFG['hub']}/index.html", 'w', encoding='utf-8').write(hub)
     urls = [f"/{CFG['hub']}/"] + [x[1] for x in new]; today = datetime.date.today().isoformat()

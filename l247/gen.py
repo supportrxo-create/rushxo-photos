@@ -10,7 +10,9 @@ CONF = open('/docker/lutontaxi247/nginx/default.conf').read()
 T = open(R + '/luton-airport-to-reading-taxi/index.html', encoding='utf-8').read()
 LTN = (51.8747, -0.3683)
 existing = set(os.listdir(R))
+FORCE = set(next((a.split('=',1)[1].split(',') for a in sys.argv if a.startswith('--force=')), []))
 def taken(slug):
+    if slug in FORCE: return None
     s = slug.replace('-station', '').replace('-international', '')
     for e in existing:
         if '--rebuild' in sys.argv and e == 'luton-airport-to-' + slug + '-taxi' and 'luton-airport-destinations' in open(R + '/' + e + '/index.html', encoding='utf-8').read(): continue
@@ -122,7 +124,9 @@ if APPLY:
     with tarfile.open('/root/px/l247new/pre.tgz', 'w:gz') as t:
         for p in ['sitemap.xml', 'index.html', 'site-map/index.html']: t.add(R + '/' + p)
     for row, url, page, mi, s in new:
-        d = R + url; os.makedirs(d, exist_ok=True); open(d + 'index.html', 'w', encoding='utf-8').write(page)
+        d = R + url
+        if os.path.exists(d + 'index.html') and 'luton-airport-destinations' not in open(d + 'index.html', encoding='utf-8').read(): print('KEEP existing', url); continue
+        os.makedirs(d, exist_ok=True); open(d + 'index.html', 'w', encoding='utf-8').write(page)
     os.makedirs(R + '/luton-airport-destinations', exist_ok=True)
     open(R + '/luton-airport-destinations/index.html', 'w', encoding='utf-8').write(hub)
     sm = open(R + '/sitemap.xml', encoding='utf-8').read()
