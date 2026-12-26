@@ -17,6 +17,14 @@ CFG = {
              origin='Luton Airport', okey='luton', o=(51.8747, -0.3683), data='dest', hub='luton-airport-destinations', brand='Luton Taxi Transfers',
              book='/booking', smap='site-map/index.html', prefix='luton-airport-to-', suffix='-taxi', prices=None,
              meet='Your driver meets you in the arrivals area with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
+          'ath-h': dict(root='/docker/airporttaxihire/site', site='https://airporttaxihire.com', tpl='heathrow-to-oxford-taxi', tname='Oxford',
+             origin='Heathrow Airport', okey='heathrow', o=(51.4700, -0.4543), data='hlt_dest', hub='heathrow-destinations', brand='Airport Taxi Hire',
+             book='/booking/', smap='site-map/index.html', prefix='heathrow-to-', suffix='-taxi', prices=None,
+             meet='Your driver meets you inside the arrivals hall of your terminal with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
+          'ath-g': dict(root='/docker/airporttaxihire/site', site='https://airporttaxihire.com', tpl='gatwick-to-oxford-taxi', tname='Oxford',
+             origin='Gatwick Airport', okey='gatwick', o=(51.1537, -0.1821), data='gat_dest', hub='gatwick-destinations', brand='Airport Taxi Hire',
+             book='/booking/', smap='site-map/index.html', prefix='gatwick-to-', suffix='-taxi', prices=None,
+             meet='Your driver meets you in the arrivals hall of the North or South Terminal with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
 }[K]
 def PRICES(mi, central):
     if CFG['prices'] != 'hlt': return None
@@ -48,6 +56,13 @@ def taken(slug):
         if (n.startswith(ok) and re.search(r'-to-' + re.escape(c) + r'(-|$)', n)) or (n.startswith(c + '-') and ok in n and '-to-' + ok in n):
             return e
     return None
+def span(h):
+    i = h.find('<main')
+    if i < 0: i = h.find(CFG.get('start', '<div class="breadcrumb"'))
+    for m in ['<footer', '<!--smap1226-->', '</body>']:
+        k = h.find(m, i)
+        if k > 0: return i, k
+    return i, len(h)
 def miles(lat, lon, central):
     a = math.radians; o = CFG['o']
     d = 2 * 3958.8 * math.asin(math.sqrt(math.sin(a(lat - o[0]) / 2) ** 2 + math.cos(a(o[0])) * math.cos(a(lat)) * math.sin(a(lon - o[1]) / 2) ** 2))
@@ -72,7 +87,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
     h = T.replace(CFG['tpl'], f"{CFG['prefix']}{slug}{CFG['suffix']}")
     PR = PRICES(mi, central)
     if PR: title = f'{O.replace(" Airport", "")} to {name} Taxi | Fixed Fare from \u00a3{PR[0][3]} | 24/7'
-    i = h.find('<main'); k = h.find('<footer')
+    i, k = span(h)
     head, tail = h[:i], h[k:]
     head = re.sub(r'<title>.*?</title>', f'<title>{E(title)}</title>', head, 1, re.S)
     head = re.sub(r'(<meta name="description" content=")[^"]*', lambda x: x.group(1) + E(desc), head, 1)
@@ -125,7 +140,7 @@ hubm = (f'<main id="top"><div class="rt" style="display:block;max-width:960px;ma
   f'<h1>Taxis from {E(O)} to airports, cities, ports and venues</h1><p>Fixed-price, pre-booked transfers from {E(O)} with meet and greet in arrivals and flight tracking.</p>'
   + ''.join(f'<h2>{G[k]}</h2><ul>{"".join(v)}</ul>' for k, v in items.items()) +
   f'<p>Not listed? <a href="{CFG["book"]}">Get a fixed price for any address</a>.</p></div></main>')
-hub = T[:T.find('<main')] + hubm + T[T.find('<footer'):]
+_i, _k = span(T); hub = T[:_i] + hubm + T[_k:]
 hub = hub.replace(CFG['tpl'], CFG['hub'])
 hub = re.sub(r'<title>.*?</title>', f'<title>{E(O)} Taxi Destinations | Fixed Fares 24/7 | {E(CFG["brand"])}</title>', hub, 1, re.S)
 hub = re.sub(r'(<meta name="description" content=")[^"]*', lambda x: x.group(1) + E(f'Fixed-fare taxis from {O} to airports, cities, ports, stadiums and London stations. Meet and greet, flight tracking, 24/7.'), hub, 1)
