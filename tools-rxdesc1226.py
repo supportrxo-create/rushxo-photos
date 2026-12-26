@@ -15,12 +15,21 @@ def sents(t):
 def pack(parts,lim=155):
     out=''
     for s in parts:
+        if s.endswith(('?',)) and out: continue
         c=(out+' '+s).strip()
         if len(c)<=lim: out=c
-        else: break
+    if len(out)<90:
+        for s in parts:
+            if s in out: continue
+            room=lim-len(out)-1
+            if room<40: break
+            seg=s[:room]
+            k=max(seg.rfind(', '),seg.rfind(' and '),seg.rfind(' with '))
+            if k>=25:
+                out=(out+' '+seg[:k].rstrip(' ,')+'.').strip(); break
     if not out and parts:
         s=parts[0][:lim]; out=s[:s.rfind(' ')].rstrip(' ,;:-')+'\u2026'
-    return out
+    return re.sub(r',\s*\.','.',out)
 n=0; ex=[]
 for p in targets:
     f=os.path.join(RX,p.lstrip('/'))
