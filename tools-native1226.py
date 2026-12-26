@@ -151,7 +151,7 @@ def build(d, slug):
             '<div class="cta"><a class="btn primary" href="/booking.html">Book %s to %s now</a><a class="btn ghost" href="tel:+442088889988">Call +44 20 8888 9988</a></div>' % (e(o), e(dd), e(o), e(dd), rows, e(o), e(dd)))
     # journey para = origin blurb + destination blurb, already shown under pickup/arrival
     route = '' if (d['pick'] or d['arr']) else ''.join('<p>%s</p>' % e(x) for x in (d['journey'],) if x)
-    if route: sec('<h2>The route from %s to %s</h2>%s' % (e(o), e(dd), route))
+    if route and not (PROF.get(oslug) or PROF.get(dslug)): sec('<h2>The route from %s to %s</h2>%s' % (e(o), e(dd), route))
     if d['pick']: sec('<h2>Where we collect you in %s</h2><p>%s</p>%s' % (e(o), d['pick'], ('<p><strong>Pickup tip:</strong> %s</p>' % e(d['pick_tip'])) if d['pick_tip'] else ''))
     if d['arr']: sec('<h2>Arriving at %s</h2><p>%s</p>%s' % (e(dd), d['arr'], ('<p><strong>Driver tip:</strong> %s</p>' % e(d['arr_tip'])) if d['arr_tip'] else ''))
     po = PROF.get(oslug, {}); pd = PROF.get(dslug, {})
