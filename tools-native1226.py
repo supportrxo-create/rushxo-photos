@@ -216,7 +216,7 @@ def main():
         canon = d['canon'] or (BASE + '/' + slug + '.html')
         head = swap_head(head0, d['title'], d['desc'], canon, lds, crumb)
         page = head + mainh + after.replace('Poplar \u21c4 Heathrow Airport', '%s \u21c4 %s' % (H.escape(d['o']), H.escape(d['d'])))
-        shell = page.replace(mainh, '')
+        shell = re.sub(r'<script[^>]*ld\+json[^>]*>[^<]*FAQPage.*?</script>', '', page.replace(mainh, ''), flags=re.S)
         ok_names = H.escape(d['o']) + H.escape(d['d'])
         prof_txt = json.dumps(PROF.get(slug.split('-to-')[0], {})) + json.dumps(PROF.get(slug.split('-to-', 1)[-1][:-5] if slug.endswith('-taxi') else '', {}))
         if shell.count('Poplar') > shell.count(ok_names) * 0 + (2 * ok_names.count('Poplar') * 10) or ('Poplar' in mainh and 'Poplar' not in prof_txt + ok_names):
