@@ -113,35 +113,44 @@ def disk_pages():
             continue
         out.add(rel[:-len('index.html')] if rel.endswith('/index.html') else rel)
     return out
+def curl_ok(p):
+    r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code} %{redirect_url}', '--max-time', '20',
+                        '--resolve', HOSTNAME + ':443:127.0.0.1', 'https://' + HOSTNAME + p], capture_output=True, text=True)
+    return r.stdout.strip() == '200'
 def page_ok(p):
+    """'ok' (indexable, self-canonical, 200), 'noindex' (200 but noindex), ('canon', target) or None."""
     f = ROOT + (p + 'index.html' if p.endswith('/') else p)
     try:
         h = open(f, encoding='utf-8', errors='replace').read(60000)
     except OSError:
-        return False
-    if re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', h, re.I):
-        return False
+        return None
     c = re.search(r'<link[^>]+rel=["\']canonical["\'][^>]*href=["\']([^"\']+)', h) or re.search(r'<link[^>]+href=["\']([^"\']+)["\'][^>]*rel=["\']canonical', h)
     if c and path_of(c.group(1)) != p:
-        return False
-    r = subprocess.run(['curl', '-s', '-o', '/dev/null', '-w', '%{http_code} %{redirect_url}', '--max-time', '20',
-                        '--resolve', HOSTNAME + ':443:127.0.0.1', 'https://' + HOSTNAME + p], capture_output=True, text=True)
-    return r.stdout.strip() == '200'
-EXTRA = set()
+        t = path_of(c.group(1))
+        return ('canon', t) if t != '/' and t in LIVE | disk_set and curl_ok(t) else None
+    if not curl_ok(p):
+        return None
+    return 'noindex' if re.search(r'<meta[^>]+name=["\']robots["\'][^>]*noindex', h, re.I) else 'ok'
+EXTRA = set(); LINKONLY = set(); disk_set = set()
 def find_extra():
     cand = []
+    disk_set.update(disk_pages())
     hubslugs = [c for c in CITIES] + [a for v in ALIAS.values() for a in v]
     for p in disk_pages() - LIVE:
         st = stem(p); parts = st.split('-to-')
         if len(parts) == 2 and any(city_match(parts[0], c) or city_match(parts[1], c) for c in hubslugs):
             cand.append(p)
-        elif len(parts) == 1 and any(st.startswith(c + '-') or re.fullmatch(r'[a-z]+-' + re.escape(c) + r'-(taxi|transfers|chauffeur)', st) for c in hubslugs):
+        elif len(parts) == 1 and any(city_match(st, c) or st.startswith(c + '-') or re.fullmatch(r'[a-z]+-' + re.escape(c) + r'-(taxi|transfers|chauffeur)', st) for c in hubslugs):
             cand.append(p)
     with concurrent.futures.ThreadPoolExecutor(12) as ex:
-        for p, ok in zip(cand, ex.map(page_ok, cand)):
-            if ok:
+        for p, r in zip(cand, ex.map(page_ok, cand)):
+            if r == 'ok':
                 EXTRA.add(p)
-    print('off-sitemap candidates', len(cand), '-> verified live', len(EXTRA))
+            elif r == 'noindex':
+                LINKONLY.add(p)
+            elif isinstance(r, tuple) and r[1] not in LIVE:
+                LINKONLY.add(r[1])
+    print('off-sitemap candidates', len(cand), '-> indexable', len(EXTRA), '| link-only (noindex or canonical target)', len(LINKONLY))
 
 
 def stem(p):
@@ -155,7 +164,8 @@ def norm(part):
     return part
 def city_match(part, slug):
     n = norm(part)
-    return n == slug or n == slug + '-station' or re.fullmatch(re.escape(slug) + r'-[a-z]{1,2}\d{1,2}[a-z]?', n) is not None
+    SUF = r'([a-z]{1,2}\d{1,2}[a-z]?|station|railway-station|airport|airport-[a-z]{3}|international|central|city-centre|town-centre|new-street|moor-street|snow-hill|piccadilly|oxford-road|lime-street|temple-meads|parkway|spa|cruise-port|cruise-terminal|ferry-port|ferry-terminal|port|university|hospital|racecourse)'
+    return n == slug or re.fullmatch(re.escape(slug) + '-' + SUF, n) is not None
 
 AIR = r'heathrow|gatwick|stansted|luton|london-city|city-airport|southend|biggin-hill|farnborough|birmingham-airport|bristol-airport|southampton-airport|manchester-airport|east-midlands|airport'
 PORT = r'cruise|ferry|tilbury|harwich|terminal|-port$|-port-|^port-'
@@ -173,7 +183,7 @@ def title_of(p):
     return ' '.join(w if w.isupper() else w.capitalize() for w in s.split()).replace(' To ', ' to ').replace(' And ', ' and ').replace(' Of ', ' of ')
 
 find_extra()
-LIVE |= EXTRA
+LIVE |= EXTRA | LINKONLY
 LIVE -= DROP
 print('live urls (with verified off-sitemap pages)', len(LIVE))
 
