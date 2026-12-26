@@ -1,0 +1,2134 @@
+{
+"bromley-to-heathrow-taxi": {
+"I": "Bromley is on the wrong side of London for Heathrow, so this is one of the few airport runs where two completely different roads can both be right. One stays inside the city on the South Circular. The other leaves by the A21, joins the M25 at Junction 4 and goes round the bottom of London. The inner road is far shorter in miles. The motorway is often steadier in time.",
+"R": "The South Circular is a chain of ordinary high streets and traffic lights: Catford, Dulwich, Tulse Hill, Clapham Common, Wandsworth and Kew Bridge. It works well before 6am and late in the evening. From about 7am it slows at Catford and Wandsworth first. On the M25 side the places to watch are the A3 interchange at Junction 10 and the stretch from the M3 to the M4, Junctions 12 to 15.",
+"P": [
+[
+"Bromley town centre",
+"the High Street is partly pedestrian, so meet at a side street or a hotel entrance and not outside a shop"
+],
+[
+"Bromley South",
+"the station front on the High Street is busy with buses, so Masons Hill is often the easier side to load cases"
+],
+[
+"Chislehurst and Petts Wood",
+"closer to the A20 and A21 than the centre, which makes the M25 the natural choice"
+],
+[
+"Beckenham and West Wickham",
+"closer to the South Circular, so an early car normally goes through the city"
+]
+],
+"Q": [
+[
+"Is it quicker to go through London or round the M25?",
+"Before about 6am and after about 8pm, usually through London. In the working day the M25 is longer but more predictable. The driver decides on the morning, and your fixed fare does not change with the route."
+],
+[
+"Which is the worst day to travel from Bromley to Heathrow?",
+"Friday afternoon, when the M25 fills with weekend traffic between the A3 and the M4 while the South Circular is also at its slowest. A midday flight on a Friday needs a mid-morning start."
+],
+[
+"Can we collect someone in Orpington on the way?",
+"Yes, and it suits the motorway route because Orpington lies between Bromley and Junction 4. Add the stop when you book so the time is built in."
+]
+]
+},
+"high-wycombe-to-heathrow-taxi": {
+"I": "High Wycombe has one of the simplest runs to Heathrow of any large town outside London. It is two motorways and no town centres once you have climbed Marlow Hill to Handy Cross. The town itself is the slow part: it sits in a steep valley, and nearly everything heading for the M40 has to go up the same hill.",
+"R": "Handy Cross, M40 Junction 4, is where the A404 from Marlow and the A4010 meet the motorway, and it queues on weekday mornings. From the east side of town, Loudwater and Junction 3 avoid it. The M40 then meets the M25 at Junction 16, and it is a short run south to Junction 15 for Terminals 2 and 3 or Junction 14 for Terminals 4 and 5. If the M25 is stopped, the driver can stay on towards Uxbridge and come down through the A408 and A4.",
+"P": [
+[
+"Town centre and the station",
+"the station is on the north side of the valley, a short climb from the Eden shopping centre, so say which exit you will use"
+],
+[
+"Cressex and Booker",
+"next to Handy Cross, so you are on the motorway within minutes"
+],
+[
+"Hazlemere, Tylers Green and Penn",
+"higher up on the north-east side, and often quicker down to Loudwater and Junction 3"
+],
+[
+"Marlow",
+"joins from the A404 dual carriageway and never enters Wycombe at all"
+]
+],
+"Q": [
+[
+"How early should I leave High Wycombe for a 7am flight?",
+"With a two hour check-in and a 30 minute drive, a pickup at about 4.15am leaves a margin. At that hour Handy Cross and the M25 are normally clear, though overnight roadworks can close a lane."
+],
+[
+"Is there a direct train from High Wycombe to Heathrow?",
+"No. Chiltern trains go to London Marylebone, on the other side of London from the airport, and you then travel back west. That is why most people here drive or book a car."
+],
+[
+"Does it matter which Heathrow terminal I am using?",
+"Yes, by a few minutes. Terminal 5 has its own turn from the M25 at Junction 14. Terminals 2 and 3 are reached from the M4. Check the terminal on your booking, because the driver picks the junction from it."
+]
+]
+},
+"luton-to-gatwick-taxi": {
+"I": "Luton to Gatwick crosses from one side of London to the other, and a good share of these journeys are airport to airport. People land at Luton on one airline and leave from Gatwick on another. The drive goes round the western half of the M25, past Heathrow, so it takes in the busiest section of motorway in the country.",
+"R": "From M1 Junction 10 it is a quick run to the M25 at Junction 21. The driver then follows the M25 anticlockwise for more than 40 miles to Junction 7 and turns down the M23. The slow parts are the M40 to M4 section, Junctions 16 to 15, the M3 at Junction 12 and the A3 at Junction 10. When the western side is closed, the other way round by the Dartford Crossing is possible but longer.",
+"P": [
+[
+"Luton Airport",
+"the driver meets you in arrivals, which matters if you have bags to collect before changing airports"
+],
+[
+"Luton town and Luton station",
+"close to the A505 and Junction 10"
+],
+[
+"Stopsley and Wigmore",
+"on the airport side of town, so the car goes out past the terminal road"
+],
+[
+"Barton-le-Clay",
+"north of the town on the A6, so allow about 15 minutes more to reach the motorway"
+]
+],
+"Q": [
+[
+"How long should I leave between flights at Luton and Gatwick?",
+"If the flights are on separate tickets, plan for at least five to six hours. That covers bags and passport control at Luton, up to two hours on the road, and two hours at Gatwick."
+],
+[
+"Is the train from Luton to Gatwick a good option?",
+"Yes, for one or two people with light bags. Thameslink runs through London without a change. A car makes more sense with several cases, children, or a very early or late flight when trains are thin."
+],
+[
+"Does the car go through central London?",
+"Not normally. The M25 is longer in miles but avoids the city. Late at night, if the M25 has a closure, the driver may use another road at no extra cost to you."
+]
+]
+},
+"alton-to-heathrow-taxi": {
+"I": "Alton is a Hampshire market town at the end of its own railway line, and the road out follows the same valley. The A31 goes north-east past Bentley to Farnham, and from there the A331 leads up to the M3. There are no big towns to drive through, but the Farnham section carries all the traffic between Winchester and Guildford.",
+"R": "The Hickley's Corner lights beside Farnham station are the usual delay, in both the morning and the evening. After that the A331 is dual carriageway to M3 Junction 4. The M3 slows as it nears the M25 at Junction 2 of the M3, which is Junction 12 of the M25. If Farnham is jammed, the A339 to Basingstoke and the M3 from Junction 6 is a sensible second route from the west side of town.",
+"P": [
+[
+"Alton town",
+"the High Street has short parking bays only, so a side road or your own door is better for loading"
+],
+[
+"Holybourne",
+"on the Farnham side, straight onto the A31"
+],
+[
+"Four Marks and Medstead",
+"up on the ridge on the Winchester side, about 10 minutes further out"
+],
+[
+"Chawton",
+"beside the A31 roundabout, and quick to reach despite the narrow village street"
+]
+],
+"Q": [
+[
+"Can I use the RailAir coach from Woking instead?",
+"You can. The Alton train stops at Woking, where a coach has long linked the station with Heathrow. Check the current timetable first, because it depends on both services running to time and does not suit early flights."
+],
+[
+"When is the A31 at Farnham at its worst?",
+"Roughly 7.30am to 9am and 4.30pm to 6pm on weekdays in school term. If your flight leaves between 10am and noon, the driver will plan to pass Farnham before the queue builds."
+],
+[
+"Do you go via Basingstoke or Farnham?",
+"Farnham is the normal way. From Four Marks, or when there is a problem on the A31, going by Basingstoke avoids the lights and takes a similar time."
+]
+]
+},
+"eastbourne-to-heathrow-taxi": {
+"I": "There is no motorway anywhere near Eastbourne, and that shapes this journey. The first 35 miles or so are on the A22 or on the A27 and A23, much of it single carriageway. Once the car reaches the M23 or M25 the rest is straightforward. Most of the uncertainty in the timing comes from the Sussex half.",
+"R": "The A22 goes through or round Hailsham, Uckfield, Forest Row and East Grinstead. It is a slow road behind a lorry, and East Grinstead is the regular queue. The other way is the A27 west past Lewes and then the A23 and M23, which is longer but has far more dual carriageway. Both meet the M25 on the south side, and the car then runs clockwise past the A3 and M3 to Heathrow.",
+"P": [
+[
+"Seafront hotels",
+"loading is allowed outside most of them, but on airshow days in August the front is closed to traffic"
+],
+[
+"Meads and Old Town",
+"on the hill at the western end, and quickest out by the A259 or Willingdon Road"
+],
+[
+"Sovereign Harbour",
+"on the far eastern side, so add 10 to 15 minutes to cross to the A22 or A27"
+],
+[
+"Polegate and Willingdon",
+"already beside the A27 and A22 junction, so they are the fastest starting points"
+]
+],
+"Q": [
+[
+"Is Gatwick or Heathrow easier from Eastbourne?",
+"Gatwick, by a long way. It is on this same road and roughly 40 miles closer. If you have a choice of flights, compare the whole cost and time. For long-haul flights that only use Heathrow, the car saves crossing London."
+],
+[
+"How early do I need to leave for a morning flight?",
+"For a 10am long-haul flight, plan to leave at about 4.15am. That allows two and a half hours on the road and three hours at the airport."
+],
+[
+"Is there a stop on the way?",
+"If you want one, say so when you book. Cobham services on the M25 are on every version of this route, and Pease Pottage on the M23 is passed when the car goes by the A27."
+]
+]
+},
+"hatfield-to-heathrow-taxi": {
+"I": "Hatfield has the A1(M) running underneath it, so the car is on a motorway almost at once and stays on one until Heathrow. The town splits into two for a driver: Old Hatfield and the station on the east side, and the new town, business park and university on the west. Each has its own junction.",
+"R": "From Junction 3 or 4 the A1(M) runs south to the M25 at Junction 23, South Mimms. The driver then goes anticlockwise past the M1, the M40 and Junction 15. South Mimms backs up in the morning. The next slow section is between the M1 at Junction 21 and the A41 at Junction 20, and then the approach to the M40. If the M25 is at a standstill, the A414 through St Albans to the M1 and then the A41 is a slower fallback.",
+"P": [
+[
+"Hatfield station",
+"opposite the gates of Hatfield House, with a small forecourt that fills at commuter times"
+],
+[
+"University College Lane campus",
+"beside the A1(M) at Junction 3, with its own entrance roads, so give the building name"
+],
+[
+"University de Havilland campus and the business park",
+"on the west side, close to Junction 4 and the A1001"
+],
+[
+"Brookmans Park and Welham Green",
+"south of the town, and often quicker by the A1000 to Junction 24 or by South Mimms"
+]
+],
+"Q": [
+[
+"Can you collect students with a year's luggage?",
+"Yes, but say how many cases and boxes there are. A saloon takes two large cases. For the end of term an MPV is the realistic choice. Campus roads are busiest on the move-out weekends."
+],
+[
+"Why not take the train?",
+"You would travel into King's Cross and cross to the Elizabeth or Piccadilly line. That is workable for one person with one bag. The road goes round London and not through it."
+],
+[
+"Which junction do you use for Terminal 5?",
+"M25 Junction 14. Terminals 2 and 3 are one junction earlier at Junction 15 and along the M4, because the driver is coming from the north."
+]
+]
+},
+"croydon-to-heathrow-taxi": {
+"I": "Croydon to Heathrow looks short on a map and is not. No fast road joins the two. The car has to cross the suburbs of south-west London by the A232 or drop down to the M25. The best choice depends almost entirely on the hour.",
+"R": "The direct line is the A232 through Carshalton, Sutton and Cheam, then the A240 or A3 towards Kingston, and the A316 or A312 to the airport. It has dozens of traffic lights, and schools make it slow from 8am. The alternative is the A23 past Purley and Coulsdon to the M25, then clockwise from Junction 7 to Junction 14. Purley Cross is the point that decides it: if it is clear, the motorway usually wins in the daytime.",
+"P": [
+[
+"East Croydon station",
+"George Street has trams and no general stopping, so meet on a side road such as Cherry Orchard Road, on the far side of the tracks"
+],
+[
+"Purley and Coulsdon",
+"well placed for the A23 and M25, and often 10 minutes better than the town centre"
+],
+[
+"Shirley and Addiscombe",
+"on the east side, so the car must cross the town first"
+],
+[
+"South Norwood and Thornton Heath",
+"often better by the South Circular early in the morning"
+]
+],
+"Q": [
+[
+"Is there a night bus or direct coach from Croydon to Heathrow?",
+"A limited stop bus, SL7, links Croydon with Heathrow through Sutton, Kingston and Teddington. It is cheap and direct. It stops often and has limited room for cases, so it suits one person with time to spare."
+],
+[
+"Why is the time range so wide?",
+"Because the same road takes about 45 minutes at 5am and up to 80 at 8am. We work from your flight time, not from an average."
+],
+[
+"Do trams affect the pickup?",
+"In the centre, yes. Several streets carry trams and do not allow a car to stop. The driver will suggest the closest legal place when confirming."
+]
+]
+},
+"heathrow-to-stratford-upon-avon-transfer": {
+"I": "Most people on this journey have just come off a long flight and are going straight to Stratford for the theatre, a hotel or a tour of the Cotswolds. It is about 100 miles, nearly all of it on the M40, with a short A46 section at the end. The drive is easy, and it is a good one to sleep through.",
+"R": "The car joins the M25 for a short stretch north, takes the M40 at Junction 16, and passes High Wycombe, Oxford, Bicester and Banbury. It leaves at Junction 15, the Longbridge roundabout by Warwick, for the A46. The usual delays are the climb by High Wycombe, the A34 junction near Bicester on Fridays, and Longbridge itself. Late afternoon arrivals meet the evening rush at both ends.",
+"P": [
+[
+"Waterside and the RSC theatres",
+"short set-down only, so have bags ready"
+],
+[
+"Bridge Street and Sheep Street hotels",
+"central streets are busy with coaches and pedestrians between 10am and 4pm"
+],
+[
+"Shottery",
+"about a mile west of the centre, for Anne Hathaway's Cottage and nearby guest houses"
+],
+[
+"Hotels on Warwick Road and at Alveston",
+"reached before the town centre, which avoids the Clopton Bridge queue"
+]
+],
+"Q": [
+[
+"Can we stop at Warwick Castle or Oxford on the way?",
+"Yes. Warwick is beside the motorway exit, and Oxford is a short detour from Junction 8. Ask for it when booking, because the waiting time has to be added."
+],
+[
+"Will I make an evening performance?",
+"If you land before about 1pm, normally yes. Allow an hour at the airport, up to two hours twenty on the road, and time to check in. Landing after 3pm for a 7.15pm start is a risk."
+],
+[
+"Can the same car take us on through the Cotswolds?",
+"Yes. Many visitors book a second day for Chipping Campden, Broadway and Bourton-on-the-Water, then a return to Heathrow."
+]
+]
+},
+"hertford-to-heathrow-taxi": {
+"I": "Hertford is a county town with no motorway of its own. Every journey begins with a few miles of A road, either west on the A414 to Hatfield or south on the A10 to the M25. After that it is motorway to the terminal, round the north-west side of London.",
+"R": "Gascoyne Way, the dual carriageway that cuts through the middle of Hertford, carries all the A414 traffic and is the first queue on a weekday morning. Going west, the driver meets the A1(M) at Hatfield and the M25 at Junction 23. Going south, the A10 meets the M25 at Junction 25, further round, with Potters Bar still to pass. From Ware and the east the A10 is natural. From Hertingfordbury and the west it is the A414.",
+"P": [
+[
+"Hertford town centre",
+"the old streets round Salisbury Square and Fore Street are narrow and partly restricted, so a pickup on the edge is quicker"
+],
+[
+"Hertford East and Hertford North stations",
+"they are on opposite sides of town and on different lines, so say which one"
+],
+[
+"Bengeo",
+"on the hill to the north, reached by Port Hill, which queues at school time"
+],
+[
+"Ware",
+"use the A10 side and avoid coming back through Hertford"
+]
+],
+"Q": [
+[
+"Which way is quicker, the A10 or the A414?",
+"From most of Hertford the A414 and A1(M), because it joins the M25 two junctions nearer to Heathrow. The A10 is better from Ware, Hoddesdon and Hertford Heath."
+],
+[
+"Would Stansted be a better airport for me?",
+"For European flights it often is, since it is around 20 miles away. For long-haul flights Heathrow has far more choice, and the drive is the price of that."
+],
+[
+"How early should I leave for an 11am long-haul flight?",
+"Three hours at the airport means arriving by 8am, and the M25 is at its slowest just before that. A pickup at about 6am is sensible."
+]
+]
+},
+"heathrow-to-excel-london-taxi": {
+"I": "ExCeL and Heathrow are at opposite ends of London, about 25 miles apart with the whole city in between. Exhibitors with stands, samples and display cases are the people who gain most from a car. For everyone else the honest advice is to look at the Elizabeth line first.",
+"R": "There are two ways across. One goes by the M4, A4 and Embankment, then the Limehouse Link and the A13 or Aspen Way. The other takes the A406 North Circular right round the north side and comes down to the A13 at Beckton. The central way is good at night and poor by day. On the North Circular, Hanger Lane is the queue to expect. Large shows add their own traffic on the Royal Docks roads as doors open and close.",
+"P": [
+[
+"West entrance",
+"next to Custom House station, and the usual meeting point for visitors"
+],
+[
+"East entrance",
+"next to Prince Regent DLR, closer to the higher numbered halls and the ICC"
+],
+[
+"Exhibitor unloading",
+"goods go through the lorry way with a booked slot, not to the public entrance"
+],
+[
+"Hotels on the Royal Victoria Dock side",
+"several stand directly beside the west end of the building"
+]
+],
+"Q": [
+[
+"Is the Elizabeth line quicker than a car?",
+"In the daytime, often yes. It reaches Custom House, next to the west entrance, in under an hour. A car is better with stand material, several people or a late arrival."
+],
+[
+"Which entrance should I ask for?",
+"Check your badge or exhibitor pack for the hall number. The building is long, so the wrong end means a walk of up to ten minutes with your bags."
+],
+[
+"Do you go through the Congestion Charge zone?",
+"The usual A4 and Embankment road runs along the edge and may enter it. Any such charge is already inside your fixed fare."
+]
+]
+},
+"andover-to-heathrow-taxi": {
+"I": "Andover sits on the A303, the main road to the south-west, and the way to Heathrow is simply that road and then the M3. It is around 52 miles with very little town driving. The good running can be deceptive, because the last 15 miles share the road with London commuters.",
+"R": "The A303 joins the M3 at Junction 8, south of Basingstoke. The M3 is busiest from Junction 4 at Farnborough to the M25. On summer Sundays and at the end of bank holidays, traffic coming back from Devon and Cornwall fills the A303 from the west, and Andover catches the tail of it. The A34 north to the M4 is the other choice, and it is useful for Terminals 2 and 3 when the M3 is shut.",
+"P": [
+[
+"Andover town and the station",
+"the station is on the north-west side, away from the shops, with room to load"
+],
+[
+"Charlton and Enham Alamein",
+"north of the town, so the A343 or ring road comes first"
+],
+[
+"Weyhill and Thruxton",
+"west of Andover and right beside the A303"
+],
+[
+"Ludgershall and Tidworth",
+"garrison areas about 15 to 20 minutes further out, where the driver needs the gate name and a contact"
+]
+],
+"Q": [
+[
+"Can you collect from an Army camp?",
+"Yes, from the gate or guardroom unless you have arranged access for the vehicle. Give the camp name in full, since several around Tidworth share similar addresses."
+],
+[
+"What does the train involve?",
+"South Western trains run to Basingstoke and Woking. From there you need a coach, or a second train by Reading. It is around two hours with a change, and longer on Sundays."
+],
+[
+"When should I avoid the A303?",
+"Friday afternoons westbound do not affect you much. Sunday afternoons from June to September do, because that is when holiday traffic heads back towards London on your side of the road."
+]
+]
+},
+"surrey-to-gatwick-taxi": {
+"I": "Surrey wraps round the north and west of Gatwick, and the airport is just over the county border in West Sussex. The journey can be ten minutes from Horley or over an hour from Farnham. The side of the county you start from matters more than the average.",
+"R": "From Guildford, Woking and Cobham the car takes the A3 to the M25 at Junction 10, then anticlockwise to Junction 7. From Epsom and Leatherhead it joins at Junction 9. From Reigate and Redhill it does not need the motorway at all: the A217 or A23 runs down to the airport. In the south, Cranleigh and Dorking go by the A24, A264 or country lanes. The A3 junction and Reigate Hill at Junction 8 are the usual delays.",
+"P": [
+[
+"Guildford and Godalming",
+"the A3 through Guildford is slow at both ends of the day, so add 15 minutes"
+],
+[
+"Woking and Weybridge",
+"join the M25 at Junction 11"
+],
+[
+"Epsom and Ashtead",
+"Junction 9 at Leatherhead, or the A217 over Banstead"
+],
+[
+"Farnham and Haslemere",
+"the far corner, with a cross-country run by the A31 or A281"
+]
+],
+"Q": [
+[
+"Which parts of Surrey are closest to Gatwick?",
+"Horley is next door, and Reigate, Redhill and Lingfield are within about 20 to 25 minutes. Farnham, Camberley and Staines are the furthest away."
+],
+[
+"Is there a train across Surrey to Gatwick?",
+"Yes. The North Downs line links Guildford, Dorking, Reigate and Redhill with Gatwick on some services. It is useful if you live near a station on it and your flight is in the daytime."
+],
+[
+"Are there early flights where only a car works?",
+"For any departure before about 7.30am, check the first train carefully. From most Surrey towns it arrives too late for a two hour check-in."
+]
+]
+},
+"redhill-to-heathrow-taxi": {
+"I": "Redhill is closer to Gatwick than to Heathrow, so the people making this trip usually have a long-haul flight or an airline that only uses Heathrow. The road is almost all M25. The awkward part is the first three miles through Redhill and Reigate.",
+"R": "The nearest useful junction is M25 Junction 8, at the top of Reigate Hill. From Redhill the driver goes by the A25 into Reigate and up the A217, or by Gatton to avoid the town. Reigate has a one-way system and a level crossing beside the station, and both hold up traffic. Once on the M25 it is clockwise past Leatherhead, the A3 and the M3 to Junction 14. The road is often slow from Junction 10 onwards between 7am and 9.30am.",
+"P": [
+[
+"Redhill station",
+"on the A23 side of the centre, with the main entrance on Princess Way"
+],
+[
+"Merstham",
+"north of the town, with a direct way over to Junction 8 that avoids Reigate"
+],
+[
+"Earlswood and Salfords",
+"to the south, so allow for getting back through Redhill"
+],
+[
+"Reigate",
+"Junction 8 is less than two miles from the centre, straight up the hill"
+]
+],
+"Q": [
+[
+"Why not join the motorway at the M23?",
+"You can, by going up the A23 to Hooley, where the M23 begins, and turning onto the M25 from there. It is a loop in the wrong direction, so it is mainly useful when Reigate Hill is blocked."
+],
+[
+"Is there a coach from Redhill to Heathrow?",
+"Coaches run between Gatwick and Heathrow through the day. Redhill to Gatwick is a short train ride, so this is a fair choice for one person outside the busiest hours."
+],
+[
+"How long at rush hour?",
+"Allow 70 minutes. A flight at 9am to 11am means you share the M25 with commuters, so set off earlier than the map suggests."
+]
+]
+},
+"north-london-to-gatwick-taxi": {
+"I": "From north London every road to Gatwick has to get past the city somehow. You can go over the top and round the M25, or straight through the middle. The motorway way is about twice the miles. In the daytime it is still normally the better choice from Barnet, Enfield and Finchley, but not always from Camden or Islington.",
+"R": "The orbital route joins the M25 at Junction 23, 24 or 25 and runs anticlockwise by Heathrow to Junction 7. The direct route goes by King's Cross, Blackfriars or Vauxhall Bridge, and then the A23 through Brixton, Streatham and Purley. That second road is a run of lights and bus lanes. At 4am it is quick, and at 4pm it is the slowest road in this list. The Blackwall Tunnel and A2 is a third way from Tottenham and Walthamstow.",
+"P": [
+[
+"Islington and Camden",
+"inside the ULEZ and close to the Congestion Charge zone, and many streets are filtered or closed to through traffic"
+],
+[
+"Highgate and Muswell Hill",
+"steep and narrow, with no Underground at Muswell Hill at all"
+],
+[
+"Finchley and Barnet",
+"close to the A1 and M25, and best by motorway"
+],
+[
+"Enfield and Palmers Green",
+"use the A10 to Junction 25"
+]
+],
+"Q": [
+[
+"Isn't Thameslink easier?",
+"For one or two people near St Pancras, Kentish Town or Finsbury Park, yes. It goes straight to Gatwick without a change. The car earns its place with children, several cases, or at hours when trains are not running."
+],
+[
+"Do low traffic neighbourhoods affect the pickup?",
+"Yes, in Islington, Haringey and Camden especially. Give the full postcode. The driver can always reach your door, but sometimes from only one end of the street."
+],
+[
+"What time should I leave for a 6am flight?",
+"Leaving at about 2.45am gives time for the drive and two hours at the airport. The driver will probably go straight through London at that hour."
+]
+]
+},
+"greenwich-to-heathrow-taxi": {
+"I": "Greenwich to Heathrow means crossing the whole of London from east to west. It is only 22 miles or so and rarely under 50 minutes. Which side of the river the driver picks is the real decision, and it depends on the Blackwall Tunnel.",
+"R": "South of the river, the car goes by the A2, New Cross, Camberwell and Vauxhall, or by the South Circular. North of it, the car uses the Blackwall or Silvertown Tunnel, Aspen Way, the Limehouse Link and the Embankment to the A4 at Earls Court. From there it is the A4 and M4 to the airport. Northbound queues at the Blackwall Tunnel are heaviest from 6.30am to 10am. The Hammersmith flyover is the other fixed point where everything slows.",
+"P": [
+[
+"Greenwich town centre",
+"a tight one-way loop round the market, so nearby streets are far easier with luggage"
+],
+[
+"Greenwich cruise pier",
+"passengers come ashore by tender near the Cutty Sark, so agree a meeting point off the riverfront"
+],
+[
+"Blackheath",
+"on the A2, and a simple start in any direction"
+],
+[
+"North Greenwich and the O2",
+"next to the tunnels, but slow to leave when a concert ends"
+]
+],
+"Q": [
+[
+"Are the tunnel tolls extra?",
+"No. Charges for the Blackwall and Silvertown tunnels are included in your fixed fare, along with ULEZ and any airport drop-off fee."
+],
+[
+"Is the Elizabeth line a better idea?",
+"From Woolwich or Abbey Wood it can be, because it runs right through to Heathrow. From Greenwich itself you would first take the DLR or a bus with your cases."
+],
+[
+"What happens on London Marathon day?",
+"Greenwich and Blackheath are closed to traffic from early morning on race day in April. Tell us if your flight is that Sunday, because the pickup must be planned well outside the start area."
+]
+]
+},
+"hailsham-to-heathrow-taxi": {
+"I": "Hailsham lost its railway in the 1960s, so any trip to Heathrow begins by road. The town stands on the A22, and that road leads all the way to the M25. It is direct, but for the first 30 miles it is a country main road and not a motorway.",
+"R": "The A22 has bypasses at Hailsham and Uckfield. It then crosses the edge of Ashdown Forest through Forest Row and reaches East Grinstead, where the queue at the lights is part of daily life. From there the driver either continues to the M25 at Junction 6 at Godstone or cuts across on the A264 to the M23 at Junction 10. The second is often better in the morning. Deer and fog are real hazards on the forest section before dawn.",
+"P": [
+[
+"Hailsham town",
+"the High Street is narrow with one-way sections, so the Vicarage Lane side is easier for loading"
+],
+[
+"Hellingly and Horsebridge",
+"close to the A22 at the northern end, and the quickest start"
+],
+[
+"Herstmonceux",
+"about 10 minutes east on the A271, a slow winding road"
+],
+[
+"Lower Dicker",
+"on the A22 itself, with no detour"
+]
+],
+"Q": [
+[
+"Where is the nearest station if I want to go by train?",
+"Polegate, about three miles south. Trains from there go to Gatwick and Victoria. For Heathrow you would still have to cross London or take a coach from Gatwick."
+],
+[
+"Do you use the A22 or the A27?",
+"The A22 unless there is a problem at East Grinstead. The A27 past Lewes to the A23 is longer, but it is faster road and makes a good second choice."
+],
+[
+"How much extra time should I allow in winter?",
+"Add about 15 minutes before 7am when there is frost or fog forecast. The Ashdown Forest stretch is high and open, and drivers rightly slow down."
+]
+]
+},
+"heathrow-to-twickenham-stadium-taxi": {
+"I": "Twickenham is the closest major stadium to Heathrow, about seven or eight miles away by road. On an ordinary day you can be there in a quarter of an hour. On an international match day it is a different journey, because more than 80,000 people are heading for the same streets.",
+"R": "The driver uses the A30 or A312 to Hounslow or Hanworth, then the A316 Chertsey Road. The stadium stands just north of the A316, on Whitton Road and Rugby Road. For big matches, Whitton Road and Rugby Road are closed before kick-off and again after the final whistle, and parking zones cover the area around. The A316 itself normally stays open but crawls. Two and a half hours before kick-off is a comfortable arrival.",
+"P": [
+[
+"West stand and the Rugby Road side",
+"next to the hotel built into the stadium"
+],
+[
+"Twickenham station and London Road",
+"about a ten minute walk to the ground, and very crowded after matches"
+],
+[
+"Whitton",
+"on the quieter north-west side, a walk of about 15 to 20 minutes and often the easiest place to meet a car afterwards"
+],
+[
+"The Stoop",
+"Harlequins play directly across the A316, so check which ground your ticket is for"
+]
+],
+"Q": [
+[
+"Where will the driver meet me after the match?",
+"Outside the closed roads, at a place agreed beforehand. Whitton or a side street off the A316 to the west works well. Do not arrange to meet at the gates."
+],
+[
+"Can I leave my bags in the car during the game?",
+"Only if you book the car to wait. The stadium limits bag size, so do not arrive from the airport with a suitcase and expect to take it in."
+],
+[
+"Is the stadium still called Twickenham?",
+"Its official name is now Allianz Stadium. Maps, road signs and tickets may use either name, and it is the same place."
+]
+]
+},
+"hemel-hempstead-to-heathrow-taxi": {
+"I": "Hemel Hempstead has a choice of two roads to the M25 and gets to Heathrow in well under an hour. The town spreads across several valleys, so the right exit depends on which neighbourhood you live in. Local people know that the ring of small roundabouts at the bottom of the town can take as long as the next ten miles.",
+"R": "From Leverstock Green and the industrial area at Maylands, the M1 at Junction 8 is closest, and it feeds onto the M25 at Junction 21. From Boxmoor, Apsley and the west, the A41 dual carriageway goes to Junction 20 at Kings Langley. Both then run anticlockwise by Rickmansworth and the M40. Junctions 18 to 16 are the usual slow section on weekday mornings.",
+"P": [
+[
+"Hemel Hempstead station",
+"at Boxmoor, about a mile and a half from the shops, and right for the A41"
+],
+[
+"Old Town",
+"the High Street is narrow and one-way, so meet at the edge"
+],
+[
+"Maylands business area",
+"a few minutes from the M1, busy from 7.30am to 9am"
+],
+[
+"Bovingdon",
+"up on the plateau to the south-west, and often quicker by Chipperfield to the A41 or Junction 18"
+]
+],
+"Q": [
+[
+"Is there a coach from Hemel to Heathrow?",
+"Green Line and National Express services have linked this area with Heathrow at various times. Timetables change, so check before relying on one for a flight."
+],
+[
+"What about the train?",
+"Trains go to Euston in about half an hour, and you then cross London and come back west. It is a long way round for an airport that is less than 30 miles away by road."
+],
+[
+"How long before a 9am flight should I leave?",
+"For a European flight, at about 5.45am. You need to be past the M40 junction before 7am, because after that the M25 slows sharply."
+]
+]
+},
+"richmond-to-gatwick-taxi": {
+"I": "Richmond is very close to Heathrow and awkward for Gatwick. The river, the park and the A3 all sit in between, and there is no direct main road south from the town. Getting out of Richmond is the slow part, and after that the way is mostly dual carriageway and motorway.",
+"R": "The normal way is by Richmond Road or Roehampton to the A3, down past Tolworth and Esher to the M25 at Junction 10, then anticlockwise to Junction 7 and the M23. The A316 and M3 to Junction 12 is an alternative when the A3 is blocked. A more direct line runs through Kingston, Epsom and Reigate on the A240 and A217, and it is good very early in the morning. Richmond Park is closed to cars at night and to through traffic on some roads, so it cannot be counted on.",
+"P": [
+[
+"Richmond Green and the riverside",
+"narrow lanes and permit bays, with an easier stop on the Green itself"
+],
+[
+"Richmond Hill",
+"tight and often double parked, so allow five minutes for loading"
+],
+[
+"Kew",
+"between the South Circular and the river, and slow to leave at rush hour"
+],
+[
+"Ham and Petersham",
+"a single road in and out towards Kingston, which is at least the right direction"
+]
+],
+"Q": [
+[
+"How does the train compare?",
+"You change at Clapham Junction, where the Gatwick trains leave from a different platform reached by stairs, lift or subway. It takes about an hour and is good value for one person."
+],
+[
+"Which is the quickest time to travel?",
+"Between about 10am and 3pm, or before 6.30am. The A3 at Tolworth and the M25 at Junction 10 are both heavy outside those hours."
+],
+[
+"Would the driver go through Richmond Park?",
+"No. The gates close at dusk, some roads are shut to through traffic, and the speed limit is low. The main roads are used instead."
+]
+]
+},
+"taxi-to-gatwick-south-terminal": {
+"I": "Gatwick South is the older and larger of the airport's two terminals, and the one with the railway station attached. Turning up at the wrong terminal is the most common mistake people make at Gatwick. This page explains how a drop-off and a pickup work at South, and what to do if your airline has moved.",
+"R": "The turn is M23 Junction 9, then the Airport Way spur. South Terminal is the first one signed. North Terminal is further on, across the A23. The forecourt is on the upper level, directly outside departures, and cars are charged by camera for entering it. That charge is already in our fixed fare. The forecourt is for setting down only, so say your goodbyes quickly. The busiest hours are 4am to 7am, when most first flights are checking in.",
+"P": [
+[
+"Departures drop-off",
+"outside the doors on the upper level, a few steps from check-in"
+],
+[
+"Arrivals",
+"the driver waits by the barrier with your name, then walks you to the short-stay car park"
+],
+[
+"Gatwick station",
+"joined to South Terminal, useful if part of your group is coming by train"
+],
+[
+"Shuttle to North Terminal",
+"free, runs round the clock, and takes about two minutes once on board"
+]
+],
+"Q": [
+[
+"How do I know if my flight uses South or North?",
+"Look at your booking or boarding pass, then check the airport's website the day before. Airlines do move between terminals, sometimes for a season, so an old email may be wrong."
+],
+[
+"What if I am dropped at the wrong terminal?",
+"Take the free shuttle train. Allow 15 minutes in all with bags. If you realise while still in the car, tell the driver, because going round by road takes about five minutes."
+],
+[
+"Where do I find the driver when I land?",
+"Come through customs into the arrivals hall and look for the name board. If you cannot see it, stay in the hall and call us. Do not go out to the forecourt, since cars cannot wait there."
+],
+[
+"How early should I arrive at South Terminal?",
+"Two hours for a European flight and three for long-haul is the usual advice. In school holidays, bag drop queues before 6am can be long, so add a little."
+]
+]
+},
+"thame-to-gatwick-taxi": {
+"I": "Thame sits between the Chilterns and Oxford, about five miles from the M40. For Gatwick the car goes most of the way round the western side of London, passing Heathrow on the way. It is around 75 miles, and all but the first few are motorway.",
+"R": "The A418 or the B4445 leads to the M40 at Junction 7 or 8. From there it is a fast run down through the Stokenchurch cutting to the M25 at Junction 16. The driver turns anticlockwise and passes the M4, M3 and A3 before leaving at Junction 7. Those three interchanges are where the time goes. Before 6am the whole trip is quick. Between 7am and 9.30am the M25 part can double.",
+"P": [
+[
+"Thame town",
+"the wide High Street is easy for loading except on Tuesdays, when the market takes the middle"
+],
+[
+"Haddenham",
+"use the station side for pickups, since the old village lanes are very narrow"
+],
+[
+"Chinnor",
+"go up over the hill to Junction 6, which avoids Thame altogether"
+],
+[
+"Long Crendon",
+"allow for the bottleneck at the Thame bridge"
+]
+],
+"Q": [
+[
+"Is Gatwick a sensible airport from Thame?",
+"Heathrow and Luton are both closer, and Birmingham is about the same distance as Gatwick. Gatwick makes sense for a particular airline, a holiday flight or a better price. Add the extra hour each way when you compare."
+],
+[
+"What time would I leave for a 7am flight?",
+"At about 3am. That gives an hour and a half to two hours on the road and two hours at the airport. At that time the main risk is overnight closures on the M25, which the driver checks before setting off."
+],
+[
+"Can I do it by rail?",
+"You can, from Haddenham and Thame Parkway to Marylebone, then across London to Victoria. It involves a tube ride with your cases in the middle, and it does not work for early flights."
+]
+]
+},
+"beaconsfield-to-heathrow-taxi": {
+"I": "Beaconsfield is only about 15 miles from Heathrow, and on a clear road it is a 20 minute drive. Many regular business travellers live here for that reason. The short distance leads people to leave late, and the M40 and M25 meet at exactly the point where the queue forms.",
+"R": "From Junction 2 it is one junction to the M25. The slip road from the M40 onto the southbound M25 is the pinch point from 7am to 9am. The older road is the A40 through Gerrards Cross and Denham, then down by Uxbridge or Iver. It is slower on a good day and valuable on a bad one. Terminal 5 is the quickest to reach from here, straight off Junction 14.",
+"P": [
+[
+"New Town",
+"Station Parade and Penn Road are busy with parked cars, so your own drive or a side road is better"
+],
+[
+"Old Town",
+"wide roads at the four Ends, with short waiting outside most of the inns and restaurants"
+],
+[
+"Seer Green and Jordans",
+"lanes only, so give a house name and a landmark"
+],
+[
+"Knotty Green and Penn",
+"north of the town, about ten minutes more to Junction 2"
+]
+],
+"Q": [
+[
+"How late can I leave it?",
+"In the middle of the day, 45 minutes before you want to be at the terminal is reasonable. Between 7am and 9am allow a full hour. The drive is short, but a single incident at Junction 16 can triple it."
+],
+[
+"Is there any public transport?",
+"Nothing direct. The Chiltern line runs to Marylebone in the wrong direction. Gerrards Cross and Uxbridge have local buses towards Heathrow, which are slow with cases."
+],
+[
+"Can you pick up from the services at Junction 2?",
+"Yes. Beaconsfield Services has plenty of space, and it works well when two people are joining the same car from different places."
+]
+]
+},
+"brighton-to-gatwick-taxi": {
+"I": "Brighton and Gatwick are joined by one road, the A23 and M23, and by one of the busiest railway lines in the south. Both are quick. The car is for the hours when trains are few, for families, and for anyone who lives a long way from Brighton station.",
+"R": "Leaving the seafront, the car goes up Grand Parade and London Road or Dyke Road to Patcham, where the A27 crosses. After that it is dual carriageway over the Downs and motorway from Pease Pottage. The two miles inside the city can take as long as the next ten. Pride weekend in August, the marathon in April and London to Brighton events close central streets. Fog on the Downs at Pyecombe slows winter mornings.",
+"P": [
+[
+"Seafront hotels",
+"most have a set-down bay, but the promenade side has a cycle lane, so load on the hotel side"
+],
+[
+"The Lanes and North Laine",
+"mostly pedestrian, so walk out to North Street or Church Road"
+],
+[
+"Kemptown",
+"steep one-way streets with permit bays, so be ready at the door"
+],
+[
+"Hove",
+"joins the A27 at Hangleton or Dyke Road, and never needs the city centre"
+]
+],
+"Q": [
+[
+"When does a car beat the train?",
+"Before about 5am, late at night, on Sundays with engineering works, or with three or more people and cases. At other times the train is quick and frequent, and one person near the station may prefer it."
+],
+[
+"Can we be picked up in the Lanes?",
+"Not at the door, because the lanes are closed to vehicles. The driver will meet you at the nearest open street and walk over to help with cases if needed."
+],
+[
+"How long before my flight should we leave Brighton?",
+"Allow the airline's check-in time plus an hour. The drive itself is about 30 minutes off-peak, and the extra covers getting out of the city."
+]
+]
+},
+"witney-to-gatwick-taxi": {
+"I": "Witney is on the edge of the Cotswolds, about ten miles west of Oxford, and it is one of the longer regular runs to Gatwick at around 95 miles. The motorway part is simple. The A40 between Witney and Oxford is not, and local people plan their whole day round it.",
+"R": "The A40 is a single main road from Witney past Eynsham to the Wolvercote roundabout, and it queues eastbound from about 6.45am to 9.30am. After the Oxford ring road the M40 begins at Junction 8, and the M25 follows from Junction 16 round to Junction 7. The southern choice is the A415 and A34 to the M4, or the A34 to the M3, which avoids both the A40 queue and the M40 junction of the M25.",
+"P": [
+[
+"Witney town",
+"Market Square and Corn Street are busy on market days, Thursday and Saturday"
+],
+[
+"Ducklington and the Windrush area",
+"next to the A40 bypass and quick to leave"
+],
+[
+"Carterton and RAF Brize Norton",
+"allow another 10 to 15 minutes, and meet at the main gate unless you have clearance"
+],
+[
+"Burford",
+"the High Street is steep and full of visitors at weekends, so use a side street"
+]
+],
+"Q": [
+[
+"How early should I leave for a 10am flight?",
+"For a European flight, at about 5.15am. The aim is to be past Eynsham before the A40 fills, and then to go round the M25 before 8am."
+],
+[
+"Is there a train?",
+"Witney has no station. The nearest are Hanborough and Oxford. From Oxford you would change at Reading for the North Downs line to Gatwick, which is a fair route in the daytime."
+],
+[
+"Would Birmingham or Heathrow be simpler?",
+"Both are nearer. Heathrow is about an hour and a quarter away and Birmingham similar. If your airline flies from more than one airport, compare before booking."
+]
+]
+},
+"bedford-to-heathrow-taxi": {
+"I": "Bedford lies some way off the motorway network, but the dual carriageway A421 has made the airport run much easier. The car reaches the M1 at Junction 13 in about 15 to 20 minutes and then has a straight run south. In all it is about 60 miles.",
+"R": "The M1 from Junction 13 to Junction 10 is a smart motorway with changing speed limits. From Junction 10 to the M25 it is wide but busy with Luton Airport traffic. The turn onto the M25 at Junction 21 is good, and the slow part comes between there and the M40. If the M1 is closed, the A6 to Luton or the A5 through Dunstable gives a way round, and the A1 by Sandy is the choice from the east side of Bedford.",
+"P": [
+[
+"Bedford station",
+"on Ashburnham Road, on the west side of the centre, with a busy forecourt after London trains"
+],
+[
+"Embankment hotels",
+"easy loading beside the river, except during the River Festival"
+],
+[
+"Kempston and Wootton",
+"next to the A421, and the quickest start"
+],
+[
+"Putnoe and Brickhill",
+"on the north-east side, with the town to cross first"
+]
+],
+"Q": [
+[
+"Is Thameslink to Heathrow realistic?",
+"It is possible with one change at Farringdon onto the Elizabeth line, which runs straight through to Heathrow. It takes around two hours from door to door. For one person with a small case in the daytime it is a good option."
+],
+[
+"What time do I leave for a noon long-haul flight?",
+"About 7.15am. That puts you on the M25 at the tail of the rush, and at the terminal three hours before departure."
+],
+[
+"Can you collect from Cranfield University?",
+"Yes. Cranfield is close to Junction 13, so the drive is shorter than from Bedford itself. Give the hall or building name."
+]
+]
+},
+"dorking-to-heathrow-taxi": {
+"I": "Dorking is surrounded by the Surrey Hills, with one good road north. That road, the A24 through the Mole Gap, leads to the M25 in about ten minutes. The rest is a clockwise run past the A3 and M3. Heathrow is about twice as far from here as Gatwick.",
+"R": "The Deepdene roundabout, where the A24 meets the A25, is the town's bottleneck. North of it the A24 passes Box Hill and reaches the Leatherhead bypass and Junction 9. On fine Sundays Box Hill draws many cyclists and motorcyclists, and the road is slower. On the M25 the section from Junction 10 to Junction 12 is the one that decides your arrival time. A country way through Guildford and the A3 exists but rarely saves time.",
+"P": [
+[
+"Dorking High Street and West Street",
+"narrow one-way streets with a few loading bays, so meet at a side road"
+],
+[
+"Dorking main station and Deepdene",
+"two stations a few minutes' walk apart on the A24, so say which"
+],
+[
+"Westcott and Abinger",
+"on the A25 to the west, with the town to pass first"
+],
+[
+"Mickleham and Westhumble",
+"already north of the town and quickest to the motorway"
+]
+],
+"Q": [
+[
+"Is Dorking a good place to use the RailAir coach?",
+"The Heathrow coach goes from Woking or Guildford, and neither has a direct train from Dorking to match it well. Most people find it easier to go by road."
+],
+[
+"How long at 8am?",
+"Allow 65 minutes. The A24 moves well, but the M25 from the A3 onwards will be slow. A departure before 6.15am usually avoids it."
+],
+[
+"Do you go up Box Hill?",
+"No. The A24 runs along the bottom of it. The zigzag road is for visitors and has nothing to do with the airport route."
+]
+]
+},
+"ealing-to-gatwick-taxi": {
+"I": "Ealing is minutes from Heathrow and a long way from Gatwick. The straight line crosses the Thames, Richmond Park and the whole of south-west London. That is why drivers so often go the long way round by motorway instead.",
+"R": "There are two choices. The inner one goes over Kew Bridge or Chiswick Bridge, along the A205 or A316 to the A3, then to the M25 at Junction 10 and anticlockwise to Junction 7. The outer one goes west on the M4 to the M25 at Junction 15 and then anticlockwise all the way. The inner road is about ten miles shorter. Kew Bridge, Chalkers Corner and Upper Richmond Road slow it from 7am to 10am and from 3pm to 7pm.",
+"P": [
+[
+"Ealing Broadway",
+"no stopping in front of the station, so use Haven Green on the north side"
+],
+[
+"West Ealing and Hanwell",
+"closer to the Uxbridge Road and M4, and well placed for the motorway route"
+],
+[
+"Pitshanger and Hanger Hill",
+"north of the A40, so allow 10 minutes to cross the borough"
+],
+[
+"South Ealing",
+"closest to Kew Bridge and the inner route"
+]
+],
+"Q": [
+[
+"Is the Elizabeth line any help for Gatwick?",
+"Yes. It runs from Ealing Broadway to Farringdon, where you change for a direct Thameslink train to Gatwick. That is one change and about an hour and a quarter, with lifts at Farringdon."
+],
+[
+"Which route will the driver take?",
+"Early in the morning, the one through Kew and the A3. In the daytime it depends on the river crossings. The price is the same either way."
+],
+[
+"Why is Gatwick so much slower than Heathrow from here?",
+"Heathrow is straight down the M4 or A4. Gatwick is on the other side of London, about 35 miles by road against 8."
+]
+]
+},
+"eastleigh-to-gatwick-taxi": {
+"I": "Eastleigh is a railway town with a motorway on each side and an airport of its own. Southampton Airport is on its doorstep, so journeys to Gatwick are usually for holiday flights and routes that Southampton does not have. It is about 75 miles.",
+"R": "The main way is the M3 from Junction 12 or 13, past Winchester and Basingstoke, to the M25 at Junction 12, then anticlockwise to Junction 7. The M3 at Winchester, Junctions 9 to 11, is hilly and slow at busy times. The coastal choice is the M27, A27 and A24 or A23. It is shorter in miles, but Chichester, Arundel and Worthing all have queues, so it is best kept for closures on the M3.",
+"P": [
+[
+"Eastleigh station",
+"in the centre, with quick access to Southampton Road"
+],
+[
+"Southampton Airport Parkway",
+"beside the M27 at Junction 5, a handy place to meet if you are coming in by train"
+],
+[
+"Chandler's Ford",
+"close to M3 Junction 12, and the easiest start"
+],
+[
+"Fair Oak and Bishopstoke",
+"on the east side, where the railway and river leave only a few crossings, so add 10 minutes"
+]
+],
+"Q": [
+[
+"Is the M27 route ever better?",
+"From Hedge End or Botley, in the middle of the day, it can be. In summer and at rush hour the Chichester and Worthing sections make it unreliable."
+],
+[
+"How is the train?",
+"There are trains along the coast to Gatwick from Southampton and Fareham, but they are slow, and from Eastleigh you must change first. It suits someone with time and little luggage."
+],
+[
+"What time should I leave for a 6am flight?",
+"About 2.15am. The M3 often has overnight roadworks, and the driver checks for closures the evening before."
+]
+]
+},
+"dorking-to-gatwick-taxi": {
+"I": "Dorking is one of the closest towns to Gatwick outside Crawley and Horley, only 13 miles away. There is no motorway on the way and no need for one. The driver uses country main roads that local people know well.",
+"R": "There are three ways. The usual one is the A24 south to Holmwood or Beare Green and then across by Newdigate and Charlwood, or on to the A264. The second is the A25 through Brockham and Betchworth to Reigate, then the A217 through Sidlow and Hookwood. The third is Junction 9 and the M25, used only in bad weather. The back lanes flood after heavy rain, especially where they cross the River Mole near Charlwood.",
+"P": [
+[
+"Dorking town",
+"the one-way system sends you round by West Street and Vincent Lane, so a side road pickup saves time"
+],
+[
+"Brockham and Betchworth",
+"directly on the way to Reigate and Hookwood"
+],
+[
+"Capel and Beare Green",
+"south of the town and nearer the airport than Dorking itself"
+],
+[
+"Holmbury St Mary and Abinger",
+"narrow sunken lanes, where a full-size MPV needs a turning place"
+]
+],
+"Q": [
+[
+"Why not take the M25 and M23?",
+"It is about ten miles further and joins the busiest motorway in the country for no gain. It is a fallback for snow or flooding."
+],
+[
+"Is there a train to Gatwick?",
+"Trains on the North Downs line stop at Dorking Deepdene, and some run through to Gatwick or change at Redhill. If the times fit your flight, it is quick and cheap for one person."
+],
+[
+"How long before my flight should the car come?",
+"Check-in time plus about 45 minutes. The drive takes 20 to 35 minutes."
+]
+]
+},
+"chesham-to-gatwick-taxi": {
+"I": "Chesham lies deep in a Chiltern valley at the end of its own branch of the Metropolitan line. Every road out climbs a hill. Once up at Amersham or on the A41 it is a short way to the M25, and then about 40 miles round to the M23.",
+"R": "From the town the car goes up to Amersham and along the A404 to Junction 18 at Chorleywood, or by Ashley Green to the A41 and Junction 20. Junction 18 is closer, but the A404 is a commuter road with queues from 7.15am. The M25 then runs anticlockwise past the M40, M4, M3 and A3. In practice the first five miles and the section by Heathrow account for nearly all delays.",
+"P": [
+[
+"Chesham town centre",
+"the High Street is pedestrian, so the station approach or St Mary's Way is where a car can stop"
+],
+[
+"Chesham Bois and Amersham on the Hill",
+"already at the top, with a quicker start for Junction 18"
+],
+[
+"Ley Hill and Botley",
+"east of the town, better for the A41 or Junction 18 by Flaunden"
+],
+[
+"Great Missenden and Prestwood",
+"a further 10 to 15 minutes to the north-west by the A413"
+]
+],
+"Q": [
+[
+"Would Luton be easier than Gatwick?",
+"For distance, yes. Luton Airport is about 40 minutes away against 70 or more. Many holiday airlines fly from both, so it is worth checking."
+],
+[
+"Can I use the Metropolitan line?",
+"It runs to the City in about an hour. You would change at Farringdon for Thameslink to Gatwick. That is one change and roughly two and a quarter hours in total, fine without heavy bags."
+],
+[
+"Is snow a problem in Chesham?",
+"It can be. The hills out of the town are steep, and side roads are not all gritted. If snow is forecast, meet at the bottom of your road or on a main road."
+]
+]
+},
+"ealing-to-heathrow-taxi": {
+"I": "Ealing to Heathrow is short enough that the fair question is whether you need a car at all. The Elizabeth line does it in about 20 minutes. A car is for the first flights of the day, families, heavy cases, and streets that are a long walk from a station.",
+"R": "From Ealing Common or South Ealing the driver drops to the A4 or the M4 at Junction 2. From Hanwell and West Ealing it is the Uxbridge Road and A312, or Boston Road to the A4. The Uxbridge Road is slow all day, with lights, buses and shops the whole way through West Ealing and Southall. The M4 between Junctions 2 and 3 clogs from 7am. Terminal 4 is the furthest, round by the A30.",
+"P": [
+[
+"Ealing Broadway and Haven Green",
+"set down and pick up on the Green, never on the bridge"
+],
+[
+"Northfields and South Ealing",
+"narrow terraces with parking both sides, so have cases by the door"
+],
+[
+"Hanwell",
+"on the west side, with good access to the A4 and M4"
+],
+[
+"Hanger Lane end of W5",
+"avoid the gyratory by going down to Gunnersbury Avenue"
+]
+],
+"Q": [
+[
+"Is the Elizabeth line better?",
+"In the daytime, for one or two people going to Terminal 2, 3 or 4 from near Ealing Broadway, yes. Terminal 5 needs a different train or a change, so check the board."
+],
+[
+"What time does a car become the better choice?",
+"Before the first trains, roughly 5am, and after the last. For a 6.30am departure, a pickup at about 4am is normal."
+],
+[
+"Which road do you use at rush hour?",
+"Often the A4 the whole way and not the M4, because it has more places to turn off if there is a problem."
+]
+]
+},
+"heathrow-to-wembley-stadium-taxi": {
+"I": "Wembley and Heathrow are both on the west side of London, about 13 miles apart. For fans flying in for a final or a concert, it is a simple trip until the last mile. The stadium holds 90,000 people, and on event days Brent Council closes the streets closest to it.",
+"R": "The car takes the M4 or A4 to Gunnersbury and then the A406 North Circular, or the A312 and A40 to Hanger Lane. Both reach Wembley by way of the North Circular. Hanger Lane is the queue on both, on any weekday. On event days the closures usually begin several hours before kick-off, around Engineers Way, Fulton Road and South Way. A drop-off about three hours before the start is easy. An hour before is not.",
+"P": [
+[
+"Wembley Park station side",
+"at the foot of Olympic Way, which itself is for walkers only"
+],
+[
+"Wembley Central and High Road",
+"about 15 minutes' walk, and outside the tightest closures"
+],
+[
+"Hotels by the arena",
+"inside the closed area on event days, so tell us if you have a room there"
+],
+[
+"Wembley Stadium station",
+"on the south side, handy for South Way when it is open"
+]
+],
+"Q": [
+[
+"Where should I be collected after a match?",
+"Walk away from the ground for 15 minutes first. Preston Road, Wembley Central or a street off Forty Lane are far quicker than waiting beside the stadium for the roads to reopen."
+],
+[
+"How soon after landing can I be at Wembley?",
+"Allow an hour at the airport and up to 50 minutes on the road. For a 5.30pm kick-off, a flight landing by 1pm is comfortable."
+],
+[
+"Can I bring my suitcase to the stadium?",
+"No. Wembley only allows small bags. Drop your cases at your hotel first, or book the car to include that stop."
+]
+]
+},
+"grays-to-heathrow-taxi": {
+"I": "Grays is on the Thames in Essex, right beside the Dartford Crossing. Heathrow is on the exact opposite side of London. The M25 gives two ways round of similar length, one north of the city and one south, and having both is an advantage.",
+"R": "Clockwise means the QEII Bridge, then Kent and Surrey past the M20, M23, A3 and M3 to Junction 14. Anticlockwise means Essex and Hertfordshire past the A12, M11, A1(M), M1 and M40 to Junction 15. The bridge queues in the southbound direction most afternoons. On the northern side, Junctions 25 to 23 and the M1 to M40 section are slow in the morning. The driver looks at both before leaving.",
+"P": [
+[
+"Grays town and station",
+"the level crossing in the High Street splits the centre, so say which side you are on"
+],
+[
+"Chafford Hundred and Lakeside",
+"next to Junction 30, but the shopping traffic is heavy on Saturdays and in December"
+],
+[
+"Tilbury and the cruise terminal",
+"at the end of the A1089, about 15 minutes from the motorway"
+],
+[
+"South Ockendon",
+"between Junctions 29 and 30, and best placed for the northern way round"
+]
+],
+"Q": [
+[
+"Is it quicker to go through London on the A13?",
+"At 3am or 4am, sometimes. It is shorter in miles. In the day it means the Limehouse Link, the Embankment and the A4, and nearly always takes longer."
+],
+[
+"Is the Dartford charge extra?",
+"No. If the driver uses the crossing, it is already in your fixed fare."
+],
+[
+"What about the train?",
+"From Grays you go to Fenchurch Street or change at West Ham or Barking, then join the Elizabeth line. It takes around 100 minutes and is reasonable for one person in the daytime."
+]
+]
+},
+"maidenhead-to-gatwick-taxi": {
+"I": "Maidenhead is on the M4 a few miles from the M25, so it is on a motorway within minutes and stays there. Gatwick is about 45 miles. The route passes Heathrow's front door, and people often ask whether they chose the right airport.",
+"R": "From Junction 8/9 the M4 runs east to Junction 4b, where it meets the M25. The driver turns anticlockwise and goes past Terminal 5, the M3 and the A3, then leaves at Junction 7 for the M23. The interchange with the M4 and the next few miles by Heathrow are the busiest part. If they are blocked, the A404(M), A329(M) and M3 give a way round by Bracknell that joins the M25 further on.",
+"P": [
+[
+"Maidenhead station",
+"on the south side of the town, served by the Elizabeth line and with a small forecourt"
+],
+[
+"Bray",
+"narrow village street with well-known restaurants, so book a precise time and be ready"
+],
+[
+"Cookham",
+"on the A4094, with a single-lane bridge that backs up at busy times"
+],
+[
+"Holyport and Taplow",
+"to either side of the town, both close to the M4"
+]
+],
+"Q": [
+[
+"Is there a rail route that avoids London?",
+"Yes. Go to Reading or Twyford first, then take the North Downs line from Reading to Gatwick. It takes around two hours and involves one or two changes."
+],
+[
+"When is the best time to travel?",
+"Mid-morning to early afternoon. For an early flight, pass the M4 and M25 junction before 6.30am."
+],
+[
+"Can you collect a colleague at Windsor or Slough?",
+"Yes, both are close to the same motorway. Tell us in advance so the pickup times are set in the right order."
+]
+]
+},
+"oxfordshire-to-gatwick-taxi": {
+"I": "Oxfordshire is a big county, and Gatwick is 70 to 110 miles from it depending on where you start. Henley is little more than an hour away. Banbury is over two. The important choice is whether to come down the M40 or cut south by the A34.",
+"R": "Bicester, Banbury, Oxford and Thame use the M40 to the M25 at Junction 16, then run anticlockwise to Junction 7. Didcot, Abingdon and Wantage do better on the A34 to the M4 at Junction 13, or on to the M3. Henley and the south-east corner go by Reading or Maidenhead. The A34 has lorries, short slip roads and frequent hold-ups between Oxford and Didcot. The M40 is freer but meets the M25 at its worst point.",
+"P": [
+[
+"Oxford colleges",
+"many central streets are closed or camera controlled in the day, so the driver needs the exact gate and time"
+],
+[
+"Bicester",
+"beside M40 Junction 9, though Bicester Village traffic is heavy on weekends"
+],
+[
+"Didcot Parkway",
+"a good meeting place for people coming in by train"
+],
+[
+"Henley",
+"during the Royal Regatta, in early July, the bridge and riverside are very slow"
+]
+],
+"Q": [
+[
+"Is there a coach from Oxford to Gatwick?",
+"Yes. The Airline coach has run between Oxford, Heathrow and Gatwick for many years, day and night. It is good value for one or two people who live near a stop."
+],
+[
+"How early must I leave Banbury for a morning flight?",
+"For a 9am European flight, at about 4.15am. That gives two and a half hours for the road and two at the airport."
+],
+[
+"Do you collect from villages?",
+"Yes. Please send a map pin or what3words for remote houses, because rural postcodes can cover several farms."
+]
+]
+},
+"bracknell-to-gatwick-taxi": {
+"I": "Bracknell is a town of roundabouts and offices between the M4 and the M3. It has no motorway of its own, but two within about 15 minutes. For Gatwick the M3 side is the right one, because it cuts off the corner by Heathrow.",
+"R": "The A322 leads south past Bagshot to the M3 at Junction 3. The driver takes the M3 to the M25 at Junction 12, turns anticlockwise and leaves at Junction 7. The Coral Reef and Sports Centre roundabouts slow the A322 at rush hour. If the M25 is blocked, a cross-country line by the A331, Guildford and the A25 works, although it is slow through the Surrey villages.",
+"P": [
+[
+"Bracknell town and the Lexicon",
+"the station and bus station are side by side, with easy stopping on the station side"
+],
+[
+"Martins Heron and Winkfield Row",
+"east side, quick to the A329 and A322"
+],
+[
+"Crowthorne",
+"close to Broadmoor and Wellington College, best by the A3095 to the M3 at Junction 4"
+],
+[
+"Binfield and Warfield",
+"on the north side, with the whole town to pass first"
+]
+],
+"Q": [
+[
+"Is there a sensible train?",
+"From Wokingham, one stop or two from Bracknell, the North Downs line runs to Guildford, Redhill and on some services Gatwick. It is often easier than going through London."
+],
+[
+"What happens in Royal Ascot week?",
+"In mid-June the A329 and A332 fill from mid-morning, and again from about 5.30pm. It mainly affects the Ascot and Winkfield side, and the driver will keep to the A322."
+],
+[
+"How long do I allow at 7.30am?",
+"About 75 minutes. The A322 and the M25 are both at their busiest. Leaving before 6.15am saves around 20 minutes."
+]
+]
+},
+"uckfield-to-gatwick-taxi": {
+"I": "Uckfield is on the southern edge of Ashdown Forest, about 20 miles from Gatwick with no fast road between. The drive is a pleasant one across the forest in daylight. At night and in winter it needs care, because there are deer, no lights and sharp bends.",
+"R": "The usual way is the A22 through Nutley, Wych Cross and Forest Row to East Grinstead, then the A264 through Felbridge and Copthorne to the M23 at Junction 10. The junction at Felbridge, where the A22 meets the A264, is one of the most congested in the area. To avoid it, the driver may turn off at Wych Cross for Turners Hill, or use the A272 by Haywards Heath to the A23.",
+"P": [
+[
+"Uckfield town",
+"the level crossing by the station closes the High Street several times an hour, so the north side is better for loading"
+],
+[
+"Ridgewood and Bellbrook",
+"south and west of the centre, next to the bypass"
+],
+[
+"Maresfield and Nutley",
+"on the A22, and already in the right direction"
+],
+[
+"Buxted",
+"east of the bypass on the A272, about five minutes more"
+]
+],
+"Q": [
+[
+"Can I go by train?",
+"Trains run from Uckfield towards East Croydon and London Bridge, where you change for Gatwick. You travel well past the airport and back again, about 90 minutes against a drive of 30 to 45."
+],
+[
+"Is the forest road safe on a winter morning?",
+"It is gritted on the main A22, but it is exposed. The driver allows more time when ice, snow or fog is forecast, and may take the A272 and A23 instead."
+],
+[
+"How early for a 6am flight?",
+"A pickup at about 3.15am. There is no traffic at that hour, so the time is mainly for check-in."
+]
+]
+},
+"harrow-to-heathrow-taxi": {
+"I": "Harrow and Heathrow are both in outer west London, about 11 miles apart, with no motorway link and no direct train. It is a cross-town drive through Northolt and Hayes. The distance is short but the time is not, so the hour you travel matters more than the miles.",
+"R": "The driver heads for the A312, which runs almost the whole way: Northolt Road, the Target roundabout on the A40, then the dual carriageway called The Parkway past Yeading and Hayes to the M4 and A4. The Target and the Bulls Bridge roundabout are the usual hold-ups. From Pinner and Hatch End, going by Ruislip and the A437 through Hillingdon keeps clear of South Harrow.",
+"P": [
+[
+"Harrow on the Hill",
+"steep narrow streets round Harrow School, crowded at the start and end of terms"
+],
+[
+"Harrow town and the station",
+"College Road is for buses and shoppers, so use Lowlands Road on the south side"
+],
+[
+"Pinner",
+"the High Street is closed for the fair for one day in late spring, and otherwise easy"
+],
+[
+"Wealdstone and Kenton",
+"on the east side, so allow 10 minutes more to reach the A312"
+]
+],
+"Q": [
+[
+"Is there a bus from Harrow to Heathrow?",
+"Yes, there is a limited stop bus. The SL9 links Harrow and Heathrow by Hayes. It is cheap and direct, and a reasonable choice for one person with one case outside rush hour."
+],
+[
+"When is the A312 at its worst?",
+"From 7am to 9.30am and 4pm to 7pm on weekdays. Allow the full 45 minutes at those times, or a little more from Harrow Weald."
+],
+[
+"Do you pick up from Harrow School?",
+"Yes. Give the name of the boarding house, because they are spread along the hill. On the last day of term, book a time as early as you can."
+]
+]
+},
+"london-to-gatwick-taxi": {
+"I": "Gatwick is about 30 miles south of central London, and the city half of the journey takes longer than the country half. There is no motorway until Hooley, just past Coulsdon. Getting from the West End to that point is the part that varies.",
+"R": "The classic road is the A23: Vauxhall or Brixton, Streatham, Purley and Coulsdon to the M23. From Kensington, Chelsea and Hammersmith the A3 to the M25 at Junction 10 is normally better. From the City and Canary Wharf the A2 or A21 to the M25 on the Kent side is an option. Streatham High Road and Purley Way are slow all day. On Saturdays the A23 can be as bad as on a weekday.",
+"P": [
+[
+"West End and Mayfair hotels",
+"most have a doorman and a set-down bay, which makes for a quick start"
+],
+[
+"The City",
+"many streets round Bank are closed to cars on weekdays, so meet a block away"
+],
+[
+"Canary Wharf",
+"security checkpoints control the estate roads, so give the building name"
+],
+[
+"Kensington and Chelsea",
+"well placed for the A3, with an easy run in the early morning"
+]
+],
+"Q": [
+[
+"Is the train faster?",
+"From near Victoria, London Bridge, Farringdon or St Pancras, usually yes. A car is better with luggage, for groups, before the first trains, or when you are staying away from a station."
+],
+[
+"Is the Congestion Charge added?",
+"No. It is included, together with ULEZ and the Gatwick drop-off charge."
+],
+[
+"How early should I leave central London for a 7am flight?",
+"At about 3.45am. The roads are empty at that hour, so the drive is close to an hour, and you arrive two hours before departure."
+]
+]
+},
+"slough-to-heathrow-taxi": {
+"I": "Slough is next door to Heathrow. The airport's western edge is about four miles from the east side of the town, and thousands of people here work at it. The trip is so short that waiting for a bus or changing trains takes longer than the drive.",
+"R": "There are two roads. The M4 from Junction 5 or 6 goes to Junction 4 and the spur for Terminals 2 and 3. The A4 through Langley and Colnbrook leads to Terminal 5 and the hotels on Bath Road. For Terminal 5 the A4 or the A3044 is often the best way. For Terminal 4 the driver goes round by Stanwell or the M25. The Brands Hill junction beside M4 Junction 5 is the regular queue.",
+"P": [
+[
+"Slough station",
+"Brunel Way on the town side and Railway Terrace on the north side, so say which exit"
+],
+[
+"Slough Trading Estate",
+"a very large area, so give the road and unit number"
+],
+[
+"Langley",
+"closest to the airport and the quickest pickup"
+],
+[
+"Burnham and Cippenham",
+"on the west side, and best by M4 Junction 7"
+]
+],
+"Q": [
+[
+"Is a car worth it for such a short trip?",
+"For one person with a rucksack, perhaps not, since there are local buses along the A4 at all hours. With cases, children or a 4am start, a booked car is simpler."
+],
+[
+"Which terminal is easiest from Slough?",
+"Terminal 5. It is on the west side of the airport, which is your side."
+],
+[
+"Can you wait while I return a hire car?",
+"Yes. Tell us where you are returning it, and we can collect you from there or from the terminal."
+]
+]
+},
+"luton-to-heathrow-taxi": {
+"I": "Luton to Heathrow is a common transfer between two airports as well as a trip for people who live in the town. It is about 35 miles by motorway, down the M1 and a third of the way round the M25. There is no direct train between them.",
+"R": "The car joins the M1 at Junction 10, leaves for the M25 at Junction 6A, and runs anticlockwise from Junction 21 to Junction 15. The section between the M1 and the M40 is wide but busy. The queue most likely to cost you time is the last one, from the M40 to the M4. If the M1 is shut, the A1081 through Harpenden and St Albans reaches the M25 at Junction 22.",
+"P": [
+[
+"Luton Airport",
+"meet in the arrivals hall, not at the drop-off zone, where waiting is charged by the minute"
+],
+[
+"Luton town and station",
+"Station Road side for the car, with buses using the front"
+],
+[
+"Leagrave and Limbury",
+"closest to Junction 11, so they start further up the M1"
+],
+[
+"Caddington",
+"a village just west of Junction 10, with a quick start"
+]
+],
+"Q": [
+[
+"How much time do I need between flights?",
+"On separate tickets, allow at least five hours between landing at Luton and leaving from Heathrow on a long-haul flight. That covers bags, the drive and a three hour check-in."
+],
+[
+"Is there a coach between Luton Airport and Heathrow?",
+"Yes, National Express runs services between the two. They take longer because of the stops, but they are good value for one or two people."
+],
+[
+"Which junction does the driver use for Terminal 4?",
+"M25 Junction 14, then the southern perimeter road. It adds about five minutes compared with Terminal 5."
+]
+]
+},
+"newbury-to-gatwick-taxi": {
+"I": "Newbury sits where the M4 and the A34 cross, so there are two good ways to Gatwick. The town is about 75 miles from the airport. Most people here would call Heathrow their local airport, and use Gatwick for holidays and for airlines that only fly from there.",
+"R": "The first way is the M4 from Junction 13 to the M25, then anticlockwise past Heathrow to Junction 7. The second is the A34 south to the A303 and M3, or the A339 to Basingstoke, joining the M25 at Junction 12. The second misses the M4 junction with the M25, which is often the worst queue of all. From Thatcham the A4 to Theale and the M4 is a similar distance.",
+"P": [
+[
+"Newbury town",
+"Northbrook Street and the Market Place are closed to cars in the day, so use the station or the Wharf"
+],
+[
+"Newbury Racecourse",
+"on the east side of the town, with its own station and entrance"
+],
+[
+"Greenham",
+"south-east of the town, and close to the A339 for Basingstoke"
+],
+[
+"Hungerford and Lambourn",
+"join the M4 at Junction 14 instead"
+]
+],
+"Q": [
+[
+"Which way will the driver go?",
+"It depends on the traffic when you leave. Before 6am the M4 is usually best. After 7am the M3 way often saves time because it joins the M25 further round."
+],
+[
+"Is there a train to Gatwick?",
+"Yes, with one change at Reading for the North Downs line. It is about two hours and works well in the daytime for people with light bags."
+],
+[
+"How early for an 8am flight?",
+"At about 4.15am, which allows up to two hours on the road and a little less than two at the airport. Go at 4am if you have bags to check in."
+]
+]
+},
+"heathrow-to-ascot-taxi": {
+"I": "Ascot is about 13 miles from Heathrow by road, through Egham and along the edge of Windsor Great Park. On most days it takes 20 to 25 minutes. For five days in June it is one of the busiest places in the country.",
+"R": "The driver leaves by the A30 or the M25 to Junction 13, passes Runnymede and Egham, and follows the A30 to Virginia Water, then the A329 to the racecourse. During Royal Ascot, queues form on the A329 and A332 from mid-morning, and one-way systems are used near the course. Arriving by 11am avoids most of it. The other race meetings are far quieter.",
+"P": [
+[
+"Racecourse, Grandstand entrance",
+"on the High Street, with set-down points moved on big race days"
+],
+[
+"Ascot station",
+"a short uphill walk from the course, and a good meeting point after racing"
+],
+[
+"Sunninghill and Sunningdale",
+"reached before Ascot, so there is no race traffic to cross"
+],
+[
+"Hotels in the area",
+"several large country hotels lie off the A329 and A30, so give the full name"
+]
+],
+"Q": [
+[
+"What time should I land for a day at Royal Ascot?",
+"The Royal Procession is at 2pm. Landing by about 9.30am gives you an hour at the airport, an hour on the road and time to get in. Coming the night before is far safer."
+],
+[
+"Can the driver come back for me after the last race?",
+"Yes, but not at the gates. Agree a point a short walk away, such as the station side, and expect 45 minutes or more for the area to clear."
+],
+[
+"Can I change into formal clothes on the way?",
+"Not in the car, but many people stop at a hotel near Heathrow or in Ascot. Tell us and we will include the stop."
+]
+]
+},
+"gillingham-to-heathrow-taxi": {
+"I": "Gillingham is one of the Medway Towns in north Kent. Do not confuse it with Gillingham in Dorset, which is a different journey altogether. The Kent town is about 60 miles from Heathrow by the M2, A2 and the southern half of the M25.",
+"R": "From Rainham and Hempstead the car joins the M2 at Junction 4. From the town centre it may go by the A289 and the Medway Tunnel to the M2 at Junction 1. Then it is the A2 to the M25 at Junction 2 and clockwise by the M20, M26, M23 and A3 to Junction 14. The A2 near Bluewater is busy from 6.30am, and the M25 slows again at Clacket Lane and from Junction 10 onwards.",
+"P": [
+[
+"Gillingham town and station",
+"the High Street is pedestrian, so use Railway Street"
+],
+[
+"Rainham",
+"on the A2, and quick to Junction 4 by Hoath Way"
+],
+[
+"Hempstead and Wigmore",
+"right beside the M2, and the fastest start"
+],
+[
+"University and Dockyard area at Chatham Maritime",
+"next to the tunnel, so it leaves by the A289"
+]
+],
+"Q": [
+[
+"Is the north side of London ever quicker?",
+"Sometimes, when there is an incident in Surrey. The driver would use the Dartford Crossing and go round by Essex and Hertfordshire. The charge is included in the fare."
+],
+[
+"What does the train involve?",
+"High speed trains run to St Pancras, and then you take the Piccadilly line or change at Farringdon for the Elizabeth line. It is about two hours, and it is fine if you travel light."
+],
+[
+"How early for a 10am flight?",
+"For Europe, leave at about 5.45am. Later than that you meet the A2 and the M25 at their busiest."
+]
+]
+},
+"bedfordshire-to-heathrow-taxi": {
+"I": "Bedfordshire has the M1 down its western side and the A1 down its eastern side. Which one you live nearer to decides how you get to Heathrow. The south of the county is about 35 miles away and the north about 60.",
+"R": "Bedford, Ampthill and Flitwick use the M1 from Junction 13 or 12. Dunstable and Houghton Regis use Junction 11A, and Luton uses Junction 10. Biggleswade, Sandy and Arlesey do better on the A1(M) to the M25 at Junction 23. All then run anticlockwise to Heathrow. The A1 through Sandy and Biggleswade has roundabouts that queue every morning. Leighton Buzzard can use the A41 by Tring and Aylesbury Vale to Junction 20.",
+"P": [
+[
+"Bedford and Kempston",
+"the A421 to Junction 13"
+],
+[
+"Ampthill and Flitwick",
+"Junction 12 at Toddington, close to the services"
+],
+[
+"Biggleswade and Sandy",
+"beside the A1, on the east side of the county"
+],
+[
+"Leighton Buzzard",
+"about 15 minutes from the M1 by the A505 or the Dunstable link road"
+]
+],
+"Q": [
+[
+"Which part of the county is quickest to Heathrow?",
+"Luton, Caddington and Dunstable, because they are furthest south on the M1. Allow at least 20 minutes more from Bedford and 25 from Sandy."
+],
+[
+"Should I just use Luton Airport?",
+"For Europe, often yes. Luton has few long-haul flights, so for America, Asia or the Gulf most Bedfordshire travellers go to Heathrow."
+],
+[
+"Can one car collect from two towns?",
+"Yes, if they are on the way. Bedford then Flitwick works well. Biggleswade then Dunstable does not, because they use different motorways."
+]
+]
+},
+"dunstable-to-gatwick-taxi": {
+"I": "Dunstable used to be a slow town to leave, because the A5 ran through the middle of it. The A5 and M1 link road at the north end changed that. From most addresses the car now reaches the M1 at Junction 11A in about ten minutes and goes on to Gatwick by motorway, about 70 miles in all.",
+"R": "After the M1 the driver joins the M25 at Junction 21 and goes anticlockwise by the M40, M4, M3 and A3 to Junction 7. From Kensworth and the south side it can be quicker to go to Junction 9 at Flamstead on the old A5. The M1 is slow near Junction 10 when Luton Airport is busy, and the M25 beside Heathrow is slow most of the working day.",
+"P": [
+[
+"Dunstable town",
+"High Street North and South have limited stopping, so side streets are better"
+],
+[
+"Houghton Regis",
+"next to the link road, and the quickest start"
+],
+[
+"Caddington",
+"closer to Junction 10 than to 11A"
+],
+[
+"Toddington",
+"use Junction 12 and join further up the motorway"
+]
+],
+"Q": [
+[
+"Can I take the busway and train?",
+"Yes. The guided busway runs from Dunstable to Luton station, and Thameslink goes from there to Gatwick without a change. For one person with light luggage it is a good option in the day."
+],
+[
+"How early for a 6.30am flight?",
+"A pickup at about 2.45am. That gives an hour and a half for the road, a margin, and two hours at the airport."
+],
+[
+"What if the M25 is closed overnight?",
+"The driver checks the closures list before leaving. The usual answer is to leave the M25 for one or two junctions and rejoin, at no extra cost to you."
+]
+]
+},
+"weybridge-to-gatwick-taxi": {
+"I": "Weybridge is five minutes from the M25 and about 25 miles from Gatwick. It is one of the easier Gatwick runs on this side of London, because it joins the motorway after the Heathrow section and leaves it before Kent.",
+"R": "From the town the car goes by the A317 to Junction 11 at Chertsey, or by the A245 and Cobham to Junction 10. It turns anticlockwise and passes Leatherhead and Reigate to Junction 7. The A3 junction at Wisley has had long-running improvement works, so check the current position. Reigate Hill, between Junctions 8 and 7, is a long climb where lorries slow the inside lanes.",
+"P": [
+[
+"Weybridge station",
+"south of the centre near Brooklands Road, with parking on Heath Road"
+],
+[
+"St George's Hill",
+"private estate with security gates, so leave the visitor's name at the lodge"
+],
+[
+"Brooklands",
+"business parks, the museum and the hotel are off Wellington Way, close to Junction 10"
+],
+[
+"Walton-on-Thames and Oatlands",
+"on the river side, about 10 minutes further from the motorway"
+]
+],
+"Q": [
+[
+"How long does it take at 8am?",
+"Up to an hour. The middle of the day is closer to 35 minutes. School traffic in Weybridge itself adds to the start."
+],
+[
+"Is there a train to Gatwick?",
+"You change at Clapham Junction. It takes around an hour and a half, and it goes in towards London and out again."
+],
+[
+"Do you collect from St George's Hill at night?",
+"Yes. The gates are staffed or controlled day and night, and the driver will need your name and house name to be let in."
+]
+]
+},
+"chelmsford-to-heathrow-taxi": {
+"I": "Chelmsford is on the far side of London from Heathrow, about 65 miles by the M25. Stansted is close by, so people make this journey for long-haul flights and for airlines that do not use Stansted. It is a long drive that starts on a busy road, the A12.",
+"R": "The A12 goes south-west past Ingatestone and Brentwood to the M25 at Junction 28. The driver goes anticlockwise by the M11 at Junction 27, the A10, the A1(M), the M1 and the M40. That is nearly half the circle, and it passes six motorway junctions. From the west side of the city the A414 to the M11 at Junction 7 avoids the A12 and Junction 28. Junction 28 itself has been under improvement, so check for restrictions.",
+"P": [
+[
+"Chelmsford station",
+"in the centre, where Duke Street is limited to buses and taxis at times, so agree the exact spot"
+],
+[
+"Springfield and Beaulieu",
+"close to the A12 at Boreham, with a new railway station of their own"
+],
+[
+"Great Baddow and Galleywood",
+"south side, and quick to the A12 at Junction 16 or 17"
+],
+[
+"Broomfield Hospital and the villages north",
+"allow 15 minutes to cross the city"
+]
+],
+"Q": [
+[
+"Would it be quicker by train?",
+"It can be. Trains reach Liverpool Street in about 35 to 40 minutes, and the Elizabeth line goes from there to Heathrow. With one change it is a fair choice for a light traveller in the day."
+],
+[
+"How early for an 11am long-haul flight?",
+"About 5.45am. You need to be past the M1 before 7am and at the terminal by 8am."
+],
+[
+"Why not go through London on the A12?",
+"At 3am it can work. By day the A12 through Romford, Stratford and Bow is far slower than the motorway."
+]
+]
+},
+"sittingbourne-to-heathrow-taxi": {
+"I": "Sittingbourne is in Swale, between the Medway Towns and Faversham, about 70 miles from Heathrow. The whole of the south side of London lies between them. The drive is on fast roads throughout, but there are a lot of them and they are all busy.",
+"R": "The car takes the A249 to the M2 at Junction 5, then the M2 and A2 to the M25 at Junction 2, or the A249 on to the M20 and the M26. The second choice avoids Bluewater and the A2 at Dartford. Both lead to the M25 clockwise past the M23, A3 and M3. Junction 5 of the M2 has a new flyover, which has eased a well-known local queue. When the Channel ports are disrupted, the M20 can be restricted, and the driver will use the M2.",
+"P": [
+[
+"Sittingbourne town",
+"the High Street is one-way, so meet at the station or a side road"
+],
+[
+"Kemsley and Iwade",
+"north of the town beside the A249, and quickest to leave"
+],
+[
+"Milton Regis",
+"old narrow streets near the church, so allow for parked cars"
+],
+[
+"Isle of Sheppey",
+"over the crossing on the A249, adding 15 to 20 minutes"
+]
+],
+"Q": [
+[
+"Do Channel port delays affect this journey?",
+"They can. Queues for Dover are held on the M20 and not the M2, so the driver keeps to the M2 and A2 on those days."
+],
+[
+"What is the rail alternative?",
+"High speed trains go to St Pancras in about an hour, then you cross to Heathrow on the Piccadilly line or by Farringdon. Two hours or a little more is realistic."
+],
+[
+"How early should I leave for a 9am flight?",
+"For Europe, at about 4.45am. The A2 near Dartford fills from 6.30am, and you want to be well past it."
+]
+]
+},
+"west-london-to-heathrow-taxi": {
+"I": "West London is Heathrow's own side of the city. From Chiswick it is about eight miles, and from Notting Hill about 14. The journey can take 20 minutes or 50, and the difference is nearly always the A4 between Earls Court and Chiswick.",
+"R": "Everything south of Shepherd's Bush uses the A4 over the Hammersmith flyover, then Hogarth roundabout and the M4 from Junction 1. From Acton, White City and North Kensington the A40 to the A312 is the other way. The elevated section of the M4 at Brentford has two lanes each way, and one broken down car stops it. The driver may stay on the A4 beneath it, which runs all the way to the airport.",
+"P": [
+[
+"Hammersmith",
+"the gyratory has no stopping, so meet in a side road off King Street or Fulham Palace Road"
+],
+[
+"Kensington and Notting Hill",
+"residents' bays throughout, so be ready when the car arrives"
+],
+[
+"Chiswick",
+"the High Road is slow, and streets near the A4 are quicker"
+],
+[
+"Acton and Shepherd's Bush",
+"best by the A40 or the Uxbridge Road early in the morning"
+]
+],
+"Q": [
+[
+"Piccadilly line, Elizabeth line or car?",
+"The Piccadilly line is the cheapest and runs from Hammersmith and Earls Court. The Elizabeth line is faster from Paddington and Acton. A car wins with cases, families, and before the trains start."
+],
+[
+"What happens on Notting Hill Carnival weekend?",
+"On the August bank holiday Sunday and Monday, a large area is closed to cars. The driver will agree a meeting point outside it, such as Holland Park Avenue or Kensington High Street if open."
+],
+[
+"How early for a 7am flight?",
+"About 4.15am for a two hour check-in. At that time the A4 is clear."
+]
+]
+},
+"fareham-to-heathrow-taxi": {
+"I": "Fareham is on the M27 between Portsmouth and Southampton, about 72 miles from Heathrow. There are two roads north, the M3 and the A3, and they are close to equal. Local drivers choose on the day, and that is the benefit of living halfway between them.",
+"R": "For the M3, the car goes west on the M27 to Junction 4 and north by Winchester and Basingstoke. For the A3, it goes east to the A3(M) at Havant and north through the Hindhead Tunnel and Guildford to the M25 at Junction 10. The M27 between Junctions 9 and 11 is slow in the rush hour. Guildford is the weak point of the A3, and Winchester that of the M3. Both ways finish clockwise on the M25.",
+"P": [
+[
+"Fareham town and station",
+"the station is by the big roundabout on the west side, with easy access to the A27"
+],
+[
+"Portchester",
+"east side, better placed for the A3(M)"
+],
+[
+"Whiteley, Locks Heath and Titchfield",
+"at Junction 9, better placed for the M3"
+],
+[
+"Gosport and Lee-on-the-Solent",
+"only one or two roads out, so add 20 to 30 minutes in the morning"
+]
+],
+"Q": [
+[
+"How do you choose between the M3 and A3?",
+"By live traffic and by your address. From Whiteley it is usually the M3. From Portchester it is usually the A3."
+],
+[
+"Is there a coach or train?",
+"The train to Woking connects with the airport coach there, which takes around two and a half hours in all. National Express also runs from Portsmouth and Southampton to Heathrow."
+],
+[
+"Would Southampton Airport do instead?",
+"For a short flight, look there first, because it is under half an hour away. For long-haul, Heathrow is the usual choice."
+]
+]
+},
+"basingstoke-to-heathrow-taxi": {
+"I": "Basingstoke is one of the best placed towns in Hampshire for Heathrow. It is 33 miles, almost all on the M3. Large employers in the town send people to the airport every day of the week, so early pickups are routine here.",
+"R": "Junction 6 at Black Dam serves most of the town, and Junction 7 serves the south and Dummer. The M3 is a smart motorway from Fleet to the M25. It fills from about 6.45am at Junction 4 and slows for Junction 2, where it meets the M25. The driver then goes clockwise for a few miles to Junction 14. When the M3 is closed, the A33 to Reading and the M4 is a good second route, and it suits Terminals 2 and 3.",
+"P": [
+[
+"Basingstoke station",
+"on the north side of the shopping centre, with a set-down area at the front"
+],
+[
+"Chineham and the business park",
+"on the A33, and sometimes quicker by Reading"
+],
+[
+"Hatch Warren, Kempshott and Brighton Hill",
+"close to Junctions 6 and 7"
+],
+[
+"Old Basing and Hook",
+"Hook has its own way onto the M3 at Junction 5"
+]
+],
+"Q": [
+[
+"Car or train?",
+"By train you go to Reading and change to the Elizabeth line or the RailAir coach, or to Woking for the coach there. It takes 75 to 90 minutes. One person in the daytime may prefer it."
+],
+[
+"How long at 7am?",
+"Allow 65 minutes. The same drive is about 40 minutes at 5am."
+],
+[
+"Can you collect from an office?",
+"Yes. For Basing View or Chineham Park, give the building and the reception entrance, because each park has several."
+]
+]
+},
+"heathrow-to-olympia-london-taxi": {
+"I": "Olympia is the west London exhibition centre beside the railway line in Kensington. It is about 15 miles from Heathrow on the A4, and on the airport side of town. It is much easier to reach from the airport than ExCeL.",
+"R": "The car follows the M4 and A4 over Hogarth roundabout to Hammersmith, then turns up to Hammersmith Road. The last mile, through Hammersmith Broadway or North End Road, can take as long as the previous five. Olympia has been undergoing a major redevelopment with new hotels, a theatre and a music venue, so entrances and road layouts have been changing. Check your event's joining notes for the entrance in use.",
+"P": [
+[
+"Hammersmith Road",
+"the main visitor side, with brief set-down only"
+],
+[
+"Olympia Way",
+"beside the station, mainly for people on foot during shows"
+],
+[
+"Blythe Road and Maclise Road",
+"quieter streets behind the halls, often better for collecting"
+],
+[
+"Exhibitor deliveries",
+"these go by a booked vehicle slot, not by the visitor entrances"
+]
+],
+"Q": [
+[
+"Is there a station at Olympia?",
+"Yes, Kensington (Olympia). Overground and Southern trains stop there. The District line runs only a limited service, so check before relying on it."
+],
+[
+"Can I walk from Hammersmith or Barons Court?",
+"Yes, both are about 10 to 15 minutes on foot. That is worth knowing if the roads round the halls are stuck at closing time."
+],
+[
+"How much time should I allow after landing?",
+"Up to an hour at the airport and up to 55 minutes on the road. For a 10am opening, a flight landing before 8am is safe."
+]
+]
+},
+"hounslow-to-heathrow-taxi": {
+"I": "Hounslow borough contains part of the airport's edge, and Hounslow town is about four miles from the terminals. It is one of the shortest airport journeys there is. The point of booking is certainty at odd hours, plus help with cases.",
+"R": "From the town and Hounslow West the driver takes the A4 Bath Road or the A30 Great South West Road. Terminals 2 and 3 are reached by the tunnel from Bath Road. Terminal 4 is off the A30 at Hatton Cross. Terminal 5 is at the far western end, so it is about ten minutes further. Heavy traffic builds at the Waggoners roundabout, at Henlys and at Hatton Cross at shift change times, early morning and mid-afternoon.",
+"P": [
+[
+"Hounslow High Street",
+"pedestrian in the middle section, so meet at a side street"
+],
+[
+"Hounslow West",
+"next to the Bath Road, and five minutes from the airport boundary"
+],
+[
+"Isleworth",
+"east side, and best by the A4 from Syon Lane"
+],
+[
+"Heston and Cranford",
+"north of the A4, beside the M4 services and Junction 3"
+]
+],
+"Q": [
+[
+"Why book a car for four miles?",
+"Before about 5am there is no tube on weekdays. Families with several cases also find one short car ride easier than a bus with stairs or a busy train."
+],
+[
+"Which Underground stations serve the airport from here?",
+"Hounslow East, Central and West are all on the Piccadilly line to Heathrow. Check the front of the train, because Terminal 4 and Terminal 5 trains take different branches."
+],
+[
+"How long before check-in should the car come?",
+"About 30 minutes for Terminals 2, 3 and 4, and 40 for Terminal 5."
+]
+]
+},
+"barnet-to-gatwick-taxi": {
+"I": "Barnet is right at the top of London and Gatwick is well below the bottom. The Northern line and the Great North Road both point straight into the city, but the airport car usually turns its back on London and goes round by the M25.",
+"R": "From High Barnet it is about ten minutes up the A1000 or A1081 to Junction 23 at South Mimms, or to Junction 24 at Potters Bar. From there it runs anticlockwise by the M1, M40, M4, M3 and A3 to Junction 7. That is about half of the motorway's whole circle. The eastern way round by the Dartford Crossing is similar in length, and the driver will use it when there is trouble by Heathrow.",
+"P": [
+[
+"High Barnet",
+"the hill by the church is narrow and busy, so side streets such as Union Street are easier"
+],
+[
+"New Barnet",
+"the station side is quick to the A110 and Cockfosters Road"
+],
+[
+"Hadley Wood and Arkley",
+"nearest to the M25, and a fast start"
+],
+[
+"Whetstone and Totteridge",
+"further south on the A1000, so add 10 minutes or go by the A1"
+]
+],
+"Q": [
+[
+"Clockwise or anticlockwise?",
+"Both are about the same distance from here. Anticlockwise by Heathrow is usual at night. In the day the driver compares the two and may choose the Dartford side."
+],
+[
+"Does Thameslink run from Barnet?",
+"From New Barnet, Great Northern trains go to Finsbury Park, where you can change for Gatwick. From Mill Hill or Hendon, Thameslink trains run through central London. Allow about an hour and a half."
+],
+[
+"How early for a 7am flight?",
+"About 3.15am. The roads are clear, but overnight works on the M25 are common, so we keep a margin."
+]
+]
+},
+"heathrow-to-liverpool-transfer": {
+"I": "Heathrow to Liverpool is about 200 miles, close to the longest transfer most people ever book. Families coming home with a lot of luggage, cruise passengers and football supporters make up most of it. The alternative is a flight to Manchester or a train across London, and both mean handling every case again.",
+"R": "The car goes by the M25 to the M40, up to the M42 by Solihull, then the M6 past Birmingham, Stafford, Stoke and Knutsford to the M62 or M56. The M6 Toll avoids Birmingham and is used when it saves time. The section between Junction 16 and Junction 19 of the M6 is regularly slow. A stop of 15 to 20 minutes, at Warwick, Keele or Stafford services, is normal and should be counted in the plan.",
+"P": [
+[
+"City centre and Lime Street",
+"reached by the M62 and Edge Lane, which is slow from 4pm"
+],
+[
+"Albert Dock and the waterfront hotels",
+"use The Strand, with set-down at the hotel doors"
+],
+[
+"Liverpool Cruise Terminal",
+"at Princes Parade, a few minutes from the Liver Building"
+],
+[
+"Wirral and Birkenhead",
+"approached by the M56 and M53, so there is no tunnel to cross"
+]
+],
+"Q": [
+[
+"Is the M6 Toll extra?",
+"No. If the driver uses it, it is included in your fixed fare."
+],
+[
+"How does it compare with the train?",
+"Trains from Euston to Liverpool take a little over two hours. You first have to get from Heathrow to Euston, which is about an hour with bags. The car takes a similar time overall without the changes."
+],
+[
+"What if we land late at night?",
+"That is often the best time to travel. The roads are quiet after 9pm, though there may be overnight roadworks. The driver takes proper rest breaks on any trip of this length."
+]
+]
+},
+"kingston-to-gatwick-taxi": {
+"I": "Kingston is an easy starting point for Gatwick by south-west London standards. The A3 passes its southern edge, and from there it is fast road nearly all the way. The town's own one-way system is the only part that takes patience.",
+"R": "From the centre the driver gets to the A3 at Tolworth or Hook, goes south to the M25 at Junction 10, then anticlockwise to Junction 7. The other way is the A243 by Chessington to Leatherhead and Junction 9, which is shorter and good outside school run times. A third way, down the A240 and A217 over Banstead to Reigate, avoids the M25 completely. Hook and the Ace of Spades junction back up in the evening.",
+"P": [
+[
+"Kingston town centre",
+"the pedestrian area is large, so use Wood Street or the station side"
+],
+[
+"Surbiton",
+"close to the A3, and has fast trains if you need to meet someone"
+],
+[
+"New Malden",
+"straight onto the A3 at the Malden roundabout"
+],
+[
+"Kingston Hill and Coombe",
+"private roads with gates in places, so give the entrance to use"
+]
+],
+"Q": [
+[
+"Does Chessington World of Adventures affect the route?",
+"On school holiday mornings, yes. The A243 fills from about 9.30am, and the driver will use the A3 and Junction 10 instead."
+],
+[
+"What about the train?",
+"One change at Clapham Junction from Kingston or Surbiton. It takes about an hour, and it is good value for one person in the day."
+],
+[
+"How early for a 6am flight?",
+"About 3.15am. The roads are empty and the drive is around 40 minutes."
+]
+]
+},
+"east-london-to-gatwick-taxi": {
+"I": "East London is on the right side of the city for the eastern half of the M25, so the car seldom goes near central London. The river is the obstacle. Every route south has to use a tunnel or the Dartford Crossing.",
+"R": "From Stratford, Bow and Poplar the car takes the Blackwall or Silvertown Tunnel, then the A2 to the M25 at Junction 2, and runs clockwise to Junction 7. From Ilford, Barking and Romford the A13 or A12 to the M25 and the Dartford Crossing is better. The southbound tunnel is slow in the afternoon and evening, and the northbound one in the morning. That means morning trips to Gatwick go against the main flow, which is a real help.",
+"P": [
+[
+"Stratford",
+"Westfield and the station have controlled roads, so meet on the Great Eastern Road side or at a hotel"
+],
+[
+"Canary Wharf and Docklands",
+"estate checkpoints, so give the building name and tower"
+],
+[
+"Walthamstow and Leyton",
+"many filtered streets, so the driver needs the full postcode"
+],
+[
+"Barking and Ilford",
+"use the A406 to the A13"
+]
+],
+"Q": [
+[
+"Are tunnel and crossing charges included?",
+"Yes. Blackwall, Silvertown and Dartford charges are all inside the fixed fare."
+],
+[
+"Is there a good train?",
+"Yes. The Elizabeth line from Stratford, Whitechapel or Canary Wharf meets Thameslink at Farringdon, with one change to Gatwick. It takes about an hour and a quarter."
+],
+[
+"What if there is an event at the London Stadium?",
+"West Ham matches and concerts close roads around the Olympic Park. Book the pickup before the crowd arrives, or meet at Leyton or Bow."
+]
+]
+},
+"uber-vs-taxi-gatwick-cost": {
+"I": "People ask which is cheaper for Gatwick, Uber or a pre-booked taxi. The honest answer is that it changes with the hour. An app price moves with demand. A pre-booked price is agreed once. This page sets out what goes into each, so you can compare like with like.",
+"R": "Check four things before you decide. First, does the quote include the Gatwick drop-off charge, or is it added afterwards? Second, is the price for now or for the time you will travel? Third, what happens if your flight is late: does waiting cost extra? Fourth, will the car hold your cases? The cheapest app class is a normal saloon, and two adults with four large cases will not fit.",
+"P": [
+[
+"When the app is likely to be cheaper",
+"one or two people, light bags, middle of the day, starting near central or south London"
+],
+[
+"When a fixed fare is likely to be cheaper",
+"early mornings, Friday evenings, bank holidays, rain, and any time demand is high"
+],
+[
+"Landing at Gatwick",
+"app cars are met at a set pickup area outside, while a pre-booked driver waits in arrivals with your name"
+],
+[
+"Groups of five or more",
+"compare one MPV with two ordinary cars, since that is the real choice"
+]
+],
+"Q": [
+[
+"Can I book an Uber in advance for Gatwick?",
+"Yes, the app lets you reserve ahead. Read the terms for waiting time and cancellation, because they differ from an ordinary request."
+],
+[
+"What do I pay with Woodford if traffic is bad?",
+"The price you were quoted. Traffic, route changes and the airport charge do not alter it. The first 60 minutes of waiting after landing are included too."
+],
+[
+"How do I compare fairly?",
+"Get an app price for the same day of the week and time, add any airport charge, then compare it with our fixed quote for the same address and vehicle size. If the app is cheaper and suits you, use it."
+],
+[
+"What about the train?",
+"For one person travelling light from near Victoria, London Bridge or Farringdon, the train usually costs less than either car. We would rather you knew that before you book."
+]
+]
+}
+}
