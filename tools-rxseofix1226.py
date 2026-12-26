@@ -53,19 +53,19 @@ def trim_desc(d, lim=158):
     cut = cut[:cut.rfind(' ')].rstrip(' ,;:-\u2014\u2013')
     return cut + '\u2026'
 SUFFIX_DROP = [r'\s*\|\s*Rushxo\s*$', r'\s*\|\s*Fixed[- ]Fare[^|]*$', r'\s*\|\s*Pre-?Book[^|]*$', r'\s*\|\s*24/7[^|]*$', r'\s*\|\s*Rushxo[^|]*$']
+LOWVAL = re.compile(r'^(rushxo.*|book online|executive cars?|pre-?book.*|24/7.*|fixed[- ]fare private transfer|private transfer|uk|london)$', re.I)
 def short_title(t, lim=65):
-    t = re.sub(r'\s+', ' ', t).strip()
+    t = re.sub(r'\s+', ' ', t).strip().rstrip(' |')
     for rx in [r' Taxi and Private Transfer', r' Taxi & Private Transfer']:
         if len(t) > lim: t = re.sub(rx, ' Taxi', t)
-    for rx in SUFFIX_DROP:
-        if len(t) > lim and t.count('|') >= 1:
-            t2 = re.sub(rx, '', t, flags=re.I)
-            if len(t2) >= 25: t = t2
-    while len(t) > lim and '|' in t:
-        t2 = t[:t.rfind('|')].rstrip(' |-\u2013\u2014')
-        if len(t2) < 25: break
-        t = t2
-    return t
+    segs = [x.strip() for x in t.split('|')]
+    while len(' | '.join(segs)) > lim and len(segs) > 1:
+        lv = [i for i in range(len(segs) - 1, 0, -1) if LOWVAL.match(segs[i])]
+        if lv: segs.pop(lv[0]); continue
+        np_ = [i for i in range(len(segs) - 1, 0, -1) if '\u00a3' not in segs[i]]
+        if np_: segs.pop(np_[0]); continue
+        break
+    return ' | '.join(segs)
 stats = collections.Counter(); samples = collections.defaultdict(list)
 def note(k, p, before='', after=''):
     stats[k] += 1
@@ -113,7 +113,11 @@ for p, r in sorted(P.items()):
         t0 = html.unescape(re.sub(r'\s+', ' ', mt[1]).strip()); t = t0
         if on('duptitle') and p in dupset and '-to-' in p:
             orig = pretty(os.path.basename(p)[:-5].split('-to-')[0])
-            if orig.lower() not in t.lower(): t = '%s to %s' % (orig, re.sub(r'^.*?\bto\b\s*', '', t, count=1)) if ' to ' in t.lower() else '%s: %s' % (orig, t)
+            dest = pretty(os.path.basename(p)[:-5].split('-to-', 1)[1])
+            if orig.lower() not in t.lower():
+                tail = [x.strip() for x in t.split('|')[1:] if not re.match(r'(?i)rushxo', x.strip())]
+                kind = 'Chauffeur Service' if 'chauffeur' in t.lower() else 'Taxi'
+                t = ' | '.join(['%s to %s %s' % (orig, dest, kind)] + tail)
         if on('title') and len(t) > 65: t = short_title(t)
         if t != t0:
             s = s[:mt.start(1)] + html.escape(t, quote=False) + s[mt.end(1):]
