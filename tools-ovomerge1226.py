@@ -21,7 +21,8 @@ def arena_text(h):
     t = re.sub(r'<[^>]+>', '\n', t)
     t = html.unescape(re.sub(r'[ \t]+', ' ', t))
     sents = re.split(r'(?<=[.!?])\s+|\n+', t)
-    keep = [s.strip() for s in sents if re.search(r'OVO Arena', s) and 25 < len(s.strip()) < 260 and not re.search(r'\|', s)]
+    keep = [s.strip() for s in sents if re.search(r'OVO Arena', s) and re.search(r'\b(shows?|doors|concerts?|gigs?|encore|curtain)\b', s, re.I)
+            and 25 < len(s.strip()) < 260 and not re.search(r'[|£›?]|Price|Charges', s)]
     out = []
     for s in keep:
         if s not in out and not s.lower().startswith(('ovo arena wembley taxi', 'taxi to ovo')):
