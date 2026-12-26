@@ -55,7 +55,7 @@ def swap_head(head, title, desc, canon, jsonlds, crumb_html):
     def drop(m):
         s = m.group(0)
         return '' if ('FAQPage' in s or 'BreadcrumbList' in s or 'TaxiService' in s and 'Poplar' in s or 'Poplar' in s) else s
-    h = re.sub(r'<script type="application/ld\+json">.*?</script>', drop, h, flags=re.S)
+    h = re.sub(r'<script[^>]*ld\+json[^>]*>.*?</script>', drop, h, flags=re.S)
     h = h.replace('</head>', ''.join('<script type="application/ld+json">%s</script>' % j for j in jsonlds) + '</head>', 1)
     h = re.sub(r'<nav class="crumbs"[^>]*>.*?</nav>', crumb_html, h, count=1, flags=re.S)
     return h
@@ -190,7 +190,7 @@ def main():
         canon = d['canon'] or (BASE + '/' + slug + '.html')
         head = swap_head(head0, d['title'], d['desc'], canon, lds, crumb)
         page = head + mainh + after
-        if 'Poplar' in mainh or 'Poplar' in head.split('<body', 1)[-1]:
+        if 'Poplar' in mainh or 'Poplar' in head:
             bad += 1; print('POPLAR LEAK', slug); continue
         if APPLY:
             os.makedirs(BAK, exist_ok=True)
