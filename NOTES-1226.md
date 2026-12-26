@@ -37,3 +37,9 @@
   /travel-guides-advice.html (78), /venues-hotels-transfers.html (42).
 - Hubs cross-link each other; "Browse the full directory" block injected into site-index.html and routes.html (backups in /root/px/rxhubs1226/).
 - Added to restored-pages.map + all legacy map layers cleaned (apache, consol dbm, nginx container). sitemap-1226.xml now 582 URLs; resubmitted in GSC; CF purged.
+
+## Box contrast + WhatsApp pass (tools-boxfix1226.py)
+- All boast boxes: explicit white text + shadow (!important) on photo-backed headings/copy so site h2/h3 colour rules can't darken them (the rushxo slider bug), flip-card backs and ticket bodies kept dark-on-light.
+- Green "WhatsApp us" button added beside each box's main CTA, matching the design's button shape, using each page's own /whatsapp.html link (200 on all sites; Luton pair 308->wa.me, fine). ATH's 63 ax-facts boxes got a Book + WhatsApp CTA row.
+- Applied: rushxo, HLT, LT247, LTT, Gatwick, WFC, ATH, Banbury, Doncaster(file only). GLT skipped - its box was replaced by the parallel "GLT hero redesign". CF purged: rushxo, ATH.
+- FLAG: taxidoncaster.co.uk DNS -> 104.239.142.93 (external PHP host, not this VPS); the taxidoncaster-web container and all its page work are NOT live. Needs a DNS/hosting decision.
