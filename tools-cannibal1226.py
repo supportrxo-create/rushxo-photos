@@ -7,11 +7,11 @@ import os, re, sys, json, collections, html as H
 SITES = {'glt': '/docker/getlondontransfer/html', 'hlt': '/docker/heathrowlicensedtaxis/html', 'lt247': '/docker/lutontaxi247/html',
  'ltt': '/docker/lutontaxitransfers/html', 'gat': '/docker/gatwick-airporttaxis/site', 'wfc': '/var/www/woodfordchauffeurcars.co.uk',
  'ban': '/docker/banburytaxis/site'}
-STOP = r'\b(taxis?|cabs?|minicabs?|transfers?|airport|private|hire|fixed|fare|fares|price|prices|cheap|best|book|online|services?|chauffeur|cars?|and|the|uk|london|international)\b'
+STOP = r'\b(taxis?|cabs?|minicabs?|transfers?|private|hire|fixed|fare|fares|price|prices|cheap|best|book|online|services?|chauffeur|cars?|and|the|uk|london|international)\b'
 def norm(s):
     s = H.unescape(re.sub(r'<[^>]+>', ' ', s)).lower().replace('&', ' ')
     s = re.sub(r'[|\u2013\u2014:(].*$', '', s)
-    s = re.sub(r"['’]", '', s); s = re.sub(STOP, ' ', s); s = re.sub(r'[^a-z0-9 ]+', ' ', s)
+    s = re.sub(r"['’]", '', s); s = re.sub(r'\b(heathrow|gatwick|stansted|luton|london city|southend)\s+airport\b', r'\1', s); s = re.sub(STOP, ' ', s); s = re.sub(r'[^a-z0-9 ]+', ' ', s)
     return re.sub(r'\s+', ' ', s).strip()
 def route(h1, slug):
     for src in (h1, slug.replace('-', ' ')):
