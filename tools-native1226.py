@@ -98,6 +98,9 @@ def parse(page):
     d['canon'] = rx(r'<link rel="canonical" href="([^"]*)"', page)
     return d
 
+def vname(n):
+    return {'mpv': 'MPV', 'v class': 'V Class', 's class': 'S Class'}.get(n.lower(), n)
+
 def img_for(dslug, oslug):
     for s in (dslug, oslug):
         for ext in ('webp', 'jpg'):
@@ -139,14 +142,14 @@ def build(d, slug):
         alt[0] = not alt[0]
         secs.append('<section%s><div class="wrap">%s</div></section>' % (cls, inner))
     if d['rows']:
-        rows = ''.join('<tr><td>%s</td><td>%s</td><td><b>\u00a3%d</b></td></tr>' % (e(n), CAP.get(n.lower(), 'ask us'), v) for n, v in d['rows'])
+        rows = ''.join('<tr><td>%s</td><td>%s</td><td><b>\u00a3%d</b></td></tr>' % (e(vname(n)), CAP.get(n.lower(), '<a href="/fleet.html">see our fleet</a>'), v) for n, v in d['rows'])
         sec('<h2>%s to %s pricing</h2><div class="tablewrap"><table><thead><tr><th>Vehicle</th><th>Capacity</th><th>%s \u2192 %s</th></tr></thead><tbody>%s</tbody></table></div>'
             '<p class="note">Per car, not per person. The fare is fixed when you book: no meter, no surge.</p>' % (e(o), e(dd), e(o), e(dd), rows))
-    route = ''.join('<p>%s</p>' % e(x) for x in (d['guide'], d['journey']) if x)
+    # journey para = origin blurb + destination blurb, already shown under pickup/arrival
+    route = ''.join('<p>%s</p>' % e(x) for x in ((d['guide'],) if (d['pick'] or d['arr']) else (d['guide'], d['journey'])) if x)
     if route: sec('<h2>The route from %s to %s</h2>%s' % (e(o), e(dd), route))
     if d['pick']: sec('<h2>Where we collect you in %s</h2><p>%s</p>%s' % (e(o), d['pick'], ('<p><strong>Pickup tip:</strong> %s</p>' % e(d['pick_tip'])) if d['pick_tip'] else ''))
     if d['arr']: sec('<h2>Arriving at %s</h2><p>%s</p>%s' % (e(dd), d['arr'], ('<p><strong>Driver tip:</strong> %s</p>' % e(d['arr_tip'])) if d['arr_tip'] else ''))
-    if d['veh']: sec('<h2>Choose your vehicle</h2>' + ''.join('<p><strong>%s</strong> \u2014 %s</p>' % (e(a), e(b)) for a, b in d['veh']))
     if d['incl']: sec('<h2>What the fare includes</h2><ul class="ticks">%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in d['incl']))
     if d['why']: sec('<h2>Why pre-book</h2><ul class="ticks">%s</ul>' % ''.join('<li><strong>%s</strong> %s</li>' % (e(a), e(b)) for a, b in d['why']))
     if d['faq']: sec('<h2>%s to %s: common questions</h2>%s' % (e(o), e(dd), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in d['faq'])))
