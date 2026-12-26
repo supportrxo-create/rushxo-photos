@@ -25,6 +25,10 @@ CFG = {
              origin='Gatwick Airport', okey='gatwick', o=(51.1537, -0.1821), data='gat_dest', hub='gatwick-destinations', brand='Airport Taxi Hire',
              book='/booking/', smap='site-map/index.html', prefix='gatwick-to-', suffix='-taxi', prices=None,
              meet='Your driver meets you in the arrivals hall of the North or South Terminal with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
+          'banb': dict(root='/docker/banburytaxis/site', site='https://banburytaxis.com', tpl='banbury-to-bath-taxi', tname='Bath',
+             origin='Banbury', okey='banbury', o=(52.0629, -1.3398), data='banb_dest', hub='banbury-destinations', brand='Banbury Taxis',
+             book='/book/', smap='site-map/index.html', prefix='banbury-to-', suffix='-taxi', prices=None, minmi=15,
+             meet='Your driver collects you from your home, hotel or Banbury station at the agreed time. For return trips from an airport, add your flight number: we track it and you get 60 minutes of free waiting after landing.'),
 }[K]
 def PRICES(mi, central):
     if CFG['prices'] != 'hlt': return None
@@ -115,7 +119,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
       f'<p style="display:flex;gap:12px;flex-wrap:wrap;margin:1rem 0 1.5rem"><a href="{CFG["book"]}" style="display:inline-block;padding:.75rem 1.4rem;border-radius:999px;background:#c9a95c;color:#0f1a2e;font-weight:800;text-decoration:none">Get your fixed price</a> {wa}</p>'
       f'<h2>The journey to {E(name)}</h2><p>It is about {mi} miles from {E(O)} to {E(name)}, normally {hm(m)} in light traffic, usually via the {E(roads)}. {E(note)}</p>'
       + (f'<h2>Drop-off points at {E(name)}</h2><ul>{dl}</ul>' if drops else '') + f'<p>{KIND[kind]}</p>'
-      f'<h2>Meet and greet at {E(O)}</h2><p>{E(CFG["meet"])}</p>'
+      (f'<h2>Meet and greet at {E(O)}</h2>' if 'Airport' in O else '<h2>Your pickup</h2>') + f'<p>{E(CFG["meet"])}</p>'
       + (f'<h2>{E(O)} to {E(name)} taxi prices</h2><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left">Vehicle</th><th>Passengers</th><th>Large cases</th><th style="text-align:right">Fare</th></tr></thead><tbody>' + ''.join(f'<tr><td>{E(v)}</td><td style="text-align:center">{a}</td><td style="text-align:center">{b}</td><td style="text-align:right"><b>from &pound;{c}</b></td></tr>' for v, a, b, c in PR) + '</tbody></table><p style="font-size:.9rem;opacity:.8">One-way fares for a weekday daytime pickup; your exact fixed price is shown before you pay.</p>' if PR else '') +
       f'<h2>Your fixed price</h2><p>You see one fixed price for the whole car before you pay, with no meter and no surge pricing. It includes airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Free cancellation up to 24 hours before pickup.</p>'
       f'<h2>Going the other way</h2><p>We also drive from {E(name)} to {E(O)}: enter the journey the other way round on the <a href="{CFG["book"]}">booking page</a>.</p>'
@@ -128,6 +132,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
 new, skipped = [], []
 for row in D:
     if not row[5]: continue
+    if miles(row[2], row[3], row[8]) < CFG.get('minmi', 0): skipped.append((row[0], 'under min miles')); continue
     t = taken(row[0])
     if t: skipped.append((row[0], t)); continue
     new.append((row,) + build(*row))
