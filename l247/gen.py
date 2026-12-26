@@ -31,7 +31,7 @@ def hm(m):
     if not h: return f'{r} minutes'
     return f'{h} hour{"s" if h > 1 else ""}' + (f' {r} minutes' if r else '')
 def fares(mi, central):
-    s = max(73, round(47 + 1.83 * mi + (40 if central else 0)))
+    s = max(73, round(47 + 1.83 * mi + (55 if central else 0)))
     e = s + max(22, round(0.125 * s))
     return {'Saloon': s, 'Estate': e, 'Executive': round(s * 1.32 + 41), 'MPV': e, 'V-Class': round(s * 1.22 + 99),
             '9-Seater': round(s * 1.03 + 54), '16-Seater': round(s * 1.57 + 72)}
