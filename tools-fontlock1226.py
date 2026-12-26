@@ -30,6 +30,7 @@ for k, root in ROOTS.items():
     named = [(f, n) for f, n in cnt.most_common() if f not in GENERIC]
     if named: fam = full[named[0][0]]
     else: fam = "system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif"
+    if k == 'wfc': fam = 'var(--b),system-ui,sans-serif'
     fam = re.sub(r'\s+', ' ', fam).strip().rstrip(',')
     css = ('<style id="fontlock1226">'
            'html,body,h1,h2,h3,h4,h5,h6,p,li,a,span,button,input,select,textarea,label,td,th,'
