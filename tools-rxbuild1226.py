@@ -110,10 +110,12 @@ def phase_fares():
     geo = jload(GEO); fares = jload(FARES)
     routes = [c for c in map(classify, URLS) if c and c[0] == 'route']
     for i, (_, a, b, slug) in enumerate(routes):
-        if slug in fares: continue
+        if slug in fares and (fares[slug].get('q') or not (geo.get(a) or {}).get('pc')): continue
+        ent0 = fares.get(slug) or {}
         ga, gb = geo.get(a) or {}, geo.get(b) or {}
-        ent = {}
-        if ga.get('lat') and gb.get('lat'):
+        ent = dict(ent0) if 'ent0' in dir() else {}
+        ent = dict(fares.get(slug) or {})
+        if not ent.get('mi') and ga.get('lat') and gb.get('lat'):
             try: mi, mins = osrm(ga, gb); ent['mi'] = round(mi, 1); ent['min'] = int(mins)
             except Exception as e: print('osrm fail', slug, e)
         if ga.get('pc'):
@@ -121,7 +123,7 @@ def phase_fares():
             dq = dest or (gb.get('pc') or pretty(b))
             try:
                 r = json.loads(fetch('https://rushxo.co.uk/quote/quote.php', data=json.dumps({'postcode': ga['pc'], 'destination': dq}).encode(), hdr={'Content-Type': 'application/json'}))
-                if r.get('quotes') or r.get('vehicles') or r.get('prices'):
+                if r.get('fares'):
                     ent['q'] = r
             except Exception as e: print('quote fail', slug, str(e)[:60])
         fares[slug] = ent
@@ -174,12 +176,9 @@ def rel_links(slug, a, b, live):
 
 def fare_rows(q):
     rows = []
-    for v in (q.get('quotes') or q.get('vehicles') or q.get('prices') or []):
-        if isinstance(v, dict):
-            n = v.get('vehicle') or v.get('name') or ''
-            pr = v.get('price') or v.get('fare') or v.get('total')
-            cap = v.get('capacity') or ''
-            if n and pr: rows.append((n, cap, pr))
+    for v in (q.get('fares') or []):
+        if isinstance(v, dict) and v.get('vehicle') and v.get('fare'):
+            rows.append((v['vehicle'], v.get('capacity',''), int(round(float(v['fare'])))))
     return rows
 
 def build_route(slug, a, b, geo, fares, live):
