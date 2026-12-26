@@ -47,8 +47,19 @@ for k in only:
             m = re.search(r'<h1[^>]*>(.*?)</h1>', h, re.S)
             name = txt(m.group(1)) if m else slug.replace('-', ' ').title()
             name = re.sub(r'\s*[|\u2014–-]\s*(From|Fixed|£).*$', '', name)[:80]
+            cat = None
+            if k == 'gat':
+                town = slug.split('-to-')[0]
+                if os.path.exists(f'{root}/taxis-from-{town}/index.html'): cat = (f'/taxis-from-{town}/', f'Taxis from {town.replace("-", " ").title()}')
+                elif 'gatwick' in slug and os.path.exists(f'{root}/gatwick-area-taxis/index.html'): cat = ('/gatwick-area-taxis/', 'Gatwick area taxis')
+                else: cat = ('/site-map/', 'All routes')
+            elif k == 'lt247':
+                cat = ('/airport-taxis/', 'Airport taxis') if re.search(r'airport|luton', slug) else ('/long-distance-taxis/', 'Long-distance taxis')
             air = next((a for a in AIR if re.search(rf'(^|-){a}(-|$)', slug) and a in hb), None)
-            cat = (hb[air], hubname(air)) if air else (hb['_routes'], 'All routes') if '_routes' in hb else None
+            if cat: pass
+            elif air: cat = (hb[air], hubname(air))
+            else: cat = (hb['_routes'], 'All routes') if '_routes' in hb else None
+            if False: cat = (hb[air], hubname(air)) if air else (hb['_routes'], 'All routes') if '_routes' in hb else None
             if not cat: stats['nocat'] += 1
             crumbs = [('Home', '/')] + ([cat] if cat and cat[0] != url else []) + [(name, url)]
             h2 = h
