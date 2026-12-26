@@ -29,3 +29,11 @@
 - NEW LAYER FOUND: nginx container rushxo-uk-web (/docker/rushxo-uk/nginx/rxuk/red.map + gone.map) carries its own redirect/gone rules in front of some paths; cleaned 13 entries, nginx -s reload. Remember this layer for future un-redirects.
 - sitemap-1226.xml now 576 URLs; resubmitted in GSC. CF purged again.
 - Verified: all 140 serve 200 publicly; total 588 of the 620 GSC URLs now resolve to real pages or exact-twin 301s. Remaining: legacy /amp/*, old sitemap xml names, /live/d/, /go/wa.txt, /blog/ dir, 2 junk slugs.
+
+## Hub pass
+- tools-rxhubs1226.py: 6 directory hubs so every page is reachable by internal links as well as the sitemap:
+  /all-routes.html (master - also fixes the breadcrumb target on all new route pages, was a 410 ghost),
+  /routes-a-to-l.html (209), /routes-m-to-z.html (144), /local-taxi-areas.html (103),
+  /travel-guides-advice.html (78), /venues-hotels-transfers.html (42).
+- Hubs cross-link each other; "Browse the full directory" block injected into site-index.html and routes.html (backups in /root/px/rxhubs1226/).
+- Added to restored-pages.map + all legacy map layers cleaned (apache, consol dbm, nginx container). sitemap-1226.xml now 582 URLs; resubmitted in GSC; CF purged.
