@@ -241,10 +241,33 @@ def build_page(path, title, desc, main_html, ld):
     assert h.count('<title>') == 1 and h.count('rel="canonical"') == 1 and HOST + path in h
     return h
 
-CSS = """<style id="cityhub1226">.ch-wrap{max-width:1120px;margin:0 auto;padding:0 18px}.ch-hero{padding:38px 0 22px}.ch-hero h1{margin:.2em 0 .4em}.ch-kick{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:800;opacity:.75}.ch-lead{font-size:1.08rem;line-height:1.65;max-width:820px}.ch-cta{display:inline-block;margin:10px 10px 0 0;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;background:#c9a24a;color:#111}.ch-cta.alt{background:transparent;border:2px solid currentColor;color:inherit}.ch-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0}.ch-fact{border:1px solid rgba(127,127,127,.25);border-radius:12px;padding:16px 18px}.ch-fact h3{margin:0 0 6px;font-size:1rem}.ch-fact p{margin:0;line-height:1.55}.ch-sec{padding:18px 0;border-top:1px solid rgba(127,127,127,.18)}.ch-sec h2{margin:.3em 0 .5em}.ch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 18px;list-style:none;padding:0;margin:0}.ch-grid li a{display:block;padding:7px 0;text-decoration:none;border-bottom:1px dashed rgba(127,127,127,.3)}.ch-grid li a:hover{text-decoration:underline}.ch-own{font-weight:700}.ch-pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.ch-pills li{border:1px solid rgba(127,127,127,.35);border-radius:999px;padding:5px 12px}.ch-faq details{border:1px solid rgba(127,127,127,.25);border-radius:10px;padding:12px 16px;margin:8px 0}.ch-faq summary{font-weight:700;cursor:pointer}.ch-county h2{margin-top:1.4em}.ch-crumb{font-size:.9rem;opacity:.8}.ch-crumb a{text-decoration:none}</style>"""
+CSS = """<style id="cityhub1226">.ch-wrap{max-width:1120px;margin:0 auto;padding:0 18px}.ch-hero{padding:38px 0 22px}.ch-hero h1{margin:.2em 0 .4em}.ch-kick{letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;font-weight:800;opacity:.75}.ch-lead{font-size:1.08rem;line-height:1.65;max-width:820px}.ch-cta{display:inline-block;margin:10px 10px 0 0;padding:12px 20px;border-radius:10px;font-weight:700;text-decoration:none;background:#c9a24a;color:#111}.ch-cta.alt{background:transparent;border:2px solid currentColor;color:inherit}.ch-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:22px 0}.ch-fact{border:1px solid rgba(127,127,127,.25);border-radius:12px;padding:16px 18px}.ch-fact h3{margin:0 0 6px;font-size:1rem}.ch-fact p{margin:0;line-height:1.55}.ch-sec{padding:18px 0;border-top:1px solid rgba(127,127,127,.18)}.ch-sec h2{margin:.3em 0 .5em}.ch-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px 18px;list-style:none;padding:0;margin:0}.ch-grid li a{display:block;padding:7px 0;text-decoration:none;border-bottom:1px dashed rgba(127,127,127,.3)}.ch-grid li a:hover{text-decoration:underline}.ch-own{font-weight:700}.ch-pills{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0}.ch-pills li{border:1px solid rgba(127,127,127,.35);border-radius:999px;padding:5px 12px}.ch-faq details{border:1px solid rgba(127,127,127,.25);border-radius:10px;padding:12px 16px;margin:8px 0}.ch-faq summary{font-weight:700;cursor:pointer}.ch-county h2{margin-top:1.4em}.ch-crumb{font-size:.9rem;opacity:.8}.ch-crumb a{text-decoration:none}.ch-fare{float:right;font-size:.85rem;font-weight:700;color:#8a6d1f;white-space:nowrap}</style>"""
+
+FARE = {}
+def fare_of(p):
+    """The route page's own advertised starting fare (title first, then body), or None."""
+    if p in FARE:
+        return FARE[p]
+    v = None
+    f = ROOT + (p + 'index.html' if p.endswith('/') else p)
+    try:
+        h = open(f, encoding='utf-8', errors='replace').read(200000)
+        t = re.search(r'<title>(.*?)</title>', h, re.S)
+        for src in ([t.group(1)] if t else []) + [re.sub(r'<[^>]+>', ' ', h)]:
+            m = re.search(r'(?i)(?:from|begin at|starts? at)\s*\u00a3\s?(\d{2,4})\b', src)
+            if m:
+                v = int(m.group(1)); break
+    except OSError:
+        pass
+    FARE[p] = v if v and 20 <= v <= 2500 else None
+    return FARE[p]
 
 def ul(paths, own=False):
-    return '<ul class="ch-grid">' + ''.join('<li><a%s href="%s">%s</a></li>' % (' class="ch-own"' if own else '', p, E(title_of(p))) for p in paths) + '</ul>'
+    def li(p):
+        f = fare_of(p) if own else None
+        badge = ' <span class="ch-fare">from \u00a3%d</span>' % f if f else ''
+        return '<li><a%s href="%s">%s%s</a></li>' % (' class="ch-own"' if own else '', p, E(title_of(p)), badge)
+    return '<ul class="ch-grid">' + ''.join(li(p) for p in paths) + '</ul>'
 
 LABEL = {'South Glamorgan': 'Wales', 'Region': 'Wider regions'}
 def lab(c):
@@ -379,6 +402,7 @@ for c in HUBS:
 stats.sort()
 print('hubs', len(HUBS), 'missing copy', missing)
 print('own-route links per hub: min %d median %d max %d' % (stats[0][0], stats[len(stats)//2][0], stats[-1][0]))
+print('fares found for %d of %d own route links' % (sum(1 for v in FARE.values() if v), len(FARE)))
 print('fewest:', ' '.join('%s:%d' % (c, n) for n, c in stats[:12]))
 print('most:', ' '.join('%s:%d' % (c, n) for n, c in stats[-6:]))
 clash = [p for p, _ in pages if exists(p)]
