@@ -19,6 +19,9 @@ EX = ROOT + '/poplar-to-heathrow-taxi.html'
 BASE = 'https://getlondontransfer.co.uk'
 BAK = '/root/px/native1226/glt'
 MARK = '<!--native1226-->'
+PROF = {}
+if os.path.exists('/root/px/place-profiles.json'):
+    PROF = json.load(open('/root/px/place-profiles.json', encoding='utf-8'))
 CAP = {'saloon': 'up to 4 passengers, 2 large cases', 'mpv': 'up to 6 passengers, 4 large cases',
        'v class': 'up to 7 passengers, 7 large cases'}
 
@@ -150,6 +153,20 @@ def build(d, slug):
     if route: sec('<h2>The route from %s to %s</h2>%s' % (e(o), e(dd), route))
     if d['pick']: sec('<h2>Where we collect you in %s</h2><p>%s</p>%s' % (e(o), d['pick'], ('<p><strong>Pickup tip:</strong> %s</p>' % e(d['pick_tip'])) if d['pick_tip'] else ''))
     if d['arr']: sec('<h2>Arriving at %s</h2><p>%s</p>%s' % (e(dd), d['arr'], ('<p><strong>Driver tip:</strong> %s</p>' % e(d['arr_tip'])) if d['arr_tip'] else ''))
+    po = PROF.get(oslug, {}); pd = PROF.get(dslug, {})
+    if po.get('overview'): sec('<h2>About %s</h2><p>%s</p>' % (e(o), e(po['overview'])))
+    if po.get('pickups'): sec('<h2>Pickup points in %s</h2><ul class="ticks">%s</ul>' % (e(o), ''.join('<li>%s</li>' % e(x) for x in po['pickups'])))
+    if pd.get('overview'): sec('<h2>About %s</h2><p>%s</p>' % (e(dd), e(pd['overview'])))
+    if pd.get('dropoffs'): sec('<h2>Drop-off points at %s</h2><ul class="ticks">%s</ul>' % (e(dd), ''.join('<li>%s</li>' % e(x) for x in pd['dropoffs'])))
+    if pd.get('landmarks'): sec('<h2>Popular places in %s</h2><ul class="ticks">%s</ul>' % (e(dd), ''.join('<li>%s</li>' % e(x) for x in pd['landmarks'])))
+    tm = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['timing'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('timing'))
+    if tm: sec('<h2>Best times to travel</h2>' + tm)
+    ac = ''.join('<p><strong>%s:</strong> %s</p>' % (e(n), e(p_['access'])) for n, p_ in ((o, po), (dd, pd)) if p_.get('access'))
+    if ac: sec('<h2>Accessibility and stopping rules</h2>' + ac)
+    if po.get('luggage'): sec('<h2>Luggage and vehicle advice</h2><p>%s</p>' % e(po['luggage']))
+    for p_ in (po, pd):
+        for qa in p_.get('faqs', []):
+            if len(qa) == 2 and qa[0] not in [q for q, _ in d['faq']]: d['faq'].append((qa[0], qa[1]))
     if d['incl']: sec('<h2>What the fare includes</h2><ul class="ticks">%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in d['incl']))
     if d['why']: sec('<h2>Why pre-book</h2><ul class="ticks">%s</ul>' % ''.join('<li><strong>%s</strong> %s</li>' % (e(a), e(b)) for a, b in d['why']))
     if d['faq']: sec('<h2>%s to %s: common questions</h2>%s' % (e(o), e(dd), ''.join('<details><summary>%s</summary><p>%s</p></details>' % (e(q), e(a)) for q, a in d['faq'])))
