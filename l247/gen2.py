@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+# Generic route-page generator for brands without prices on route pages (Gatwick first).
+# usage: gen2.py SITEKEY [--apply] [--rebuild]
+import os, re, sys, math, json, html, tarfile, datetime, importlib
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+K = sys.argv[1]; APPLY = '--apply' in sys.argv; REBUILD = '--rebuild' in sys.argv
+CFG = {
+ 'gat': dict(root='/docker/gatwick-airporttaxis/site', site='https://gatwick-airporttaxis.com', tpl='gatwick-airport-to-horsham-taxi', tname='Horsham',
+             origin='Gatwick Airport', okey='gatwick', o=(51.1537, -0.1821), data='gat_dest', hub='gatwick-airport-destinations', brand='Gatwick Airport Taxis',
+             book='/booking/', smap='site-map/index.html',
+             meet='Your driver meets you in the arrivals hall of the North or South Terminal with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
+}[K]
+D = importlib.import_module(CFG['data']).D
+R = CFG['root']; O = CFG['origin']; E = html.escape
+T = open(f"{R}/{CFG['tpl']}/index.html", encoding='utf-8').read()
+WA = (re.search(r'https://wa\.me/(\d+)', T) or [None, ''])[1]
+existing = os.listdir(R)
+SUF = ('-terminal-5', '-airport', '-station', '-stadium', '-racecourse', '-ferry-port', '-cruise-port', '-port', '-international', '-eurotunnel', '-upon-thames')
+def core(s):
+    for x in SUF:
+        if s.endswith(x): return s[:-len(x)]
+    return s
+def taken(slug):
+    c = core(slug); ok = CFG['okey']
+    for e in existing:
+        n = e.replace('.html', '')
+        if REBUILD and n == f"{ok}-airport-to-{slug}-taxi":
+            try:
+                if CFG['hub'] in open(f'{R}/{e}/index.html', encoding='utf-8').read(): continue
+            except Exception: pass
+        if (n.startswith(ok) and re.search(r'-to-' + re.escape(c) + r'(-|$)', n)) or (n.startswith(c + '-') and ok in n and '-to-' + ok in n):
+            return e
+    return None
+def miles(lat, lon, central):
+    a = math.radians; o = CFG['o']
+    d = 2 * 3958.8 * math.asin(math.sqrt(math.sin(a(lat - o[0]) / 2) ** 2 + math.cos(a(o[0])) * math.cos(a(lat)) * math.sin(a(lon - o[1]) / 2) ** 2))
+    return max(3, round(d * (1.35 if central else 1.25)))
+def mins(mi, central):
+    v = (mi * 1.9 + 15) if central else ((mi * 1.15 + 15) if mi > 40 else (mi * 1.3 + 8))
+    return round(v / 5) * 5
+def hm(m):
+    h, r = divmod(m, 60)
+    return f'{r} minutes' if not h else f'{h} hour{"s" if h > 1 else ""}' + (f' {r} minutes' if r else '')
+KIND = {'airport': 'We drop you at the departures set-down for your terminal; any airport drop-off charge is included in your fixed price.',
+        'port': 'We take you to the check-in or terminal entrance for your sailing, and plan the journey around the check-in cut-off.',
+        'venue': 'For events we follow the organisers\u2019 traffic plan and agree a clear meeting point for your return trip.',
+        'station': 'We use the station\u2019s official set-down, a short walk from the ticket hall.',
+        'city': 'We take you door to door: give us the full address or hotel name when you book.',
+        'town': 'We take you door to door: give us the full address when you book.'}
+def build(slug, name, lat, lon, kind, roads, note, drops, central):
+    mi = miles(lat, lon, central); m = mins(mi, central)
+    url = f"/{CFG['okey']}-airport-to-{slug}-taxi/"
+    title = f'{O} to {name} Taxi | Fixed Fare, Meet & Greet | {CFG["brand"]}'
+    desc = f'Pre-booked fixed-fare taxi from {O} to {name}: about {mi} miles, {hm(m)}. Meet and greet in arrivals, flight tracking, 60 minutes free waiting, 24/7.'
+    h = T.replace(CFG['tpl'], f"{CFG['okey']}-airport-to-{slug}-taxi")
+    i = h.find('<main'); k = h.find('<footer')
+    head, tail = h[:i], h[k:]
+    head = re.sub(r'<title>.*?</title>', f'<title>{E(title)}</title>', head, 1, re.S)
+    head = re.sub(r'(<meta name="description" content=")[^"]*', lambda x: x.group(1) + E(desc), head, 1)
+    head = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda x: x.group(1) + E(desc), head, 1)
+    head = head.replace(CFG['tname'], name)
+    head = re.sub(r'<script type="application/ld\+json">\s*\{"@context": ?"https://schema.org", ?"@type": ?"FAQPage".*?</script>', '', head, flags=re.S)
+    faq = [
+     (f'How long does a taxi from {O} to {name} take?', f'It is about {mi} miles, usually {hm(m)} in normal traffic, mainly via the {roads}. Rush hours and event days can add time.'),
+     (f'How much is a taxi from {O} to {name}?', 'You get one fixed price for the whole car when you book, including airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Enter your journey on the booking page to see it before you pay.'),
+     (f'Where will I meet my driver at {O}?', CFG['meet']),
+     ('What if my flight is delayed or lands late at night?', 'We track your flight and move the pickup to match, at no extra charge. We run 24 hours a day.'),
+     ('Can I book from outside the UK?', 'Yes. Book and pay online from anywhere with an international card; you get an email confirmation with your fixed price before you fly.'),
+     (f'Can you take a family or group with lots of luggage to {name}?', 'Yes. Choose an MPV or a larger vehicle when you book; the booking page shows passenger and luggage space for each one.'),
+    ]
+    ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in faq]}
+    head = head.replace('</head>', '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + '</script></head>', 1)
+    wa = f'<a class="b2" href="https://wa.me/{WA}?text=' + E(f'Hi, I\'d like a fixed quote for {O} to {name}'.replace(' ', '%20')) + '" target="_blank" rel="noopener">WhatsApp quote</a>' if WA else ''
+    dl = ''.join(f'<li>{E(d)}</li>' for d in drops)
+    fq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in faq)
+    q = name.replace(' ', '+')
+    main = (f'<main id="top"><div class="wrap" style="max-width:960px;margin:0 auto;padding:1.5rem 1rem">'
+      f'<p class="sm"><a href="/">Home</a> › <a href="/{CFG["hub"]}/">{E(O)} destinations</a> › {E(O)} to {E(name)} Taxi</p>'
+      f'<h1>{E(O)} to {E(name)} Taxi</h1><p class="meta">~{mi} miles · around {hm(m)} door to door</p>'
+      f'<div class="chips"><span>Fixed fare — no surge</span><span>Meet &amp; greet</span><span>Flight tracking</span><span>60-min free airport waiting</span></div>'
+      f'<p><a class="cta" href="{CFG["book"]}">Get your fixed price</a> {wa}</p>'
+      f'<h2>The journey to {E(name)}</h2><p>It is about {mi} miles from {E(O)} to {E(name)}, normally {hm(m)} in light traffic, usually via the {E(roads)}. {E(note)}</p>'
+      + (f'<h2>Drop-off points at {E(name)}</h2><ul>{dl}</ul>' if drops else '') + f'<p>{KIND[kind]}</p>'
+      f'<h2>Meet and greet at {E(O)}</h2><p>{E(CFG["meet"])}</p>'
+      f'<h2>Your fixed price</h2><p>You see one fixed price for the whole car before you pay, with no meter and no surge pricing. It includes airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Free cancellation up to 24 hours before pickup.</p>'
+      f'<h2>Going the other way</h2><p>We also drive from {E(name)} to {E(O)}: enter the journey the other way round on the <a href="{CFG["book"]}">booking page</a>.</p>'
+      f'<h2>Frequently asked questions</h2>{fq}'
+      f'<p><a href="/{CFG["hub"]}/">All {E(O)} destinations</a> · <a href="/site-map/">Site map</a></p></div>'
+      f'<section style="max-width:980px;margin:1.8rem auto;padding:0 1.3rem" class="rmap1226"><h2>Route map: {E(O)} to {E(name)}</h2>'
+      f'<iframe title="Map of the route from {E(O)} to {E(name)}" src="https://maps.google.com/maps?saddr={E(O.replace(" ", "+"))}&amp;daddr={E(q)}%2C+UK&amp;output=embed" width="100%" height="340" style="border:0;border-radius:12px;display:block" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>'
+      f'<p style="font-size:.85rem;opacity:.75;margin:.5rem 0 0">Map for guidance; your driver follows live traffic on the day.</p></section></main>')
+    return url, head + main + tail, mi, m
+new, skipped = [], []
+for row in D:
+    if not row[5]: continue
+    t = taken(row[0])
+    if t: skipped.append((row[0], t)); continue
+    new.append((row,) + build(*row))
+print('NEW', len(new), 'SKIPPED', len(skipped), skipped)
+for row, url, page, mi, m in new: print(f'{mi:4} mi {hm(m):>20}  {url}')
+G = {'airport': 'Airports', 'port': 'Ports and ferries', 'city': 'Cities and London districts', 'town': 'Towns', 'venue': 'Venues and events', 'station': 'London stations'}
+items = {}
+for row, url, page, mi, m in new: items.setdefault(row[4], []).append(f'<li><a href="{url}">{E(O)} to {E(row[1])}</a> · {mi} miles, about {hm(m)}</li>')
+hubm = (f'<main id="top"><div class="wrap" style="max-width:960px;margin:0 auto;padding:1.5rem 1rem"><p class="sm"><a href="/">Home</a> › {E(O)} destinations</p>'
+  f'<h1>Taxis from {E(O)} to airports, cities, ports and venues</h1><p>Fixed-price, pre-booked transfers from {E(O)} with meet and greet in arrivals and flight tracking.</p>'
+  + ''.join(f'<h2>{G[k]}</h2><ul>{"".join(v)}</ul>' for k, v in items.items()) +
+  f'<p>Not listed? <a href="{CFG["book"]}">Get a fixed price for any address</a>.</p></div></main>')
+hub = T[:T.find('<main')] + hubm + T[T.find('<footer'):]
+hub = hub.replace(CFG['tpl'], CFG['hub'])
+hub = re.sub(r'<title>.*?</title>', f'<title>{E(O)} Taxi Destinations | Fixed Fares 24/7 | {E(CFG["brand"])}</title>', hub, 1, re.S)
+hub = re.sub(r'(<meta name="description" content=")[^"]*', lambda x: x.group(1) + E(f'Fixed-fare taxis from {O} to airports, cities, ports, stadiums and London stations. Meet and greet, flight tracking, 24/7.'), hub, 1)
+hub = re.sub(r'<script type="application/ld\+json">.*?</script>', '', hub, flags=re.S).replace(CFG['tname'], 'UK destinations')
+if APPLY:
+    os.makedirs(f'/root/px/new_{K}', exist_ok=True)
+    keep = [p for p in ['sitemap.xml', 'index.html', CFG['smap']] if os.path.exists(f'{R}/{p}')]
+    with tarfile.open(f'/root/px/new_{K}/pre.tgz', 'w:gz') as t:
+        for p in keep: t.add(f'{R}/{p}')
+    for row, url, page, mi, m in new:
+        os.makedirs(R + url, exist_ok=True); open(R + url + 'index.html', 'w', encoding='utf-8').write(page)
+    os.makedirs(f"{R}/{CFG['hub']}", exist_ok=True); open(f"{R}/{CFG['hub']}/index.html", 'w', encoding='utf-8').write(hub)
+    urls = [f"/{CFG['hub']}/"] + [x[1] for x in new]; today = datetime.date.today().isoformat()
+    sm = open(f'{R}/sitemap.xml', encoding='utf-8').read()
+    if '<sitemapindex' in sm:
+        open(f'{R}/sitemap-destinations.xml', 'w').write('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>{CFG["site"]}{u}</loc><lastmod>{today}</lastmod></url>' for u in urls) + '</urlset>')
+        if 'sitemap-destinations.xml' not in sm: sm = sm.replace('</sitemapindex>', f'<sitemap><loc>{CFG["site"]}/sitemap-destinations.xml</loc><lastmod>{today}</lastmod></sitemap></sitemapindex>')
+    else:
+        sm = sm.replace('</urlset>', ''.join(f'<url><loc>{CFG["site"]}{u}</loc><lastmod>{today}</lastmod></url>' for u in urls if CFG['site'] + u + '<' not in sm) + '</urlset>')
+    open(f'{R}/sitemap.xml', 'w', encoding='utf-8').write(sm)
+    link = f'<p style="max-width:1100px;margin:16px auto;padding:0 20px"><a href="/{CFG["hub"]}/">All {E(O)} destinations: airports, cities, ports and venues</a></p>'
+    for p in ['index.html', CFG['smap']]:
+        fp = f'{R}/{p}'
+        if not os.path.exists(fp): continue
+        x = open(fp, encoding='utf-8').read()
+        if f'/{CFG["hub"]}/' in x: continue
+        i = x.rfind('<footer'); x = x[:i] + link + x[i:] if i > 0 else x.replace('</body>', link + '</body>')
+        open(fp, 'w', encoding='utf-8').write(x)
+    print('APPLIED')
+else:
+    open(f'/root/px/{K}-sample.html', 'w').write(new[0][2] if new else ''); print('DRY')
