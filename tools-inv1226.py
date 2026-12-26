@@ -11,7 +11,7 @@ def slug(n):
     s = re.sub(r'[^a-z0-9]+', '-', H.unescape(n).lower().replace("'", '').replace('&', 'and')).strip('-')
     s = re.sub(r'-(taxi|taxis|transfer|transfers|cab|cabs)$', '', s)
     return ALIAS.get(s, s)
-need = collections.Counter(); out = {}
+need = collections.Counter(); needs = collections.defaultdict(collections.Counter); out = {}
 for site, root in SITES.items():
     c = collections.Counter(); ex = {}
     for dp, dn, fn in os.walk(root):
@@ -30,7 +30,7 @@ for site, root in SITES.items():
                 k = 'orig_route'
                 for n in (m.group(1), re.sub(r'\s*[\u2014|-].*$', '', m.group(2))):
                     s = slug(n)
-                    if s not in PROF: need[s] += 1
+                    if s not in PROF: need[s] += 1; needs[site][s] += 1
                 ex.setdefault(k, rel)
             elif m and gen: k = 'gen_route'
             else: k = 'other'
@@ -40,3 +40,9 @@ for site, root in SITES.items():
 print(json.dumps(out))
 open('/root/px/need-places.txt', 'w').write('\n'.join(s for s, _ in need.most_common()))
 print('need places', len(need), [s for s, _ in need.most_common(40)])
+
+for site in SITES:
+    open('/root/px/need-%s.txt' % site, 'w').write('\n'.join(needs[site]))
+small = sorted(set(k for st in ('hlt', 'lt247', 'ltt', 'gat') for k in needs[st]))
+open('/root/px/need-small.txt', 'w').write(' '.join(small))
+print('SMALL', len(small), ' '.join(small))
