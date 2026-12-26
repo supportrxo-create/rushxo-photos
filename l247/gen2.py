@@ -86,7 +86,7 @@ KIND = {'airport': 'We drop you at the departures set-down for your terminal; an
 def build(slug, name, lat, lon, kind, roads, note, drops, central):
     mi = miles(lat, lon, central); m = mins(mi, central)
     url = f"/{CFG['prefix']}{slug}{CFG['suffix']}/"
-    title = f'{O} to {name} Taxi | Fixed Fare, Meet & Greet | {CFG["brand"]}'
+    title = f'{O} to {name} Taxi | Fixed Fare' + (', Meet & Greet' if 'Airport' in O else ', Door to Door') + f' | {CFG["brand"]}'
     desc = f'Pre-booked fixed-fare taxi from {O} to {name}: about {mi} miles, {hm(m)}. Meet and greet in arrivals, flight tracking, 60 minutes free waiting, 24/7.'
     h = T.replace(CFG['tpl'], f"{CFG['prefix']}{slug}{CFG['suffix']}")
     PR = PRICES(mi, central)
@@ -121,7 +121,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
       + (f'<h2>Drop-off points at {E(name)}</h2><ul>{dl}</ul>' if drops else '') + f'<p>{KIND[kind]}</p>'
       + (f'<h2>Meet and greet at {E(O)}</h2>' if 'Airport' in O else '<h2>Your pickup</h2>') + f'<p>{E(CFG["meet"])}</p>'
       + (f'<h2>{E(O)} to {E(name)} taxi prices</h2><table style="width:100%;border-collapse:collapse"><thead><tr><th style="text-align:left">Vehicle</th><th>Passengers</th><th>Large cases</th><th style="text-align:right">Fare</th></tr></thead><tbody>' + ''.join(f'<tr><td>{E(v)}</td><td style="text-align:center">{a}</td><td style="text-align:center">{b}</td><td style="text-align:right"><b>from &pound;{c}</b></td></tr>' for v, a, b, c in PR) + '</tbody></table><p style="font-size:.9rem;opacity:.8">One-way fares for a weekday daytime pickup; your exact fixed price is shown before you pay.</p>' if PR else '') +
-      f'<h2>Your fixed price</h2><p>You see one fixed price for the whole car before you pay, with no meter and no surge pricing. It includes airport charges' + (' and the Congestion Charge where it applies' if central else '') + '. Free cancellation up to 24 hours before pickup.</p>'
+      f'<h2>Your fixed price</h2><p>You see one fixed price for the whole car before you pay, with no meter and no surge pricing.' + (' It includes airport charges' if 'Airport' in O or kind == 'airport' else ' It includes any tolls and charges on the way') + (' and the Congestion Charge where it applies' if central else '') + '. Free cancellation up to 24 hours before pickup.</p>'
       f'<h2>Going the other way</h2><p>We also drive from {E(name)} to {E(O)}: enter the journey the other way round on the <a href="{CFG["book"]}">booking page</a>.</p>'
       f'<h2>Frequently asked questions</h2>{fq}'
       f'<p><a href="/{CFG["hub"]}/">All {E(O)} destinations</a> · <a href="/site-map/">Site map</a></p></div>'
