@@ -13,9 +13,9 @@ for p in glob.glob(S+'/*/index.html'):
     t=re.search(r'<title>(.*?)</title>',h,re.S); d=re.search(r'<meta name="description" content="([^"]*)"',h)
     if not t or not d: continue
     if len(t[1])>=50 and len(d[1])>=110: continue
-    base=re.sub(r'-(taxi|transfer|cruise-port|studio-tour)$','',slug)
-    parts=base.split('-to-'); o=parts[0].replace('-',' ').title(); dst=parts[-1].replace('-',' ').title()
-    pm=re.search(r'From</h3><p>&pound;(\d+)',h) or re.search(r'from &pound;(\d+)',h,re.I) or re.search(r'<td>&pound;(\d+)</td>',h)
+    base=re.sub(r'-(taxi|transfer)$','',slug)
+    parts=base.split('-to-'); o=parts[0].replace('-',' ').title(); dst=parts[-1].replace('-',' ').title().replace('Cruise Port','Cruise Port').replace('Studio Tour','Studio Tour')
+    pm=re.search(r'<td>Saloon</td><td>[^<]*</td><td>&pound;(\d+)',h) or re.search(r'<title>[^<]*From &pound;(\d+)',h)
     price=pm[1] if pm else None
     nt='%s to %s Taxi | Fixed Price%s | 24/7 Pre-Book'%(o,dst,(' from \u00a3'+price) if price else '')
     if len(nt)>65: nt='%s to %s Taxi | Fixed Price%s'%(o,dst,(' from \u00a3'+price) if price else '')
