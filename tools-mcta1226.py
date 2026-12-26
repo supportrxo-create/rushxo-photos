@@ -8,7 +8,7 @@ BAR = ('<style id="mcta1226">.mcta1226{display:none}@media(max-width:760px){.mct
        '.mcta1226 a{flex:1;display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font-weight:700;text-decoration:none;font-size:.95rem}'
        '.mcta1226 .c{background:#f5b942;color:#0A101E}.mcta1226 .b{border:1px solid rgba(255,255,255,.35);color:#fff}body{padding-bottom:72px}}</style>'
        '<div class="mcta1226" role="region" aria-label="Quick booking"><a class="c" href="' + TEL + '">&#128222; Call 020 8888 9988</a>'
-       '<a class="b" href="/booking/">Book online &rarr;</a></div>')
+       '<a class="b" href="/booking.html">Book online &rarr;</a></div>')
 OLD = '<div class="mob-cta">Book Now &rarr;<a'
 NEW = '<div class="mob-cta"><a class="btn" href="' + TEL + '">&#128222; Call</a><a'
 add = fix = 0; ch = []
