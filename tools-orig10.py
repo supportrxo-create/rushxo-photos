@@ -107,8 +107,13 @@ def main():
             h1 = re.sub(r'\s+', ' ', H.unescape(h1)).strip()
             if re.match(r'(Taxis?|Cabs?) (from|in) ', h1): continue
             mm = re.match(r'(.+?) to (.+?)(?: Taxi| Transfer| Cab| Minicab| taxi| transfer| Airport Taxi|$)', h1)
-            if not mm: continue
-            o, dd = mm.group(1).strip(), re.sub(r'\s*[\u2014|:-].*$', '', mm.group(2)).strip()
+            if mm:
+                o, dd = mm.group(1).strip(), re.sub(r'\s*[\u2014|:-].*$', '', mm.group(2)).strip()
+            else:
+                base = os.path.basename(dp) if f == 'index.html' else f[:-5]
+                mp = re.match(r'(.+?)-to-(.+?)(?:-(?:airport-)?(?:taxi|taxis|transfer|transfers|cab|minicab))?$', base)
+                if not mp: continue
+                o, dd = (mp.group(1).replace('-', ' ').title(), mp.group(2).replace('-', ' ').title())
             po, pd = PROF.get(slugify(o) or '', {}), PROF.get(slugify(dd) or '', {})
             if not po and not pd: miss += 1; print('NOPROF', rel, o, '|', dd); continue
             hlt = SITE == 'hlt' and 'class="hd2"' in t
