@@ -29,6 +29,10 @@ CFG = {
              origin='Banbury', okey='banbury', o=(52.0629, -1.3398), data='banb_dest', hub='banbury-destinations', brand='Banbury Taxis',
              book='/book/', smap='site-map/index.html', prefix='banbury-to-', suffix='-taxi', prices=None, minmi=15,
              meet='Your driver collects you from your home, hotel or Banbury station at the agreed time. For return trips from an airport, add your flight number: we track it and you get 60 minutes of free waiting after landing.'),
+          'don': dict(root='/docker/taxidoncaster/site', site='https://taxidoncaster.com', tpl='doncaster-to-wembley-taxi', tname='Wembley',
+             origin='Doncaster', okey='doncaster', o=(53.5228, -1.1285), data='don_dest', hub='doncaster-destinations', brand='Taxi Doncaster',
+             book='/booking/', smap='site-map/index.html', prefix='doncaster-to-', suffix='-taxi', prices=None,
+             meet='Your driver collects you from your home, hotel or Doncaster station at the agreed time. For return trips from an airport, add your flight number: we track it and you get 60 minutes of free waiting after landing.'),
 }[K]
 def PRICES(mi, central):
     if CFG['prices'] != 'hlt': return None
