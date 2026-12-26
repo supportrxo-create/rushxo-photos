@@ -11,7 +11,7 @@ CFG = {
              meet='Your driver meets you in the arrivals hall of the North or South Terminal with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
           'hlt': dict(root='/docker/heathrowlicensedtaxis/html', site='https://heathrowlicensedtaxis.co.uk', tpl='heathrow-to-bath', tname='Bath',
              origin='Heathrow Airport', okey='heathrow', o=(51.4700, -0.4543), data='hlt_dest', hub='heathrow-destinations', brand='Heathrow Licensed Taxis',
-             book='/booking/', smap='site-map/index.html', prefix='heathrow-to-', suffix='', prices='hlt',
+             book='/booking/', smap='site-map/index.html', prefix='heathrow-to-', suffix='', prices='hlt', top='130px',
              meet='Your driver meets you inside the arrivals hall of your terminal (2, 3, 4 or 5) with a name board, at the same meeting point other pre-booked drivers use. Add your flight number when you book: we track it, a delay moves the pickup, and you get 60 minutes of free waiting after landing.'),
 }[K]
 def PRICES(mi, central):
@@ -89,7 +89,7 @@ def build(slug, name, lat, lon, kind, roads, note, drops, central):
     dl = ''.join(f'<li>{E(d)}</li>' for d in drops)
     fq = ''.join(f'<details><summary>{E(q)}</summary><p>{E(a)}</p></details>' for q, a in faq)
     q = name.replace(' ', '+')
-    main = (f'<main id="top"><style>.rt h2{{margin:1.6rem 0 .5rem}}.rt details{{margin:.4rem 0}}</style><div class="wrap rt" style="max-width:960px;margin:0 auto;padding:1.5rem 1rem">'
+    main = (f'<main id="top"><style>.rt h2{{margin:1.6rem 0 .5rem}}.rt details{{margin:.4rem 0}}</style><div class="rt" style="display:block;max-width:960px;margin:0 auto;padding:{CFG.get('top', '1.5rem')} 1rem 1.5rem">'
       f'<p class="sm"><a href="/">Home</a> › <a href="/{CFG["hub"]}/">{E(O)} destinations</a> › {E(O)} to {E(name)} Taxi</p>'
       f'<h1>{E(O)} to {E(name)} Taxi</h1><p class="meta">~{mi} miles · around {hm(m)} door to door</p>'
       '<p style="display:flex;flex-wrap:wrap;gap:8px;margin:.8rem 0">' + ''.join(f'<span style="border:1px solid #c9a95c;border-radius:999px;padding:4px 12px;font-size:.9rem">{c}</span>' for c in ['Fixed fare, no surge', 'Meet &amp; greet', 'Flight tracking', '60 min free airport waiting']) + '</p>'
@@ -117,7 +117,7 @@ for row, url, page, mi, m in new: print(f'{mi:4} mi {hm(m):>20}  {url}')
 G = {'airport': 'Airports', 'port': 'Ports and ferries', 'city': 'Cities and London districts', 'town': 'Towns', 'venue': 'Venues and events', 'station': 'London stations'}
 items = {}
 for row, url, page, mi, m in new: items.setdefault(row[4], []).append(f'<li><a href="{url}">{E(O)} to {E(row[1])}</a> · {mi} miles, about {hm(m)}</li>')
-hubm = (f'<main id="top"><div class="wrap" style="max-width:960px;margin:0 auto;padding:1.5rem 1rem"><p class="sm"><a href="/">Home</a> › {E(O)} destinations</p>'
+hubm = (f'<main id="top"><div class="rt" style="display:block;max-width:960px;margin:0 auto;padding:{CFG.get('top', '1.5rem')} 1rem 1.5rem"><p class="sm"><a href="/">Home</a> › {E(O)} destinations</p>'
   f'<h1>Taxis from {E(O)} to airports, cities, ports and venues</h1><p>Fixed-price, pre-booked transfers from {E(O)} with meet and greet in arrivals and flight tracking.</p>'
   + ''.join(f'<h2>{G[k]}</h2><ul>{"".join(v)}</ul>' for k, v in items.items()) +
   f'<p>Not listed? <a href="{CFG["book"]}">Get a fixed price for any address</a>.</p></div></main>')
