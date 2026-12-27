@@ -60,11 +60,33 @@ for root in ROOTS:
             for k in ('taxis-from-' + loc, loc + '-taxi', loc + '-area-taxi'):
                 if k in glt: hit = glt[k]; break
             if hit: rows.append((rel, hit, 'area')); continue
+            BORO = {'sidcup':'bexley','welling':'bexley','bexleyheath':'bexley','erith':'bexley','crayford':'bexley',
+                    'petts-wood':'bromley','orpington':'bromley','chislehurst':'bromley','beckenham':'bromley','west-wickham':'bromley','biggin-hill':'bromley',
+                    'eltham':'greenwich','london-bridge':'southwark','swanley':'dartford','sevenoaks':'dartford','greenhithe':'dartford','bluewater':'dartford',
+                    'ebbsfleet-international':'dartford','dartford-station':'dartford','darent-valley-hospital':'dartford','kent':'dartford'}
+            cands = []
+            mm = re.match(r'^routes/(.+)-to-city$', rel)
+            if mm: cands += [mm.group(1) + '-to-city-of-london-taxi', 'taxis-from-' + mm.group(1)]
+            ms = re.match(r'^stations/(.+)$', rel)
+            if ms: cands += [ms.group(1) + '-station-taxi', 'taxi-to-' + ms.group(1) + '-station', ms.group(1) + '-station-transfers']
+            if 'silverstone' in rel: cands += ['silverstone-circuit-taxi', 'silverstone-taxi', 'silverstone-transfers']
+            for v in ('st-marys-stadium', 'ageas-bowl', 'amex-stadium-brighton', 'brighton-centre'):
+                if v in rel: cands += [v + '-taxi', v]
+            if loc in BORO: cands += [BORO[loc] + '-taxi-transfers', 'taxis-from-' + BORO[loc]]
+            cands += [loc + '-taxi-transfers']
+            if rel.startswith('booking-'): cands += ['booking']
+            if rel == 'taxi-fares-price-list': cands += ['airport-transfer-price-explained']
+            if rel == 'europe': cands += ['european-airport-transfers', 'europe-airport-transfers', 'paris-airport-transfer']
+            if rel in ('boroughs', 'routes', 'stations'): cands += ['cities/index', 'all-routes']
+            if rel == 'events' or rel.startswith('events/'): cands += ['venue-transfers']
+            for k in cands:
+                if k in glt: hit = glt[k]; break
+            if hit: rows.append((rel, hit, 'rule')); continue
             hub = next((h for k, h in HUBS if k in rel and os.path.exists(os.path.join(G, h))), '')
             rows.append((rel, hub, 'hub' if hub else 'home'))
 with open('/root/px/totgmap.tsv', 'w') as fh:
     for r in rows: fh.write('\t'.join(r) + '\n')
 from collections import Counter
 print(Counter(r[2] for r in rows), len(rows))
-for how in ('dest', 'area', 'hub', 'home'):
-    for r in [x for x in rows if x[2] == how][:8]: print(how, r[0], '->', r[1] or '/')
+for how in ('rule', 'home'):
+    for r in [x for x in rows if x[2] == how][:40]: print(how, r[0], '->', r[1] or '/')
