@@ -28,7 +28,13 @@ ALIAS = {'heathrow': 'heathrow-airport', 'gatwick': 'gatwick-airport', 'luton': 
          'charing-cross': 'charing-cross-station', 'cannon-street': 'cannon-street-station', 'angel': 'angel-islington',
          'elephant-castle': 'elephant-and-castle', 'hammersmith-and-fulham': 'hammersmith', 'kensington': 'kensington-and-chelsea',
          'chelsea': 'kensington-and-chelsea', 'portsmouth-cruise-terminal': 'portsmouth-cruise-port', 'bst-hyde-park': 'hyde-park',
-         'paris-orly': 'paris-orly-airport', 'orly': 'paris-orly-airport', 'stoke-on-trent': 'stoke-on-trent'}
+         'paris-orly': 'paris-orly-airport', 'orly': 'paris-orly-airport', 'stoke-on-trent': 'stoke-on-trent',
+         'london': 'central-london', 'warner-bros-studio-tour-london': 'warner-bros-studio-tour', 'thorpe-park-resort': 'thorpe-park',
+         'legoland-windsor-resort': 'legoland-windsor', 'gtech-community-stadium': 'gtech-brentford', 'crystal-palace-park-and-national-sports-centre': 'crystal-palace',
+         'sandown-park-racecourse': 'sandown-park', 'highclere-castle': 'highclere', 'silverstone-circuit': 'silverstone', 'cheltenham-racecourse': 'cheltenham',
+         'harrods-and-knightsbridge': 'knightsbridge', 'the-valley': 'the-valley-charlton', 'paris-cdg': 'paris-cdg-airport', 'cdg': 'paris-cdg-airport',
+         'tunbridge-wells-kent': 'tunbridge-wells', 'camden-market': 'camden-town', 'kempton-park': 'kempton-park-racecourse',
+         'allianz-stadium-twickenham': 'twickenham-stadium', 'the-shard-and-london-bridge': 'london-bridge-station', 'luton-town-centre-and-luton-station': 'luton'}
 
 def slugify(n):
     n = re.sub(r'\s*\([^)]*\)', '', H.unescape(n))
@@ -131,6 +137,7 @@ def main():
                 mp = re.match(r'(.+?)-to-(.+?)(?:-(?:airport-)?(?:taxi|taxis|transfer|transfers|cab|minicab))?$', base)
                 if not mp: continue
                 o, dd = (mp.group(1).replace('-', ' ').title(), mp.group(2).replace('-', ' ').title())
+            dd = re.sub(r',?\s+from (?:every pickup point|the Airport)\s*$', '', dd).rstrip('?').strip()
             po, pd = clean(PROF.get(slugify(o) or '', {})), clean(PROF.get(slugify(dd) or '', {}))
             if not po and not pd: miss += 1; print('NOPROF', rel, o, '|', dd); continue
             hlt = SITE == 'hlt' and 'class="hd2"' in t
