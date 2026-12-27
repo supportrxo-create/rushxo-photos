@@ -10,13 +10,13 @@ for pat in ('More transfers via', 'Related Routes', 'Other airports from', 'More
     i = h.find(pat)
     if i != -1: cut = min(cut, i)
 body, tail = h[:cut], h[cut:]
-MAP = {86: 197, 109: 221, 156: 296, 144: 335, 188: 335, 522: 563, 446: 636, 90: 99, 51: 55}
+MAP = {180: 197, 86: 197, 109: 221, 156: 296, 144: 335, 188: 335, 522: 563, 446: 636, 90: 99, 51: 55}
 n = {'money': 0, 'miles': 0, 'ld': 0}
 def money(m):
     v = int(m.group(2))
     if v in MAP: n['money'] += 1; return m.group(1) + str(MAP[v])
     return m.group(0)
-body = re.sub(r'(£|&pound;|&#163;)(\d+)(?![\d.,])', money, body)
+body = re.sub(r'(£|&pound;|&#163;)(\d+)(?!\d)', money, body)
 body, k = re.subn(r'\b24 miles\b', '95 miles', body); n['miles'] = k
 def ld(m):
     v = int(m.group(2))
