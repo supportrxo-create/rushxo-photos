@@ -76,7 +76,8 @@ def load_shell():
 SHELL = load_shell()
 mt = re.search(r'<title>(.*?)</title>', SHELL, re.S)
 BRAND = re.split(r'\s[|\u2013\u2014-]\s', H.unescape(mt.group(1)))[-1].strip() if mt else DOM.split('//')[1]
-CSS = ('<style id="hb1227">.hb1227{max-width:1120px;margin:0 auto;padding:18px 20px 30px}.hb1227 .crumb{font-size:.9rem;opacity:.8;margin:0 0 10px}'
+PADTOP = {'hlt': 120}.get(SITE, 18)
+CSS = ('<style id="hb1227">.hb1227{max-width:1120px;margin:0 auto;padding:%dpx 20px 30px}' % PADTOP + '.hb1227 .crumb{font-size:.9rem;opacity:.8;margin:0 0 10px}'
        '.hb1227 .crumb a{text-decoration:none}.hb1227 h1{margin:8px 0 10px}.hb1227 .lead{font-size:1.05rem;line-height:1.6;max-width:860px}'
        '.hb1227 h2{margin:28px 0 10px}.hb1227 h3{margin:18px 0 6px;font-size:1.08rem}.hb1227 ul.grid{list-style:none;padding:0;margin:0;display:grid;'
        'grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:4px 18px}.hb1227 ul.grid li a{display:block;padding:5px 0;text-decoration:none;'
