@@ -27,7 +27,7 @@ def place(slug):
     return titles[slug]
 def slugify(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace('&amp;', 'and')).strip('-')
 LINK = re.compile(r'(<a href="/taxis-from-([a-z0-9-]+)\.html"[^>]*>)Taxis from ([^<]+)</a>')
-JL = re.compile(r'"name": "Taxis from ([^"]+)", "item": "https://getlondontransfer\\.co\\.uk/taxis-from-([a-z0-9-]+)\\.html"')
+JL = re.compile(r'"name": "Taxis from ([^"]+)", "item": "https://getlondontransfer\.co\.uk/taxis-from-([a-z0-9-]+)\.html"')
 st = {'css': 0, 'label': 0}; ch = []
 for dp, dn, fn in os.walk(R):
     dn[:] = [d for d in dn if not d.startswith('.')]
