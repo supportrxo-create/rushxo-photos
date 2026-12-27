@@ -25,6 +25,10 @@ else:
     out = h
     for i in sorted((int(k) for k in fx), reverse=True):
         s, e, tag, attrs, _ = items[i]; new = fx[str(i)]
+        if new == '__DELDETAILS__':
+            ds = out.rfind('<details', 0, s); de = out.find('</details>', e)
+            if ds != -1 and de != -1: out = out[:ds] + out[de+10:]
+            continue
         rep = '' if new == '' else '<%s%s>%s</%s>' % (tag, attrs, html.escape(new, quote=False), tag)
         out = out[:s] + rep + out[e:]
     open(page, 'w', encoding='utf-8').write(out); print('applied', len(fx))
