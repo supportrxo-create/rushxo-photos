@@ -28,7 +28,10 @@ for s, (r, dom) in SITES.items():
             if re.search(r'<meta[^>]+name="robots"[^>]+noindex', t, re.I): continue
             mc = re.search(r'rel="canonical"\s+href="([^"]+)"', t)
             url = dom + '/' + (rel[:-10] if f == 'index.html' else rel)
-            if mc and mc.group(1).rstrip('/') != url.rstrip('/'): continue   # secondary (canonicalised away)
+            if mc:
+                from urllib.parse import urlparse
+                cp = urlparse(mc.group(1)).path.rstrip('/'); up = urlparse(url).path.rstrip('/')
+                if cp.replace('.html', '') != up.replace('.html', ''): continue   # secondary (canonicalised away)
             mh = re.search(r'<h1[^>]*>(.*?)</h1>', t, re.S)
             h1 = re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', mh.group(1)))).strip() if mh else ''
             os_, ds = m.group(1), m.group(2)
