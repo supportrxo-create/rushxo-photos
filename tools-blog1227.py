@@ -131,6 +131,10 @@ for site, plist in bysite.items():
             e(d['meta']), url, e(d['title']), e(d['meta']), url, DATE_ISO, ''.join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False) for x in ld),
             CSS.replace('PADPX', '22px'))
         t = t.replace('</head>', head + '</head>', 1)
+        mpos = t.find('<main')
+        if mpos > 0:   # the template post's own breadcrumb/title in the header hero, before <main>
+            pre = re.sub(r'(<nav[^>]*>(?:(?!</nav>).)*?<a href="/' + BD + r'/">[^<]*</a>\s*(?:/|&rsaquo;|&gt;|›)\s*)[^<]+(</nav>)', lambda m: m.group(1) + e(d['title']) + m.group(2), t[:mpos], flags=re.S)
+            t = pre + t[mpos:]
         inner = MARK + '<article class="bl1227 blog-article">%s</article>' % body
         m = re.search(r'<main[^>]*>', t)
         if m:
