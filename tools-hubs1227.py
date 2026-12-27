@@ -24,7 +24,7 @@ CFG = {'glt': ('/docker/getlondontransfer/html', 'https://getlondontransfer.co.u
        'ltt': ('/docker/lutontaxitransfers/html', 'https://lutontaxitransfers.co.uk', 'taxis-from-letchworth/index.html'),
        'gat': ('/docker/gatwick-airporttaxis/site', 'https://gatwick-airporttaxis.com', 'taxis-from-crawley/index.html'),
        'totg': ('/var/www/taxionthego.co.uk', 'https://taxionthego.co.uk', 'boroughs/enfield/index.html'),
-       'wfc': ('/var/www/woodfordchauffeurcars.co.uk', 'https://woodfordchauffeurcars.co.uk', 'cities/winchester/index.html'),
+       'wfc': ('/var/www/woodfordchauffeurcars.co.uk', 'https://www.woodfordchauffeurcars.co.uk', 'cities/winchester/index.html'),
        'ban': ('/docker/banburytaxis/site', 'https://banburytaxis.com', None)}
 ROOT, DOM, TPL = CFG[SITE]
 MARK = '<!--hubs1227-->'; BAK = '/root/px/hubs1227/' + SITE
@@ -56,6 +56,9 @@ for r in IDX:
     seen.add(anchor)
     routes.append({'path': path, 'o': r['os'], 'd': r['ds'], 'a': a, 'b': b, 'ka': ekey(r['os']), 'kb': ekey(r['ds']), 'anchor': anchor})
 print(SITE, 'routes usable', len(routes))
+if 'unmapped' in ARGS:
+    um = collections.Counter(x for r in routes for x, i in ((r['o'], r['a']), (r['d'], r['b'])) if i['county'] == 'Other')
+    print('UNMAPPED', ' '.join('%s:%d' % kv for kv in um.most_common())); sys.exit()
 # ---------- existing hubs on the site ----------
 def exists_url(rel): return os.path.exists(os.path.join(ROOT, rel))
 def existing_hub(key):
@@ -75,7 +78,8 @@ def load_shell():
         if os.path.isfile(p): return open(p, encoding='utf-8', errors='replace').read()
 SHELL = load_shell()
 mt = re.search(r'<title>(.*?)</title>', SHELL, re.S)
-BRAND = re.split(r'\s[|\u2013\u2014-]\s', H.unescape(mt.group(1)))[-1].strip() if mt else DOM.split('//')[1]
+BRAND = {'glt': 'Get London Transfer', 'hlt': 'Heathrow Licensed Taxis', 'lt247': 'Luton Taxi 247', 'ltt': 'Luton Taxi Transfers', 'gat': 'Gatwick Airport Taxis',
+         'totg': 'Taxi On The Go', 'wfc': 'Woodford Chauffeur Cars', 'ban': 'Banbury Taxis'}[SITE]
 PADTOP = {'hlt': 120}.get(SITE, 18)
 CSS = ('<style id="hb1227">.hb1227{max-width:1120px;margin:0 auto;padding:%dpx 20px 30px}' % PADTOP + '.hb1227 .crumb{font-size:.9rem;opacity:.8;margin:0 0 10px}'
        '.hb1227 .crumb a{text-decoration:none}.hb1227 h1{margin:8px 0 10px}.hb1227 .lead{font-size:1.05rem;line-height:1.6;max-width:860px}'
