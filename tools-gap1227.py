@@ -211,6 +211,7 @@ def tmpl_for(g):
     p = os.path.join(ROOT, canon[t]['rel']); src = open(p, encoding='utf-8', errors='replace').read(40000)
     mc = re.search(r'rel="canonical"\s+href="([^"]+)"', src)
     style = 'html' if (mc and mc.group(1).endswith('.html')) else ('slash' if (mc is None or mc.group(1).endswith('/')) else 'bare')
+    if SITE == 'totg' and not t.endswith('/index.html'): style = 'bare'   # totg serves /x.html at /x and 301s /x/
     return t, mslug, style
 def url_of(rel, style):
     if rel.endswith('/index.html'): return DOM + '/' + rel[:-10]
@@ -362,7 +363,7 @@ for (g, t, rel, url, mi, ob), fare in zip(plan, F):
         p = os.path.join(ROOT, rel); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 if APPLY:
     cf = os.path.join(BAK, 'created.txt'); prev = open(cf).read().split() if os.path.exists(cf) else []
-    allu = sorted(set(prev) | set(urls)); open(cf, 'w').write('\n'.join(allu))
+    allu = sorted(set(urls) if not LIMIT else set(prev) | set(urls)); stale = set(prev) - set(allu); open(cf, 'w').write('\n'.join(allu))
     sm = os.path.join(ROOT, 'sitemap-gap1227.xml')
     open(sm, 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join('<url><loc>%s</loc></url>' % e(u) for u in allu))
     smi = os.path.join(ROOT, 'sitemap.xml')
@@ -372,6 +373,7 @@ if APPLY:
         if '<sitemapindex' in s and 'sitemap-gap1227.xml' not in s:
             s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-gap1227.xml</loc></sitemap>\n</sitemapindex>' % DOM)
         elif '<urlset' in s:
+            for u in stale: s = s.replace('<url><loc>%s</loc></url>\n' % e(u), '')
             have = set(re.findall(r'<loc>([^<]+)</loc>', s))
             s = s.replace('</urlset>', ''.join('<url><loc>%s</loc></url>\n' % e(u) for u in allu if u not in have) + '</urlset>')
         open(smi, 'w', encoding='utf-8').write(s)
