@@ -12,7 +12,7 @@ CFG = {'glt': ('/docker/getlondontransfer/html', 'https://getlondontransfer.co.u
        'gat': ('/docker/gatwick-airporttaxis/site', 'https://gatwick-airporttaxis.com', 'blog/%s/index.html'),
        'wfc': ('/var/www/woodfordchauffeurcars.co.uk', 'https://www.woodfordchauffeurcars.co.uk', 'blog/%s.html'),
        'ban': ('/docker/banburytaxis/site', 'https://banburytaxis.com', 'blog/%s/index.html'),
-       'totg': ('/var/www/taxionthego.co.uk', 'https://taxionthego.co.uk', 'blog/%s/index.html')}
+       'totg': ('/var/www/taxionthego.co.uk', 'https://taxionthego.co.uk', 'guides/%s/index.html')}   # /blog is 410 on totg (old WordPress), so guides/
 BRAND = {'glt': 'Get London Transfer', 'gat': 'Gatwick Airport Taxis', 'wfc': 'Woodford Chauffeur Cars', 'ban': 'Banbury Taxis', 'totg': 'Taxi On The Go'}
 LINKS = {
     'european-christmas-markets-weekend-from-london': {'hubs': ['hubs/london-stations/st-pancras-international', 'hubs/london-stations/kings-cross-st-pancras', 'hubs/london-airports/heathrow-airport',
@@ -48,13 +48,26 @@ CSS = ('<style id="bl1227">.bl1227{max-width:820px;margin:0 auto;padding:PADPX 2
 for site, plist in bysite.items():
     if ARGS.get('site') and ARGS['site'] != site: continue
     ROOT, DOM, PAT = CFG[site]; BAK = '/root/px/blog1227/bak/' + site; os.makedirs(BAK, exist_ok=True)
-    bdir = os.path.join(ROOT, 'blog')
+    BD = PAT.split('/')[0]; BLAB = 'Blog' if BD == 'blog' else 'Guides'
+    bdir = os.path.join(ROOT, BD)
+    if site == 'totg' and APPLY:   # undo the first run under /blog/ (410 there)
+        for f in glob.glob(os.path.join(ROOT, 'blog', '*', 'index.html')) + [os.path.join(ROOT, 'blog', 'index.html')]:
+            if os.path.exists(f) and MARK in open(f, encoding='utf-8', errors='replace').read():
+                os.remove(f)
+                try: os.rmdir(os.path.dirname(f))
+                except OSError: pass
+        try: os.rmdir(os.path.join(ROOT, 'blog'))
+        except OSError: pass
+        smx = os.path.join(ROOT, 'sitemap.xml')
+        if os.path.exists(smx):
+            x = open(smx, encoding='utf-8').read(); y = re.sub(r'<url><loc>https://taxionthego\.co\.uk/blog/[^<]*</loc>(?:<lastmod>[^<]*</lastmod>)?</url>\n', '', x)
+            if y != x: open(smx, 'w', encoding='utf-8').write(y); print('totg: removed /blog/ sitemap lines')
     shells = [p for p in glob.glob(bdir + '/*.html') + glob.glob(bdir + '/*/index.html') if not p.endswith('blog/index.html') and '.bak' not in p and MARK not in open(p, encoding='utf-8', errors='replace').read()]
     shells.sort(key=os.path.getmtime)
     if shells: SHELL = open(shells[-1], encoding='utf-8', errors='replace').read()
     else: SHELL = open(os.path.join(ROOT, 'boroughs/enfield/index.html'), encoding='utf-8', errors='replace').read()
     mc = re.search(r'rel="canonical"\s+href="([^"]+)"', SHELL)
-    style = 'html' if (mc and mc.group(1).endswith('.html')) else 'bare'
+    style = 'html' if ((mc and mc.group(1).endswith('.html')) or site == 'glt') else 'bare'   # glt 301s bare -> .html
     def purl(slug):
         rel = PAT % slug
         if rel.endswith('/index.html'): return DOM + '/' + rel[:-10]
@@ -91,7 +104,7 @@ for site, plist in bysite.items():
     for d in plist:
         slug = d['slug']; url = purl(slug); path = urlparse(url).path
         words = len(' '.join([d['intro']] + [p for s in d['sections'] for p in s['paras']]).split()); mins = max(3, round(words / 200))
-        body = '<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/blog/">Blog</a> &rsaquo; %s</nav>' % e(d['title'])
+        body = '<nav class="crumb" aria-label="Breadcrumb"><a href="/">Home</a> &rsaquo; <a href="/%s/">%s</a> &rsaquo; %s</nav>' % (BD, BLAB, e(d['title']))
         body += '<h1>%s</h1><p class="meta"><time datetime="%s">%s</time> &middot; %d min read &middot; %s</p><p class="lead">%s</p>' % (e(d['title']), DATE_ISO, DATE_TXT, mins, e(BRAND[site]), e(d['intro']))
         for s in d['sections']:
             body += '<h2>%s</h2>%s' % (e(s['h2']), ''.join('<p>%s</p>' % e(p) for p in s['paras']))
@@ -111,7 +124,7 @@ for site, plist in bysite.items():
                "author": {"@type": "Organization", "name": BRAND[site], "url": DOM + '/'}, "publisher": {"@type": "Organization", "name": BRAND[site], "url": DOM + '/'},
                "mainEntityOfPage": url, "wordCount": words},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": DOM + '/'},
-               {"@type": "ListItem", "position": 2, "name": "Blog", "item": DOM + '/blog/'}, {"@type": "ListItem", "position": 3, "name": d['title'], "item": url}]},
+               {"@type": "ListItem", "position": 2, "name": BLAB, "item": DOM + '/' + BD + '/'}, {"@type": "ListItem", "position": 3, "name": d['title'], "item": url}]},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in d['faqs']]}]
         head = ('<meta name="description" content="%s"><link rel="canonical" href="%s"><meta name="robots" content="index,follow"><meta property="og:type" content="article">'
                 '<meta property="og:title" content="%s"><meta property="og:description" content="%s"><meta property="og:url" content="%s"><meta property="article:published_time" content="%s">%s%s') % (
@@ -134,11 +147,12 @@ for site, plist in bysite.items():
     ix = os.path.join(bdir, 'index.html')
     if os.path.exists(ix) and MARK not in open(ix, encoding='utf-8', errors='replace').read():
         s = open(ix, encoding='utf-8', errors='replace').read(); orig = s
-        m0 = re.search(r'href="(?:https?://[^"/]+)?/blog/(?!index)([^"#]+)"', s)
+        m0 = re.search(r'href="(?:https?://[^"/]+)?/' + BD + r'/(?!index)([^"#]+)"', s)
         ex_html = bool(m0 and m0.group(1).endswith('.html'))
         for d, url, path in reversed(made):
             href = path if (path.endswith('/') or ex_html or not path.endswith('.html')) else path[:-5]
             if not ex_html and href.endswith('.html'): href = href[:-5]
+            if href.endswith('.html') and 'href="%s"' % href[:-5] in s: s = s.replace('href="%s"' % href[:-5], 'href="%s"' % href)
             if 'href="%s"' % href in s: continue
             if site == 'glt':
                 a = s.find('<article class="blog-article">'); u = re.compile(r'<ul[^>]*>').search(s, a if a >= 0 else 0)
@@ -174,15 +188,15 @@ for site, plist in bysite.items():
         for rx in (r'<meta[^>]+name="description"[^>]*>', r'<link[^>]+rel="canonical"[^>]*>', r'<meta[^>]+name="robots"[^>]*>', r'<meta[^>]+property="og:(?:title|description|url)"[^>]*>'):
             t = re.sub(rx, '', t, flags=re.I)
         t = re.sub(r'<script[^>]*application/ld\+json[^>]*>.*?</script>', '', t, flags=re.S | re.I)
-        t = t.replace('</head>', '<meta name="description" content="Travel guides and days out from %s: airports, Kent, Surrey and Sussex, by pre-booked car."><link rel="canonical" href="%s/blog/"><meta name="robots" content="index,follow">%s</head>' % (
+        t = t.replace('</head>', '<meta name="description" content="Travel guides and days out from %s: airports, Kent, Surrey and Sussex, by pre-booked car."><link rel="canonical" href="%s/guides/"><meta name="robots" content="index,follow">%s</head>' % (
             'South East London', DOM, CSS.replace('PADPX', '22px')), 1)
-        inner = MARK + '<article class="bl1227"><nav class="crumb"><a href="/">Home</a> &rsaquo; Blog</nav><h1>Travel guides and days out</h1><ul>%s</ul></article>' % lst
+        inner = MARK + '<article class="bl1227"><nav class="crumb"><a href="/">Home</a> &rsaquo; Guides</nav><h1>Travel guides and days out</h1><ul>%s</ul></article>' % lst
         m = re.search(r'<main[^>]*>', t); end = t.find('</main>', m.end()); t = t[:m.end()] + inner + t[end:]
         print(site, 'new blog index')
         if APPLY: os.makedirs(bdir, exist_ok=True); open(ix, 'w', encoding='utf-8').write(t)
     # ---- sitemap ----
     if APPLY and made:
-        smi = os.path.join(ROOT, 'sitemap.xml'); urls = [u for d, u, p in made] + ([DOM + '/blog/'] if site == 'totg' else [])
+        smi = os.path.join(ROOT, 'sitemap.xml'); urls = [u for d, u, p in made] + ([DOM + '/guides/'] if site == 'totg' else [])
         if os.path.exists(smi):
             s = open(smi, encoding='utf-8').read()
             if not os.path.exists(os.path.join(BAK, 'sitemap.xml.bak')): shutil.copy2(smi, os.path.join(BAK, 'sitemap.xml.bak'))
@@ -191,6 +205,8 @@ for site, plist in bysite.items():
                 open(sm2, 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>' % (u, DATE_ISO) for u in urls))
                 if 'sitemap-blog1227.xml' not in s: s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-blog1227.xml</loc></sitemap>\n</sitemapindex>' % DOM)
             else:
+                for u in urls:
+                    if u.endswith('.html'): s = s.replace('<loc>%s</loc>' % u[:-5], '<loc>%s</loc>' % u)
                 have = set(re.findall(r'<loc>([^<]+)</loc>', s))
                 s = s.replace('</urlset>', ''.join('<url><loc>%s</loc><lastmod>%s</lastmod></url>\n' % (u, DATE_ISO) for u in urls if u not in have) + '</urlset>')
             open(smi, 'w', encoding='utf-8').write(s)
