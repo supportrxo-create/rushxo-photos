@@ -60,6 +60,7 @@ for root in ROOTS:
             for k in ('taxis-from-' + loc, loc + '-taxi', loc + '-area-taxi'):
                 if k in glt: hit = glt[k]; break
             if hit: rows.append((rel, hit, 'area')); continue
+            hub = next((h for k, h in HUBS if k in rel and os.path.exists(os.path.join(G, h))), '')
             rows.append((rel, hub, 'hub' if hub else 'home'))
 with open('/root/px/totgmap.tsv', 'w') as fh:
     for r in rows: fh.write('\t'.join(r) + '\n')
