@@ -148,7 +148,7 @@ for site, plist in bysite.items():
     if os.path.exists(ix) and MARK not in open(ix, encoding='utf-8', errors='replace').read():
         s = open(ix, encoding='utf-8', errors='replace').read(); orig = s
         m0 = re.search(r'href="(?:https?://[^"/]+)?/' + BD + r'/(?!index)([^"#]+)"', s)
-        ex_html = bool(m0 and m0.group(1).endswith('.html'))
+        hrefs = re.findall(r'href="(?:https?://[^"/]+)?/' + BD + r'/(?!index)([^"#]+)"', s); ex_html = sum(h.endswith('.html') for h in hrefs) * 2 > len(hrefs)
         for d, url, path in reversed(made):
             href = path if (path.endswith('/') or ex_html or not path.endswith('.html')) else path[:-5]
             if not ex_html and href.endswith('.html'): href = href[:-5]
