@@ -34,7 +34,11 @@ ALIAS = {'heathrow': 'heathrow-airport', 'gatwick': 'gatwick-airport', 'luton': 
          'sandown-park-racecourse': 'sandown-park', 'highclere-castle': 'highclere', 'silverstone-circuit': 'silverstone', 'cheltenham-racecourse': 'cheltenham',
          'harrods-and-knightsbridge': 'knightsbridge', 'the-valley': 'the-valley-charlton', 'paris-cdg': 'paris-cdg-airport', 'cdg': 'paris-cdg-airport',
          'tunbridge-wells-kent': 'tunbridge-wells', 'camden-market': 'camden-town', 'kempton-park': 'kempton-park-racecourse',
-         'allianz-stadium-twickenham': 'twickenham-stadium', 'the-shard-and-london-bridge': 'london-bridge-station', 'luton-town-centre-and-luton-station': 'luton'}
+         'allianz-stadium-twickenham': 'twickenham-stadium', 'the-shard-and-london-bridge': 'london-bridge-station', 'luton-town-centre-and-luton-station': 'luton',
+         'harwich-cruise': 'harwich-cruise-terminal', 'harwich-cruise-port': 'harwich-cruise-terminal', 'dover-cruise': 'dover-cruise-port',
+         'portsmouth-cruise': 'portsmouth-cruise-port', 'southampton-cruise': 'southampton-cruise-port', 'liverpool-st': 'liverpool-street-station',
+         'stratford-int': 'stratford-international', 'heathrow-terminal-5': 'heathrow-airport', 'tottenham-stadium': 'tottenham-hotspur-stadium',
+         'windsor-castle': 'windsor', 'all-england-tennis': 'wimbledon-championships', 'city-centre': 'central-london'}
 
 def slugify(n):
     n = re.sub(r'\s*\([^)]*\)', '', H.unescape(n))
