@@ -37,6 +37,21 @@ MAINNAME = {'Heathrow': 'Heathrow Airport', 'Gatwick': 'Gatwick Airport', 'Stans
 MAINADDR = {'Heathrow': 'Heathrow Airport (LHR), Hounslow TW6, UK', 'Gatwick': 'Gatwick Airport (LGW), Horley RH6, UK', 'Stansted': 'Stansted Airport (STN), Essex CM24, UK',
             'Luton': 'Luton Airport (LTN), Luton LU2, UK', 'London City': 'London City Airport (LCY), London E16, UK', 'Southend': 'Southend Airport (SEN), Essex SS2, UK',
             'Southampton': 'Southampton Cruise Terminal, Southampton SO14, UK', 'Birmingham': 'Birmingham Airport (BHX), Birmingham B26, UK'}
+STN = {"King's Cross": ((51.5308, -0.1238), "King's Cross Station", "King's Cross Station, London N1 9AL, UK"),
+       'St Pancras International': ((51.5319, -0.1263), 'St Pancras International', 'St Pancras International Station, London N1C 4QP, UK'),
+       'Euston': ((51.5282, -0.1337), 'Euston Station', 'Euston Station, London NW1 2RT, UK'),
+       'Paddington': ((51.5154, -0.1755), 'Paddington Station', 'Paddington Station, London W2 1HQ, UK'),
+       'Victoria': ((51.4952, -0.1441), 'Victoria Station', 'Victoria Station, London SW1V 1JU, UK'),
+       'Waterloo': ((51.5031, -0.1132), 'Waterloo Station', 'Waterloo Station, London SE1 8SW, UK'),
+       'Liverpool Street': ((51.5178, -0.0823), 'Liverpool Street Station', 'Liverpool Street Station, London EC2M 7PY, UK'),
+       'London Bridge': ((51.5049, -0.0863), 'London Bridge Station', 'London Bridge Station, London SE1 9SP, UK'),
+       'Charing Cross': ((51.5080, -0.1247), 'Charing Cross Station', 'Charing Cross Station, London WC2N 5HF, UK'),
+       'Cannon Street': ((51.5113, -0.0904), 'Cannon Street Station', 'Cannon Street Station, London EC4N 6AP, UK')}
+STN8 = ["King's Cross", 'St Pancras International', 'Euston', 'Paddington', 'Victoria', 'Waterloo', 'Liverpool Street', 'London Bridge']
+STNSE = ['London Bridge', 'Victoria', 'Charing Cross', 'Cannon Street', 'Waterloo']
+if '--stations' in sys.argv:   # second pass: London termini only (airports done in the first pass)
+    MAINS = {'glt': STN8, 'wfc': STN8, 'totg': STNSE}
+for g, (ll, nm, ad) in STN.items(): MAINLL[g] = ll; MAINNAME[g] = nm; MAINADDR[g] = ad
 TOTG_FOCUS = ('Kent', 'Surrey', 'East Sussex', 'West Sussex')
 PL = {}; exec(open('/root/px/places1227.py', encoding='utf-8').read(), PL); info = PL['info']
 IDX = json.load(open('/root/px/routeindex.json'))
@@ -51,6 +66,7 @@ def maingroup(i):
     if i['type'] == 'airport' and i['county'] == 'London airports': return i['sub']
     if i['type'] == 'cruise' and 'Southampton' in i['name'] or (i['type'] == 'cruise' and i['county'] == 'Hampshire' and 'Terminal' in i['name'] and 'Portsmouth' not in i['name']): return 'Southampton'
     if i['type'] == 'airport' and i['name'] == 'Birmingham Airport': return 'Birmingham'
+    if i['type'] == 'station' and i['county'] == 'London': return i['name']
     return None
 RAWMAIN = {'city': 'London City'}   # totg routes/<borough>-to-city/ = London City Airport
 def site_data(site):
@@ -68,6 +84,8 @@ def site_data(site):
         ga, gb = maingroup(a) or RAWMAIN.get(r['os']), maingroup(b) or RAWMAIN.get(r['ds'])
         if ga: gpairs.add((ga, kb)); grows[ga].append((r, 'o'))
         if gb: gpairs.add((gb, ka)); grows[gb].append((r, 'd'))
+        for gg, kk in ((ga, kb), (gb, ka)):
+            if gg == "King's Cross St Pancras": gpairs.add(("King's Cross", kk)); gpairs.add(('St Pancras International', kk))
     towns = {k for k, i in ex.items() if i['type'] in ('place', 'london') and cnt[k] >= 3 and i['county'] not in (None, 'Other')}
     if site == 'totg': towns = {k for k in towns if ex[k]['county'] in TOTG_FOCUS or (ex[k]['county'] == 'London' and ex[k].get('sub') == 'South East London')}
     gaps = []
@@ -196,7 +214,7 @@ if 'check' in ARGS:
 # ---------------- build ----------------
 SITE = ARGS['site']; APPLY = 'apply' in ARGS; LIMIT = int(ARGS.get('limit', '0') or 0)
 ROOT, DOM, TPL, FE = CFG[SITE]
-MARK = '<!--gap1227-->'; BAK = W + '/' + SITE; os.makedirs(BAK, exist_ok=True)
+MARK = '<!--gap1227-->'; PASS = 'stn' if 'stations' in ARGS else ''; BAK = W + '/' + SITE + ('-stn' if PASS else ''); os.makedirs(BAK, exist_ok=True)
 o10 = open('/root/px/orig10.py', encoding='utf-8').read(); sa = sys.argv; sys.argv = ['orig10', '--site=' + ('glt' if SITE in ('totg', 'wfc', 'ban') else SITE)]
 NS = {}; exec(o10[:o10.index('def main')], NS); sys.argv = sa
 PROF, slugify, clean, BADRX = NS['PROF'], NS['slugify'], NS['clean'], NS['BADRX']
@@ -282,19 +300,24 @@ def main_related(g, county, limit=10):
         if t in seen: continue
         seen.add(t); res.append(('/' + (r['rel'][:-10] if r['rel'].endswith('index.html') else r['rel']), t))
     return res[:limit]
+def HUBURL(g, hk):
+    if g == 'Southampton': return '/hubs/southampton-cruise/'
+    if g in STN: return '/hubs/london-stations/%s/' % sl(g)
+    return '/hubs/london-airports/%s/' % hk
 def build_page(rel, url, g, t, mi, fare, outbound):
     ti = D['ex'][t]; tn = ti['name']; mn = MAINNAME[g]
     on, dn = (mn, tn) if outbound else (tn, mn)
-    is_air = g != 'Southampton'
+    is_stn = g in STN; is_air = g != 'Southampton' and not is_stn
     cty = 'London' if ti['county'] == 'London' else ti['county']
     mi_s = ('%d' % round(mi)) if mi >= 10 else ('%.1f' % mi).rstrip('0').rstrip('.')
     sal = fare['Saloon']
     title = '%s to %s Taxi | From £%d | %s' % (on, dn, sal, BRAND[SITE])
     if len(title) > 70: title = '%s to %s Taxi | From £%d' % (on, dn, sal)
-    extra = ' Flight tracking and meet and greet included.' if is_air else ' Cars sized for cruise luggage.'
+    extra = ' Flight tracking and meet and greet included.' if is_air else (' Meet and greet at the station.' if is_stn else ' Cars sized for cruise luggage.')
     desc = 'Pre-booked %s to %s taxi, about %s miles by road. Saloon from £%d, MPV from £%s. Fixed fare agreed when you book.%s' % (on, dn, mi_s, sal, fare['MPV'], extra)
     lead = ('Pre-booked private hire from %s to %s, about %s miles by road. Your fixed fare is agreed when you book, so the price does not change with traffic. ' % (e(on), e(dn), mi_s))
     if is_air: lead += 'We track your flight and the driver meets you in arrivals, so a delayed landing is covered. '
+    elif is_stn: lead += 'Tell us your train time when you book; with meet and greet the driver meets you at %s. ' % e(mn)
     else: lead += 'Pick a car with room for cruise cases; estates, MPVs and larger vehicles carry the most luggage. '
     lead += 'Cars are available for groups and extra luggage.'
     rows = ''.join('<tr><td>%s</td><td class="r">from £%d</td></tr>' % (e(lab), fare[v]) for v, lab, _ in VEH if fare.get(v))
@@ -317,6 +340,7 @@ def build_page(rel, url, g, t, mi, fare, outbound):
             ('Is the fare fixed?', 'Yes. The fare is agreed when you book and does not change with traffic or the route the driver takes.'),
             ('Can I book a bigger car for a group or extra luggage?', 'Yes. MPV, Executive, 9 Seater and V Class cars are available; choose the vehicle in the booking form.')]
     if is_air: faqs.append(('What happens if my flight is delayed?', 'We track your flight and adjust the pickup to your actual landing time.'))
+    if is_stn: faqs.append(('Where does the driver meet me at %s?' % mn, 'With meet and greet the driver meets you at the station; the meeting point is confirmed with your booking.'))
     faqs += [tuple(x) for x in tfaq[:3]]
     body += '<h2>Questions about %s to %s</h2>%s' % (e(on), e(dn), ''.join('<h3>%s</h3><p>%s</p>' % (e(q), e(a)) for q, a in faqs))
     # links
@@ -325,12 +349,12 @@ def build_page(rel, url, g, t, mi, fare, outbound):
     if rel_t: body += '<h2>More routes from %s</h2><ul class="grid">%s</ul>' % (e(tn), ''.join('<li><a href="%s">%s</a></li>' % (e(u), e(x)) for u, x in rel_t))
     hub = []
     hk = sl(mn)
-    for u, lab in (('/hubs/southampton-cruise/' if g == 'Southampton' else '/hubs/london-airports/%s/' % hk, 'All %s routes' % mn),
+    for u, lab in ((HUBURL(g, hk), 'All %s routes' % mn),
                    (town_hub(t), 'All %s routes' % tn), ('/counties/%s/' % sl(cty), 'Taxis in %s' % cty), ('/hubs/', 'All route hubs')):
         if u and exists_url(u.strip('/') + '/index.html' if u.endswith('/') else u.lstrip('/')): hub.append('<a href="%s">%s</a>' % (e(u), e(lab)))
     if hub: body += '<p>%s</p>' % ' &middot; '.join(hub)
     body += '<p class="src">Road distance estimated from OpenStreetMap data, &copy; OpenStreetMap contributors.</p>'
-    crumbs = [('Home', '/'), ('Route hubs', '/hubs/'), (mn, '/hubs/southampton-cruise/' if g == 'Southampton' else '/hubs/london-airports/%s/' % hk), ('%s to %s' % (on, dn), urlparse(url).path)]
+    crumbs = [('Home', '/'), ('Route hubs', '/hubs/'), (mn, HUBURL(g, hk)), ('%s to %s' % (on, dn), urlparse(url).path)]
     # assemble
     tt = SHELL
     tt = re.sub(r'<title>.*?</title>', '<title>%s</title>' % e(title), tt, count=1, flags=re.S)
@@ -366,6 +390,7 @@ for g, t in D['gaps']:
     if not v: skip['nodist'] += 1; continue
     dm, du, st = v
     if dm < 1500 or dm > 700000 or dm < st * 0.95 or dm > st * 2.6: skip['baddist'] += 1; continue
+    if g in STN and not (4828 <= dm <= 160934): skip['stn-range'] += 1; continue   # stations: 3-100 miles only
     tslug = D['raw'][t].most_common(1)[0][0]
     rel = tpl.replace('{M}', mslug).replace('{T}', tslug)
     ours = exists_url(rel) and MARK in open(os.path.join(ROOT, rel), encoding='utf-8', errors='replace').read()
@@ -386,14 +411,14 @@ for (g, t, rel, url, mi, ob), fare in zip(plan, F):
 if APPLY:
     cf = os.path.join(BAK, 'created.txt'); prev = open(cf).read().split() if os.path.exists(cf) else []
     allu = sorted(set(urls) if not LIMIT else set(prev) | set(urls)); stale = set(prev) - set(allu) if len(allu) >= 0.5 * len(prev) else set(); open(cf, 'w').write('\n'.join(allu))
-    sm = os.path.join(ROOT, 'sitemap-gap1227.xml')
+    sm = os.path.join(ROOT, 'sitemap-gap1227%s.xml' % PASS)
     open(sm, 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join('<url><loc>%s</loc></url>' % e(u) for u in allu))
     smi = os.path.join(ROOT, 'sitemap.xml')
     if os.path.exists(smi):
         s = open(smi, encoding='utf-8').read()
         if not os.path.exists(os.path.join(BAK, 'sitemap.xml.bak')): shutil.copy2(smi, os.path.join(BAK, 'sitemap.xml.bak'))
-        if '<sitemapindex' in s and 'sitemap-gap1227.xml' not in s:
-            s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-gap1227.xml</loc></sitemap>\n</sitemapindex>' % DOM)
+        if '<sitemapindex' in s and ('sitemap-gap1227%s.xml' % PASS) not in s:
+            s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-gap1227%s.xml</loc></sitemap>\n</sitemapindex>' % (DOM, PASS))
         elif '<urlset' in s:
             for u in stale: s = s.replace('<url><loc>%s</loc></url>\n' % e(u), '')
             have = set(re.findall(r'<loc>([^<]+)</loc>', s))

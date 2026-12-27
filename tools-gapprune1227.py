@@ -7,7 +7,8 @@ ARGS = dict(a[2:].split('=', 1) if '=' in a else (a[2:], '1') for a in sys.argv[
 ROOTS = {'glt': '/docker/getlondontransfer/html', 'hlt': '/docker/heathrowlicensedtaxis/html', 'gat': '/docker/gatwick-airporttaxis/site', 'totg': '/var/www/taxionthego.co.uk',
          'wfc': '/var/www/woodfordchauffeurcars.co.uk', 'ban': '/docker/banburytaxis/site', 'lt247': '/docker/lutontaxi247/html', 'ltt': '/docker/lutontaxitransfers/html'}
 site = ARGS['site']; ROOT = ROOTS[site]; APPLY = 'apply' in ARGS
-cf = '/root/px/gap1227/%s/created.txt' % site
+PASS = ARGS.get('pass', '')
+cf = '/root/px/gap1227/%s%s/created.txt' % (site, '-' + PASS if PASS else '')
 urls = open(cf).read().split()
 drop = []
 for u in urls:
@@ -26,7 +27,7 @@ for u in drop:
             break
 if APPLY and drop:
     keep = [u for u in urls if u not in drop]; open(cf, 'w').write('\n'.join(keep))
-    for sm in ('sitemap.xml', 'sitemap-gap1227.xml'):
+    for sm in ('sitemap.xml', 'sitemap-gap1227.xml', 'sitemap-gap1227stn.xml'):
         f = os.path.join(ROOT, sm)
         if os.path.exists(f):
             s = open(f, encoding='utf-8').read()
