@@ -50,7 +50,7 @@ STN = {"King's Cross": ((51.5308, -0.1238), "King's Cross Station", "King's Cros
 STN8 = ["King's Cross", 'St Pancras International', 'Euston', 'Paddington', 'Victoria', 'Waterloo', 'Liverpool Street', 'London Bridge']
 STNSE = ['London Bridge', 'Victoria', 'Charing Cross', 'Cannon Street', 'Waterloo']
 if '--stations' in sys.argv:   # second pass: London termini only (airports done in the first pass)
-    MAINS = {'glt': STN8, 'wfc': STN8, 'totg': STNSE}
+    MAINS = {'glt': STN8, 'wfc': STN8, 'totg': STNSE, 'hlt': STN8, 'gat': STN8, 'lt247': STN8, 'ltt': STN8, 'ban': STN8}
 for g, (ll, nm, ad) in STN.items(): MAINLL[g] = ll; MAINNAME[g] = nm; MAINADDR[g] = ad
 TOTG_FOCUS = ('Kent', 'Surrey', 'East Sussex', 'West Sussex')
 PL = {}; exec(open('/root/px/places1227.py', encoding='utf-8').read(), PL); info = PL['info']
@@ -90,7 +90,7 @@ def site_data(site):
     if site == 'totg': towns = {k for k in towns if ex[k]['county'] in TOTG_FOCUS or (ex[k]['county'] == 'London' and ex[k].get('sub') == 'South East London')}
     gaps = []
     for g in MAINS.get(site, []):
-        if g not in grows: continue
+        if g not in grows and g not in STN: continue
         for t in sorted(towns):
             if (g, t) in gpairs: continue
             gaps.append((g, t))
@@ -239,8 +239,19 @@ CSS = ('<style id="gp1227">.gp1227{max-width:1060px;margin:0 auto;padding:%dpx 2
        '.gp1227 ul.grid li a{display:block;padding:5px 0;text-decoration:none;border-bottom:1px dashed rgba(127,127,127,.3)}.gp1227 .note{font-size:.92rem;opacity:.85;max-width:760px}'
        '.gp1227 .prof ul{padding-left:20px}.gp1227 .src{font-size:.8rem;opacity:.7;margin-top:24px}</style>')
 def tmpl_for(g):
-    """URL template and direction for main group g on this site, from its existing pages."""
+    """URL template and direction for main group g on this site, from its existing pages
+    (a station the site has no page for yet: the site's most common route URL shape, town first)."""
     c = collections.Counter(); canon = {}
+    if g in STN and not D['grows'].get(g):
+        for r in D['rows']:
+            key = '%s-to-%s' % (r['os'], r['ds'])
+            if key in r['rel']: c[r['rel'].replace(key, '{T}-to-{M}', 1)] += 1; canon.setdefault(r['rel'].replace(key, '{T}-to-{M}', 1), r)
+        t = c.most_common(1)[0][0]; mslug = sl(MAINNAME[g])
+        src = open(os.path.join(ROOT, canon[t]['rel']), encoding='utf-8', errors='replace').read(40000)
+        mc = re.search(r'rel="canonical"\s+href="([^"]+)"', src)
+        style = 'html' if (mc and mc.group(1).endswith('.html')) else ('slash' if (mc is None or mc.group(1).endswith('/')) else 'bare')
+        if SITE == 'totg' and not t.endswith('/index.html'): style = 'bare'
+        return t, mslug, style
     for r, side in D['grows'][g]:
         rel = r['rel']; o, d_ = r['os'], r['ds']; key = '%s-to-%s' % (o, d_)
         if key not in rel: continue
