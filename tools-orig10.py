@@ -42,7 +42,10 @@ ALIAS = {'heathrow': 'heathrow-airport', 'gatwick': 'gatwick-airport', 'luton': 
          'westminster-abbey-and-big-ben': 'westminster-abbey', 'newmarket-racecourses': 'newmarket-racecourse', 'lse': 'london-school-of-economics',
          'royal-holloway-university-of-london': 'royal-holloway', 'looe-cornwall': 'looe', 'lord': 'lords-cricket-ground', 'st-paul': 'st-pauls-cathedral',
          'windsor-and-windsor-castle': 'windsor', 'schiphol': 'amsterdam-schiphol-airport', 'mxp': 'milan-malpensa-airport', 'muc': 'munich-airport',
-         'fra': 'frankfurt-airport', 'dub': 'dublin-airport', 'the-london-stadium': 'london-stadium', 'west-end-theatres': 'west-end-theatres'}
+         'fra': 'frankfurt-airport', 'dub': 'dublin-airport', 'the-london-stadium': 'london-stadium', 'west-end-theatres': 'west-end-theatres',
+         'the-british-museum': 'british-museum', 'stansted-airport-from-epping': 'stansted-airport', 'cdg-executive': 'paris-cdg-airport',
+         'amsterdam': 'amsterdam-schiphol-airport', 'munich': 'munich-airport', 'frankfurt': 'frankfurt-airport', 'dublin': 'dublin-airport',
+         'milan': 'milan-malpensa-airport', 'madrid': 'madrid-barajas-airport', 'mad': 'madrid-barajas-airport'}
 
 def slugify(n):
     n = re.sub(r'\s*\([^)]*\)', '', H.unescape(n))
@@ -148,6 +151,7 @@ def main():
             dd = re.sub(r',?\s+from (?:every pickup point|the Airport)\s*$', '', dd).rstrip('?').strip()
             dd = re.sub(r'^and from\s+', '', dd, flags=re.I); o = re.sub(r'\s+airport transfers?$', '', o, flags=re.I)
             po, pd = clean(PROF.get(slugify(o) or '', {})), clean(PROF.get(slugify(dd) or '', {}))
+            if po and slugify(o) == slugify(dd): po = {}
             if not po and not pd: miss += 1; print('NOPROF', rel, o, '|', dd); continue
             hlt = SITE == 'hlt' and 'class="hd2"' in t
             out, faqs = design_sections(o, dd, po, pd, slugify(o) or '', wrap=hltwrap() if hlt else (lambda s: s))
