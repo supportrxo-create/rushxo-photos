@@ -52,19 +52,20 @@ def maingroup(i):
     if i['type'] == 'cruise' and 'Southampton' in i['name'] or (i['type'] == 'cruise' and i['county'] == 'Hampshire' and 'Terminal' in i['name'] and 'Portsmouth' not in i['name']): return 'Southampton'
     if i['type'] == 'airport' and i['name'] == 'Birmingham Airport': return 'Birmingham'
     return None
+RAWMAIN = {'city': 'London City'}   # totg routes/<borough>-to-city/ = London City Airport
 def site_data(site):
     rows = IDX[site]; pairs = set(); cnt = collections.Counter(); ex = {}; raw = collections.defaultdict(collections.Counter)
     gpairs = set(); grows = collections.defaultdict(list)
     for r in rows:
         a, b = info(r['os']), info(r['ds'])
         if 'junk' in (a['type'], b['type']): continue
-        if (maingroup(a) or maingroup(b)):
+        if (maingroup(a) or maingroup(b) or r['os'] in RAWMAIN or r['ds'] in RAWMAIN):
             try:
                 if '<!--gap1227-->' in open(os.path.join(CFG[site][0], r['rel']), encoding='utf-8', errors='replace').read(): continue   # our own page: still a gap
             except OSError: pass
         ka, kb = ekey(r['os']), ekey(r['ds']); pairs.add((ka, kb)); cnt[ka] += 1; cnt[kb] += 1
         ex.setdefault(ka, a); ex.setdefault(kb, b); raw[ka][r['os']] += 1; raw[kb][r['ds']] += 1
-        ga, gb = maingroup(a), maingroup(b)
+        ga, gb = maingroup(a) or RAWMAIN.get(r['os']), maingroup(b) or RAWMAIN.get(r['ds'])
         if ga: gpairs.add((ga, kb)); grows[ga].append((r, 'o'))
         if gb: gpairs.add((gb, ka)); grows[gb].append((r, 'd'))
     towns = {k for k, i in ex.items() if i['type'] in ('place', 'london') and cnt[k] >= 3 and i['county'] not in (None, 'Other')}
@@ -144,6 +145,20 @@ if 'geo' in ARGS:
             json.dump(DIST, open(DISTF, 'w')); print('osrm', g, k, len(chunk), flush=True)
             time.sleep(1.5)
     print('geo done: towns with coords', sum(1 for v in GEO.values() if v['ll']), 'of', len(GEO), 'distances', len(DIST), flush=True); sys.exit()
+if 'pc' in ARGS:   # postcode for each geocoded town (reverse geocode), so the fare engine sees the same zone as the booking form
+    todo = [t for t, v in GEO.items() if v['ll'] and 'pc' not in v]
+    print('postcodes to look up', len(todo), flush=True)
+    for n, t in enumerate(todo):
+        la, lo = GEO[t]['ll']
+        try:
+            res = getj('https://nominatim.openstreetmap.org/reverse?' + urllib.parse.urlencode({'lat': la, 'lon': lo, 'format': 'json', 'zoom': 17, 'addressdetails': 1}))
+            pc = (res.get('address') or {}).get('postcode') or ''
+        except Exception as ex:
+            print('ERR', t, ex, flush=True); time.sleep(5); continue
+        GEO[t]['pc'] = pc.upper().strip()
+        if n % 25 == 0: json.dump(GEO, open(GEOF, 'w')); print(n, t, pc, flush=True)
+        time.sleep(1.1)
+    json.dump(GEO, open(GEOF, 'w')); print('pc done', sum(1 for v in GEO.values() if v.get('pc')), flush=True); sys.exit()
 # ---------------- fares ----------------
 VEH = [('Saloon', 'Saloon', '1-4 passengers'), ('MPV', 'MPV', ''), ('Executive', 'Executive', ''), ('9 Seater', '9 Seater', ''), ('V Class', 'V Class', '')]
 NODE = r'''
@@ -161,6 +176,9 @@ def fares(site, jobs):
 def addr(i):
     g = maingroup(i)
     if g: return MAINADDR[g]
+    for t, v in GEO.items():
+        if v.get('name') == i['name'] and v.get('county') == i['county'] and v.get('pc'):
+            return '%s, %s %s, UK' % (i['name'], 'London' if i['county'] == 'London' else i['county'], v['pc'])
     return town_query(i).replace('United Kingdom', 'UK')
 if 'check' in ARGS:
     for site in CFG:
