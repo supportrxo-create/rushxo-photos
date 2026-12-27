@@ -38,7 +38,11 @@ ALIAS = {'heathrow': 'heathrow-airport', 'gatwick': 'gatwick-airport', 'luton': 
          'harwich-cruise': 'harwich-cruise-terminal', 'harwich-cruise-port': 'harwich-cruise-terminal', 'dover-cruise': 'dover-cruise-port',
          'portsmouth-cruise': 'portsmouth-cruise-port', 'southampton-cruise': 'southampton-cruise-port', 'liverpool-st': 'liverpool-street-station',
          'stratford-int': 'stratford-international', 'heathrow-terminal-5': 'heathrow-airport', 'tottenham-stadium': 'tottenham-hotspur-stadium',
-         'windsor-castle': 'windsor', 'all-england-tennis': 'wimbledon-championships', 'city-centre': 'central-london'}
+         'windsor-castle': 'windsor', 'all-england-tennis': 'wimbledon-championships', 'city-centre': 'central-london',
+         'westminster-abbey-and-big-ben': 'westminster-abbey', 'newmarket-racecourses': 'newmarket-racecourse', 'lse': 'london-school-of-economics',
+         'royal-holloway-university-of-london': 'royal-holloway', 'looe-cornwall': 'looe', 'lord': 'lords-cricket-ground', 'st-paul': 'st-pauls-cathedral',
+         'windsor-and-windsor-castle': 'windsor', 'schiphol': 'amsterdam-schiphol-airport', 'mxp': 'milan-malpensa-airport', 'muc': 'munich-airport',
+         'fra': 'frankfurt-airport', 'dub': 'dublin-airport', 'the-london-stadium': 'london-stadium', 'west-end-theatres': 'west-end-theatres'}
 
 def slugify(n):
     n = re.sub(r'\s*\([^)]*\)', '', H.unescape(n))
@@ -142,6 +146,7 @@ def main():
                 if not mp: continue
                 o, dd = (mp.group(1).replace('-', ' ').title(), mp.group(2).replace('-', ' ').title())
             dd = re.sub(r',?\s+from (?:every pickup point|the Airport)\s*$', '', dd).rstrip('?').strip()
+            dd = re.sub(r'^and from\s+', '', dd, flags=re.I); o = re.sub(r'\s+airport transfers?$', '', o, flags=re.I)
             po, pd = clean(PROF.get(slugify(o) or '', {})), clean(PROF.get(slugify(dd) or '', {}))
             if not po and not pd: miss += 1; print('NOPROF', rel, o, '|', dd); continue
             hlt = SITE == 'hlt' and 'class="hd2"' in t
