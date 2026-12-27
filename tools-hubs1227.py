@@ -83,6 +83,7 @@ CSS = ('<style id="hb1227">.hb1227{max-width:1120px;margin:0 auto;padding:18px 2
        'border-bottom:1px dashed rgba(127,127,127,.3)}.hb1227 ul.grid li a:hover{text-decoration:underline}.hb1227 details{margin:8px 0;border:1px solid '
        'rgba(127,127,127,.25);border-radius:8px;padding:8px 12px}.hb1227 summary{cursor:pointer;font-weight:700}.hb1227 .jump a{display:inline-block;margin:0 12px 6px 0}'
        '.hb1227 .cnt{opacity:.7;font-weight:400;font-size:.9em}.hb1227 .prof h3{font-size:1.02rem}.hb1227 .prof ul{padding-left:20px}</style>')
+UNSAFE = set()
 def page(rel_dir, title, desc, crumbs, body, faqs=None):
     t = SHELL
     url = DOM + '/' + rel_dir + ('/' if rel_dir else '')
@@ -104,6 +105,7 @@ def page(rel_dir, title, desc, crumbs, body, faqs=None):
     t = t.replace('</head>', head + '</head>', 1)
     cr = ' &rsaquo; '.join('<a href="%s">%s</a>' % (u, e(n)) for n, u in crumbs[:-1]) + ' &rsaquo; ' + e(crumbs[-1][0])
     inner = MARK + '<div class="hb1227"><nav class="crumb" aria-label="Breadcrumb">%s</nav>%s</div>' % (cr, body)
+    if BADRX.search(re.sub(r'<script.*?</script>', '', inner, flags=re.S)): UNSAFE.add(rel_dir)
     m = re.search(r'<main[^>]*>', t)
     if m:
         end = t.find('</main>', m.end())
@@ -304,7 +306,7 @@ made = skipped = 0; urls = []
 for rel_dir, html in PAGES:
     p = os.path.join(ROOT, rel_dir, 'index.html')
     if os.path.exists(p) and MARK not in open(p, encoding='utf-8', errors='replace').read(): skipped += 1; print('EXISTS-NOT-OURS', rel_dir); continue
-    if BADRX.search(re.sub(r'<script.*?</script>', '', html.split(MARK, 1)[1].split('<footer', 1)[0], flags=re.S)): print('UNSAFE', rel_dir); continue
+    if rel_dir in UNSAFE: print('UNSAFE', rel_dir); continue
     urls.append(DOM + '/' + rel_dir + '/'); made += 1
     if APPLY:
         os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
