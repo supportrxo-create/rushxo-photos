@@ -14,6 +14,8 @@ lines.append('"/index.html" "";')
 os.makedirs(NG + '/rxtg', exist_ok=True)
 open(NG + '/rxtg/totg-to-glt.map', 'w').write('\n'.join(lines) + '\n')
 conf = r'''# taxionthego.co.uk / .com -> getlondontransfer.co.uk, like-for-like 301 (27 Dec 2026). Old config: default.conf.pre301-%s
+map_hash_bucket_size 256;
+map_hash_max_size 16384;
 map $uri $totg_glt { default "__none__"; include /etc/nginx/rxtg/totg-to-glt.map; }
 server {
     listen 80 default_server;
