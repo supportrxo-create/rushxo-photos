@@ -285,7 +285,7 @@ def build_page(rel, url, g, t, mi, fare, outbound):
     # profiles
     tp = clean(PROF.get(slugify(t) or '', {}) or {})
     ph, tfaq = prof_html(tn, tp, ['overview', 'pickups', 'landmarks', 'local_tips', 'airport_notes' if is_air else 'luggage'])
-    if ph: body += '<h2>About %s</h2><div class="prof">%s</div>' % (e(tn), ph)
+    if ph: body += '<h2>%s: local guide</h2><div class="prof">%s</div>' % (e(tn), ph)
     mp = clean(PROF.get(slugify(mn) or '', {}) or {})
     mh, mfaq = prof_html(mn, mp, ['pickups', 'local_tips'])
     if mh: body += '<h2>At %s</h2><div class="prof">%s</div>' % (e(mn), mh)
@@ -345,7 +345,8 @@ for g, t in D['gaps']:
     if dm < 1500 or dm > 700000 or dm < st * 0.95 or dm > st * 2.6: skip['baddist'] += 1; continue
     tslug = D['raw'][t].most_common(1)[0][0]
     rel = tpl.replace('{M}', mslug).replace('{T}', tslug)
-    if exists_url(rel) or exists_url(rel.replace('/index.html', '.html')) or exists_url(rel.replace('.html', '/index.html')): skip['exists'] += 1; continue
+    ours = exists_url(rel) and MARK in open(os.path.join(ROOT, rel), encoding='utf-8', errors='replace').read()
+    if not ours and (exists_url(rel) or exists_url(rel.replace('/index.html', '.html')) or exists_url(rel.replace('.html', '/index.html'))): skip['exists'] += 1; continue
     plan.append((g, t, rel, url_of(rel, style), dm / 1609.344, tpl.startswith('{M}')))
 if LIMIT: plan = plan[:LIMIT]
 print(SITE, 'gaps', len(D['gaps']), 'plan', len(plan), 'skips', dict(skip), 'book', BOOK, 'templates', {g: v[0] for g, v in T.items()})
