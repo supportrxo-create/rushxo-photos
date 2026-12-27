@@ -89,7 +89,7 @@ def site_data(site):
     towns = {k for k, i in ex.items() if i['type'] in ('place', 'london') and cnt[k] >= 3 and i['county'] not in (None, 'Other')}
     if site == 'totg': towns = {k for k in towns if ex[k]['county'] in TOTG_FOCUS or (ex[k]['county'] == 'London' and ex[k].get('sub') == 'South East London')}
     gaps = []
-    for g in MAINS[site]:
+    for g in MAINS.get(site, []):
         if g not in grows: continue
         for t in sorted(towns):
             if (g, t) in gpairs: continue
@@ -100,7 +100,7 @@ def town_query(i):
 # ---------------- count ----------------
 if 'count' in ARGS:
     tot = 0; uniq = set()
-    for site in CFG:
+    for site in [x for x in CFG if x in MAINS]:
         d = site_data(site); tot += len(d['gaps']); uniq |= {t for g, t in d['gaps']}
         bym = collections.Counter(g for g, t in d['gaps'])
         print('%-6s towns=%4d gaps=%5d  %s' % (site, len(d['towns']), len(d['gaps']), dict(bym)))
@@ -390,7 +390,7 @@ for g, t in D['gaps']:
     if not v: skip['nodist'] += 1; continue
     dm, du, st = v
     if dm < 1500 or dm > 700000 or dm < st * 0.95 or dm > st * 2.6: skip['baddist'] += 1; continue
-    if g in STN and not (4828 <= dm <= 160934): skip['stn-range'] += 1; continue   # stations: 3-100 miles only
+    if g in STN and not (4828 <= dm <= 96561): skip['stn-range'] += 1; continue   # stations: 3-60 miles only
     tslug = D['raw'][t].most_common(1)[0][0]
     rel = tpl.replace('{M}', mslug).replace('{T}', tslug)
     ours = exists_url(rel) and MARK in open(os.path.join(ROOT, rel), encoding='utf-8', errors='replace').read()
