@@ -41,13 +41,29 @@ for root in ROOTS:
             if rel in glt: rows.append((rel, glt[rel], 'same')); continue
             n = norm(rel)
             if n in gnorm: rows.append((rel, glt[gnorm[n]], 'norm')); continue
-            c = difflib.get_close_matches(n, list(gnorm), n=1, cutoff=0.88)
-            if c: rows.append((rel, glt[gnorm[c[0]]], 'fuzzy')); continue
-            hub = next((h for k, h in HUBS if k in rel and os.path.exists(os.path.join(G, h))), '')
+            m = re.match(r'^(.+?)-to-(.+?)(?:-taxi|-transfers?|-cab)?$', key)
+            hit = ''
+            if m:
+                a, b = m.group(1), m.group(2)
+                bs = [b, re.sub(r'^the-', '', b), re.sub(r'-airport$', '', b), b + '-airport']
+                for bb in bs:
+                    for k in (a + '-to-' + bb, a + '-to-' + bb + '-taxi', a + '-to-' + bb + '-transfer'):
+                        if k in glt: hit = glt[k]; break
+                    if hit: break
+                if hit: rows.append((rel, hit, 'route')); continue
+                for bb in bs:
+                    for k in (bb, bb + '-taxi', bb + '-transfers', bb + '-transfer', 'taxi-to-' + bb, bb + '-airport-transfers'):
+                        if k in glt: hit = glt[k]; break
+                    if hit: break
+                if hit: rows.append((rel, hit, 'dest')); continue
+            loc = re.sub(r'-(taxi|taxis|cabs?|minicabs?)$', '', key)
+            for k in ('taxis-from-' + loc, loc + '-taxi', loc + '-area-taxi'):
+                if k in glt: hit = glt[k]; break
+            if hit: rows.append((rel, hit, 'area')); continue
             rows.append((rel, hub, 'hub' if hub else 'home'))
 with open('/root/px/totgmap.tsv', 'w') as fh:
     for r in rows: fh.write('\t'.join(r) + '\n')
 from collections import Counter
 print(Counter(r[2] for r in rows), len(rows))
-for how in ('fuzzy', 'hub', 'home'):
-    for r in [x for x in rows if x[2] == how][:12]: print(how, r[0], '->', r[1] or '/')
+for how in ('dest', 'area', 'hub', 'home'):
+    for r in [x for x in rows if x[2] == how][:8]: print(how, r[0], '->', r[1] or '/')
