@@ -316,7 +316,16 @@ for rel_dir, html in PAGES:
     if APPLY:
         os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 if APPLY:
-    open(os.path.join(BAK, 'created.txt'), 'w').write('\n'.join(urls))
+    cf = os.path.join(BAK, 'created.txt'); prev = open(cf).read().split() if os.path.exists(cf) else []
+    gone = [u for u in prev if u not in set(urls)]
+    for u in gone:   # pages this tool made on an earlier run that are no longer generated
+        rp = os.path.join(ROOT, urlparse(u).path.strip('/'), 'index.html')
+        if os.path.exists(rp) and MARK in open(rp, encoding='utf-8', errors='replace').read():
+            os.remove(rp)
+            try: os.rmdir(os.path.dirname(rp))
+            except OSError: pass
+    if gone: print('removed stale', len(gone), gone[:5])
+    open(cf, 'w').write('\n'.join(urls))
     sm = os.path.join(ROOT, 'sitemap-hubs1227.xml')
     open(sm, 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join('<url><loc>%s</loc></url>' % u for u in urls))
     smi = os.path.join(ROOT, 'sitemap.xml')
@@ -326,6 +335,7 @@ if APPLY:
         if '<sitemapindex' in s and 'sitemap-hubs1227.xml' not in s:
             s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-hubs1227.xml</loc></sitemap>\n</sitemapindex>' % DOM)
         elif '<urlset' in s:
+            for u in gone: s = s.replace('<url><loc>%s</loc></url>\n' % u, '')
             have = set(re.findall(r'<loc>([^<]+)</loc>', s))
             add = ''.join('<url><loc>%s</loc></url>\n' % u for u in urls if u not in have)
             s = s.replace('</urlset>', add + '</urlset>')
