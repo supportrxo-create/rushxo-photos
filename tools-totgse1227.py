@@ -32,7 +32,7 @@ SEE = [('Kent', '/counties/kent/'), ('Surrey', '/counties/surrey/'), ('East Suss
 a = [(n, p) for n, p in SEL if u(p)]; b = [(n, p) for n, p in SEE if u(p)]
 MARK = '<!--totgse1227-->'
 if MARK not in t:
-    blk = (MARK + '<section style="padding:34px 0"><div style="width:min(1180px,92%);margin:0 auto"><h2>Our patch: South East London and the South East</h2>'
+    blk = (MARK + '<section style="padding:34px 0"><div style="width:min(1180px,92%%);margin:0 auto"><h2>Our patch: South East London and the South East</h2>'
            '<p>We are based around South East London and run most of our journeys from here and from Kent, Surrey and Sussex. Pick your area for every route and fare.</p>'
            '<p style="line-height:2"><strong>South East London:</strong> %s</p><p style="line-height:2"><strong>South East England:</strong> %s</p></div></section>') % (
         ' &middot; '.join('<a href="%s">%s</a>' % (p, n) for n, p in a), ' &middot; '.join('<a href="%s">%s</a>' % (p, n) for n, p in b))
