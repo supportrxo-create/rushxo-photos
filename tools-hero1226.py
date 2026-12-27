@@ -19,7 +19,7 @@ def place(slug):
     if slug not in titles:
         t = ''
         try:
-            h = open(os.path.join(R, 'taxis-from-%s.html' % slug), encoding='utf-8', errors='ignore').read(4000)
+            h = open(os.path.join(R, 'taxis-from-%s.html' % slug), encoding='utf-8', errors='ignore').read(60000)
             m = re.search(r'<title>\s*Taxis from ([^|<]+?)\s*[|<]', h)
             t = m.group(1).strip() if m else ''
         except OSError: pass
@@ -27,6 +27,7 @@ def place(slug):
     return titles[slug]
 def slugify(s): return re.sub(r'[^a-z0-9]+', '-', s.lower().replace('&amp;', 'and')).strip('-')
 LINK = re.compile(r'(<a href="/taxis-from-([a-z0-9-]+)\.html"[^>]*>)Taxis from ([^<]+)</a>')
+JL = re.compile(r'"name": "Taxis from ([^"]+)", "item": "https://getlondontransfer\\.co\\.uk/taxis-from-([a-z0-9-]+)\\.html"')
 st = {'css': 0, 'label': 0}; ch = []
 for dp, dn, fn in os.walk(R):
     dn[:] = [d for d in dn if not d.startswith('.')]
@@ -43,6 +44,13 @@ for dp, dn, fn in os.walk(R):
             if not pl or slugify(pl) != slug and slugify(pl).replace('-', '') != slug.replace('-', ''): return m.group(0)
             st['label'] += 1; return m.group(1) + 'Taxis from ' + pl + '</a>'
         h = LINK.sub(fx, h)
+        def fj(m):
+            lab, slug = m.group(1), m.group(2)
+            if slugify(lab) == slug: return m.group(0)
+            pl = place(slug)
+            if not pl or slugify(pl) != slug: return m.group(0)
+            st['label'] += 1; return m.group(0).replace('"Taxis from ' + lab + '"', '"Taxis from ' + pl + '"')
+        h = JL.sub(fj, h)
         if h != h0: ch.append((p, h))
 print(st, 'files', len(ch))
 if APPLY:
