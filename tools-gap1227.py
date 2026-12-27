@@ -58,6 +58,10 @@ def site_data(site):
     for r in rows:
         a, b = info(r['os']), info(r['ds'])
         if 'junk' in (a['type'], b['type']): continue
+        if (maingroup(a) or maingroup(b)):
+            try:
+                if '<!--gap1227-->' in open(os.path.join(CFG[site][0], r['rel']), encoding='utf-8', errors='replace').read(): continue   # our own page: still a gap
+            except OSError: pass
         ka, kb = ekey(r['os']), ekey(r['ds']); pairs.add((ka, kb)); cnt[ka] += 1; cnt[kb] += 1
         ex.setdefault(ka, a); ex.setdefault(kb, b); raw[ka][r['os']] += 1; raw[kb][r['ds']] += 1
         ga, gb = maingroup(a), maingroup(b)
@@ -363,7 +367,7 @@ for (g, t, rel, url, mi, ob), fare in zip(plan, F):
         p = os.path.join(ROOT, rel); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 if APPLY:
     cf = os.path.join(BAK, 'created.txt'); prev = open(cf).read().split() if os.path.exists(cf) else []
-    allu = sorted(set(urls) if not LIMIT else set(prev) | set(urls)); stale = set(prev) - set(allu); open(cf, 'w').write('\n'.join(allu))
+    allu = sorted(set(urls) if not LIMIT else set(prev) | set(urls)); stale = set(prev) - set(allu) if len(allu) >= 0.5 * len(prev) else set(); open(cf, 'w').write('\n'.join(allu))
     sm = os.path.join(ROOT, 'sitemap-gap1227.xml')
     open(sm, 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join('<url><loc>%s</loc></url>' % e(u) for u in allu))
     smi = os.path.join(ROOT, 'sitemap.xml')
