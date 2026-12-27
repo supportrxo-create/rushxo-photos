@@ -317,7 +317,9 @@ for rel_dir, html in PAGES:
         os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 if APPLY:
     cf = os.path.join(BAK, 'created.txt'); prev = open(cf).read().split() if os.path.exists(cf) else []
-    gone = [u for u in prev if u not in set(urls)]
+    newpaths = {urlparse(u).path for u in urls}
+    gone = [u for u in prev if urlparse(u).path not in newpaths]
+    stalehost = [u for u in prev if u not in set(urls) and urlparse(u).path in newpaths]
     for u in gone:   # pages this tool made on an earlier run that are no longer generated
         rp = os.path.join(ROOT, urlparse(u).path.strip('/'), 'index.html')
         if os.path.exists(rp) and MARK in open(rp, encoding='utf-8', errors='replace').read():
@@ -335,7 +337,7 @@ if APPLY:
         if '<sitemapindex' in s and 'sitemap-hubs1227.xml' not in s:
             s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-hubs1227.xml</loc></sitemap>\n</sitemapindex>' % DOM)
         elif '<urlset' in s:
-            for u in gone: s = s.replace('<url><loc>%s</loc></url>\n' % u, '')
+            for u in gone + stalehost: s = s.replace('<url><loc>%s</loc></url>\n' % u, '')
             have = set(re.findall(r'<loc>([^<]+)</loc>', s))
             add = ''.join('<url><loc>%s</loc></url>\n' % u for u in urls if u not in have)
             s = s.replace('</urlset>', add + '</urlset>')
