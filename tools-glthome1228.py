@@ -6,13 +6,11 @@ APPLY='--apply' in sys.argv; UNDO='--undo' in sys.argv
 F='/docker/getlondontransfer/html/index.html'
 MD='<!--gltmeta1228-->'; MB='<!--glthub1228-->'
 
-DESC=("Fixed-fare London airport transfers with licensed drivers. Price agreed when you book, "
-      "flight tracking, meet and greet in arrivals, and cars sized for groups and luggage. "
-      "Heathrow, Gatwick, Stansted, Luton, London City and Southend.")
+DESC=("Fixed-fare London airport transfers, licensed drivers. Price agreed at booking, "
+      "flight tracking and meet and greet. All six London airports.")
 
 # pages proven to earn clicks or rank on page 1 (from Search Console)
 WINNERS=[
- ("/blog/heathrow-express-vs-piccadilly-line.html","Heathrow Express vs Piccadilly line","Which is actually quicker to your door, and when the train stops being cheaper."),
  ("/blog/heathrow-terminal-walking-times.html","Heathrow terminal walking times","How long it really takes between gates, terminals and the car."),
  ("/blog/gatwick-express-vs-southern-thameslink.html","Gatwick Express vs Southern &amp; Thameslink","Three trains, three prices, and the one that suits your luggage."),
  ("/closest-airport-to-o2-arena.html","Closest airport to the O2 Arena","Road distance from all six London airports, not straight-line."),
