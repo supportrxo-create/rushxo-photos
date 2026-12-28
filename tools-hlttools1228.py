@@ -201,8 +201,8 @@ def TOOLKIT(rid, featured=None, pdfs=True):
         items.insert(1, ('/blog/heathrow-to-london-taxi-or-train/#taxi-vs-train', 'Taxi vs train calculator', 'Heathrow Express, Elizabeth line or Tube against a fixed-fare taxi for your group.'))
     def mk(u, n, d):
         ic, cat, kw = META.get(u.split('#')[0], ('🧭', 'plan', ''))
-        return (ic, cat, '<li data-c="%s" data-k="%s"%s><a href="%s"><span class="tki" aria-hidden="true">%s</span><span><span class="tkk">%s</span><span class="tkt">%s</span><span class="tkd">%s</span></span></a></li>') % (
-            cat, e((n + ' ' + d + ' ' + kw).lower()), '%s', HREF(u), ic, e(dict(CATS)[cat]), e(n), e(d))
+        return ic, cat, ('<li data-c="%s" data-k="%s"%s><a href="%s"><span class="tki" aria-hidden="true">%s</span><span><span class="tkk">%s</span><span class="tkt">%s</span><span class="tkd">%s</span></span></a></li>' % (
+            cat, e((n + ' ' + d + ' ' + kw).lower()), '%s', HREF(u), ic, e(dict(CATS)[cat]), e(n), e(d)))
     lis = []
     for i, (u, n, d) in enumerate(items):
         ic, cat, h = mk(u, n, d); lis.append(h % (' class="tkh"' if featured and i >= featured else ''))
