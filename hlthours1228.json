@@ -1,0 +1,25 @@
+{
+ "checked": "28 December 2026",
+ "note": "Times from Heathrow's Elizabeth line, Underground and Heathrow Express pages. Different times may apply at Christmas and New Year and during engineering works: check TfL or Heathrow Express before you travel.",
+ "modes": {
+  "eliz": {"n": "Elizabeth line", "sf": "Step-free from street to train at Heathrow",
+   "out": {"2": {"wk": ["05:21", "00:12"], "sat": ["05:21", "00:12"], "sun": ["05:54", "00:12"]}, "3": {"wk": ["05:21", "00:12"], "sat": ["05:21", "00:12"], "sun": ["05:54", "00:12"]},
+           "4": {"wk": ["05:30", "23:47"], "sat": ["05:30", "23:47"], "sun": ["06:03", "23:47"]}, "5": {"wk": ["05:15", "00:07"], "sat": ["05:15", "00:07"], "sun": ["05:49", "00:07"]}},
+   "in": {"2": {"wk": ["04:36", "23:24"], "sat": ["04:37", "23:23"], "sun": ["05:12", "23:03"]}, "3": {"wk": ["04:36", "23:24"], "sat": ["04:37", "23:23"], "sun": ["05:12", "23:03"]},
+          "4": {"wk": ["04:40", "23:24"], "sat": ["04:43", "23:23"], "sun": ["05:27", "23:03"]}, "5": {"wk": ["04:36", "23:09"], "sat": ["04:37", "23:08"], "sun": ["05:12", "22:48"]}},
+   "from": "Paddington"},
+  "picc": {"n": "Piccadilly line", "sf": "Step-free to the platform",
+   "out": {"2": {"wk": ["05:12", "23:45"], "sat": ["05:12", "23:45"], "sun": ["05:12", "23:28"]}, "3": {"wk": ["05:12", "23:45"], "sat": ["05:12", "23:45"], "sun": ["05:12", "23:28"]},
+           "4": {"wk": ["05:02", "23:35"], "fri": ["05:02", "23:37"], "sat": ["05:06", "23:38"], "sun": ["05:47", "22:37"]}, "5": {"wk": ["05:22", "23:42"], "sat": ["05:22", "23:42"], "sun": ["05:22", "23:25"]}},
+   "in": {"2": {"wk": ["05:48", "00:33"], "sat": ["05:48", "00:33"], "sun": ["05:48", "23:40"]}, "3": {"wk": ["05:48", "00:33"], "sat": ["05:48", "00:33"], "sun": ["05:48", "23:40"]},
+          "4": {"wk": ["05:54", "23:18"], "fri": ["05:54", "23:12"], "sat": ["05:45", "23:12"], "sun": ["07:00", "22:42"]}, "5": {"wk": ["05:48", "00:23"], "sat": ["05:48", "00:23"], "sun": ["05:48", "23:27"]}},
+   "from": "Green Park", "night": "Night Tube runs all night on Friday and Saturday nights, six trains an hour, but not at Terminal 4."},
+  "hex": {"n": "Heathrow Express", "sf": "Check with Heathrow Express",
+   "out": {"2": {"wk": ["", ""], "sat": ["", ""], "sun": ["", ""]}, "3": {"wk": ["", ""], "sat": ["", ""], "sun": ["", ""]},
+           "5": {"wk": ["", "23:57"], "sat": ["", "23:57"], "sun": ["", "23:57"]}},
+   "in": {"2": {"wk": ["04:34", ""], "sat": ["04:34", ""], "sun": ["04:55", ""]}, "3": {"wk": ["04:34", ""], "sat": ["04:34", ""], "sun": ["04:55", ""]}, "5": {"wk": ["04:34", ""], "sat": ["04:34", ""], "sun": ["04:55", ""]}},
+   "from": "Paddington", "freq": "Every 15 minutes. No station at Terminal 4."},
+  "n9": {"n": "N9 night bus", "sf": "Check with the operator", "info": "Runs every 30 minutes to central London from Terminal 5 and the Central Bus Station when the Piccadilly line is closed."},
+  "taxi": {"n": "Pre-booked taxi", "sf": "Kerb to kerb", "info": "Any time, day or night, booked in advance with a fixed fare."}
+ }
+}

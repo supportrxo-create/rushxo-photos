@@ -12,6 +12,7 @@ APPLY = '--apply' in sys.argv
 e, page, PAGES, faq_html, others, CR, BOOK, SAFE, ROOT, MARK = (G[k] for k in ('e', 'page', 'PAGES', 'faq_html', 'others', 'CR', 'BOOK', 'SAFE', 'ROOT', 'MARK'))
 G['NEWTOOLS'].update({'heathrow-step-free-access/', 'flying-with-pets-heathrow/', 'pre-book-heathrow-taxi-from-abroad/'})
 del PAGES[:]
+HR = json.load(open('/root/px/hlthours1228.json', encoding='utf-8'))
 def has(rel): return os.path.exists(os.path.join(ROOT, rel.strip('/'), 'index.html'))
 CSS4 = ('<style>.ht1228 ul.tl{list-style:none;padding:0;margin:12px 0;counter-reset:s}.ht1228 ul.tl li{padding:10px 0 10px 40px;border-bottom:1px solid rgba(127,127,127,.25);position:relative}'
         '.ht1228 ul.tl li:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:9px;width:28px;height:28px;border-radius:50%;background:#0b1d3b;color:#fff;text-align:center;line-height:28px;font-weight:700;font-size:.85rem}'
@@ -44,25 +45,40 @@ STN = {'2': 'Heathrow Terminals 2 & 3 station, a few minutes\' walk through the 
        '4': 'Heathrow Terminal 4 station, below Terminal 4 Arrivals', '5': 'Heathrow Terminal 5 station, shared by Heathrow Express, Elizabeth line and Piccadilly line'}
 sform = ('<div class="box"><div class="row"><div><label for="sft">Terminal</label><select id="sft"><option>2</option><option>3</option><option>4</option><option selected>5</option></select></div>'
          '<div><label for="sfm">How are you travelling?</label><select id="sfm">%s</select></div>'
-         '<div><label for="sfd">Direction</label><select id="sfd"><option value="arr">Leaving Heathrow after landing</option><option value="dep">Getting to Heathrow for a flight</option></select></div></div>'
+         '<div><label for="sfd">Direction</label><select id="sfd"><option value="arr">Leaving Heathrow after landing</option><option value="dep">Getting to Heathrow for a flight</option></select></div>'
+         '<div><label for="sfy">Day</label><select id="sfy"><option value="wk">Monday to Thursday</option><option value="fri">Friday</option><option value="sat">Saturday</option><option value="sun">Sunday</option></select></div></div>'
          '<div id="sfo" class="out" aria-live="polite"></div></div>') % ''.join('<option value="%s">%s</option>' % (k, e(v['n'])) for k, v in SF.items())
-sjs = '''<script>(function(){var S=__SF__,N=__STN__,g=function(i){return document.getElementById(i)},o=g('sfo');
+sjs = '''<script>(function(){var S=__SF__,N=__STN__,HR=__HR__,MK={taxi:'taxi',eliz:'eliz',hex:'hex',picc:'picc',bus:'n9'},g=function(i){return document.getElementById(i)},o=g('sfo');
+function hours(k,t,d,dy){var m=HR[MK[k]];if(!m)return '';if(!m.out)return '<p><strong>Hours:</strong> '+m.info+'</p>';var tab=m[d==='arr'?'out':'in'][t];if(!tab)return '<p><strong>Hours:</strong> no '+m.n+' station at Terminal '+t+'.</p>';var x=tab[dy]||(dy==='fri'?tab.wk:null)||tab.wk,f=x[0]||'see timetable',l=x[1]||'see timetable';var h='<p><strong>'+(d==='arr'?'From Terminal '+t+' to central London':'From '+m.from+' to Terminal '+t)+':</strong> first '+f+', last '+l+(m.freq?'. '+m.freq:'')+'</p>';if(k==='picc'&&(dy==='fri'||dy==='sat'))h+='<p>'+(t==='4'?'Night Tube does not serve Terminal 4. ':m.night+' ')+'The N9 night bus runs every 30 minutes from Terminal 5 and the Central Bus Station.</p>';return h}
 function run(){var t=g('sft').value,m=S[g('sfm').value],d=g('sfd').value,st=N[t],steps=m[d].map(function(x){
 return x.replace('__T__',t).replace('__ST__',st).replace('__HX__',(t==='4'?'Terminal 4 has no Heathrow Express station: change to the free Elizabeth line shuttle at Terminals 2 & 3, or take the Elizabeth or Piccadilly line direct.':'Use '+st+'.')).replace('__BUS__',(t==='2'||t==='3'?'The Central Bus Station is next to Terminals 2 and 3.':'For Terminal '+t+', transfer free from the Central Bus Station using the rail shuttle from the Heathrow Express station.'))});
 if(g('sfm').value==='hex'&&t==='4')m=Object.assign({},m,{r:'r',rt:'No Heathrow Express station at Terminal 4'});
-o.innerHTML='<span class="pill '+m.r+'">'+m.rt+'</span><ul class="tl">'+steps.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><p class="small">'+m.note+' Book help with your airline at least 48 hours before you fly.</p>'+(g('sfm').value!=='taxi'?'<p><strong>Door to door instead?</strong> A pre-booked car meets you in Arrivals and takes you from kerb to kerb.</p>':'')+'<a class="btn" href="__BOOK__">Book a pre-booked car</a>'}
-['sft','sfm','sfd'].forEach(function(x){g(x).addEventListener('change',run)});run()})();</script>'''
-sjs = sjs.replace('__SF__', SAFE(json.dumps({k: {kk: (e(vv) if isinstance(vv, str) else [e(x) for x in vv]) for kk, vv in v.items()} for k, v in SF.items()}, ensure_ascii=False))).replace('__STN__', SAFE(json.dumps(STN))).replace('__BOOK__', e(BOOK))
+o.innerHTML='<span class="pill '+m.r+'">'+m.rt+'</span>'+hours(g('sfm').value,t,d,g('sfy').value)+'<ul class="tl">'+steps.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><p class="small">'+m.note+' Book help with your airline at least 48 hours before you fly.</p>'+(g('sfm').value!=='taxi'?'<p><strong>Door to door instead?</strong> A pre-booked car meets you in Arrivals and takes you from kerb to kerb.</p>':'')+'<a class="btn" href="__BOOK__">Book a pre-booked car</a>'}
+['sft','sfm','sfd','sfy'].forEach(function(x){g(x).addEventListener('change',run)});var dd=new Date().getDay();g('sfy').value=dd===0?'sun':dd===6?'sat':dd===5?'fri':'wk';run()})();</script>'''
+sjs = sjs.replace('__SF__', SAFE(json.dumps({k: {kk: (e(vv) if isinstance(vv, str) else [e(x) for x in vv]) for kk, vv in v.items()} for k, v in SF.items()}, ensure_ascii=False))).replace('__STN__', SAFE(json.dumps(STN))).replace('__HR__', SAFE(json.dumps(HR['modes'], ensure_ascii=False))).replace('__BOOK__', e(BOOK))
 mat = '<table><thead><tr><th>Mode</th><th>T2</th><th>T3</th><th>T4</th><th>T5</th></tr></thead><tbody>' + ''.join('<tr><td>%s</td>%s</tr>' % (e(v['n']), ''.join(
     '<td>%s</td>' % ('No station' if k == 'hex' and t == '4' else {'g': 'Step-free', 'a': 'Check'}[v['r']]) for t in '2345')) for k, v in SF.items()) + '</tbody></table>'
-sfaq = [('Is Heathrow step-free?', 'Heathrow\'s Underground stations are step-free to the platforms, and its Elizabeth line stations are step-free from street to train. Help points are in every official car park, designated drop-off point, and bus, train and Underground station.'),
+def _hr(k, d, t):
+    tab = HR['modes'][k].get(d, {}).get(t)
+    if not tab: return 'No station'
+    w, su = tab['wk'], tab['sun']
+    f = lambda x: '%s to %s' % (x[0] or 'see timetable', x[1] or 'see timetable')
+    return f(w) + ('<br><span class="small">Sun %s</span>' % f(su) if su != w else '')
+hrs = ('<h2>First and last trains by terminal</h2><p>Monday to Friday times, with Sunday where different. Leaving Heathrow means trains to central London; going to Heathrow means trains from Paddington (Elizabeth line, Heathrow Express) or Green Park (Piccadilly line).</p>'
+       '<table><thead><tr><th>Service</th><th>Step-free</th><th>T2 and T3</th><th>T4</th><th>T5</th></tr></thead><tbody>' + ''.join(
+       '<tr><td>%s<br><span class="small">%s</span></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>' % (e(HR['modes'][k]['n']), lab, e(HR['modes'][k]['sf']), _hr(k, d, '2'), _hr(k, d, '4'), _hr(k, d, '5'))
+       for k in ('eliz', 'picc', 'hex') for d, lab in (('out', 'leaving Heathrow'), ('in', 'going to Heathrow'))) +
+       '<tr><td>%s</td><td>%s</td><td colspan="3">%s</td></tr><tr><td>%s</td><td>%s</td><td colspan="3">%s</td></tr></tbody></table><p class="small">%s %s</p>' % (
+       e(HR['modes']['n9']['n']), e(HR['modes']['n9']['sf']), e(HR['modes']['n9']['info']), e(HR['modes']['taxi']['n']), e(HR['modes']['taxi']['sf']), e(HR['modes']['taxi']['info']), e(HR['modes']['picc']['night']), e(HR['note'])))
+sfaq = [('What time is the last train from Heathrow to central London?', 'The last Elizabeth line trains leave Terminals 2 and 3 at 00:12, Terminal 4 at 23:47 and Terminal 5 at 00:07. The last Heathrow Express leaves Terminal 5 at 23:57. On Friday and Saturday nights the Piccadilly line Night Tube runs all night, except at Terminal 4, and the N9 night bus runs every 30 minutes.'),
+        ('Is Heathrow step-free?', 'Heathrow\'s Underground stations are step-free to the platforms, and its Elizabeth line stations are step-free from street to train. Help points are in every official car park, designated drop-off point, and bus, train and Underground station.'),
         ('How do I book assistance at Heathrow?', 'Tell your airline, tour operator or travel agent at least 48 hours before you travel. You can often do it when you book your ticket. If you have not booked, use a help point when you arrive.'),
         ('Which terminals does the Heathrow Express serve?', 'Terminals 2 & 3 and Terminal 5. For Terminal 4, take the Elizabeth line or Piccadilly line, or change at Terminals 2 & 3.'),
         ('What is the easiest step-free way from Heathrow to central London?', 'A pre-booked car is kerb to kerb. By rail, the Elizabeth line is step-free from street to train at Heathrow and between Paddington and Woolwich.'),
         ('Can I get help between terminals?', 'Yes. Accessible transport between terminals is available for passengers with reduced mobility; after Arrivals, an Assistance bus runs from the terminal forecourts.')]
 sbody = ('<h1>Heathrow Step-Free Access Planner: Every Terminal by Taxi, Train, Tube and Coach</h1>'
          '<p class="lead">Pick your terminal and how you are travelling to see whether the route is step-free, with each step from the plane to your transport, or from home to check-in.</p>'
-         + CSS4 + sform + sjs + '<h2>Step-free at a glance</h2>' + mat +
+         + CSS4 + sform + sjs + '<h2>Step-free at a glance</h2>' + mat + hrs +
          '<h2>Before you travel</h2><ul><li>Book assistance with your airline at least 48 hours ahead.</li><li>A sunflower lanyard tells Heathrow colleagues you may need extra help or time.</li>'
          '<li>Allow extra time: Heathrow suggests about three hours through the airport if you use assistance.</li></ul>'
          '<p>' + ' &middot; '.join(x for x in ['<a href="/tools/heathrow-connection-planner/">Connection planner</a>', '<a href="/blog/which-heathrow-terminal/">Which terminal?</a>',
@@ -106,7 +122,7 @@ page('tools/flying-with-pets-heathrow/index.html', 'Flying into Heathrow with a 
      CR + [('Flying with pets', '/tools/flying-with-pets-heathrow/')], pbody, pfaq)
 # ================= C. pre-book risk checker =================
 RISKS = [
- ('night', 'I land late at night or very early in the morning', 'Fewer options when you land: most trains into London stop overnight, and queues for the taxi rank can be long.', 'Your driver tracks your flight and waits for you, whatever time you land.'),
+ ('night', 'I land late at night or very early in the morning', 'Fewer options when you land: the last Elizabeth line and Heathrow Express trains leave around midnight, and outside Friday and Saturday Night Tube hours the only public option is the N9 night bus every 30 minutes.', 'Your driver tracks your flight and waits for you, whatever time you land.'),
  ('first', 'It is my first time in London', 'Drivers who approach you in the terminal are touts. TfL says any minicab that is not booked through a licensed operator is illegal, unsafe and uninsured.', 'A booking with a licensed operator gives you a confirmation with the driver and vehicle details, and a meet and greet in Arrivals.'),
  ('data', 'I may have no mobile data when I land', 'Ride-hailing apps need data or Wi-Fi to work, and roaming can be expensive.', 'Everything is arranged before you fly: your driver is waiting with your name in Arrivals.'),
  ('group', 'We are 3 or more people, or have lots of luggage', 'The next car on the rank or in an app is whatever size turns up, so a large group may need two cars.', 'Choose the right vehicle in advance: saloon, MPV, V-Class or minibus.'),

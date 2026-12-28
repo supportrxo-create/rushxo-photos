@@ -170,7 +170,8 @@ TOOLS = [('heathrow-taxi-cost-calculator.html', 'Heathrow taxi fare calculator',
          ('day-trips-from-heathrow/', 'Day trips from Heathrow', 'Windsor, Oxford, Bath, Stonehenge and more, with fares and miles.'),
          ('heathrow-step-free-access/', 'Step-free access planner', 'Each terminal by taxi, Elizabeth line, Heathrow Express, Tube and coach.'),
          ('flying-with-pets-heathrow/', 'Flying with pets', 'Pet entry checklist, Animal Reception Centre and taxi pickup time.'),
-         ('pre-book-heathrow-taxi-from-abroad/', 'Why pre-book from abroad', 'Risk checker: touts, metered fares, no data, late landings.')]
+         ('pre-book-heathrow-taxi-from-abroad/', 'Why pre-book from abroad', 'Risk checker: touts, metered fares, no data, late landings.'),
+         ('flights-to-heathrow-from/', 'Flying in from abroad', 'Type your departure airport: airlines, your Heathrow terminal and your transfer fare.')]
 def others(cur):
     return '<h2 class="noprint">More Heathrow tools</h2><ul class="grid noprint">%s</ul>' % ''.join(
         '<li><a href="%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (HREF(u), e(n), e(d)) for u, n, d in TOOLS if u != cur and LIVE(u))
@@ -186,7 +187,8 @@ META = {'heathrow-taxi-cost-calculator.html': ('💷', 'fares', 'price cost fare
         'heathrow-terminal-tick-sheets/': ('🖨️', 'print', 'terminal tick sheet pdf'), 'nearest-airport-to-london-attractions/': ('📍', 'explore', 'nearest airport venue attraction stadium'),
         'day-trips-from-heathrow/': ('🏰', 'explore', 'day trip tour sightseeing windsor oxford bath stonehenge layover'),
         'heathrow-step-free-access/': ('♿', 'airport', 'step free wheelchair accessible assistance mobility lift'), 'flying-with-pets-heathrow/': ('🐾', 'plan', 'pet dog cat animal reception centre assistance dog'),
-        'pre-book-heathrow-taxi-from-abroad/': ('🛡️', 'plan', 'pre-book abroad touts safety minicab black cab risk')}
+        'pre-book-heathrow-taxi-from-abroad/': ('🛡️', 'plan', 'pre-book abroad touts safety minicab black cab risk'),
+        'flights-to-heathrow-from/': ('🌍', 'plan', 'flying from abroad departure airport airline direct flights country')}
 TKCSS = ('<style id="tk1228">.tk{--n:#0b1d3b;--g:#ecc94b}.tk .tkbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}'
          '.tk .tkq{flex:1 1 260px;min-height:48px;padding:10px 14px;border-radius:999px;border:1px solid rgba(11,29,59,.25);font-size:16px;background:#fff;color:#14213d}'
          '.tk .tkc{border:1px solid rgba(11,29,59,.25);background:#fff;color:#0b1d3b;border-radius:999px;padding:9px 14px;font-weight:600;cursor:pointer;min-height:42px;font-size:.95rem}'
