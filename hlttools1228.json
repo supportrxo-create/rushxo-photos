@@ -1,7 +1,7 @@
 {
  "fare_calculator": {
   "h1": "Heathrow Taxi Fare Calculator",
-  "intro": "If you are searching for a Heathrow taxi fare, the honest answer is that it depends on where you are going, how many of you are travelling and how much luggage you have. Our Heathrow taxi fare calculator helps you understand what drives the price of a pre-booked private hire transfer, so you can budget with confidence. We agree a fixed fare when you book, which means the figure you are quoted is the figure you pay for the journey you have described. Use the tool below for indicative guidance, then confirm your exact fare with our booking team. For anything that changes over time, such as the Heathrow drop-off charge or terminal allocations, always check the official Heathrow site or your airline before you travel.",
+  "intro": "If you are searching for a Heathrow taxi fare, the honest answer is that it depends on where you are going, how many of you are travelling and how much luggage you have. Our Heathrow taxi fare calculator helps you understand what drives the price of a pre-booked private hire transfer, so you can budget with confidence. We agree a fixed fare when you book, which means the figure you are quoted is the figure you pay for the journey you have described. The tool below shows the same fixed fares as our route pages; your exact fare is confirmed in the booking form. For anything that changes over time, such as the Heathrow drop-off charge or terminal allocations, always check the official Heathrow site or your airline before you travel.",
   "how_it_works": [
    "Start typing the town or London area you are travelling to or from.",
    "Pick it from the list to see the one-way fixed fares for each vehicle, with passenger and luggage capacity.",
@@ -48,7 +48,7 @@
  },
  "leave_time_calculator": {
   "h1": "When to Leave for Heathrow: Pickup Time Calculator",
-  "intro": "Wondering how early to get to Heathrow? The right answer depends on your terminal, your airline's check-in and bag drop arrangements, whether you are checking in online, and how long your journey to the airport takes. Our leave time calculator works backwards from your flight departure so you can plan when to leave home and when to book your Heathrow taxi. It is designed for UK English readers who want a sensible buffer rather than a last-minute dash. Security wait times, terminal allocations and airline cut-off times change, so always check current guidance with your airline and on the official Heathrow site before you travel.",
+  "intro": "Wondering how early to get to Heathrow? The right answer depends on your terminal, your airline's check-in and bag drop arrangements, whether you are checking in online, and how long your journey to the airport takes. Our leave time calculator works backwards from your flight departure so you can plan when to leave home and when to book your Heathrow taxi. It builds in a sensible buffer rather than a last-minute dash. Security wait times, terminal allocations and airline cut-off times change, so always check current guidance with your airline and on the official Heathrow site before you travel.",
   "how_it_works": [
    "Enter your flight departure time and choose short-haul or long-haul.",
    "Set how long before take-off you want to be at the terminal. Your airline's own advice comes first.",
@@ -102,7 +102,7 @@
  },
  "vehicle_selector": {
   "h1": "Heathrow Transfer Vehicle Selector: Choose the Right Car for Your Group and Luggage",
-  "intro": "Choosing the right vehicle for your Heathrow transfer makes the difference between a comfortable start to your trip and a squeeze with suitcases on your lap. Our vehicle selector helps you match your party size and luggage to a suitable car class. We provide cars for groups and luggage, and because we are a pre-booked private hire firm, your vehicle is reserved for your journey and your fixed fare is agreed when you book. Use the selector for guidance, then confirm your vehicle and fare with our booking team. Terminal arrangements and airport charges can change, so check the official Heathrow site before you travel.",
+  "intro": "Choosing the right vehicle for your Heathrow transfer makes the difference between a comfortable start to your trip and a squeeze with suitcases on your lap. Our vehicle selector helps you match your party size and luggage to a suitable car class. We provide cars for groups and luggage, and because we are a pre-booked private hire firm, your vehicle is reserved for your journey and your fixed fare is agreed when you book. Use the selector for guidance, then confirm your vehicle and fare in the booking form. Terminal arrangements and airport charges can change, so check the official Heathrow site before you travel.",
   "tips": [
    "Count suitcases, not just passengers, as luggage often determines the vehicle you need.",
    "Remember carry-on bags, rucksacks, pushchairs and duty-free bags when estimating space.",
