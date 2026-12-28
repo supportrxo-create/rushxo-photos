@@ -2,7 +2,7 @@
 """hltrevrich1228: add DeepSeek departure content (checked) to the 'X to Heathrow' pages. Reads /root/px/revrich/*.json. Usage: python3 hltrevrich1228.py [--apply]"""
 import os, re, sys, json, glob, html
 ROOT = '/docker/heathrowlicensedtaxis/html'; APPLY = '--apply' in sys.argv; M = '<!--revrich1228-->'
-BAD = re.compile(r'£|\$|€|\d+\s*(?:min|minute|hour|hr|%|mph|km)|\b0\d{3,4}\s?\d{3}|\+44|\d{3,}', re.I)
+BAD = re.compile(r'£|\$|€|\d+\s*(?:min|minute|hour|hr|%|mph|km)|\b0\d{3,4}\s?\d{3}|\+44|\d{5,}', re.I)
 def ok(t): return isinstance(t, str) and t.strip() and not BAD.search(t)
 def e(t): return html.escape(t.strip(), quote=False)
 data = {}
