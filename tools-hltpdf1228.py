@@ -107,3 +107,23 @@ st = [Paragraph('Closest Airport to London Venues &amp; Attractions', H1),
       Paragraph('Road miles and typical drive time without traffic from each London airport, from OpenStreetMap routing (© OpenStreetMap contributors). '
                 'Allow more time at busy times and on event days. Interactive version: %s' % link(SITE + '/tools/nearest-airport-to-london-attractions/'), P), Spacer(1, 5), T]
 build('closest-airport-to-london-venues.pdf', 'Closest Airport to London Venues and Attractions', SITE + '/tools/nearest-airport-to-london-attractions/', st, land=True)
+# ---- 7. hand luggage rules + packing list
+K = json.load(open('hltpack1228.json', encoding='utf-8')); LB = {'yes': 'Yes', 'no': 'No', 'check': 'Check first'}
+COL = {'yes': '#137333', 'no': '#b3261e', 'check': '#a15c00'}
+st = [Paragraph('Heathrow Hand Luggage Rules &amp; Packing List', H1),
+      Paragraph('At Heathrow Terminals 2, 3, 4 and 5: liquids in containers up to 2 litres each stay in your bag; laptops stay in your bag; up to two pieces of hand baggage '
+                '(each up to 56 x 45 x 25cm). Power banks, spare batteries and vapes go in the cabin, never the hold. Your return flight follows the rules of the airport you fly back from. '
+                'Checked %s against Heathrow, GOV.UK and CAA guidance. Rules can change: check with your airline before you fly.' % esc(K['checked']), P)]
+for k, c in enumerate(K['cats']):
+    tb = [['Item', 'Hand', 'Hold', 'Good to know']]
+    for i in K['items']:
+        if i[1] != k: continue
+        tb.append([Paragraph(esc(i[0]), TD), Paragraph('<font color="%s"><b>%s</b></font>' % (COL[i[2]], LB[i[2]]), TD), Paragraph('<font color="%s"><b>%s</b></font>' % (COL[i[3]], LB[i[3]]), TD), Paragraph(esc(i[4]), TD)])
+    T = Table(tb, colWidths=[58 * mm, 19 * mm, 19 * mm, 86 * mm], repeatRows=1)
+    T.setStyle(TableStyle([('FONT', (0, 0), (-1, 0), 'DVB', 8.4), ('BACKGROUND', (0, 0), (-1, 0), colors.HexColor('#eef2f7')), ('VALIGN', (0, 0), (-1, -1), 'TOP'),
+                           ('LINEBELOW', (0, 0), (-1, -1), 0.3, LINE), ('TOPPADDING', (0, 0), (-1, -1), 2), ('BOTTOMPADDING', (0, 0), (-1, -1), 2)]))
+    st += [Paragraph(esc(c), H2), T]
+st += [Paragraph('What to take: packing tick sheet', H1)]
+for t, xs in K['pack']: st += [KeepTogether([Paragraph(esc(t), H2), ticks(xs)])]
+st += [Spacer(1, 6), Paragraph('Sources: ' + ' · '.join(link(u, n) for n, u in K['sources']), SM)]
+build('heathrow-hand-luggage-rules-and-packing-list.pdf', 'Heathrow Hand Luggage Rules and Packing List', SITE + '/tools/heathrow-hand-luggage-rules/', st)

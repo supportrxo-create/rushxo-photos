@@ -83,16 +83,18 @@ PAGES = []
 PDF, CSVD = '/tools/pdf/', '/tools/data/'
 DLS = {'tools/heathrow-taxi-cost-calculator.html': [('Price list PDF', PDF + 'heathrow-taxi-fares-price-list.pdf'), ('Fares CSV', CSVD + 'heathrow-taxi-fares.csv')],
        'tools/when-to-leave-for-heathrow/index.html': [('Worksheet PDF', PDF + 'heathrow-pickup-and-drop-off-worksheet.pdf'), ('Departure tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf')],
-       'tools/heathrow-departure-checklist/index.html': [('Tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf')],
+       'tools/heathrow-departure-checklist/index.html': [('Tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf'), ('Packing list PDF', PDF + 'heathrow-hand-luggage-rules-and-packing-list.pdf')],
        'tools/heathrow-arrivals-checklist/index.html': [('Tick sheet PDF', PDF + 'heathrow-arrivals-checklist.pdf')],
        'tools/heathrow-pickup-time-calculator/index.html': [('Worksheet PDF', PDF + 'heathrow-pickup-and-drop-off-worksheet.pdf'), ('Arrivals tick sheet PDF', PDF + 'heathrow-arrivals-checklist.pdf')],
        'tools/how-far-in-advance-to-book-heathrow-taxi/index.html': [('Departure tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf')],
        'tools/heathrow-terminal-tick-sheets/index.html': [('T%d PDF' % n, PDF + 'heathrow-terminal-%d-tick-sheet.pdf' % n) for n in (2, 3, 4, 5)],
+       'tools/heathrow-hand-luggage-rules/index.html': [('Rules and packing list PDF', PDF + 'heathrow-hand-luggage-rules-and-packing-list.pdf')],
        'tools/nearest-airport-to-london-attractions/index.html': [('Table PDF', PDF + 'closest-airport-to-london-venues.pdf'), ('Data CSV', CSVD + 'nearest-airport-to-london-venues.csv')]}
 ALLDL = [('Heathrow taxi fares: price list (PDF)', PDF + 'heathrow-taxi-fares-price-list.pdf'), ('Heathrow taxi fares (CSV spreadsheet)', CSVD + 'heathrow-taxi-fares.csv'),
          ('Heathrow departure tick sheet (PDF)', PDF + 'heathrow-departure-checklist.pdf'), ('Heathrow arrivals tick sheet (PDF)', PDF + 'heathrow-arrivals-checklist.pdf')] + [
          ('Terminal %d tick sheet (PDF)' % n, PDF + 'heathrow-terminal-%d-tick-sheet.pdf' % n) for n in (2, 3, 4, 5)] + [
          ('Pickup and drop-off time worksheet (PDF)', PDF + 'heathrow-pickup-and-drop-off-worksheet.pdf'),
+         ('Hand luggage rules and packing list (PDF)', PDF + 'heathrow-hand-luggage-rules-and-packing-list.pdf'),
          ('Closest airport to London venues (PDF)', PDF + 'closest-airport-to-london-venues.pdf'), ('Closest airport to London venues (CSV)', CSVD + 'nearest-airport-to-london-venues.csv')]
 def HAS(u): return os.path.exists(os.path.join(ROOT, u.lstrip('/')))
 SHAREJS = r'''<script>(function(){var b=document.querySelector('.ht1228 .share');if(!b)return;var T=b.getAttribute('data-t');
@@ -150,7 +152,8 @@ TOOLS = [('heathrow-taxi-cost-calculator.html', 'Heathrow taxi fare calculator',
          ('heathrow-pickup-time-calculator/', 'Arrivals pickup time calculator', 'Landing time plus your own allowances gives the pickup time to book.'),
          ('how-far-in-advance-to-book-heathrow-taxi/', 'How far ahead to book', 'Travel date and vehicle in, a suggested booking date out.'),
          ('heathrow-terminal-tick-sheets/', 'Terminal 2, 3, 4 and 5 tick sheets', 'Printable pickup and drop-off checks for your terminal.'),
-         ('nearest-airport-to-london-attractions/', 'Nearest airport to London attractions', 'Road distance and drive time from all six London airports to venues and attractions.')]
+         ('nearest-airport-to-london-attractions/', 'Nearest airport to London attractions', 'Road distance and drive time from all six London airports to venues and attractions.'),
+         ('heathrow-hand-luggage-rules/', 'Hand luggage rules and banned items', 'Search any item: hand luggage, hold luggage or banned. Printable packing tick sheet.')]
 def others(cur):
     return '<h2 class="noprint">More Heathrow tools</h2><ul class="grid noprint">%s</ul>' % ''.join(
         '<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if u != cur and LIVE(u))
@@ -283,17 +286,20 @@ for rel, url, html in PAGES:
     print(('WRITE ' if APPLY else 'DRY   ') + url, len(html))
     if APPLY: os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 # links from related pages (one small block, own site only)
-LINKBOX = MARK + '<section class="ht1228" style="padding-top:10px"><div class="box"><strong>Heathrow tools:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/heathrow-departure-checklist/">departure tick sheet</a> &middot; <a href="/tools/heathrow-arrivals-checklist/">arrivals tick sheet</a></div></section>'
-for rel in ('heathrow-taxi-prices/index.html', 'heathrow-meet-and-greet/index.html', 'heathrow-terminals/index.html', 'blog/how-early-to-leave-for-heathrow/index.html', 'index.html', 'faqs/index.html'):
+LINKBOX = MARK + '<section class="ht1228" style="padding-top:10px"><div class="box"><strong>Heathrow tools:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; <a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules and banned items</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/heathrow-departure-checklist/">departure tick sheet</a> &middot; <a href="/tools/heathrow-arrivals-checklist/">arrivals tick sheet</a> &middot; <a href="/tools/heathrow-terminal-tick-sheets/">terminal tick sheets</a> &middot; <a href="/tools/">all tools</a></div></section>'
+for rel in ('heathrow-taxi-prices/index.html', 'heathrow-meet-and-greet/index.html', 'heathrow-terminals/index.html', 'blog/how-early-to-leave-for-heathrow/index.html', 'index.html', 'faqs/index.html') + tuple('heathrow-terminal-%d-taxi/index.html' % n for n in (2, 3, 4, 5)):
     p = os.path.join(ROOT, rel)
     if not os.path.exists(p): continue
     s = open(p, encoding='utf-8', errors='replace').read()
-    if MARK in s or '</main>' not in s: continue
+    if '</main>' not in s: continue
+    rx = re.escape(MARK) + r'<section class="ht1228" style="padding-top:10px">.*?</section>'
+    s2 = re.sub(rx, lambda m: LINKBOX, s, count=1, flags=re.S) if re.search(rx, s, re.S) else (s if MARK in s else s.replace('</main>', LINKBOX + '</main>', 1))
+    if s2 == s: continue
     print('link box ->', rel)
     if APPLY:
         b = os.path.join(BAK, rel.replace('/', '__'))
         if not os.path.exists(b): shutil.copy2(p, b)
-        open(p, 'w', encoding='utf-8').write(s.replace('</main>', LINKBOX + '</main>', 1))
+        open(p, 'w', encoding='utf-8').write(s2)
 if APPLY:
     smi = os.path.join(ROOT, 'sitemap.xml'); urls = [u for r, u, h in PAGES]
     s = open(smi, encoding='utf-8').read()
