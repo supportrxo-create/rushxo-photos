@@ -89,7 +89,7 @@ for rel, url, html in PAGES:
 M2 = '<!--hlttoolsbox1228-->'
 BOX = (M2 + '<section style="max-width:1060px;margin:24px auto;padding:16px 20px;border:1px solid rgba(127,127,127,.3);border-radius:14px;line-height:1.7">'
        '<strong>Plan your Heathrow journey:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; '
-       '<a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules</a> &middot; <a href="/tools/heathrow-check-in-times/">check-in times</a> &middot; '
+       '<a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules</a> &middot; <a href="/tools/heathrow-check-in-times/">check-in times</a> &middot; <a href="/blog/which-heathrow-terminal/">which terminal</a> &middot; <a href="/tools/heathrow-connection-planner/">connections</a> &middot; <a href="/tools/heathrow-taxi-fare-splitter/">share the fare</a> &middot; '
        '<a href="/tools/heathrow-terminal-tick-sheets/">terminal tick sheets</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/">all tools</a></section>')
 n = 0; bdir = os.path.join(BAK, 'routebox'); os.makedirs(bdir, exist_ok=True)
 for d in DEST:

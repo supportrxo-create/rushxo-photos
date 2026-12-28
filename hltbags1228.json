@@ -1,0 +1,27 @@
+{
+ "checked": "28 December 2026",
+ "heathrow": "Heathrow security: up to two pieces of hand baggage, each no larger than 56 x 45 x 25cm.",
+ "airlines": [
+  {"n": "British Airways", "src": "https://www.britishairways.com/content/information/baggage-essentials", "cabins": [
+    ["All cabins", [["Cabin bag", [56, 45, 25], 23], ["Handbag or laptop bag (under the seat)", [40, 30, 15], 23]],
+     "Every BA ticket includes a cabin bag and a handbag. Checked bags: none on Economy Basic, one 23kg bag on Economy with a checked bag, two 23kg in Premium Economy, two 32kg in Business, three 32kg in First."]]},
+  {"n": "Virgin Atlantic", "src": "https://help.virginatlantic.com/gb/en/baggage/hand-baggage.html", "cabins": [
+    ["Economy and Premium", [["Cabin bag", [56, 36, 23], 10]], "One cabin bag up to 10kg, plus small everyday items such as a coat or small handbag. Economy Light fares have no checked bag; Economy Classic and Delight include one 23kg bag; Premium includes two."],
+    ["Upper Class", [["Cabin bag 1", [56, 36, 23], 12], ["Cabin bag 2", [56, 36, 23], 12]], "Two cabin bags, 16kg in total, with no single bag over 12kg."]]},
+  {"n": "American Airlines", "src": "https://www.aa.com/i18n/travel-info/baggage/carry-on-baggage.jsp", "cabins": [
+    ["All cabins", [["Carry-on bag", [56, 36, 23], null], ["Personal item (under the seat)", [45, 35, 20], null]], "One carry-on bag plus one personal item. Sizes include wheels and handles; the carry-on must fit the airport sizer. No weight limit is published for these bags."]]},
+  {"n": "Delta Air Lines", "src": "https://www.delta.com/us/en/baggage/carry-on-baggage", "cabins": [
+    ["All cabins", [["Carry-on bag", [56, 35, 23], null]], "One carry-on bag plus one personal item that fits under the seat in front of you. Some departure airports set their own weight limits: check your booking."]]},
+  {"n": "Aer Lingus", "src": "https://www.aerlingus.com/prepare/bags/carry-on-baggage/", "cabins": [
+    ["Fares that include a cabin bag", [["Cabin bag", [55, 40, 24], 10]], "Every fare also includes a small personal item that fits under the seat. European Saver fares include the small item only: the 10kg cabin bag can be added for a fee."]]},
+  {"n": "Lufthansa", "src": "https://www.lufthansa.com/gb/en/carry-on-baggage", "cabins": [
+    ["Economy, Premium Economy, Business", [["Cabin bag", [55, 40, 23], 8], ["Personal item", [40, 30, 15], null]], "Economy Basic fares on short and medium-haul flights include the personal item only. Business and First on long-haul flights allow two 8kg cabin bags."]]},
+  {"n": "Emirates", "src": "https://www.emirates.com/uk/english/help/faq-topics/baggage-and-lost-property/", "cabins": [
+    ["Economy", [["Carry-on bag", [55, 38, 22], 7]], "One carry-on bag. Checked allowance depends on your fare: see your booking."],
+    ["Premium Economy", [["Carry-on bag", [55, 38, 22], 10]], "One carry-on bag."],
+    ["Business and First", [["Briefcase", [45, 35, 20], 7], ["Handbag", [55, 38, 22], 7]], "Two pieces: a briefcase plus a handbag or a garment bag (20cm thick when folded), up to 7kg each."]]},
+  {"n": "Qatar Airways", "src": "https://www.qatarairways.com/en-gb/baggage/allowance.html", "cabins": [
+    ["Economy", [["Carry-on bag", [50, 37, 25], 7]], "One carry-on bag, plus a small purse or briefcase, a coat and an umbrella. Checked allowance depends on your fare: see your booking."],
+    ["Business and First", [["Carry-on bag 1", [50, 37, 25], 15], ["Carry-on bag 2", [50, 37, 25], 15]], "Two carry-on bags, 15kg in total."]]}
+ ]
+}
