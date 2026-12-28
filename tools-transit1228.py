@@ -190,7 +190,9 @@ for path,title,desc,body in PAGES:
     h=re.sub(r'<title>[\s\S]*?</title>',f'<title>{title} | Heathrow Licensed Taxis</title>',h,count=1)
     h=re.sub(r'<meta name="description" content="[\s\S]*?">',f'<meta name="description" content="{desc}">',h,count=1)
     h=re.sub(r'<link rel="canonical" href="[^"]*">',f'<link rel="canonical" href="https://heathrowlicensedtaxis.co.uk/{path}/">',h,count=1)
-    h=re.sub(r'<main[\s\S]*?</main>',body,h,count=1)
+    i=h.find('<main')
+    if i<0: print('  !! no <main> in donor, skipped',path); continue
+    h=h[:i]+body
     d=os.path.join(R,path)
     if APPLY:
         os.makedirs(d,exist_ok=True)
