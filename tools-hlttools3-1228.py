@@ -31,11 +31,18 @@ try:
     r = json.load(urllib.request.urlopen(urllib.request.Request('https://router.project-osrm.org/table/v1/driving/%s?sources=0&annotations=duration,distance' % pts, headers=UA), timeout=25))
     for i, a in enumerate(AIRS): drive[a[0]] = (round(r['durations'][0][i + 1] / 60), round(r['distances'][0][i + 1] / 1609.344, 1))
 except Exception as x: print('osrm failed', x)
+def pagefare(u):   # fallback for route pages whose fare table the main parser does not read
+    f = os.path.join(ROOT, u, 'index.html')
+    if not os.path.exists(f): return None, None
+    t = re.sub(r'<[^>]+>', ' ', open(f, encoding='utf-8', errors='replace').read())
+    a = re.search(r'Saloon[^&£]{0,40}(?:&pound;|£)\s?(\d{2,4})', t); b = re.search(r'MPV[^&£]{0,40}(?:&pound;|£)\s?(\d{2,4})', t)
+    return (int(a.group(1)) if a else None), (int(b.group(1)) if b else None)
 AD = []
 for k, n, ll, u in AIRS:
     d = BYU.get(u)
     if k not in drive: continue
-    AD.append({'k': k, 'n': n, 'min': drive[k][0], 'mi': drive[k][1], 'u': '/' + u + '/' if d else '', 'f': fare(d, 'saloon') if d else None, 'm': fare(d, 'mpv') if d else None})
+    f1, f2 = (fare(d, 'saloon'), fare(d, 'mpv')) if d else pagefare(u)
+    AD.append({'k': k, 'n': n, 'min': drive[k][0], 'mi': drive[k][1], 'u': '/' + u + '/' if (d or has('/' + u + '/')) else '', 'f': f1, 'm': f2})
 print('airports with drive data', [(a['n'], a['min'], a['f']) for a in AD])
 cform = ('<div class="box"><div class="row"><div><label for="pa">Your first flight lands at</label><input id="pa" type="time" value="09:00"></div>'
          '<div><label for="pt">Landing terminal</label><select id="pt"><option>2</option><option>3</option><option>4</option><option selected>5</option></select></div>'
