@@ -76,9 +76,50 @@ CSS = ('<style id="ht1228">.ht1228{max-width:1060px;margin:0 auto;padding:120px 
        '.ht1228 table{border-collapse:collapse;width:100%}.ht1228 th,.ht1228 td{padding:7px 8px;border-bottom:1px solid rgba(127,127,127,.25);text-align:left}.ht1228 td.r{text-align:right}'
        '.ht1228 ul.tick{list-style:none;padding:0}.ht1228 ul.tick li{padding:6px 0;border-bottom:1px dashed rgba(127,127,127,.3)}.ht1228 ul.tick input{width:auto;margin-right:10px;transform:scale(1.2)}'
        '.ht1228 ul.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.ht1228 ul.grid li{border:1px solid rgba(127,127,127,.3);border-radius:12px;padding:14px}'
+       '.ht1228 .share{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 6px}.ht1228 .share .btn{margin:0;padding:8px 12px;font-size:.92rem}.ht1228 .share .lab{font-weight:600;margin-right:4px}'
+       '.ht1228 .share .dl{background:#1a73e8}'
        '@media print{header,footer,nav,.noprint,.ht1228 .btn{display:none!important}.ht1228{padding-top:0}}</style>')
 PAGES = []
+PDF, CSVD = '/tools/pdf/', '/tools/data/'
+DLS = {'tools/heathrow-taxi-cost-calculator.html': [('Price list PDF', PDF + 'heathrow-taxi-fares-price-list.pdf'), ('Fares CSV', CSVD + 'heathrow-taxi-fares.csv')],
+       'tools/when-to-leave-for-heathrow/index.html': [('Worksheet PDF', PDF + 'heathrow-pickup-and-drop-off-worksheet.pdf'), ('Departure tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf')],
+       'tools/heathrow-departure-checklist/index.html': [('Tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf')],
+       'tools/heathrow-arrivals-checklist/index.html': [('Tick sheet PDF', PDF + 'heathrow-arrivals-checklist.pdf')],
+       'tools/heathrow-pickup-time-calculator/index.html': [('Worksheet PDF', PDF + 'heathrow-pickup-and-drop-off-worksheet.pdf'), ('Arrivals tick sheet PDF', PDF + 'heathrow-arrivals-checklist.pdf')],
+       'tools/how-far-in-advance-to-book-heathrow-taxi/index.html': [('Departure tick sheet PDF', PDF + 'heathrow-departure-checklist.pdf')],
+       'tools/heathrow-terminal-tick-sheets/index.html': [('T%d PDF' % n, PDF + 'heathrow-terminal-%d-tick-sheet.pdf' % n) for n in (2, 3, 4, 5)],
+       'tools/nearest-airport-to-london-attractions/index.html': [('Table PDF', PDF + 'closest-airport-to-london-venues.pdf'), ('Data CSV', CSVD + 'nearest-airport-to-london-venues.csv')]}
+ALLDL = [('Heathrow taxi fares: price list (PDF)', PDF + 'heathrow-taxi-fares-price-list.pdf'), ('Heathrow taxi fares (CSV spreadsheet)', CSVD + 'heathrow-taxi-fares.csv'),
+         ('Heathrow departure tick sheet (PDF)', PDF + 'heathrow-departure-checklist.pdf'), ('Heathrow arrivals tick sheet (PDF)', PDF + 'heathrow-arrivals-checklist.pdf')] + [
+         ('Terminal %d tick sheet (PDF)' % n, PDF + 'heathrow-terminal-%d-tick-sheet.pdf' % n) for n in (2, 3, 4, 5)] + [
+         ('Pickup and drop-off time worksheet (PDF)', PDF + 'heathrow-pickup-and-drop-off-worksheet.pdf'),
+         ('Closest airport to London venues (PDF)', PDF + 'closest-airport-to-london-venues.pdf'), ('Closest airport to London venues (CSV)', CSVD + 'nearest-airport-to-london-venues.csv')]
+def HAS(u): return os.path.exists(os.path.join(ROOT, u.lstrip('/')))
+SHAREJS = r'''<script>(function(){var b=document.querySelector('.ht1228 .share');if(!b)return;var T=b.getAttribute('data-t');
+var wa=b.querySelector('[data-sh=wa]'),em=b.querySelector('[data-sh=em]');
+function upd(){var u=location.href;if(wa)wa.href='https://wa.me/?text='+encodeURIComponent(T+' '+u);if(em)em.href='mailto:?subject='+encodeURIComponent(T)+'&body='+encodeURIComponent(T+'\n'+u)}
+b.addEventListener('mousedown',upd);b.addEventListener('touchstart',upd,{passive:true});b.addEventListener('focusin',upd);upd();
+var n=b.querySelector('[data-sh=native]');if(n){if(navigator.share){n.addEventListener('click',function(){navigator.share({title:T,url:location.href}).catch(function(){})})}else{n.style.display='none'}}
+var c=b.querySelector('[data-sh=copy]');if(c)c.addEventListener('click',function(){var u=location.href;function ok(){c.textContent='Link copied'}
+function old(){var t=document.createElement('textarea');t.value=u;t.style.position='fixed';t.style.opacity='0';document.body.appendChild(t);t.select();try{document.execCommand('copy');ok()}catch(x){}t.remove()}
+if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(ok,old)}else{old()}});
+var p=b.querySelector('[data-sh=print]');if(p)p.addEventListener('click',function(){window.print()});
+var F=[].slice.call(document.querySelectorAll('.ht1228 .box input[id],.ht1228 .box select[id]')).filter(function(x){return !x.closest('ul.tick')});if(!F.length)return;
+var h=location.hash.slice(1);if(h.indexOf('=')>0){try{var q=new URLSearchParams(h);F.forEach(function(x){if(!q.has(x.id))return;var v=q.get(x.id);if(x.type==='checkbox'){x.checked=v==='1'}else{x.value=v}
+x.dispatchEvent(new Event('input',{bubbles:true}));x.dispatchEvent(new Event('change',{bubbles:true}))})}catch(x){}}
+function save(){var q=new URLSearchParams();F.forEach(function(x){var v=x.type==='checkbox'?(x.checked?'1':'0'):x.value;if(v!=='')q.set(x.id,v)});try{history.replaceState(null,'','#'+q.toString())}catch(x){}upd()}
+F.forEach(function(x){x.addEventListener('change',save);x.addEventListener('input',save)})})();</script>'''
+def sharebar(rel, title, body):
+    m = re.search(r'<h1>(.*?)</h1>', body, re.S); t = re.sub(r'<[^>]+>', '', m.group(1)) if m else title
+    dl = ''.join('<a class="btn dl" href="%s" download>%s</a>' % (u, e(l)) for l, u in DLS.get(rel, []) if HAS(u))
+    pr = '' if 'window.print()' in body else '<button class="btn alt" type="button" data-sh="print">Print</button>'
+    return ('<div class="share noprint" data-t="%s"><span class="lab">Share or save:</span><button class="btn alt" type="button" data-sh="native">Share</button>'
+            '<a class="btn alt" data-sh="wa" href="https://wa.me/" rel="noopener" target="_blank">WhatsApp</a><a class="btn alt" data-sh="em" href="mailto:">Email</a>'
+            '<button class="btn alt" type="button" data-sh="copy">Copy link</button>%s%s</div>') % (t.replace('"', '&quot;'), pr, dl)
 def page(rel, title, desc, crumbs, body, faqs=None, extra_ld=None):
+    bar = sharebar(rel, title, body)
+    body = re.sub(r'(<p class="lead">.*?</p>)', lambda m: m.group(1) + bar, body, count=1, flags=re.S) if '<p class="lead">' in body else bar + body
+    body += SHAREJS
     t = SHELL; url = DOM + '/' + (rel[:-10] if rel.endswith('index.html') else rel)
     t = re.sub(r'<title>.*?</title>', '<title>%s</title>' % e(title), t, count=1, flags=re.S)
     for rx in (r'<meta[^>]+name="description"[^>]*>', r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang=[^>]*>', r'<meta[^>]+name="robots"[^>]*>',
@@ -226,10 +267,12 @@ tick('arr', C['arrivals_checklist'], 'heathrow-arrivals-checklist/index.html', '
      'Printable Heathrow arrivals checklist: before you fly, on landing, baggage reclaim and meeting your driver with meet and greet.', 'Arrivals tick sheet')
 # ---------------- hub ----------------
 th = C['tools_hub']
-body = '<h1>%s</h1><p class="lead">%s</p><ul class="grid">%s</ul><p><a href="/heathrow-taxi-prices/">Heathrow taxi prices</a> &middot; <a href="/heathrow-terminals/">Heathrow terminals</a> &middot; <a href="/heathrow-meet-and-greet/">Meet and greet</a> &middot; <a href="/hubs/">All routes</a></p>' % (
-    e(th['h1']), e(th['intro']), ''.join('<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if LIVE(u)))
+body = '<h1>%s</h1><p class="lead">%s</p><ul class="grid">%s</ul><p><a href="/heathrow-taxi-prices/">Heathrow taxi prices</a> &middot; <a href="/heathrow-terminals/">Heathrow terminals</a> &middot; <a href="/heathrow-meet-and-greet/">Meet and greet</a> &middot; <a href="/hubs/">All routes</a></p>%s' % (
+    e(th['h1']), e(th['intro']), ''.join('<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if LIVE(u)),
+    ('<h2>Printable PDFs and downloads</h2><p>Free to print, save or send. The fare list shows our fixed fares from, as on our route pages; your exact fare is confirmed when you book.</p><ul class="grid">%s</ul>' % ''.join(
+        '<li><a href="%s" download><strong>%s</strong></a></li>' % (u, e(l)) for l, u in ALLDL if HAS(u))) if any(HAS(u) for l, u in ALLDL) else '')
 page('tools/index.html', 'Heathrow Taxi Tools: fare calculator, pickup planner and tick sheets | Heathrow Licensed Taxis',
-     'Free Heathrow transfer tools: fare calculator, when-to-leave planner, vehicle size checker and printable departure and arrivals tick sheets.', CR, body)
+     'Free Heathrow transfer tools: fare calculator, pickup and when-to-leave planners, vehicle size checker, printable PDF tick sheets and a downloadable fare list.', CR, body)
 # ---------------- write ----------------
 for rel, url, html in PAGES:
     p = os.path.join(ROOT, rel)
