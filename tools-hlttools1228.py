@@ -78,7 +78,15 @@ CSS = ('<style id="ht1228">.ht1228{max-width:1060px;margin:0 auto;padding:120px 
        '.ht1228 ul.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.ht1228 ul.grid li{border:1px solid rgba(127,127,127,.3);border-radius:12px;padding:14px}'
        '.ht1228 .share{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:12px 0 6px}.ht1228 .share .btn{margin:0;padding:8px 12px;font-size:.92rem}.ht1228 .share .lab{font-weight:600;margin-right:4px}'
        '.ht1228 .share .dl{background:#1a73e8}'
-       '@media print{header,footer,nav,.noprint,.ht1228 .btn{display:none!important}.ht1228{padding-top:0}}</style>')
+       '.ht1228 h1{font-size:clamp(1.55rem,4.6vw,2.4rem);line-height:1.2}.ht1228 .lead{font-size:clamp(1rem,2.6vw,1.12rem)}'
+       '.ht1228 .box{background:#fff;color:#14213d;border:1px solid rgba(11,27,51,.12);border-top:4px solid #ecc94b;border-radius:16px;box-shadow:0 10px 30px rgba(11,27,51,.08);padding:20px}'
+       '.ht1228 .box input,.ht1228 .box select{background:#fff;color:#14213d;min-height:46px;font-size:16px}.ht1228 .box a{color:#0b5bd3}'
+       '.ht1228 .card{background:#fff;color:#14213d;box-shadow:0 4px 14px rgba(11,27,51,.06)}.ht1228 ul.grid li{background:#fff;color:#14213d;transition:transform .15s,box-shadow .15s}'
+       '.ht1228 ul.grid li:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(11,27,51,.12)}.ht1228 .btn{min-height:46px}'
+       '@media (max-width:640px){.ht1228{padding:92px 14px 32px}.ht1228 .row>div{flex:1 1 100%%}.ht1228 ul.tl li{flex-direction:column;gap:2px}.ht1228 ul.tl b{min-width:0}'
+       '.ht1228 table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;white-space:nowrap}.ht1228 .cards,.ht1228 ul.grid{grid-template-columns:1fr}'
+       '.ht1228 .box{padding:16px}.ht1228 .out .btn,.ht1228 p.noprint .btn{display:block;width:100%%;text-align:center;margin:10px 0 0}.ht1228 .share{gap:8px}.ht1228 .share .lab{width:100%%}}'
+       '@media print{header,footer,nav,.noprint,.ht1228 .btn{display:none!important}.ht1228{padding-top:0}}</style>').replace('%%', '%')
 PAGES = []
 PDF, CSVD = '/tools/pdf/', '/tools/data/'
 DLS = {'tools/heathrow-taxi-cost-calculator.html': [('Price list PDF', PDF + 'heathrow-taxi-fares-price-list.pdf'), ('Fares CSV', CSVD + 'heathrow-taxi-fares.csv')],
@@ -164,6 +172,49 @@ def others(cur):
     return '<h2 class="noprint">More Heathrow tools</h2><ul class="grid noprint">%s</ul>' % ''.join(
         '<li><a href="%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (HREF(u), e(n), e(d)) for u, n, d in TOOLS if u != cur and LIVE(u))
 def HREF(u): return u if u.startswith('/') else '/tools/' + u
+CATS = [('plan', 'Plan your trip'), ('fares', 'Fares and groups'), ('pack', 'Packing'), ('airport', 'At the airport'), ('explore', 'Explore'), ('print', 'Printables')]
+META = {'heathrow-taxi-cost-calculator.html': ('💷', 'fares', 'price cost fare quote'), 'heathrow-taxi-fare-splitter/': ('👥', 'fares', 'share group mpv minibus per person rideshare'),
+        'heathrow-vehicle-size-checker/': ('🚐', 'fares', 'suitcases luggage mpv v-class minibus'), '/blog/heathrow-to-london-taxi-or-train/': ('🚆', 'fares', 'train heathrow express elizabeth line tube compare'),
+        'when-to-leave-for-heathrow/': ('⏰', 'plan', 'how early leave departure'), 'heathrow-check-in-times/': ('🛂', 'plan', 'check in bag drop close european transatlantic long haul'),
+        'how-far-in-advance-to-book-heathrow-taxi/': ('📅', 'plan', 'book ahead advance'), 'heathrow-connection-planner/': ('🔀', 'airport', 'connection transfer self connect gatwick stansted luton city'),
+        'heathrow-pickup-time-calculator/': ('🛬', 'airport', 'arrivals landing pickup'), '/blog/which-heathrow-terminal/': ('🏢', 'airport', 'terminal airline t2 t3 t4 t5'),
+        'heathrow-hand-luggage-rules/': ('🧳', 'pack', 'liquids banned items security power bank lighter'), 'heathrow-airline-baggage-allowance/': ('🎒', 'pack', 'cabin bag size weight ba virgin emirates'),
+        'heathrow-departure-checklist/': ('✅', 'print', 'departure checklist tick sheet pdf'), 'heathrow-arrivals-checklist/': ('📝', 'print', 'arrivals checklist tick sheet pdf'),
+        'heathrow-terminal-tick-sheets/': ('🖨️', 'print', 'terminal tick sheet pdf'), 'nearest-airport-to-london-attractions/': ('📍', 'explore', 'nearest airport venue attraction stadium'),
+        'day-trips-from-heathrow/': ('🏰', 'explore', 'day trip tour sightseeing windsor oxford bath stonehenge layover')}
+TKCSS = ('<style id="tk1228">.tk{--n:#0b1d3b;--g:#ecc94b}.tk .tkbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 14px}'
+         '.tk .tkq{flex:1 1 260px;min-height:48px;padding:10px 14px;border-radius:999px;border:1px solid rgba(11,29,59,.25);font-size:16px;background:#fff;color:#14213d}'
+         '.tk .tkc{border:1px solid rgba(11,29,59,.25);background:#fff;color:#0b1d3b;border-radius:999px;padding:9px 14px;font-weight:600;cursor:pointer;min-height:42px;font-size:.95rem}'
+         '.tk .tkc.on{background:var(--n);color:#fff;border-color:var(--n)}.tk .tkg{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}'
+         '.tk .tkg li{margin:0}.tk .tkg a{display:flex;gap:12px;height:100%;box-sizing:border-box;padding:16px;border-radius:16px;background:#fff;color:#14213d;text-decoration:none;border:1px solid rgba(11,29,59,.1);box-shadow:0 6px 18px rgba(11,29,59,.07);transition:transform .15s,box-shadow .15s}'
+         '.tk .tkg a:hover,.tk .tkg a:focus{transform:translateY(-3px);box-shadow:0 14px 30px rgba(11,29,59,.16)}.tk .tki{flex:0 0 48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;background:linear-gradient(135deg,#fff6d6,#ffe9a3)}'
+         '.tk .tkt{font-weight:700;display:block;margin-bottom:2px}.tk .tkd{font-size:.9rem;opacity:.8;display:block}.tk .tkk{font-size:.72rem;text-transform:uppercase;letter-spacing:.05em;color:#8a6d00;font-weight:700}'
+         '.tk .tkh{display:none}.tk .tkmore{margin-top:14px}.tk .tkpdf{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}.tk .tkpdf a{padding:10px 14px;border-radius:10px;background:#0b1d3b;color:#fff;text-decoration:none;font-weight:600;font-size:.92rem}'
+         '.tkhook{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin:0 0 18px;padding:0;list-style:none}.tkhook li{background:rgba(255,255,255,.08);border:1px solid rgba(236,201,75,.45);border-radius:14px;padding:12px 14px;font-size:.95rem}'
+         '.tkhook b{display:block;color:#ecc94b}@media (max-width:640px){.tk .tkg{grid-template-columns:1fr}.tk .tkc{flex:1 1 auto}.tk .tkg a{padding:14px}}</style>')
+HOOK = [('🚪', 'Door to door', 'No changes with suitcases.'), ('💷', 'Fixed fare', 'Agreed when you book, per vehicle not per person.'), ('✈️', 'Flight tracking', 'Your driver follows your landing time.'),
+        ('🤝', 'Meet and greet', 'In arrivals, with your name.'), ('👨‍👩‍👧', 'Room for everyone', 'Cars for groups and luggage.')]
+def hookstrip(): return '<ul class="tkhook">' + ''.join('<li><b>%s %s</b>%s</li>' % (i, e(t), e(d)) for i, t, d in HOOK) + '</ul>'
+def TOOLKIT(rid, featured=None, pdfs=True):
+    items = [(u, n, d) for u, n, d in TOOLS if LIVE(u)]
+    if '/blog/heathrow-to-london-taxi-or-train/' in META and os.path.exists(os.path.join(ROOT, 'blog/heathrow-to-london-taxi-or-train/index.html')):
+        items.insert(1, ('/blog/heathrow-to-london-taxi-or-train/#taxi-vs-train', 'Taxi vs train calculator', 'Heathrow Express, Elizabeth line or Tube against a fixed-fare taxi for your group.'))
+    def mk(u, n, d):
+        ic, cat, kw = META.get(u.split('#')[0], ('🧭', 'plan', ''))
+        return (ic, cat, '<li data-c="%s" data-k="%s"%s><a href="%s"><span class="tki" aria-hidden="true">%s</span><span><span class="tkk">%s</span><span class="tkt">%s</span><span class="tkd">%s</span></span></a></li>') % (
+            cat, e((n + ' ' + d + ' ' + kw).lower()), '%s', HREF(u), ic, e(dict(CATS)[cat]), e(n), e(d))
+    lis = []
+    for i, (u, n, d) in enumerate(items):
+        ic, cat, h = mk(u, n, d); lis.append(h % (' class="tkh"' if featured and i >= featured else ''))
+    chips = '<button type="button" class="tkc on" data-c="">All</button>' + ''.join('<button type="button" class="tkc" data-c="%s">%s</button>' % (k, e(v)) for k, v in CATS)
+    pdf = ('<div class="tkpdf">' + ''.join('<a href="%s" download>⬇ %s</a>' % (u, e(l.replace(' (PDF)', '').replace(' (CSV)', ' CSV'))) for l, u in ALLDL if HAS(u) and u.endswith('.pdf')) + '</div>') if pdfs else ''
+    more = ('<p class="tkmore"><button type="button" class="tkc" data-more="1">Show all %d tools</button></p>' % len(items)) if featured and len(items) > featured else ''
+    js = ('<script>(function(){var r=document.getElementById("%s");if(!r)return;var q=r.querySelector(".tkq"),cs=[].slice.call(r.querySelectorAll(".tkc[data-c]")),li=[].slice.call(r.querySelectorAll(".tkg li")),c="",all=%s;'
+          'function run(){var v=(q.value||"").trim().toLowerCase(),f=v||c||all;li.forEach(function(x){var ok=(!c||x.getAttribute("data-c")===c)&&(!v||x.getAttribute("data-k").indexOf(v)>-1);x.style.display=ok&&(f||!x.classList.contains("tkh"))?"":"none"})}'
+          'cs.forEach(function(b){b.addEventListener("click",function(){c=b.getAttribute("data-c");cs.forEach(function(x){x.classList.toggle("on",x===b)});run()})});q.addEventListener("input",run);'
+          'var m=r.querySelector("[data-more]");if(m)m.addEventListener("click",function(){all=true;m.parentNode.style.display="none";run()});run()})();</script>') % (rid, 'false' if featured else 'true')
+    return (TKCSS + '<div class="tk" id="%s"><div class="tkbar"><input class="tkq" type="search" placeholder="What do you need? e.g. liquids, terminal, check-in, MPV" aria-label="Search the tools">%s</div>'
+            '<ul class="tkg">%s</ul>%s%s</div>' % (rid, chips, ''.join(lis), more, pdf) + js)
 def LIVE(u):
     if u.startswith('/'): return os.path.exists(os.path.join(ROOT, u.strip('/'), 'index.html'))
     return os.path.exists(os.path.join(ROOT, 'tools', u, 'index.html') if u.endswith('/') else os.path.join(ROOT, 'tools', u)) or u in NEWTOOLS
@@ -278,11 +329,15 @@ tick('arr', C['arrivals_checklist'], 'heathrow-arrivals-checklist/index.html', '
      'Printable Heathrow arrivals checklist: before you fly, on landing, baggage reclaim and meeting your driver with meet and greet.', 'Arrivals tick sheet')
 # ---------------- hub ----------------
 th = C['tools_hub']
-body = '<h1>%s</h1><p class="lead">%s</p><ul class="grid">%s</ul><p><a href="/heathrow-taxi-prices/">Heathrow taxi prices</a> &middot; <a href="/heathrow-terminals/">Heathrow terminals</a> &middot; <a href="/heathrow-meet-and-greet/">Meet and greet</a> &middot; <a href="/hubs/">All routes</a></p>%s' % (
-    e(th['h1']), e(th['intro']), ''.join('<li><a href="%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (HREF(u), e(n), e(d)) for u, n, d in TOOLS if LIVE(u)),
-    ('<h2>Printable PDFs and downloads</h2><p>Free to print, save or send. The fare list shows our fixed fares from, as on our route pages; your exact fare is confirmed when you book.</p><ul class="grid">%s</ul>' % ''.join(
-        '<li><a href="%s" download><strong>%s</strong></a></li>' % (u, e(l)) for l, u in ALLDL if HAS(u))) if any(HAS(u) for l, u in ALLDL) else '')
-page('tools/index.html', 'Heathrow Taxi Tools: fare calculator, pickup planner and tick sheets | Heathrow Licensed Taxis',
+body = ('<h1>Heathrow Travel Toolkit: Free Planners, Checkers and Printable Tick Sheets</h1>'
+        '<p class="lead">Everything for a calm Heathrow journey in one place: fares, timings, terminals, luggage rules and printable checklists. Search or pick a category.</p>'
+        '<div class="noprint" style="background:linear-gradient(135deg,#0b1d3b,#16305e);color:#fff;border-radius:18px;padding:18px 18px 6px;margin:16px 0 22px">'
+        '<p style="margin:0 0 12px;font-weight:700;font-size:1.05rem">Why travellers pre-book a Heathrow taxi instead of the train</p>' + hookstrip() + '</div>'
+        + TOOLKIT('tkhub') +
+        ('<h2 id="downloads">Printable PDFs and downloads</h2><p>Free to print, save or send. The fare list shows our fixed fares from, as on our route pages; your exact fare is confirmed when you book.</p><ul class="grid">%s</ul>' % ''.join(
+            '<li><a href="%s" download><strong>%s</strong></a></li>' % (u, e(l)) for l, u in ALLDL if HAS(u)) if any(HAS(u) for l, u in ALLDL) else '') +
+        '<p><a href="/heathrow-taxi-prices/">Heathrow taxi prices</a> &middot; <a href="/heathrow-terminals/">Heathrow terminals</a> &middot; <a href="/heathrow-meet-and-greet/">Meet and greet</a> &middot; <a href="/hubs/">All routes</a></p>')
+page('tools/index.html', 'Heathrow Travel Toolkit: Taxi Fare Calculator, Check-in Times, Luggage Rules',
      'Free Heathrow transfer tools: fare calculator, pickup and when-to-leave planners, vehicle size checker, printable PDF tick sheets and a downloadable fare list.', CR, body)
 # ---------------- write ----------------
 for rel, url, html in PAGES:
@@ -295,7 +350,7 @@ for rel, url, html in PAGES:
     if APPLY: os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 # links from related pages (one small block, own site only)
 LINKBOX = MARK + '<section class="ht1228" style="padding-top:10px"><div class="box"><strong>Heathrow tools:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; <a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules and banned items</a> &middot; <a href="/tools/heathrow-check-in-times/">check-in times</a> &middot; <a href="/blog/which-heathrow-terminal/">terminal finder</a> &middot; <a href="/tools/heathrow-connection-planner/">connection planner</a> &middot; <a href="/tools/heathrow-airline-baggage-allowance/">airline baggage allowance</a> &middot; <a href="/tools/heathrow-taxi-fare-splitter/">fare splitter</a> &middot; <a href="/tools/day-trips-from-heathrow/">day trips</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/heathrow-departure-checklist/">departure tick sheet</a> &middot; <a href="/tools/heathrow-arrivals-checklist/">arrivals tick sheet</a> &middot; <a href="/tools/heathrow-terminal-tick-sheets/">terminal tick sheets</a> &middot; <a href="/tools/">all tools</a></div></section>'
-for rel in ('heathrow-taxi-prices/index.html', 'heathrow-meet-and-greet/index.html', 'heathrow-terminals/index.html', 'blog/how-early-to-leave-for-heathrow/index.html', 'index.html', 'faqs/index.html') + tuple('heathrow-terminal-%d-taxi/index.html' % n for n in (2, 3, 4, 5)):
+for rel in ('heathrow-taxi-prices/index.html', 'heathrow-meet-and-greet/index.html', 'heathrow-terminals/index.html', 'blog/how-early-to-leave-for-heathrow/index.html', 'faqs/index.html') + tuple('heathrow-terminal-%d-taxi/index.html' % n for n in (2, 3, 4, 5)):
     p = os.path.join(ROOT, rel)
     if not os.path.exists(p): continue
     s = open(p, encoding='utf-8', errors='replace').read()
