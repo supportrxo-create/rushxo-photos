@@ -81,7 +81,7 @@ sbody = ('<h1>Heathrow Step-Free Access Planner: Every Terminal by Taxi, Train, 
          '<p class="lead">Pick your terminal and how you are travelling to see whether the route is step-free, with each step from the plane to your transport, or from home to check-in.</p>'
          + CSS4 + sform + sjs + '<h2>Step-free at a glance</h2>' + mat + hrs +
          '<h2>Before you travel</h2><ul><li>Book assistance with your airline at least 48 hours ahead.</li><li>A sunflower lanyard tells Heathrow colleagues you may need extra help or time.</li>'
-         '<li>Allow extra time: Heathrow suggests about three hours through the airport if you use assistance.</li></ul>'
+         '<li>Allow extra time: Heathrow suggests about three hours through the airport if you use assistance.</li></ul><p>Read our <a href="/blog/heathrow-special-assistance-guide/">step-by-step guide to special assistance at Heathrow</a>.</p>'
          '<p>' + ' &middot; '.join(x for x in ['<a href="/tools/heathrow-connection-planner/">Connection planner</a>', '<a href="/blog/which-heathrow-terminal/">Which terminal?</a>',
                                              ('<a href="/blog/heathrow-taxi-with-children-child-seats/">Travelling with children</a>' if has('/blog/heathrow-taxi-with-children-child-seats/') else '')] if x) + '</p>'
          + faq_html(sfaq) + '<p class="small">Sources, checked 28 December 2026: Heathrow assistance and transport pages, TfL step-free access. Facilities can change; check before you travel.</p>' + others('heathrow-step-free-access/'))

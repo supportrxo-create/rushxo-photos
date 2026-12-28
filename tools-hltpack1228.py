@@ -68,7 +68,7 @@ body = ('<h1>What Can I Take Through Heathrow Security? Hand Luggage Rules and B
         '<div id="pack">' + pk + '</div><p class="noprint"><button class="btn" type="button" onclick="window.print()">Print this tick sheet</button>'
         '<button class="btn alt" type="button" id="preset">Clear ticks</button></p>' + pkjs +
         '<h2>Plan the rest of your trip</h2><ul>'
-        '<li><a href="/tools/heathrow-check-in-times/">Check-in times by airline</a></li>'
+        '<li><a href="/tools/heathrow-check-in-times/">Check-in times by airline</a></li><li><a href="/blog/heathrow-2-litre-liquids-rule/">Guide: the 2 litre liquids rule explained</a></li>'
         '<li><a href="/tools/when-to-leave-for-heathrow/">How early to get to Heathrow</a> and <a href="/tools/heathrow-departure-checklist/">the departure tick sheet</a></li>'
         '<li><a href="/tools/heathrow-vehicle-size-checker/">Will your suitcases fit? Taxi size checker</a></li>'
         '<li><a href="/tools/heathrow-terminal-tick-sheets/">Terminal tick sheets</a>' + (' and taxi guides for ' + term if term else '') + '</li>'

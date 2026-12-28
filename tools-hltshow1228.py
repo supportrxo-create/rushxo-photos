@@ -83,7 +83,9 @@ feat = (M6 + '<section id="travel-toolkit" style="padding:48px 16px;background:l
         '#travel-toolkit .all{display:inline-block;margin-top:16px;padding:12px 18px;border-radius:10px;border:1px solid #ecc94b;color:#ecc94b;text-decoration:none;font-weight:700}@media (max-width:640px){#travel-toolkit .all{display:block;text-align:center}}</style>'
         '<div style="max-width:1120px;margin:0 auto"><span class="kick">Free Heathrow travel toolkit</span><h2>Pre-book your Heathrow transfer: fixed fare, flight tracking, meet and greet</h2>'
         '<p style="max-width:760px;opacity:.9;margin:0 0 18px">Check fares, terminals, check-in times and luggage rules, then print your tick sheet. Every tool is free, works on your phone and can be shared in one tap.</p>'
-        + hookstrip() + TOOLKIT('tkhome', featured=8) + '<a class="all" href="/tools/">Open the full toolkit &rarr;</a></div></section>')
+        + hookstrip() + TOOLKIT('tkhome', featured=8) + '<a class="all" href="/tools/">Open the full toolkit &rarr;</a>'
+        '<p style="margin:18px 0 0;opacity:.9">Popular guides: <a style="color:#ecc94b" href="/blog/which-heathrow-terminal/">Which Heathrow terminal?</a> &middot; <a style="color:#ecc94b" href="/blog/heathrow-2-litre-liquids-rule/">2 litre liquids rule</a> &middot; '
+        '<a style="color:#ecc94b" href="/blog/self-connecting-at-heathrow/">Self-connecting at Heathrow</a> &middot; <a style="color:#ecc94b" href="/blog/heathrow-special-assistance-guide/">Special assistance</a> &middot; <a style="color:#ecc94b" href="/blog/heathrow-to-london-taxi-or-train/">Taxi or train?</a></p></div></section>')
 hp = os.path.join(ROOT, 'index.html')
 s = open(hp, encoding='utf-8', errors='replace').read(); s0 = s
 s = re.sub(re.escape(MARK) + r'<section class="ht1228" style="padding-top:10px">.*?</section>', '', s, count=1, flags=re.S)   # old plain link box
@@ -102,6 +104,9 @@ LINKS = [('/tools/', 'All travel tools'), ('/tools/heathrow-taxi-cost-calculator
          ('/tools/when-to-leave-for-heathrow/', 'When to leave'), ('/tools/heathrow-pickup-time-calculator/', 'Arrivals pickup time'), ('/tools/heathrow-connection-planner/', 'Connection planner'),
          ('/tools/heathrow-taxi-fare-splitter/', 'Share the fare (MPV, minibus)'), ('/tools/heathrow-step-free-access/', 'Step-free access'),
          ('/tools/flying-with-pets-heathrow/', 'Flying with pets'), ('/tools/flights-to-heathrow-from/', 'Flying in from abroad'), ('/tools/pre-book-heathrow-taxi-from-abroad/', 'Why pre-book from abroad'), ('/blog/heathrow-to-london-taxi-or-train/#taxi-vs-train', 'Taxi vs train'), ('/tools/day-trips-from-heathrow/', 'Day trips'),
+         ('/tools/nearest-airport-to-london-attractions/', 'Closest airport to attractions'), ('/tools/how-far-in-advance-to-book-heathrow-taxi/', 'How far ahead to book'),
+         ('/tools/heathrow-departure-checklist/', 'Departure tick sheet'), ('/tools/heathrow-arrivals-checklist/', 'Arrivals tick sheet'),
+         ('/blog/heathrow-special-assistance-guide/', 'Guide: special assistance'), ('/blog/self-connecting-at-heathrow/', 'Guide: self-connecting'), ('/blog/heathrow-2-litre-liquids-rule/', 'Guide: 2 litre liquids rule'),
          ('/tools/#downloads', 'Printable tick sheets (PDF)')]
 DD = '<div class="dd" %s><a href="/tools/">Tools</a><div class="mega c2">%s</div></div>' % (NAVM, ''.join('<a href="%s">%s</a>' % (u, e(t)) for u, t in LINKS))
 files = [f for f in glob.glob(ROOT + '/**/*.html', recursive=True) if '/tools/data/' not in f]

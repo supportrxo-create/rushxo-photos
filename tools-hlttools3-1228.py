@@ -84,7 +84,7 @@ cbody = ('<h1>Heathrow Connection Planner: Connecting Flights and Transfers to G
          '<p class="small">Road distances and drive times &copy; OpenStreetMap contributors, routed with OSRM. Fares are our fixed fares from, as on our route pages.</p>'
          '<h2>More on terminals and transfers</h2><ul><li>' + lk('/blog/heathrow-terminals-explained/', 'Heathrow terminals explained: T2 to T5 and moving between them') + '</li><li>'
          + lk('/blog/heathrow-to-gatwick-luton-stansted-transfer-guide/', 'Heathrow to Gatwick, Luton and Stansted: airport transfers') + '</li><li>' + lk('/blog/which-heathrow-terminal/', 'Which Heathrow terminal is my flight? Airline terminal finder') + '</li>'
-         '<li><a href="/tools/heathrow-check-in-times/">Check-in times by airline</a></li></ul>'
+         '<li><a href="/tools/heathrow-check-in-times/">Check-in times by airline</a></li><li><a href="/blog/self-connecting-at-heathrow/">Guide: self-connecting at Heathrow</a></li></ul>'
          + faq_html(cfaq) + '<p class="small">Planning allowances only. Heathrow, your airline and border officials can take longer on the day. Source for terminal transfers and connections: <a href="https://www.heathrow.com/connecting-flights" rel="noopener" target="_blank">Heathrow connecting flights</a>.</p>'
          + others('heathrow-connection-planner/'))
 page('tools/heathrow-connection-planner/index.html', 'Heathrow Connection Time Calculator: Self-Transfer & Gatwick, Stansted, Luton',
