@@ -102,17 +102,17 @@ L.push('Microchip first: it must go in before, or at the same time as, the rabie
 if(p==='dog')L.push('Tapeworm treatment from a vet, no less than 24 hours and no more than 5 days before you arrive (not needed from a few countries; check GOV.UK).');
 L.push('Carry the right pet travel document for the country you are travelling from.');if(p==='dog')L.push('Banned dog breeds cannot enter Great Britain without a valid Certificate of Exemption.');
 if(!a){var t=g('pl').value.split(':'),m=+t[0]*60+ +t[1];L.push('Collect your pet from the Heathrow Animal Reception Centre (Beacon Road, Hounslow TW6 3JF), not the terminal. Pets are usually ready within 2 to 4 hours of landing: from about '+hm(m+120)+' to '+hm(m+240)+'.');
-L.push('Book your taxi pickup from the Animal Reception Centre for around '+hm(m+180)+', and tell us the size of the travel crate so we can confirm a suitable vehicle.')}
+L.push('Book your taxi pickup from the Animal Reception Centre for around '+hm(m+180)+', we carry pets, so just tell us the size of the travel crate when you book and we will send a vehicle with room for it.')}
 else L.push('Your assistance dog stays with you through Arrivals. Licensed taxi and private hire drivers must carry assistance dogs at no extra charge.')}
 else{L.push(a?'Ask your airline how to book your assistance dog in the cabin.':'Ask your airline or a pet shipper how your pet will fly and where to drop it off: it may not be the passenger terminal.');
-L.push('Check the destination country\\'s rules and the GOV.UK guide to taking your pet abroad: you may need an animal health certificate.');L.push('Book your taxi to the right drop-off point and tell us about your pet and crate when you book.')}
+L.push('Check the destination country\\'s rules and the GOV.UK guide to taking your pet abroad: you may need an animal health certificate.');L.push('We carry pets: book your taxi to the right drop-off point and tell us about your pet and crate when you book.')}
 o.innerHTML='<ul class="tl">'+L.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><a class="btn" href="__BOOK__">Book your transfer</a><a class="btn alt" href="https://www.gov.uk/bring-pet-to-great-britain" rel="noopener" target="_blank">GOV.UK pet travel rules</a>'}
 ['pd','pp','pa','pl'].forEach(function(x){g(x).addEventListener('change',run);g(x).addEventListener('input',run)});run()})();</script>'''.replace('__BOOK__', e(BOOK))
 pfaq = [('Can my dog fly in the cabin into Heathrow?', 'Only a recognised assistance dog. Pets travelling to Heathrow must be booked as manifest cargo in the hold of the plane, with an approved airline.'),
         ('Where do I collect my pet at Heathrow?', 'At the Heathrow Animal Reception Centre, the live animal border control post run by the City of London Corporation, on Beacon Road, Hounslow TW6 3JF. Pets are on average ready to collect within 2 to 4 hours of arrival.'),
         ('What does my dog need to enter Great Britain?', 'A microchip, a rabies vaccination at least 21 days before travel (and a blood test from some countries), tapeworm treatment 24 hours to 5 days before arrival, and the right pet travel document. Check GOV.UK for your country.'),
         ('Will a taxi take my assistance dog?', 'Yes. Licensed taxi and private hire drivers must carry assistance dogs and cannot charge extra, unless they hold a medical exemption.'),
-        ('Can I take my pet in a Heathrow taxi?', 'Tell us about your pet and the travel crate when you book, so we can confirm a suitable vehicle. Larger crates usually need an MPV or larger vehicle.')]
+        ('Can I take my pet in a Heathrow taxi?', 'Yes, we carry pets. Tell us about your pet and its travel crate when you book, so we send a vehicle with enough room. Larger crates usually need an MPV or larger vehicle.')]
 pbody = ('<h1>Flying with a Pet at Heathrow: Checklist, Animal Reception Centre and Taxi Pickup</h1>'
          '<p class="lead">Bringing a dog, cat or ferret into Heathrow, or flying out with one? Get a checklist for your trip and the right time to book your taxi from the Animal Reception Centre.</p>'
          + CSS4 + pform + pjs + faq_html(pfaq) +
