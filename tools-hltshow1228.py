@@ -10,7 +10,7 @@ try: exec(compile(open('/root/px/hlttools1228.py', encoding='utf-8').read(), 'hl
 except SystemExit: pass
 APPLY = '--apply' in sys.argv
 e, ROOT, MARK, BAK, DEST, LABEL, CAP, BOOK, SAFE, TOOLKIT, hookstrip = (G[k] for k in ('e', 'ROOT', 'MARK', 'BAK', 'DEST', 'LABEL', 'CAP', 'BOOK', 'SAFE', 'TOOLKIT', 'hookstrip'))
-G['NEWTOOLS'].update({'heathrow-connection-planner/', 'heathrow-airline-baggage-allowance/', 'heathrow-taxi-fare-splitter/', 'day-trips-from-heathrow/', 'heathrow-check-in-times/', 'heathrow-hand-luggage-rules/'})
+G['NEWTOOLS'].update({'heathrow-step-free-access/', 'flying-with-pets-heathrow/', 'pre-book-heathrow-taxi-from-abroad/', 'heathrow-connection-planner/', 'heathrow-airline-baggage-allowance/', 'heathrow-taxi-fare-splitter/', 'day-trips-from-heathrow/', 'heathrow-check-in-times/', 'heathrow-hand-luggage-rules/'})
 def write(p, s, tag):
     if not APPLY: print('DRY', tag); return
     b = os.path.join(BAK, 'show1228__' + p.replace(ROOT, '').strip('/').replace('/', '__'))
@@ -92,9 +92,10 @@ NAVM = 'id="nav-tools1228"'
 LINKS = [('/tools/', 'All travel tools'), ('/tools/heathrow-taxi-cost-calculator.html', 'Fare calculator'), ('/tools/heathrow-check-in-times/', 'Check-in times'),
          ('/blog/which-heathrow-terminal/', 'Which terminal?'), ('/tools/heathrow-hand-luggage-rules/', 'Hand luggage and banned items'), ('/tools/heathrow-airline-baggage-allowance/', 'Airline baggage allowance'),
          ('/tools/when-to-leave-for-heathrow/', 'When to leave'), ('/tools/heathrow-pickup-time-calculator/', 'Arrivals pickup time'), ('/tools/heathrow-connection-planner/', 'Connection planner'),
-         ('/tools/heathrow-taxi-fare-splitter/', 'Share the fare (MPV, minibus)'), ('/blog/heathrow-to-london-taxi-or-train/#taxi-vs-train', 'Taxi vs train'), ('/tools/day-trips-from-heathrow/', 'Day trips'),
+         ('/tools/heathrow-taxi-fare-splitter/', 'Share the fare (MPV, minibus)'), ('/tools/heathrow-step-free-access/', 'Step-free access'),
+         ('/tools/flying-with-pets-heathrow/', 'Flying with pets'), ('/tools/pre-book-heathrow-taxi-from-abroad/', 'Why pre-book from abroad'), ('/blog/heathrow-to-london-taxi-or-train/#taxi-vs-train', 'Taxi vs train'), ('/tools/day-trips-from-heathrow/', 'Day trips'),
          ('/tools/#downloads', 'Printable tick sheets (PDF)')]
-DD = '<div class="dd" %s><a href="/tools/">Travel Tools</a><div class="mega c2">%s</div></div>' % (NAVM, ''.join('<a href="%s">%s</a>' % (u, e(t)) for u, t in LINKS))
+DD = '<div class="dd" %s><a href="/tools/">Tools</a><div class="mega c2">%s</div></div>' % (NAVM, ''.join('<a href="%s">%s</a>' % (u, e(t)) for u, t in LINKS))
 files = [f for f in glob.glob(ROOT + '/**/*.html', recursive=True) if '/tools/data/' not in f]
 todo = []
 for f in files:
