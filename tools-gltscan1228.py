@@ -9,7 +9,7 @@ AIR=[('heathrow','Heathrow',['heathrow-airport','heathrow']),
      ('luton','Luton Airport',['luton-airport']),
      ('london-city','London City Airport',['london-city-airport']),
      ('southend','Southend Airport',['southend-airport'])]
-ROW=re.compile(r'<tr>\s*<td>\s*([A-Za-z][^<]{0,40}?)\s*</td>\s*<td>([^<]{0,120})</td>\s*<td>\s*(?:<b>)?\s*(?:&pound;|\u00a3)\s*(\d+)',re.I)
+ROW=re.compile(r'<tr>\s*<td[^>]*>\s*([A-Za-z][^<]{0,40}?)\s*</td>\s*<td[^>]*>([^<]{0,120})</td>\s*<td[^>]*>\s*(?:<b>)?\s*(?:from\s*)?(?:&pound;|\u00a3)\s*(\d+)',re.I)
 def tiers(p):
     try: s=open(p,encoding='utf-8',errors='replace').read()
     except Exception: return {}
