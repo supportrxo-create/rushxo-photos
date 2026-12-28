@@ -68,6 +68,7 @@ body = ('<h1>What Can I Take Through Heathrow Security? Hand Luggage Rules and B
         '<div id="pack">' + pk + '</div><p class="noprint"><button class="btn" type="button" onclick="window.print()">Print this tick sheet</button>'
         '<button class="btn alt" type="button" id="preset">Clear ticks</button></p>' + pkjs +
         '<h2>Plan the rest of your trip</h2><ul>'
+        '<li><a href="/tools/heathrow-check-in-times/">Check-in times by airline</a></li>'
         '<li><a href="/tools/when-to-leave-for-heathrow/">How early to get to Heathrow</a> and <a href="/tools/heathrow-departure-checklist/">the departure tick sheet</a></li>'
         '<li><a href="/tools/heathrow-vehicle-size-checker/">Will your suitcases fit? Taxi size checker</a></li>'
         '<li><a href="/tools/heathrow-terminal-tick-sheets/">Terminal tick sheets</a>' + (' and taxi guides for ' + term if term else '') + '</li>'
@@ -88,7 +89,7 @@ for rel, url, html in PAGES:
 M2 = '<!--hlttoolsbox1228-->'
 BOX = (M2 + '<section style="max-width:1060px;margin:24px auto;padding:16px 20px;border:1px solid rgba(127,127,127,.3);border-radius:14px;line-height:1.7">'
        '<strong>Plan your Heathrow journey:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; '
-       '<a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules</a> &middot; '
+       '<a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules</a> &middot; <a href="/tools/heathrow-check-in-times/">check-in times</a> &middot; '
        '<a href="/tools/heathrow-terminal-tick-sheets/">terminal tick sheets</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/">all tools</a></section>')
 n = 0; bdir = os.path.join(BAK, 'routebox'); os.makedirs(bdir, exist_ok=True)
 for d in DEST:

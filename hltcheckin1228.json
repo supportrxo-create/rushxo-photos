@@ -1,0 +1,38 @@
+{
+ "checked": "28 December 2026",
+ "types": [
+  ["dom", "UK domestic", 120, "Heathrow advises arriving 2 hours before flights within the UK or Europe."],
+  ["eu", "Europe and Ireland (short-haul)", 120, "Heathrow advises arriving 2 hours before flights within the UK or Europe."],
+  ["ta", "Transatlantic: USA and Canada", 180, "Heathrow advises arriving 3 hours before long-haul international flights."],
+  ["lh", "Other long-haul: Middle East, Asia, Africa, Caribbean, Australia", 180, "Heathrow advises arriving 3 hours before long-haul international flights."]
+ ],
+ "airlines": [
+  {"k": "ba", "n": "British Airways", "on": 24, "onc": null, "desk": null, "close": {"dom": 45, "eu": 45, "ta": 60, "lh": 60},
+   "note": "At Heathrow, check-in and bag drop close 45 minutes before short-haul flights and 60 minutes before long-haul flights. You need your boarding pass before check-in closes. With hand baggage only and a boarding pass, you can go straight to security. BA also runs an overnight bag drop at Terminals 3 and 5 for early flights the next morning.",
+   "src": "https://www.britishairways.com/content/information/checking-in-and-boarding/checking-in"},
+  {"k": "vs", "n": "Virgin Atlantic", "on": 24, "onc": 70, "desk": 4, "close": {"dom": null, "eu": null, "ta": 60, "lh": 60},
+   "note": "All Virgin Atlantic flights leave from Terminal 3. Desks open 4 hours before departure and close 60 minutes before; bag drop also closes at 60 minutes. Online check-in closes 70 minutes before. Virgin Atlantic asks you to be at the gate no later than 35 minutes before departure.",
+   "src": "https://help.virginatlantic.com/gb/en/check-in.html"},
+  {"k": "aa", "n": "American Airlines", "on": 24, "onc": 90, "desk": null, "close": {"dom": null, "eu": null, "ta": 60, "lh": 60},
+   "note": "For international flights, online check-in closes 90 minutes before departure and airport check-in closes 60 minutes before. On codeshare flights, the airline operating the flight sets the times.",
+   "src": "https://www.aa.com/web/i18n/travel-info/check-in-and-arrival.html"},
+  {"k": "dl", "n": "Delta Air Lines", "on": null, "onc": null, "desk": null, "close": {"dom": null, "eu": null, "ta": 60, "lh": 60},
+   "note": "For flights from airports outside the USA, Delta suggests arriving 3 hours before departure and requires you to be checked in at least 1 hour before, unless the airport has an earlier limit. It recommends being at the gate 45 minutes before departure.",
+   "src": "https://www.delta.com/us/en/check-in-security/check-in-time-requirements/international-check-in"},
+  {"k": "ei", "n": "Aer Lingus", "on": null, "onc": 60, "desk": null, "close": {"dom": 45, "eu": 45, "ta": null, "lh": null},
+   "note": "Within Europe, airport check-in closes 45 minutes before departure and Aer Lingus recommends arriving 2 hours before. Online check-in from the UK closes 1 hour before departure. Express Bag Drop kiosks are available at Heathrow.",
+   "src": "https://www.aerlingus.com/prepare/check-in-options/airport/"},
+  {"k": "lh", "n": "Lufthansa", "on": 30, "onc": null, "desk": null, "close": {"dom": null, "eu": null, "ta": null, "lh": null},
+   "note": "Online check-in opens 30 hours before departure. The airport deadline depends on the departure airport: Lufthansa shows the one that applies to your flight in your booking.",
+   "src": "https://www.lufthansa.com/gb/en/all-check-in"},
+  {"k": "ek", "n": "Emirates", "on": 48, "onc": 90, "desk": 3, "close": {"dom": null, "eu": null, "ta": null, "lh": null},
+   "note": "Online check-in opens 48 hours before departure and closes 90 minutes before. At most airports, check-in desks open 3 hours before departure; check your ticket for the time at Heathrow.",
+   "src": "https://www.emirates.com/uk/english/manage-booking/online-check-in/"},
+  {"k": "qr", "n": "Qatar Airways", "on": 48, "onc": 90, "desk": null, "close": {"dom": null, "eu": null, "ta": null, "lh": null},
+   "note": "Online check-in is open from 48 hours to 90 minutes before departure (24 hours for flights to and from the USA).",
+   "src": "https://www.qatarairways.com/en-gb/services-checking-in.html"}
+ ],
+ "sources": [
+  ["Heathrow: top tips for timing your airport journey", "https://www.heathrow.com/heathrow-blog/top-tips-for-timing-your-airport-journey"]
+ ]
+}

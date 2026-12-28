@@ -153,7 +153,8 @@ TOOLS = [('heathrow-taxi-cost-calculator.html', 'Heathrow taxi fare calculator',
          ('how-far-in-advance-to-book-heathrow-taxi/', 'How far ahead to book', 'Travel date and vehicle in, a suggested booking date out.'),
          ('heathrow-terminal-tick-sheets/', 'Terminal 2, 3, 4 and 5 tick sheets', 'Printable pickup and drop-off checks for your terminal.'),
          ('nearest-airport-to-london-attractions/', 'Nearest airport to London attractions', 'Road distance and drive time from all six London airports to venues and attractions.'),
-         ('heathrow-hand-luggage-rules/', 'Hand luggage rules and banned items', 'Search any item: hand luggage, hold luggage or banned. Printable packing tick sheet.')]
+         ('heathrow-hand-luggage-rules/', 'Hand luggage rules and banned items', 'Search any item: hand luggage, hold luggage or banned. Printable packing tick sheet.'),
+         ('heathrow-check-in-times/', 'Check-in times by airline and flight type', 'When check-in opens and closes for UK, European, transatlantic and long-haul flights.')]
 def others(cur):
     return '<h2 class="noprint">More Heathrow tools</h2><ul class="grid noprint">%s</ul>' % ''.join(
         '<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if u != cur and LIVE(u))
@@ -286,7 +287,7 @@ for rel, url, html in PAGES:
     print(('WRITE ' if APPLY else 'DRY   ') + url, len(html))
     if APPLY: os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
 # links from related pages (one small block, own site only)
-LINKBOX = MARK + '<section class="ht1228" style="padding-top:10px"><div class="box"><strong>Heathrow tools:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; <a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules and banned items</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/heathrow-departure-checklist/">departure tick sheet</a> &middot; <a href="/tools/heathrow-arrivals-checklist/">arrivals tick sheet</a> &middot; <a href="/tools/heathrow-terminal-tick-sheets/">terminal tick sheets</a> &middot; <a href="/tools/">all tools</a></div></section>'
+LINKBOX = MARK + '<section class="ht1228" style="padding-top:10px"><div class="box"><strong>Heathrow tools:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; <a href="/tools/heathrow-pickup-time-calculator/">arrivals pickup time</a> &middot; <a href="/tools/heathrow-hand-luggage-rules/">hand luggage rules and banned items</a> &middot; <a href="/tools/heathrow-check-in-times/">check-in times</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/heathrow-departure-checklist/">departure tick sheet</a> &middot; <a href="/tools/heathrow-arrivals-checklist/">arrivals tick sheet</a> &middot; <a href="/tools/heathrow-terminal-tick-sheets/">terminal tick sheets</a> &middot; <a href="/tools/">all tools</a></div></section>'
 for rel in ('heathrow-taxi-prices/index.html', 'heathrow-meet-and-greet/index.html', 'heathrow-terminals/index.html', 'blog/how-early-to-leave-for-heathrow/index.html', 'index.html', 'faqs/index.html') + tuple('heathrow-terminal-%d-taxi/index.html' % n for n in (2, 3, 4, 5)):
     p = os.path.join(ROOT, rel)
     if not os.path.exists(p): continue
