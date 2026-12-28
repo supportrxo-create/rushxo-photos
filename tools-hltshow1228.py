@@ -81,7 +81,7 @@ feat = (M6 + '<section id="travel-toolkit" style="padding:48px 16px;background:l
         '<style>#travel-toolkit .tkpdf a{background:#ecc94b;color:#0b1d3b}#travel-toolkit .tkc{background:rgba(255,255,255,.95)}#travel-toolkit .tkc.on{background:#ecc94b;color:#0b1d3b;border-color:#ecc94b}'
         '#travel-toolkit h2{color:#fff;margin:4px 0 8px;font-size:clamp(1.5rem,4.5vw,2.2rem)}#travel-toolkit .kick{color:#ecc94b;font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:.8rem}'
         '#travel-toolkit .all{display:inline-block;margin-top:16px;padding:12px 18px;border-radius:10px;border:1px solid #ecc94b;color:#ecc94b;text-decoration:none;font-weight:700}@media (max-width:640px){#travel-toolkit .all{display:block;text-align:center}}</style>'
-        '<div style="max-width:1120px;margin:0 auto"><span class="kick">Free Heathrow travel toolkit</span><h2>Plan, pack and travel with confidence</h2>'
+        '<div style="max-width:1120px;margin:0 auto"><span class="kick">Free Heathrow travel toolkit</span><h2>Pre-book your Heathrow transfer: fixed fare, flight tracking, meet and greet</h2>'
         '<p style="max-width:760px;opacity:.9;margin:0 0 18px">Check fares, terminals, check-in times and luggage rules, then print your tick sheet. Every tool is free, works on your phone and can be shared in one tap.</p>'
         + hookstrip() + TOOLKIT('tkhome', featured=8) + '<a class="all" href="/tools/">Open the full toolkit &rarr;</a></div></section>')
 hp = os.path.join(ROOT, 'index.html')
