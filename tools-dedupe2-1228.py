@@ -54,7 +54,7 @@ if UNDO:
 # ---------- GLT: bare vs -taxi ----------
 slugs=set(f[:-5] for f in os.listdir(GLT) if f.endswith('.html'))
 pairs=[(s,s+'-taxi') for s in slugs if s+'-taxi' in slugs]
-glt_done=[];glt_skip=0
+glt_done=[];glt_skip=0;glt_loop=[]
 for bare,tx in sorted(pairs):
     pb,pt=os.path.join(GLT,bare+'.html'),os.path.join(GLT,tx+'.html')
     if bare in OVER:
@@ -66,12 +66,18 @@ for bare,tx in sorted(pairs):
     lp = pt if lose==tx else pb
     url=f'https://getlondontransfer.co.uk/{win}.html'
     # don't touch if the loser already canonicalises to the winner
+    wp = pb if win==bare else pt
     s=open(lp,encoding='utf-8',errors='replace').read()
     c=re.search(r'<link rel="canonical" href="([^"]*)"',s)
     if c and c.group(1).rstrip('/').endswith(win+'.html'): glt_skip+=1; continue
+    # refuse to create a loop: if the WINNER already points at the loser, leave both
+    sw=open(wp,encoding='utf-8',errors='replace').read()
+    cw=re.search(r'<link rel="canonical" href="([^"]*)"',sw)
+    if cw and cw.group(1).rstrip('/').endswith(lose+'.html'):
+        glt_loop.append((win,lose)); continue
     ok,st=set_canon(lp,url)
     if ok: glt_done.append((lose,win,why))
-print(f'GLT pairs {len(pairs)} | already correct {glt_skip} | changed {len(glt_done)}')
+print(f'GLT pairs {len(pairs)} | already correct {glt_skip} | changed {len(glt_done)} | left alone to avoid loop {len(glt_loop)}')
 for l,w,why in glt_done[:10]: print(f'   {l:40} -> {w:40} ({why})')
 
 # ---------- GAT: old bare pages vs today's -taxi pages ----------
