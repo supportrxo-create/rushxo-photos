@@ -1,0 +1,228 @@
+#!/usr/bin/env python3
+"""hlttools1228: Heathrow tools on heathrowlicensedtaxis.co.uk
+  /tools/                                   hub
+  /tools/heathrow-taxi-cost-calculator.html fare calculator (rewritten: prices taken from HLT's own route pages, so they match)
+  /tools/when-to-leave-for-heathrow/        leave-time planner
+  /tools/heathrow-vehicle-size-checker/     passengers + luggage -> vehicle (capacities from HLT's own fare tables)
+  /tools/heathrow-departure-checklist/      printable tick sheet
+  /tools/heathrow-arrivals-checklist/       printable tick sheet
+Copy: /root/px/hlttools1228.json (DeepSeek, checked). Links to the tools are added to a few related HLT pages.
+Usage: python3 hlttools1228.py [--apply]
+"""
+import os, re, sys, json, shutil, html as H, collections
+from urllib.parse import urlparse
+APPLY = '--apply' in sys.argv
+ROOT, DOM = '/docker/heathrowlicensedtaxis/html', 'https://heathrowlicensedtaxis.co.uk'
+MARK = '<!--hlttools1228-->'; BAK = '/root/px/hlttools1228'; os.makedirs(BAK, exist_ok=True)
+C = json.load(open('/root/px/hlttools1228.json', encoding='utf-8'))
+PL = {}; exec(open('/root/px/places1227.py', encoding='utf-8').read(), PL); info = PL['info']
+IDX = json.load(open('/root/px/routeindex.json'))['hlt']
+e = H.escape
+# ---------------- data from HLT's own route pages ----------------
+def vkey(lab):
+    l = lab.lower()
+    if 'exec' in l: return 'exec'
+    if 'v-class' in l or 'v class' in l: return 'vclass'
+    if 'minibus' in l or '9 seater' in l or '8' in l and 'seater' in l: return 'mini'
+    if 'mpv' in l or 'people' in l or 'estate' in l: return 'mpv'
+    if 'saloon' in l: return 'saloon'
+    return None
+CAP = {}; LABEL = {}
+dest = {}
+for r in IDX:
+    a, b = info(r['os']), info(r['ds'])
+    ha = a['type'] == 'airport' and a.get('sub') == 'Heathrow'; hb = b['type'] == 'airport' and b.get('sub') == 'Heathrow'
+    if ha == hb: continue
+    other = b if ha else a
+    if other['type'] in ('junk', 'foreign') or other['county'] in (None, 'Other'): continue
+    p = os.path.join(ROOT, r['rel'])
+    try: t = open(p, encoding='utf-8', errors='replace').read()
+    except OSError: continue
+    if re.search(r'<meta[^>]+noindex', t, re.I): continue
+    prices = {}
+    for row in re.findall(r'<tr[^>]*>(.*?)</tr>', t, re.S):
+        txt = re.sub(r'\s+', ' ', H.unescape(re.sub(r'<[^>]+>', ' ', row))).strip()
+        m = re.search(r'from £\s?(\d{2,4})', txt)
+        if not m: continue
+        lab = txt[:m.start()].strip(); k = vkey(lab)
+        if not k or k in prices: continue
+        prices[k] = int(m.group(1))
+        mc = re.match(r'(.*?)\s+(\d{1,2})\s+(\d{1,2})\s*$', lab)
+        if mc and k not in CAP: CAP[k] = (int(mc.group(2)), int(mc.group(3))); LABEL[k] = mc.group(1).strip()
+    mm = re.search(r'about (\d{1,3}(?:\.\d)?) miles', t)
+    if len(prices) < 3 or not mm or 'saloon' not in prices: continue
+    key = other['name']
+    url = '/' + (r['rel'][:-10] if r['rel'].endswith('index.html') else r['rel'])
+    cand = {'n': key, 'c': 'London' if other['county'] == 'London' else other['county'], 'mi': float(mm.group(1)), 'u': url, 'p': prices, 'o': 1 if ha else 0}
+    if key not in dest or (cand['o'] and not dest[key]['o']): dest[key] = cand
+DEST = sorted(dest.values(), key=lambda d: d['n'])
+ORDER = ['saloon', 'mpv', 'exec', 'mini', 'vclass']
+for k, (lab, cap) in {'saloon': ('Standard Saloon', (4, 2)), 'exec': ('Executive Saloon', (3, 2)), 'mpv': ('MPV People Carrier', (6, 4)), 'vclass': ('Mercedes V-Class', (7, 6)), 'mini': ('8-9 Seater Minibus', (8, 8))}.items():
+    LABEL.setdefault(k, lab); CAP.setdefault(k, cap)   # fallback only; the HLT tables were parsed first
+print('destinations with prices', len(DEST), 'vehicles', {k: (LABEL[k], CAP[k]) for k in ORDER})
+# ---------------- shell ----------------
+SHELL = open(os.path.join(ROOT, 'taxis-from-fulham/index.html'), encoding='utf-8', errors='replace').read()
+bk = collections.Counter(h for h in re.findall(r'href="([^"#?]*book[^"]*)"', SHELL, re.I) if not h.startswith('http'))
+BOOK = bk.most_common(1)[0][0] if bk else '/booking/'
+CSS = ('<style id="ht1228">.ht1228{max-width:1060px;margin:0 auto;padding:120px 20px 40px;line-height:1.6}.ht1228 .crumb{font-size:.9rem;opacity:.8}.ht1228 .crumb a{text-decoration:none}'
+       '.ht1228 h1{margin:8px 0 10px}.ht1228 .lead{font-size:1.07rem;max-width:860px}.ht1228 h2{margin:30px 0 10px}.ht1228 h3{margin:16px 0 6px;font-size:1.04rem}'
+       '.ht1228 .box{border:1px solid rgba(127,127,127,.3);border-radius:14px;padding:18px;margin:16px 0;background:rgba(127,127,127,.04)}'
+       '.ht1228 label{display:block;font-weight:600;margin:10px 0 4px}.ht1228 input,.ht1228 select{width:100%;max-width:420px;padding:10px 12px;border:1px solid rgba(127,127,127,.45);border-radius:8px;font-size:1rem}'
+       '.ht1228 .row{display:flex;flex-wrap:wrap;gap:14px}.ht1228 .row>div{flex:1 1 200px}'
+       '.ht1228 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px;margin:14px 0}.ht1228 .card{border:1px solid rgba(127,127,127,.3);border-radius:12px;padding:14px}'
+       '.ht1228 .card b{display:block;font-size:1.35rem;margin:4px 0}.ht1228 .card.best{outline:2px solid #1a73e8}.ht1228 .card.no{opacity:.45}.ht1228 .small{font-size:.9rem;opacity:.8}'
+       '.ht1228 .btn{display:inline-block;margin:8px 8px 0 0;padding:11px 18px;border-radius:8px;background:#0b1b33;color:#fff;text-decoration:none;font-weight:700;border:0;cursor:pointer;font-size:1rem}'
+       '.ht1228 .btn.alt{background:transparent;color:inherit;border:1px solid rgba(127,127,127,.5)}.ht1228 .out{font-size:1.1rem;margin-top:12px}.ht1228 .out strong{font-size:1.3rem}'
+       '.ht1228 table{border-collapse:collapse;width:100%}.ht1228 th,.ht1228 td{padding:7px 8px;border-bottom:1px solid rgba(127,127,127,.25);text-align:left}.ht1228 td.r{text-align:right}'
+       '.ht1228 ul.tick{list-style:none;padding:0}.ht1228 ul.tick li{padding:6px 0;border-bottom:1px dashed rgba(127,127,127,.3)}.ht1228 ul.tick input{width:auto;margin-right:10px;transform:scale(1.2)}'
+       '.ht1228 ul.grid{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}.ht1228 ul.grid li{border:1px solid rgba(127,127,127,.3);border-radius:12px;padding:14px}'
+       '@media print{header,footer,nav,.noprint,.ht1228 .btn{display:none!important}.ht1228{padding-top:0}}</style>')
+PAGES = []
+def page(rel, title, desc, crumbs, body, faqs=None, extra_ld=None):
+    t = SHELL; url = DOM + '/' + (rel[:-10] if rel.endswith('index.html') else rel)
+    t = re.sub(r'<title>.*?</title>', '<title>%s</title>' % e(title), t, count=1, flags=re.S)
+    for rx in (r'<meta[^>]+name="description"[^>]*>', r'<link[^>]+rel="canonical"[^>]*>', r'<link[^>]+hreflang=[^>]*>', r'<meta[^>]+name="robots"[^>]*>',
+               r'<meta[^>]+property="og:(?:title|description|url)"[^>]*>', r'<meta[^>]+name="twitter:(?:title|description)"[^>]*>'):
+        t = re.sub(rx, '', t, flags=re.I)
+    t = re.sub(r'<script[^>]*application/ld\+json[^>]*>.*?</script>', '', t, flags=re.S | re.I)
+    ld = [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": DOM + u} for i, (n, u) in enumerate(crumbs)]}]
+    if faqs: ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faqs]})
+    if extra_ld: ld.append(extra_ld)
+    head = ('<meta name="description" content="%s"><link rel="canonical" href="%s"><meta name="robots" content="index,follow"><meta property="og:title" content="%s">'
+            '<meta property="og:description" content="%s"><meta property="og:url" content="%s">%s%s') % (e(desc), url, e(title), e(desc), url,
+            ''.join('<script type="application/ld+json">%s</script>' % json.dumps(x, ensure_ascii=False) for x in ld), CSS)
+    t = t.replace('</head>', head + '</head>', 1)
+    cr = ' &rsaquo; '.join('<a href="%s">%s</a>' % (u, e(n)) for n, u in crumbs[:-1]) + ' &rsaquo; ' + e(crumbs[-1][0])
+    inner = MARK + '<div class="ht1228"><nav class="crumb noprint" aria-label="Breadcrumb">%s</nav>%s</div>' % (cr, body)
+    m = re.search(r'<main[^>]*>', t); end = t.find('</main>', m.end())
+    t = t[:m.end()] + inner + t[end:]
+    if re.search(r'(?:\+44|\b0\d{3,4})[\s\d]{6,}', re.sub(r'<script.*?</script>', '', inner, flags=re.S)): raise SystemExit('phone-like text in ' + rel)
+    PAGES.append((rel, url, t))
+def faq_html(faqs): return '<h2>Questions</h2>' + ''.join('<h3>%s</h3><p>%s</p>' % (e(q), e(a)) for q, a in faqs)
+def ul(xs): return '<ul>%s</ul>' % ''.join('<li>%s</li>' % e(x) for x in xs)
+def ol(xs): return '<ol>%s</ol>' % ''.join('<li>%s</li>' % e(x) for x in xs)
+TOOLS = [('heathrow-taxi-cost-calculator.html', 'Heathrow taxi fare calculator', 'Fixed fares from our route pages for every place we cover, by vehicle.'),
+         ('when-to-leave-for-heathrow/', 'When to leave for Heathrow', 'Work back from your flight time to a pickup time.'),
+         ('heathrow-vehicle-size-checker/', 'Vehicle size checker', 'Passengers and luggage in, the right car out.'),
+         ('heathrow-departure-checklist/', 'Heathrow departure tick sheet', 'Printable checklist from two weeks out to the terminal.'),
+         ('heathrow-arrivals-checklist/', 'Heathrow arrivals tick sheet', 'Printable checklist for landing and meeting your driver.')]
+def others(cur):
+    return '<h2 class="noprint">More Heathrow tools</h2><ul class="grid noprint">%s</ul>' % ''.join(
+        '<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if u != cur)
+CR = [('Home', '/'), ('Tools', '/tools/')]
+SAFE = lambda s: s.replace('</', '<\\/')
+# ---------------- 1. fare calculator ----------------
+fc = C['fare_calculator']
+data = [{'n': d['n'], 'c': d['c'], 'mi': d['mi'], 'u': d['u'], 'p': [d['p'].get(k) for k in ORDER]} for d in DEST]
+VEH = [{'k': k, 'l': LABEL[k], 'pax': CAP[k][0], 'bags': CAP[k][1]} for k in ORDER]
+calc = ('<div class="box"><label for="fdest">Where are you travelling between Heathrow and?</label><input id="fdest" list="fdl" placeholder="Start typing a town or London area" autocomplete="off">'
+        '<datalist id="fdl">%s</datalist><div id="fout" class="out" aria-live="polite"></div></div>') % ''.join('<option value="%s">' % e(d['n']) for d in DEST)
+js = '''<script>(function(){var D=%s,V=%s,i=document.getElementById('fdest'),o=document.getElementById('fout');
+function f(n){n=n.trim().toLowerCase();for(var j=0;j<D.length;j++)if(D[j].n.toLowerCase()===n)return D[j];return null}
+function show(){var d=f(i.value);if(!d){o.innerHTML=i.value.length>2?'<p class="small">Pick a place from the list. Not listed? <a href="%s">Get a fixed fare in the booking form</a>.</p>':'';return}
+var h='<p>Heathrow and <strong>'+d.n+'</strong> ('+d.c+'), about '+d.mi+' miles by road. One-way fixed fares from:</p><div class="cards">';
+for(var k=0;k<V.length;k++){if(d.p[k]==null)continue;h+='<div class="card"><span>'+V[k].l+'</span><b>from &pound;'+d.p[k]+'</b><span class="small">up to '+V[k].pax+' passengers, '+V[k].bags+' large cases</span></div>'}
+h+='</div><a class="btn" href="%s">Book this journey</a><a class="btn alt" href="'+d.u+'">See the '+d.n+' route page</a>';o.innerHTML=h}
+i.addEventListener('input',show);i.addEventListener('change',show)})();</script>''' % (SAFE(json.dumps(data, ensure_ascii=False)), SAFE(json.dumps(VEH)), e(BOOK), e(BOOK))
+groups = collections.defaultdict(list)
+for d in DEST: groups[d['c']].append(d)
+order = (['London'] if 'London' in groups else []) + sorted(g for g in groups if g != 'London')
+table = ''.join('<details%s><summary><strong>%s</strong> <span class="small">(%d)</span></summary><table><thead><tr><th>Place</th><th>Miles</th><th class="r">Saloon</th><th class="r">MPV</th><th class="r">Executive</th></tr></thead><tbody>%s</tbody></table></details>' % (
+    ' open' if g == 'London' else '', e(g), len(groups[g]), ''.join('<tr><td><a href="%s">%s</a></td><td>%s</td><td class="r">%s</td><td class="r">%s</td><td class="r">%s</td></tr>' % (
+        e(d['u']), e(d['n']), d['mi'], ('£%d' % d['p']['saloon']) if d['p'].get('saloon') else '-', ('£%d' % d['p']['mpv']) if d['p'].get('mpv') else '-', ('£%d' % d['p']['exec']) if d['p'].get('exec') else '-') for d in groups[g])) for g in order)
+body = ('<h1>%s</h1><p class="lead">%s</p>%s%s<h2>How it works</h2>%s<h2>What your fixed fare includes</h2>%s'
+        '<p class="small">Prices are the same &ldquo;from&rdquo; fares shown on each route page, one way at standard times. Your exact fixed fare is confirmed in the booking form before you pay.</p>'
+        '<h2>All Heathrow fares by area</h2><p>Every place we cover, grouped by county. Open a place for its full route page.</p>%s%s%s') % (
+    e(fc['h1']), e(fc['intro']), calc, js, ol(fc['how_it_works']), ul(fc['whats_included']), table, faq_html(fc['faqs']), others('heathrow-taxi-cost-calculator.html'))
+page('tools/heathrow-taxi-cost-calculator.html', 'Heathrow Taxi Fare Calculator: fixed fares for %d places | Heathrow Licensed Taxis' % len(DEST),
+     'Heathrow taxi fare calculator: one-way fixed fares to and from %d towns and London areas, by vehicle, taken from our route pages. Book the same fare online.' % len(DEST),
+     CR + [('Fare calculator', '/tools/heathrow-taxi-cost-calculator.html')], body, fc['faqs'],
+     {"@context": "https://schema.org", "@type": "WebApplication", "name": "Heathrow taxi fare calculator", "applicationCategory": "TravelApplication", "operatingSystem": "Any", "url": DOM + '/tools/heathrow-taxi-cost-calculator.html'})
+# ---------------- 2. leave-time planner ----------------
+lt = C['leave_time_calculator']
+calc = '''<div class="box"><div class="row"><div><label for="lft">Flight departure time</label><input id="lft" type="time" value="10:00"></div>
+<div><label for="lty">Flight type</label><select id="lty"><option value="120">Short-haul (UK and Europe)</option><option value="180">Long-haul</option></select></div>
+<div><label for="lat">Be at the terminal this long before take-off</label><select id="lat"><option>90</option><option selected>120</option><option>150</option><option>180</option><option>210</option></select></div></div>
+<div class="row"><div><label for="ljt">Journey time to Heathrow (minutes)</label><input id="ljt" type="number" min="5" max="400" value="45"></div>
+<div><label for="lbu">Traffic buffer</label><select id="lbu"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></div></div>
+<div id="lout" class="out" aria-live="polite"></div><p class="small">The terminal time starts from common airline advice; your airline's own advice always comes first.</p></div>
+<script>(function(){function g(x){return document.getElementById(x)}function hm(m){m=((m%%1440)+1440)%%1440;var h=Math.floor(m/60),n=m%%60;return (h<10?'0':'')+h+':'+(n<10?'0':'')+n}
+function run(){var t=g('lft').value.split(':');if(t.length<2)return;var dep=(+t[0])*60+(+t[1]),at=+g('lat').value,j=Math.max(0,+g('ljt').value||0),b=+g('lbu').value;
+var arr=dep-at,leave=arr-j-b;g('lout').innerHTML='<p>Be at the terminal by <strong>'+hm(arr)+'</strong>.</p><p>Book your pickup for <strong>'+hm(leave)+'</strong>'+(leave<0?' the day before':'')+'.</p><p class="small">'+at+' minutes before take-off + '+j+' minutes on the road + '+b+' minutes for traffic.</p><a class="btn" href="%s">Book a pickup for this time</a><a class="btn alt" href="/tools/heathrow-taxi-cost-calculator.html">Check the fare</a>'}
+g('lty').addEventListener('change',function(){g('lat').value=g('lty').value;run()});['lft','lat','ljt','lbu'].forEach(function(x){g(x).addEventListener('input',run);g(x).addEventListener('change',run)});run()})();</script>''' % e(BOOK)
+body = '<h1>%s</h1><p class="lead">%s</p>%s<h2>How it works</h2>%s<h2>Tips for a calm departure</h2>%s%s<p><a href="/blog/how-early-to-leave-for-heathrow/">Read our full guide: how early to leave for Heathrow</a></p>%s' % (
+    e(lt['h1']), e(lt['intro']), calc, ol(lt['how_it_works']), ul(lt['tips']), faq_html(lt['faqs']), others('when-to-leave-for-heathrow/'))
+page('tools/when-to-leave-for-heathrow/index.html', 'When to Leave for Heathrow: pickup time calculator | Heathrow Licensed Taxis',
+     'Work out when to leave for Heathrow: enter your flight time, journey time and traffic buffer to get the time to be at the terminal and the pickup time to book.',
+     CR + [('When to leave for Heathrow', '/tools/when-to-leave-for-heathrow/')], body, lt['faqs'])
+# ---------------- 3. vehicle size checker ----------------
+vs = C['vehicle_selector']
+calc = '''<div class="box"><div class="row"><div><label for="vp">Passengers</label><input id="vp" type="number" min="1" max="16" value="2"></div>
+<div><label for="vl">Large suitcases</label><input id="vl" type="number" min="0" max="20" value="2"></div>
+<div><label for="vc">Carry-on bags</label><input id="vc" type="number" min="0" max="20" value="2"></div></div>
+<div id="vout" aria-live="polite"></div><p class="small">Two carry-on bags count as one large case. Capacities are the typical figures from our fare tables; tell us about prams, golf bags or skis when you book.</p></div>
+<script>(function(){var V=%s;function g(x){return document.getElementById(x)}
+function run(){var p=Math.max(1,+g('vp').value||1),l=Math.max(0,+g('vl').value||0),c=Math.max(0,+g('vc').value||0),need=l+Math.ceil(c/2),best=null,h='';
+for(var k=0;k<V.length;k++){var ok=V[k].pax>=p&&V[k].bags>=need;if(ok&&!best&&V[k].k!=='exec')best=V[k].k}
+h+='<div class="cards">';for(var k=0;k<V.length;k++){var ok=V[k].pax>=p&&V[k].bags>=need;h+='<div class="card'+(V[k].k===best?' best':'')+(ok?'':' no')+'"><span>'+V[k].l+'</span><b>'+(V[k].k===best?'Best fit':(ok?'Fits':'Too small'))+'</b><span class="small">up to '+V[k].pax+' passengers, '+V[k].bags+' large cases</span></div>'}
+h+='</div>';if(!best)h+='<p><strong>Your group needs two vehicles</strong>, or a larger coach. Tell us the numbers in the booking form and we will split the group.</p>';
+h+='<a class="btn" href="%s">Book this vehicle</a><a class="btn alt" href="/tools/heathrow-taxi-cost-calculator.html">Compare fares by vehicle</a>';g('vout').innerHTML=h}
+['vp','vl','vc'].forEach(function(x){g(x).addEventListener('input',run)});run()})();</script>''' % (SAFE(json.dumps(VEH)), e(BOOK))
+body = '<h1>%s</h1><p class="lead">%s</p>%s<h2>Tips</h2>%s%s%s' % (e(vs['h1']), e(vs['intro']), calc, ul(vs['tips']), faq_html(vs['faqs']), others('heathrow-vehicle-size-checker/'))
+page('tools/heathrow-vehicle-size-checker/index.html', 'Which Car Do I Need for Heathrow? Vehicle size checker | Heathrow Licensed Taxis',
+     'Enter passengers, suitcases and carry-on bags to see which Heathrow taxi fits: saloon, MPV, V-Class or minibus, using the capacities from our fare tables.',
+     CR + [('Vehicle size checker', '/tools/heathrow-vehicle-size-checker/')], body, vs['faqs'])
+# ---------------- 4/5. printable tick sheets ----------------
+def tick(key, d, rel, title, desc, crumb):
+    secs = ''
+    for si, s in enumerate(d['sections']):
+        secs += '<h2>%s</h2><ul class="tick">%s</ul>' % (e(s['title']), ''.join('<li><label><input type="checkbox" data-k="%s-%d-%d">%s</label></li>' % (key, si, ii, e(it)) for ii, it in enumerate(s['items'])))
+    ctl = ('<p class="noprint"><button class="btn" type="button" onclick="window.print()">Print this tick sheet</button><button class="btn alt" type="button" id="treset">Clear ticks</button></p>'
+           '<script>(function(){var b=document.querySelectorAll(".ht1228 input[data-k]");function S(){try{return window.localStorage}catch(x){return null}}var s=S();'
+           'b.forEach(function(c){try{if(s&&s.getItem(c.dataset.k)==="1")c.checked=true}catch(x){}c.addEventListener("change",function(){try{if(s)s.setItem(c.dataset.k,c.checked?"1":"0")}catch(x){}})});'
+           'document.getElementById("treset").addEventListener("click",function(){b.forEach(function(c){c.checked=false;try{if(s)s.removeItem(c.dataset.k)}catch(x){}})})})();</script>')
+    body = '<h1>%s</h1><p class="lead">%s</p>%s%s<p class="noprint"><a class="btn" href="%s">Book your Heathrow transfer</a></p>%s%s' % (
+        e(d['h1']), e(d['intro']), ctl, secs, e(BOOK), faq_html(d['faqs']), others(rel.replace('index.html', '')))
+    page('tools/' + rel, title, desc, CR + [(crumb, '/tools/' + rel.replace('index.html', ''))], body, d['faqs'])
+tick('dep', C['departure_checklist'], 'heathrow-departure-checklist/index.html', 'Heathrow Departure Checklist: printable tick sheet | Heathrow Licensed Taxis',
+     'Printable Heathrow departure checklist: what to do two weeks before, the night before, on the morning, in the car and at the terminal. Tick items off on screen or on paper.', 'Departure tick sheet')
+tick('arr', C['arrivals_checklist'], 'heathrow-arrivals-checklist/index.html', 'Heathrow Arrivals Checklist: meet and greet tick sheet | Heathrow Licensed Taxis',
+     'Printable Heathrow arrivals checklist: before you fly, on landing, baggage reclaim and meeting your driver with meet and greet.', 'Arrivals tick sheet')
+# ---------------- hub ----------------
+th = C['tools_hub']
+body = '<h1>%s</h1><p class="lead">%s</p><ul class="grid">%s</ul><p><a href="/heathrow-taxi-prices/">Heathrow taxi prices</a> &middot; <a href="/heathrow-terminals/">Heathrow terminals</a> &middot; <a href="/heathrow-meet-and-greet/">Meet and greet</a> &middot; <a href="/hubs/">All routes</a></p>' % (
+    e(th['h1']), e(th['intro']), ''.join('<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS))
+page('tools/index.html', 'Heathrow Taxi Tools: fare calculator, pickup planner and tick sheets | Heathrow Licensed Taxis',
+     'Free Heathrow transfer tools: fare calculator, when-to-leave planner, vehicle size checker and printable departure and arrivals tick sheets.', CR, body)
+# ---------------- write ----------------
+for rel, url, html in PAGES:
+    p = os.path.join(ROOT, rel)
+    if os.path.exists(p) and MARK not in open(p, encoding='utf-8', errors='replace').read():
+        b = os.path.join(BAK, rel.replace('/', '__'))
+        if APPLY and not os.path.exists(b): shutil.copy2(p, b)
+        print('replacing (backed up)', rel)
+    print(('WRITE ' if APPLY else 'DRY   ') + url, len(html))
+    if APPLY: os.makedirs(os.path.dirname(p), exist_ok=True); open(p, 'w', encoding='utf-8').write(html)
+# links from related pages (one small block, own site only)
+LINKBOX = MARK + '<section class="ht1228" style="padding-top:10px"><div class="box"><strong>Heathrow tools:</strong> <a href="/tools/heathrow-taxi-cost-calculator.html">fare calculator</a> &middot; <a href="/tools/when-to-leave-for-heathrow/">when to leave</a> &middot; <a href="/tools/heathrow-vehicle-size-checker/">vehicle size checker</a> &middot; <a href="/tools/heathrow-departure-checklist/">departure tick sheet</a> &middot; <a href="/tools/heathrow-arrivals-checklist/">arrivals tick sheet</a></div></section>'
+for rel in ('heathrow-taxi-prices/index.html', 'heathrow-meet-and-greet/index.html', 'heathrow-terminals/index.html', 'blog/how-early-to-leave-for-heathrow/index.html', 'index.html', 'faqs/index.html'):
+    p = os.path.join(ROOT, rel)
+    if not os.path.exists(p): continue
+    s = open(p, encoding='utf-8', errors='replace').read()
+    if MARK in s or '</main>' not in s: continue
+    print('link box ->', rel)
+    if APPLY:
+        b = os.path.join(BAK, rel.replace('/', '__'))
+        if not os.path.exists(b): shutil.copy2(p, b)
+        open(p, 'w', encoding='utf-8').write(s.replace('</main>', LINKBOX + '</main>', 1))
+if APPLY:
+    smi = os.path.join(ROOT, 'sitemap.xml'); urls = [u for r, u, h in PAGES]
+    s = open(smi, encoding='utf-8').read()
+    if not os.path.exists(os.path.join(BAK, 'sitemap.xml.bak')): shutil.copy2(smi, os.path.join(BAK, 'sitemap.xml.bak'))
+    if '<sitemapindex' in s:
+        open(os.path.join(ROOT, 'sitemap-tools1228.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n%s\n</urlset>\n' % '\n'.join('<url><loc>%s</loc></url>' % u for u in urls))
+        if 'sitemap-tools1228.xml' not in s: s = s.replace('</sitemapindex>', '<sitemap><loc>%s/sitemap-tools1228.xml</loc></sitemap>\n</sitemapindex>' % DOM)
+    else:
+        have = set(re.findall(r'<loc>([^<]+)</loc>', s)); s = s.replace('</urlset>', ''.join('<url><loc>%s</loc></url>\n' % u for u in urls if u not in have) + '</urlset>')
+    open(smi, 'w', encoding='utf-8').write(s)
+print('hlttools1228', 'APPLIED' if APPLY else 'DRY', 'pages', len(PAGES))

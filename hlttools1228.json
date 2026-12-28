@@ -1,0 +1,315 @@
+{
+ "fare_calculator": {
+  "h1": "Heathrow Taxi Fare Calculator",
+  "intro": "If you are searching for a Heathrow taxi fare, the honest answer is that it depends on where you are going, how many of you are travelling and how much luggage you have. Our Heathrow taxi fare calculator helps you understand what drives the price of a pre-booked private hire transfer, so you can budget with confidence. We agree a fixed fare when you book, which means the figure you are quoted is the figure you pay for the journey you have described. Use the tool below for indicative guidance, then confirm your exact fare with our booking team. For anything that changes over time, such as the Heathrow drop-off charge or terminal allocations, always check the official Heathrow site or your airline before you travel.",
+  "how_it_works": [
+   "Start typing the town or London area you are travelling to or from.",
+   "Pick it from the list to see the one-way fixed fares for each vehicle, with passenger and luggage capacity.",
+   "Choose the vehicle that fits your group and luggage, or use the vehicle size checker if you are unsure.",
+   "Book online: your exact fixed fare is confirmed in the booking form before you pay. Check current terminal arrangements and any Heathrow charges on the official Heathrow site."
+  ],
+  "whats_included": [
+   "A fixed fare agreed when you book, so there is no meter running at the airport",
+   "Flight tracking for arrival pickups, so your driver knows when you land",
+   "Meet and greet at the arrivals hall, with your driver waiting for you",
+   "Pre-booked private hire only, so your vehicle is reserved for your journey",
+   "Cars for groups and luggage, with vehicle classes to suit your party"
+  ],
+  "faqs": [
+   [
+    "How accurate is the Heathrow taxi fare calculator?",
+    "The fares shown are the same \"from\" fares as our route pages, one way at standard times. Your exact fixed fare is confirmed in the booking form before you pay, once your pickup address, terminal, time and vehicle are entered."
+   ],
+   [
+    "Why is my fare different from a metered taxi quote?",
+    "Metered taxis can vary with traffic and route. We are a pre-booked private hire firm, so we agree a fixed fare when you book for the journey you have described, giving you certainty before you travel."
+   ],
+   [
+    "Does the fare include the Heathrow drop-off charge?",
+    "Charges at Heathrow can change and are set by the airport. Please check the current position on the official Heathrow site, and ask us when you book so we can confirm how it applies to your journey."
+   ],
+   [
+    "Can I get a fixed fare for a group with lots of luggage?",
+    "Yes. We provide cars for groups and luggage. Each fare card shows how many passengers and large cases the vehicle takes, and the vehicle size checker helps you choose."
+   ],
+   [
+    "What happens if my flight is delayed?",
+    "For arrival pickups we use flight tracking, so your driver can adjust to your actual landing time. Share your flight number when you book and we will monitor it."
+   ],
+   [
+    "Do you offer meet and greet at all terminals?",
+    "We offer meet and greet at Heathrow arrivals. Terminal layouts and meeting points can change, so check the official Heathrow site before you travel and follow the instructions in your booking confirmation."
+   ],
+   [
+    "How early should I book my Heathrow taxi?",
+    "It is best to book as early as you can, particularly for groups, larger vehicles and peak travel periods. Once you have your flight details and terminal, request a quote and we will confirm availability."
+   ]
+  ]
+ },
+ "leave_time_calculator": {
+  "h1": "When to Leave for Heathrow: Pickup Time Calculator",
+  "intro": "Wondering how early to get to Heathrow? The right answer depends on your terminal, your airline's check-in and bag drop arrangements, whether you are checking in online, and how long your journey to the airport takes. Our leave time calculator works backwards from your flight departure so you can plan when to leave home and when to book your Heathrow taxi. It is designed for UK English readers who want a sensible buffer rather than a last-minute dash. Security wait times, terminal allocations and airline cut-off times change, so always check current guidance with your airline and on the official Heathrow site before you travel.",
+  "how_it_works": [
+   "Enter your flight departure time and choose short-haul or long-haul.",
+   "Set how long before take-off you want to be at the terminal. Your airline's own advice comes first.",
+   "Enter your journey time to Heathrow and add a traffic buffer.",
+   "The calculator works back to the time to be at the terminal and the pickup time to book. Check current terminal and security guidance on the official Heathrow site on the day."
+  ],
+  "tips": [
+   "Check your airline's check-in and bag drop cut-off times, as these differ between carriers and can change.",
+   "Confirm your terminal with your airline or on the official Heathrow site, because terminal allocations can change.",
+   "Build in extra time if you are travelling with children, mobility needs or a large group.",
+   "Book your Heathrow taxi for a time that gets you to the terminal with your buffer intact, not just in time for your flight.",
+   "Allow more time during peak travel periods, school holidays and bad weather.",
+   "Have your booking confirmation and flight number to hand so your driver can track your flight.",
+   "If you are checking in online, remember you may still need to queue for bag drop or security.",
+   "Check current security wait time guidance on the official Heathrow site on the day you travel."
+  ],
+  "faqs": [
+   [
+    "How early should I get to Heathrow for a short-haul flight?",
+    "It depends on your terminal, whether you have hold luggage and whether you are checking in online. Use the calculator for a recommended arrival time with a buffer, and check your airline's cut-off times and the official Heathrow site for current security guidance."
+   ],
+   [
+    "How early should I get to Heathrow for a long-haul flight?",
+    "Long-haul flights often need more time for check-in and bag drop. Enter your details in the calculator and it will work backwards from your departure time, then confirm the recommended arrival time with your airline."
+   ],
+   [
+    "Does my terminal affect how early I should leave?",
+    "Yes. Terminals differ in size and layout, so walking times and security arrangements vary. Confirm your terminal with your airline or the official Heathrow site before you plan your journey."
+   ],
+   [
+    "What if my flight is early in the morning?",
+    "Early flights often mean leaving very early. The calculator accounts for your departure time and travel time. Book your pre-booked private hire in advance so your vehicle is reserved for that early start."
+   ],
+   [
+    "Should I book a taxi or drive and park?",
+    "That is a personal choice. Our service is pre-booked private hire with a fixed fare agreed when you book, flight tracking and meet and greet. If you drive, check parking and drop-off arrangements on the official Heathrow site."
+   ],
+   [
+    "How does flight tracking help on departure?",
+    "Flight tracking is mainly useful for arrival pickups, so your driver knows when you land. For departures, share your flight number when you book so we have your journey details correct."
+   ],
+   [
+    "What if there is heavy traffic on the way to Heathrow?",
+    "Build in a buffer. The calculator recommends a departure time with time to spare. On the day, check traffic and follow your airline's guidance on check-in cut-offs."
+   ],
+   [
+    "Can I get a fixed fare for an early morning or late night transfer?",
+    "Yes. We agree a fixed fare when you book for the journey you have described. Enter your details in the calculator and request a confirmed quote for your preferred time."
+   ]
+  ]
+ },
+ "vehicle_selector": {
+  "h1": "Heathrow Transfer Vehicle Selector: Choose the Right Car for Your Group and Luggage",
+  "intro": "Choosing the right vehicle for your Heathrow transfer makes the difference between a comfortable start to your trip and a squeeze with suitcases on your lap. Our vehicle selector helps you match your party size and luggage to a suitable car class. We provide cars for groups and luggage, and because we are a pre-booked private hire firm, your vehicle is reserved for your journey and your fixed fare is agreed when you book. Use the selector for guidance, then confirm your vehicle and fare with our booking team. Terminal arrangements and airport charges can change, so check the official Heathrow site before you travel.",
+  "tips": [
+   "Count suitcases, not just passengers, as luggage often determines the vehicle you need.",
+   "Remember carry-on bags, rucksacks, pushchairs and duty-free bags when estimating space.",
+   "If you are travelling as a group, consider whether one larger vehicle or multiple cars suits your party better.",
+   "Tell us about bulky items such as golf bags, skis, surfboards or musical instruments when you book.",
+   "Ask about child seats and booster seats if you are travelling with young children.",
+   "For meet and greet arrivals, have your luggage count ready so your driver can help efficiently.",
+   "Confirm your terminal with your airline or the official Heathrow site, as pickup arrangements vary by terminal.",
+   "Book early for larger vehicles and groups, especially during peak travel periods."
+  ],
+  "faqs": [
+   [
+    "How many suitcases fit in a standard car?",
+    "Capacity varies by vehicle class and by the size of your cases. Use the selector with your passenger and luggage counts, and tell us about any bulky items so we can recommend a suitable vehicle."
+   ],
+   [
+    "What vehicle should I book for a family of four with luggage?",
+    "Enter four passengers and your luggage count in the selector. It will recommend a vehicle class with room for your party and bags. If you have pushchairs or extra bags, mention them when you request your quote."
+   ],
+   [
+    "Do you provide cars for groups?",
+    "Yes. We provide cars for groups and luggage. Tell us your group size, pickup arrangements and luggage volume, and we will match you to a suitable vehicle or vehicles and agree a fixed fare when you book."
+   ],
+   [
+    "Can I request child seats?",
+    "Yes, please ask when you book. Tell us the ages of your children and the type of seat you need so we can confirm what is available for your transfer."
+   ],
+   [
+    "What if I have sports equipment?",
+    "Tell us about golf bags, skis, surfboards or other bulky equipment when you request a quote. We will recommend a vehicle with suitable space and confirm your fixed fare when you book."
+   ],
+   [
+    "Does the vehicle class affect my fixed fare?",
+    "Yes. Larger vehicles and specialist equipment can affect the fare. The selector gives guidance, and your confirmed fixed fare is agreed when you book for the vehicle and journey you have described."
+   ]
+  ]
+ },
+ "departure_checklist": {
+  "h1": "Heathrow Departure Checklist: Printable Tick Sheet for a Stress-Free Flight",
+  "intro": "This printable Heathrow departure checklist is designed to help you get from your front door to your departure gate without the last-minute panic. Tick your way through each section, from the fortnight before you fly to the moment you reach your terminal. It works alongside our pre-booked private hire service, with a fixed fare agreed when you book, flight tracking and meet and greet. Terminal allocations, airline cut-off times and security arrangements can change, so always confirm the latest details with your airline or on the official Heathrow site before you travel.",
+  "sections": [
+   {
+    "title": "Two weeks before you travel",
+    "items": [
+     "Confirm your flight number, departure time and terminal with your airline",
+     "Check your airline's check-in and bag drop cut-off times",
+     "Check passport validity and any visa or entry requirements for your destination",
+     "Book your Heathrow taxi and agree your fixed fare",
+     "Arrange travel insurance and any medical or accessibility support",
+     "Check current security guidance on the official Heathrow site",
+     "Plan your packing and check baggage allowances with your airline"
+    ]
+   },
+   {
+    "title": "The night before you fly",
+    "items": [
+     "Check in online if your airline allows and save your boarding pass",
+     "Reconfirm your terminal on the official Heathrow site",
+     "Pack your documents, passport and boarding pass in your hand luggage",
+     "Charge your phone and any travel adapters",
+     "Weigh and tag your hold luggage",
+     "Confirm your pickup time and have your booking confirmation ready",
+     "Set an alarm with time to spare for your journey to Heathrow"
+    ]
+   },
+   {
+    "title": "The morning of travel",
+    "items": [
+     "Check traffic and travel updates for your route to Heathrow",
+     "Check current security wait times on the official Heathrow site",
+     "Have your flight number ready to share with your driver",
+     "Double-check your passport, boarding pass and luggage",
+     "Lock up and set your home security",
+     "Meet your driver at the agreed pickup point",
+     "Leave with your buffer intact rather than cutting it fine"
+    ]
+   },
+   {
+    "title": "In the car",
+    "items": [
+     "Confirm your terminal and drop-off point with your driver",
+     "Keep your passport and boarding pass accessible",
+     "Check your airline app for gate or terminal updates",
+     "Have your booking confirmation ready if needed",
+     "Keep valuables and medication in your hand luggage",
+     "Note where your driver will drop you off at the terminal"
+    ]
+   },
+   {
+    "title": "At the terminal",
+    "items": [
+     "Complete bag drop or check-in with your airline",
+     "Keep your boarding pass and passport to hand through security",
+     "Follow security guidance for liquids, laptops and belts",
+     "Check the departure boards for your gate",
+     "Allow walking time to your gate, especially at larger terminals",
+     "Use the official Heathrow site for terminal and security information",
+     "Relax and enjoy your flight"
+    ]
+   }
+  ],
+  "faqs": [
+   [
+    "How early should I get to Heathrow?",
+    "It depends on your terminal, whether you have hold luggage and whether you are checking in online. Use our leave time calculator for a recommended arrival time with a buffer, and check your airline's cut-off times and the official Heathrow site."
+   ],
+   [
+    "Which terminal will my flight leave from?",
+    "Terminal allocations can change. Check with your airline or on the official Heathrow site before you travel and before you book your taxi."
+   ],
+   [
+    "Is the Heathrow drop-off charge included in my fare?",
+    "Charges at Heathrow can change and are set by the airport. Check the current position on the official Heathrow site and ask us when you book so we can confirm how it applies to your journey."
+   ],
+   [
+    "Can I print this checklist?",
+    "Yes. This Heathrow departure checklist is designed to be printable so you can tick items off as you go. Print it and keep it with your travel documents."
+   ],
+   [
+    "What if my flight is delayed or changed?",
+    "Contact your airline for flight changes. If your departure time changes, let us know so we can review your pickup time. For arrival pickups we use flight tracking."
+   ],
+   [
+    "Do you offer meet and greet on departures?",
+    "Meet and greet is primarily an arrivals service, where your driver waits for you in the arrivals hall. For departures, we agree a pickup time and drop-off point at your terminal, and your fixed fare is agreed when you book."
+   ]
+  ]
+ },
+ "arrivals_checklist": {
+  "h1": "Heathrow Arrivals Checklist: Printable Tick Sheet for Meet and Greet Pickup",
+  "intro": "Landing at Heathrow is easier when you know what happens next. This printable Heathrow arrivals checklist walks you through your arrival step by step, from before you fly to meeting your driver in the arrivals hall. Our pre-booked private hire service includes flight tracking and meet and greet, with a fixed fare agreed when you book. Terminal layouts, arrivals meeting points and airport charges can change, so confirm current arrangements on the official Heathrow site or with your airline before you travel.",
+  "sections": [
+   {
+    "title": "Before you fly",
+    "items": [
+     "Share your flight number with us when you book so we can track your flight",
+     "Confirm your arrival terminal with your airline",
+     "Check current arrivals information on the official Heathrow site",
+     "Save your booking confirmation and our contact details",
+     "Keep your passport and travel documents in your hand luggage",
+     "Charge your phone for the journey",
+     "Note any accessibility or mobility needs to tell us in advance"
+    ]
+   },
+   {
+    "title": "On landing",
+    "items": [
+     "Keep your passport and boarding pass to hand",
+     "Follow signs for arrivals and baggage reclaim",
+     "Check your phone for any messages about your pickup",
+     "Allow for taxiing and disembarkation time",
+     "Use the official Heathrow site for terminal maps if you need them",
+     "Stay with your travelling party"
+    ]
+   },
+   {
+    "title": "Baggage reclaim and customs",
+    "items": [
+     "Collect all your hold luggage from the carousel",
+     "Check you have your passport, hand luggage and valuables",
+     "Follow the correct channel for customs",
+     "Use a trolley if you have heavy or bulky bags",
+     "Have your booking confirmation ready to show your driver",
+     "Head to the arrivals hall meeting point"
+    ]
+   },
+   {
+    "title": "Meeting your driver",
+    "items": [
+     "Look for your driver holding a name board in the arrivals hall",
+     "Confirm your name and journey details with your driver",
+     "Ask your driver to help with luggage if you need it",
+     "Confirm your destination and vehicle",
+     "Settle into your pre-booked private hire vehicle",
+     "Enjoy your fixed-fare journey with no meter running"
+    ]
+   }
+  ],
+  "faqs": [
+   [
+    "How does meet and greet work at Heathrow?",
+    "Your driver waits for you in the arrivals hall, usually with a name board. Terminal layouts and meeting points vary, so check the official Heathrow site before you travel and follow the instructions in your booking confirmation."
+   ],
+   [
+    "What happens if my flight is delayed?",
+    "We use flight tracking for arrival pickups, so your driver can adjust to your actual landing time. Share your flight number when you book and we will monitor it."
+   ],
+   [
+    "Where do I meet my driver at Heathrow?",
+    "Meeting points differ by terminal and can change. Check the official Heathrow site for current arrivals information, and your booking confirmation will include instructions for your terminal."
+   ],
+   [
+    "Do you provide cars for groups and luggage?",
+    "Yes. We provide cars for groups and luggage. Tell us your group size and luggage volume when you book so we can match you to a suitable vehicle."
+   ],
+   [
+    "Can I get a fixed fare for my arrival pickup?",
+    "Yes. We agree a fixed fare when you book for the journey you have described. Request a quote with your flight details, terminal and destination."
+   ],
+   [
+    "Is the Heathrow drop-off charge relevant to arrivals?",
+    "The drop-off charge applies to vehicles dropping off at the terminal. Charges can change and are set by the airport, so check the current position on the official Heathrow site and ask us when you book."
+   ]
+  ]
+ },
+ "tools_hub": {
+  "h1": "Heathrow Taxi Tools, Calculators and Checklists",
+  "intro": "Welcome to our Heathrow taxi tools hub, a collection of practical calculators, planners, checklists and guides designed to make your airport transfer simpler. Whether you are working out a Heathrow taxi fare, deciding how early to get to Heathrow, choosing a vehicle for a group with luggage, or planning your arrivals pickup, you will find a tool to help. Our service is pre-booked private hire, with a fixed fare agreed when you book, flight tracking and meet and greet. Everything that changes over time, such as the Heathrow drop-off charge, terminal allocations, airline cut-off times and security wait times, should be checked on the official Heathrow site or with your airline before you travel."
+ }
+}
