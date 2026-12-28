@@ -9,11 +9,17 @@ DN={'mayfair':'Mayfair','knightsbridge':'Knightsbridge','kensington':'Kensington
  'kings-cross':"King's Cross",'marble-arch':'Marble Arch','earls-court':"Earl's Court",'south-bank':'South Bank',
  'tower-hill':'Tower Hill','shoreditch':'Shoreditch','canary-wharf':'Canary Wharf'}
 META={'ar':dict(code='ar',dir='rtl',name='العربية',site='رشكسو',
-        back='الصفحة بالإنجليزية',other='中文',
+        back='الصفحة بالإنجليزية',
         desc='سيارة أجرة مُسبقة الحجز من مطارات لندن إلى %s بسعر ثابت يُتفق عليه عند الحجز.'),
       'zh':dict(code='zh-Hans',dir='ltr',name='中文',site='Rushxo',
-        back='English version',other='العربية',
-        desc='从伦敦各机场前往%s的预约专车，预订时即确定固定价格。')}
+        back='English version',
+        desc='从伦敦各机场前往%s的预约专车，预订时即确定固定价格。'),
+      'es':dict(code='es',dir='ltr',name='Español',site='Rushxo',
+        back='Versión en inglés',
+        desc='Traslado privado reservado desde los aeropuertos de Londres a %s, con tarifa fija acordada al reservar.'),
+      'fr':dict(code='fr',dir='ltr',name='Français',site='Rushxo',
+        back='Version anglaise',
+        desc='Transfert privé réservé depuis les aéroports de Londres vers %s, avec un tarif fixe convenu à la réservation.')}
 CSS=('<style>.lx{max-width:860px;margin:0 auto;padding:24px 16px;font-size:1.05rem;line-height:1.9}'
  '.lx h1{font-size:1.8rem;line-height:1.35;margin-bottom:14px}.lx h2{font-size:1.25rem;margin:26px 0 10px}'
  '.lx ul{margin:0 0 14px 22px}.lx li{margin-bottom:7px}'
@@ -33,8 +39,8 @@ def page(lang,slug,v):
     tips=''.join(f'<li>{esc(x)}</li>' for x in v.get('tips',[]) if x)
     fq=v.get('faq',[])
     faq=(f'<h2>{esc(fq[0])}</h2><p>{esc(fq[1])}</p>' if len(fq)==2 else '')
-    other=[l2 for l2 in L if l2!=lang and slug in L[l2]]
-    onav=(f'<a href="/{other[0]}/{slug}/">{esc(META[other[0]]["name"])}</a>' if other else '')
+    onav=''.join(f'<a href="/{l2}/{slug}/">{esc(META[l2]["name"])}</a>'
+                 for l2 in L if l2!=lang and slug in L[l2] and l2 in META)
     return f'''<!DOCTYPE html>
 <html lang="{m['code']}" dir="{m['dir']}">
 <head><meta charset="utf-8">
