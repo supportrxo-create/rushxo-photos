@@ -36,15 +36,19 @@ function main(nm,slug,mi,rs,toAirport){
 <p><a class="gcta" href="/book/">Get your fixed fare</a><a class="gcta alt" href="/tools/gatwick-transfer-price-calculator.html">Price another route</a></p>
 <h2>Fixed fares ${esc(dir)}</h2>
 ${table(rs)}
-<h2>Booking a local Gatwick transfer</h2>
-<p>${esc(nm)} sits within the airport's local catchment, so this is a short, direct run rather than a long-distance transfer. Booking ahead fixes the price and means a car is allocated to you rather than joining a rank queue.</p>
+${mi<=25?`<h2>Booking a local Gatwick transfer</h2>
+<p>${esc(nm)} sits inside the airport's local catchment, so this is a short, direct run. Booking ahead fixes the price and means a car is allocated to you rather than joining a rank queue.</p>`
+:mi<=60?`<h2>Booking this Gatwick transfer</h2>
+<p>At about ${mi} miles, ${esc(nm)} is a regional run rather than a local hop. Booking ahead fixes the price and puts one car on the whole journey.</p>`
+:`<h2>A long-distance Gatwick transfer</h2>
+<p>At about ${mi} miles, ${esc(nm)} to Gatwick is a long-distance transfer. One car covers the whole route with no changes, and the fare is fixed before you travel rather than running on a meter.</p>`}
 <ul><li>Fixed fare agreed at the time of booking.</li><li>Meet and greet in arrivals when you land.</li><li>Cars for groups and for larger luggage loads.</li></ul>
 ${pick}
 <h2>Luggage and larger groups</h2>
 <p>Tell us the number of passengers and cases when you book and the right vehicle is sent. If the party or the luggage will not fit a saloon, choose the MPV or the 9 seater above rather than splitting across two cars.</p>
 <h2>Travelling with pets</h2>
 <p>Pets are accepted. Let us know when you book so the right car and a suitable space are allocated.</p>
-<h2>Other local Gatwick routes</h2>
+<h2>Other Gatwick routes</h2>
 ${nearby(slug)}
 <p><a class="gcta" href="/book/">Book this transfer</a></p>
 </main>`;
