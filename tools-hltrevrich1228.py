@@ -6,7 +6,7 @@ BAD = re.compile(r'£|\$|€|\d+\s*(?:min|minute|hour|hr|%|mph|km)|\b0\d{3,4}\s?
 def ok(t): return isinstance(t, str) and t.strip() and not BAD.search(t)
 def e(t): return html.escape(t.strip(), quote=False)
 data = {}
-for f in sorted(glob.glob('/root/px/revrich/*.json')):
+for f in sorted(['/root/px/revrich1228.json']):
     try: data.update(json.load(open(f, encoding='utf-8')))
     except Exception as x: print('bad json', f, x)
 done = skip = 0
