@@ -1,0 +1,46 @@
+{
+ "sources": {
+  "lhr":  {"name":"Heathrow",      "url":"https://www.heathrow.com/connecting-flights"},
+  "lgw":  {"name":"Gatwick",       "url":"https://www.gatwickairport.com/flights/flight-connections.html"},
+  "ba":   {"name":"British Airways","url":"https://www.britishairways.com/en-gb/information/airport-information/flight-connections"},
+  "visa": {"name":"UK Government – transit visas","url":"https://www.gov.uk/transit-visa"}
+ },
+ "airports": {
+  "lhr": {
+    "label":"London Heathrow (LHR)",
+    "terminals":["Terminal 2","Terminal 3","Terminal 4","Terminal 5"],
+    "published": null,
+    "publishedNote":"Heathrow does not publish a single airport-wide minimum connection time. Your airline sets it, and Heathrow tells passengers to confirm it with the airline.",
+    "airsideTransit": true,
+    "airsideNote":"On one ticket, most Heathrow connections stay airside and you follow the purple Flight Connections signs.",
+    "sameTerminal":"On foot, or by a free tram within the terminal.",
+    "interTerminal":"A free shuttle bus between terminals, running about every 10 minutes.",
+    "extra":[
+      ["Terminals 2 and 3","Connected and a short walk apart (British Airways)."]
+    ]
+  },
+  "lgw": {
+    "label":"London Gatwick (LGW)",
+    "terminals":["North Terminal","South Terminal"],
+    "published": {"same":60,"inter":90},
+    "publishedNote":"Gatwick advises allowing at least 60 minutes if your next flight leaves from the same terminal, and at least 90 minutes if it leaves from the other terminal, when you already hold a boarding pass for the onward flight. Your airline may require more.",
+    "airsideTransit": false,
+    "airsideNote":"Gatwick tells connecting passengers they need to enter the UK to catch the next flight, which means going through passport control even for a short connection.",
+    "sameTerminal":"On foot inside the terminal.",
+    "interTerminal":"The inter-terminal shuttle between North and South terminals.",
+    "extra":[]
+  }
+ },
+ "universal": {
+   "separateTickets":[
+     "You are not treated as a connecting passenger, so published minimum connection times do not apply to you.",
+     "You go through passport control.",
+     "You collect your checked bags from the belt.",
+     "You check in again with the next airline and drop the bags.",
+     "You clear security again for the onward flight."
+   ],
+   "baSeparate":"For separate tickets through Heathrow, British Airways recommends allowing a minimum of 4 hours, because you have to reclaim baggage and may have to change terminals.",
+   "gateCutoff":"British Airways asks connecting passengers to be at the onward gate at least 20 minutes before departure.",
+   "visa":"Whether you need a UK transit visa depends on your nationality and your route, not on how long you stop. Check the UK government's transit visa guidance before you book."
+ }
+}
