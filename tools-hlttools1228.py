@@ -105,12 +105,20 @@ TOOLS = [('heathrow-taxi-cost-calculator.html', 'Heathrow taxi fare calculator',
          ('when-to-leave-for-heathrow/', 'When to leave for Heathrow', 'Work back from your flight time to a pickup time.'),
          ('heathrow-vehicle-size-checker/', 'Vehicle size checker', 'Passengers and luggage in, the right car out.'),
          ('heathrow-departure-checklist/', 'Heathrow departure tick sheet', 'Printable checklist from two weeks out to the terminal.'),
-         ('heathrow-arrivals-checklist/', 'Heathrow arrivals tick sheet', 'Printable checklist for landing and meeting your driver.')]
+         ('heathrow-arrivals-checklist/', 'Heathrow arrivals tick sheet', 'Printable checklist for landing and meeting your driver.'),
+         ('heathrow-pickup-time-calculator/', 'Arrivals pickup time calculator', 'Landing time plus your own allowances gives the pickup time to book.'),
+         ('how-far-in-advance-to-book-heathrow-taxi/', 'How far ahead to book', 'Travel date and vehicle in, a suggested booking date out.'),
+         ('heathrow-terminal-tick-sheets/', 'Terminal 2, 3, 4 and 5 tick sheets', 'Printable pickup and drop-off checks for your terminal.'),
+         ('nearest-airport-to-london-attractions/', 'Nearest airport to London attractions', 'Road distance and drive time from all six London airports to venues and attractions.')]
 def others(cur):
     return '<h2 class="noprint">More Heathrow tools</h2><ul class="grid noprint">%s</ul>' % ''.join(
-        '<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if u != cur)
+        '<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if u != cur and LIVE(u))
+def LIVE(u):
+    return os.path.exists(os.path.join(ROOT, 'tools', u, 'index.html') if u.endswith('/') else os.path.join(ROOT, 'tools', u)) or u in NEWTOOLS
+NEWTOOLS = set()
 CR = [('Home', '/'), ('Tools', '/tools/')]
 SAFE = lambda s: s.replace('</', '<\\/')
+if globals().get('LIBONLY'): raise SystemExit
 # ---------------- 1. fare calculator ----------------
 fc = C['fare_calculator']
 data = [{'n': d['n'], 'c': d['c'], 'mi': d['mi'], 'u': d['u'], 'p': [d['p'].get(k) for k in ORDER]} for d in DEST]
@@ -191,7 +199,7 @@ tick('arr', C['arrivals_checklist'], 'heathrow-arrivals-checklist/index.html', '
 # ---------------- hub ----------------
 th = C['tools_hub']
 body = '<h1>%s</h1><p class="lead">%s</p><ul class="grid">%s</ul><p><a href="/heathrow-taxi-prices/">Heathrow taxi prices</a> &middot; <a href="/heathrow-terminals/">Heathrow terminals</a> &middot; <a href="/heathrow-meet-and-greet/">Meet and greet</a> &middot; <a href="/hubs/">All routes</a></p>' % (
-    e(th['h1']), e(th['intro']), ''.join('<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS))
+    e(th['h1']), e(th['intro']), ''.join('<li><a href="/tools/%s"><strong>%s</strong></a><br><span class="small">%s</span></li>' % (u, e(n), e(d)) for u, n, d in TOOLS if LIVE(u)))
 page('tools/index.html', 'Heathrow Taxi Tools: fare calculator, pickup planner and tick sheets | Heathrow Licensed Taxis',
      'Free Heathrow transfer tools: fare calculator, when-to-leave planner, vehicle size checker and printable departure and arrivals tick sheets.', CR, body)
 # ---------------- write ----------------

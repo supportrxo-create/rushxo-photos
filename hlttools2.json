@@ -1,0 +1,533 @@
+{
+ "pickup": {
+  "slug": "heathrow-arrivals-pickup-time-calculator",
+  "h1": "Heathrow Arrivals Pickup Time Calculator",
+  "title": "Heathrow Arrivals Pickup Time Calculator",
+  "meta": "Work out a sensible Heathrow arrivals pickup time after landing. Enter landing time, luggage, terminal and your own passport queue allowance. Editable planning tool.",
+  "intro": "This calculator helps you choose a pickup time for a pre-booked Heathrow arrival. It does not predict how long the airport will take. Instead, it adds up planning allowances you choose, so you can book a pickup window that suits your flight, luggage and terminal. Always confirm your terminal, immigration arrangements and any airport charges with your airline or the official Heathrow site before you book.",
+  "how_it_works": [
+   "Enter your scheduled landing time, your terminal and whether you have hold luggage to collect.",
+   "Set your own planning allowances: leaving the aircraft, passport control, baggage reclaim and the walk to the meeting point.",
+   "The calculator adds them to your landing time and shows the pickup time to put in your booking.",
+   "Give us your flight number when you book: with flight tracking the driver follows your actual landing time. Check terminal and immigration guidance with your airline or the official Heathrow site."
+  ],
+  "tips": [
+   "Treat every minute figure as a planning allowance, not a promise; change it to match your own experience.",
+   "Add extra time if you are travelling with children, mobility needs or a large group.",
+   "Check your terminal with your airline or the official Heathrow site close to travel, as terminals can change.",
+   "If you have hold luggage, allow more time than cabin-only travellers for baggage reclaim.",
+   "Book a pickup window rather than a single minute so the driver can flex around delays.",
+   "Give us your flight number when you book so we can track your flight.",
+   "Keep your airline booking reference and flight number handy when you book.",
+   "Confirm any airport drop-off or pickup charges with the official Heathrow site, as these can change."
+  ],
+  "faqs": [
+   [
+    "Is this pickup time guaranteed?",
+    "No. It is a planning estimate built from allowances you choose. Actual airport times vary, so confirm terminal and immigration guidance with your airline or the official Heathrow site."
+   ],
+   [
+    "Should I add time for hold luggage?",
+    "Yes, as a planning allowance. Hold luggage usually means a stop at baggage reclaim, so many travellers add extra minutes. You can edit the figure in the calculator."
+   ],
+   [
+    "Why do I choose the passport queue allowance?",
+    "Because queue times vary by terminal, time of day and passenger. Letting you set the allowance keeps the result honest and editable rather than presenting a fixed timing as fact."
+   ],
+   [
+    "Does the calculator know my terminal's immigration arrangements?",
+    "No. It uses the terminal you select only as a label for your plan. Check immigration and terminal details with your airline or the official Heathrow site."
+   ],
+   [
+    "What if my flight lands early or late?",
+    "Flight tracking can move your pickup with the actual landing time. We track your flight, so give us your flight number when you book."
+   ],
+   [
+    "Can I use this for a group?",
+    "Yes. Add an extra buffer for larger groups and meeting up, and use the vehicle size checker to choose a car with room for everyone and the luggage."
+   ]
+  ]
+ },
+ "advance": {
+  "slug": "how-far-in-advance-to-book-heathrow-taxi",
+  "h1": "How Far in Advance to Book a Heathrow Taxi",
+  "title": "How Far Ahead to Book a Heathrow Taxi",
+  "meta": "Plan how far ahead to book your Heathrow pickup or drop-off. Choose travel type, group size and flexibility to get an editable lead-time band and checklist.",
+  "intro": "There is no single right answer to how far ahead you should book a Heathrow transfer. It depends on whether you need an arrivals pickup or a departure drop-off, how many people and bags you have, and how flexible your plans are. This planner gives you an editable lead-time band and a checklist of what to confirm, so you can decide when to book. Check terminal, immigration and charges with your airline or the official Heathrow site.",
+  "how_it_works": [
+   "Choose your travel date and whether it is an arrivals pickup or a drop-off at Heathrow.",
+   "Pick your vehicle and tell us if you are travelling in a busy period.",
+   "The planner suggests how far ahead to book and shows the date to book by; change the lead time if you prefer.",
+   "Book, then confirm your terminal, flight number and luggage. Check terminal and charges with your airline or the official Heathrow site."
+  ],
+  "tips": [
+   "Book earlier for larger groups, peak holiday periods or multi-vehicle bookings.",
+   "If your plans are flexible, a shorter lead time may be fine, but confirm vehicle availability first.",
+   "Always confirm your terminal with your airline or the official Heathrow site before booking.",
+   "Have your flight number ready so the firm can track your flight for arrivals.",
+   "For departures, agree a drop-off time that includes your own check-in and security allowances.",
+   "Ask what happens if your flight is delayed or your plans change.",
+   "Check luggage capacity using the vehicle size checker before you confirm.",
+   "Keep a copy of your booking confirmation with your travel documents."
+  ],
+  "faqs": [
+   [
+    "How far ahead should I book an arrivals pickup?",
+    "It depends on group size, luggage and how busy your travel period is. Use the planner to choose a lead-time band you are comfortable with, then confirm availability with the firm."
+   ],
+   [
+    "How far ahead should I book a departures drop-off?",
+    "The same principle applies: earlier for larger groups or busy periods. Agree a drop-off time that reflects your own check-in and security allowances."
+   ],
+   [
+    "Can I book at short notice?",
+    "Sometimes, but availability is not guaranteed. The planner lets you choose a shorter lead time if your plans are flexible, and you should confirm with the firm before relying on it."
+   ],
+   [
+    "Does the planner use fixed timings?",
+    "No. It shows a lead-time band you can edit. Any minutes are planning allowances, not statements of fact."
+   ],
+   [
+    "What should I confirm before booking?",
+    "Terminal, flight number, pickup or drop-off time, group size, luggage, meeting point and any airport charges. Check terminal and charges with your airline or the official Heathrow site."
+   ],
+   [
+    "Will booking earlier guarantee a vehicle?",
+    "Booking earlier improves the chance of availability, but it is not a guarantee. Confirm the vehicle category and arrangements with the firm when you book."
+   ]
+  ]
+ },
+ "terminal": {
+  "slug": "heathrow-terminal-2-tick-sheet",
+  "h1": "Heathrow Terminal Tick Sheets: Terminal 2, 3, 4 and 5",
+  "title": "Heathrow Terminal Tick Sheets: T2, T3, T4, T5",
+  "meta": "Printable Heathrow tick sheet for Terminal 2, 3, 4 or 5: checks before you book, on drop-off day and on arrivals pickup day. Pick your terminal and print.",
+  "intro": "Pick your terminal and use this tick sheet to prepare for a pre-booked Heathrow transfer, whether you are arriving or departing. It is a printable checklist, not a source of official terminal information. Confirm your terminal, immigration arrangements and any airport charges with your airline or the official Heathrow site before you travel.",
+  "how_it_works": [
+   "Choose your terminal at the top of the page.",
+   "Print it or tick items off on screen; your ticks are saved in this browser.",
+   "Add your flight number, terminal confirmation and meeting point details.",
+   "Keep the sheet with your travel documents and review it the day before you travel."
+  ],
+  "tips": [
+   "Confirm your terminal with your airline or the official Heathrow site, as terminals can change.",
+   "Write down your flight number so we can track an arrivals flight.",
+   "Note whether you have hold luggage or cabin bags only.",
+   "Agree a meeting point and share it with everyone in your group.",
+   "Check luggage capacity before you book if you have large cases.",
+   "Confirm any airport charges with the official Heathrow site.",
+   "Keep your booking confirmation and our contact details with this sheet.",
+   "Allow extra time for groups, children or mobility needs."
+  ],
+  "sections": [
+   {
+    "title": "Before you book",
+    "items": [
+     "Confirm your terminal with your airline or the official Heathrow site",
+     "Note your flight number and scheduled time",
+     "Decide whether you need an arrivals pickup or a departures drop-off",
+     "Count passengers and luggage",
+     "Check vehicle size for your group and bags",
+     "Confirm any airport charges with the official Heathrow site",
+     "Agree a pickup or drop-off window",
+     "Save your booking confirmation"
+    ]
+   },
+   {
+    "title": "Departures drop-off day",
+    "items": [
+     "Recheck your terminal and flight time",
+     "Confirm your drop-off time with us",
+     "Have your booking confirmation ready",
+     "Check you have all passports and travel documents",
+     "Label your luggage",
+     "Confirm the drop-off point with the driver",
+     "Allow your own check-in and security time",
+     "Keep the tick sheet with your travel documents"
+    ]
+   },
+   {
+    "title": "Arrivals pickup day",
+    "items": [
+     "Confirm your terminal and flight number",
+     "Switch your phone on after landing",
+     "Note whether you have hold luggage",
+     "Allow your own passport queue time",
+     "Collect all bags before leaving the reclaim area",
+     "Follow the agreed meeting point instructions",
+     "Check the flight-tracking arrangement with us",
+     "Keep the tick sheet handy for the meeting point"
+    ]
+   }
+  ],
+  "faqs": [
+   [
+    "Is this an official terminal map?",
+    "No. It is a planning tick sheet. Confirm terminal layout, immigration and charges with your airline or the official Heathrow site."
+   ],
+   [
+    "Can I use this for both arrivals and departures?",
+    "Yes. It includes separate sections for before you book, departures drop-off day and arrivals pickup day."
+   ],
+   [
+    "Does the tick sheet list airlines for a terminal?",
+    "No. Airline-to-terminal arrangements can change, so confirm your terminal with your airline or the official Heathrow site."
+   ],
+   [
+    "Should I add my own timings?",
+    "Yes. Any minutes you write down are your own planning allowances. Adjust them to suit your flight, luggage and group."
+   ],
+   [
+    "Can I print it?",
+    "Yes. Print or save the page and keep it with your travel documents."
+   ],
+   [
+    "What if my terminal changes?",
+    "Use the tick sheet for your new terminal and confirm the change with your airline or the official Heathrow site before you travel."
+   ]
+  ]
+ },
+ "nearest": {
+  "slug": "nearest-airport-to-london-attractions",
+  "h1": "Nearest Airport to London Attractions and Event Venues",
+  "title": "Nearest Airport to London Attractions & Venues",
+  "meta": "Compare road distance and typical drive time from Heathrow, Gatwick, Stansted, Luton, London City and Southend to London venues and attractions using OpenStreetMap routing.",
+  "intro": "Flying in for a match, concert, exhibition or palace visit? This tool lists London stadiums, arenas, museums, palaces, racecourses and castles, then shows the road distance and a typical drive time without traffic from six airports: Heathrow, Gatwick, Stansted, Luton, London City and Southend. Distances and drive times are computed from OpenStreetMap routing. The airport closest to each venue is highlighted, and the Heathrow figure is shown for every entry. Drive times are typical estimates without traffic and will vary with congestion, roadworks, closures and event-day conditions. Always check terminal, immigration and charges with your airline or the official airport site.",
+  "how_it_works": [
+   "Browse or search the list of London venues and attractions by name or type, such as stadium, arena, museum, palace, racecourse or castle.",
+   "Open a venue to see the road distance and typical drive time without traffic from Heathrow, Gatwick, Stansted, Luton, London City and Southend.",
+   "Look for the highlighted closest airport on each entry, and compare it with the Heathrow figure shown alongside.",
+   "Use the figures as a planning guide only, then confirm your terminal, route and any airport charges with your airline or the official airport site before you book."
+  ],
+  "tips": [
+   "Work backwards from the event start time and add your own allowances for check-in, security, baggage and the final walk or transfer to the venue.",
+   "On match days and concert nights, allow more time than the typical drive time suggests, because traffic around stadiums and arenas builds well before kick-off or doors open.",
+   "Check for road closures and transport disruption near the venue on the day, as event-day closures can change the best route.",
+   "If you are arriving on a flight and heading straight to a venue, consider luggage storage at the airport or near the venue so you are not carrying bags.",
+   "Book your return pickup for a clear meeting point away from the main crowd, and agree a pickup window rather than a single minute.",
+   "Give us your flight number when you book so we can track your flight if it is delayed.",
+   "For racecourses, palaces and castles, check opening times and last entry before you travel, as these can differ from the event time.",
+   "Compare the Heathrow figure with the highlighted closest airport for your venue, and remember that the closest airport by road is not always the most convenient for your flight or terminal."
+  ],
+  "faqs": [
+   [
+    "How are the distances and drive times calculated?",
+    "They are computed from OpenStreetMap routing for road distance and a typical drive time without traffic. They are planning estimates, not live traffic predictions."
+   ],
+   [
+    "Why does the tool show the Heathrow figure for every venue?",
+    "Heathrow is our home airport, so the Heathrow figure is shown alongside the highlighted closest airport to help you compare options at a glance."
+   ],
+   [
+    "Which airport is closest to a particular venue?",
+    "The tool highlights the closest airport on each entry. We do not list a single closest airport in this text because the result depends on the venue and the routing data."
+   ],
+   [
+    "Are the drive times guaranteed?",
+    "No. They are typical drive times without traffic. Congestion, roadworks, closures and event-day conditions can add significant time, so treat them as planning allowances."
+   ],
+   [
+    "Do the figures include airport charges or tolls?",
+    "No. Check any airport drop-off or pickup charges with the official airport site, and check route tolls or charges separately before you travel."
+   ],
+   [
+    "Can I use this for a match day or concert?",
+    "Yes, as a starting point. Add extra time for event traffic and check road closures near the venue on the day."
+   ],
+   [
+    "Does the tool cover all London venues?",
+    "It covers a selection of stadiums, arenas, museums, palaces, racecourses and castles. If a venue is missing, use its postcode or address with a mapping service for a planning estimate."
+   ],
+   [
+    "Should I confirm my terminal and immigration arrangements?",
+    "Yes. Always check your terminal, immigration arrangements and any airport charges with your airline or the official airport site before you book."
+   ]
+  ]
+ },
+ "ideas": [
+  {
+   "name": "Heathrow Arrivals Pickup Time Calculator",
+   "slug": "heathrow-arrivals-pickup-time-calculator",
+   "type": "calculator",
+   "target_queries": [
+    "what time to book airport pickup after landing",
+    "heathrow arrivals pickup time calculator",
+    "how long after landing should i book a taxi",
+    "heathrow pickup time with hold luggage",
+    "when to arrange taxi for heathrow arrival"
+   ],
+   "inputs": [
+    "scheduled landing time",
+    "hold luggage or cabin only",
+    "terminal (2, 3, 4 or 5)",
+    "passport queue allowance chosen by the user"
+   ],
+   "outputs": [
+    "suggested pickup time window",
+    "editable planning breakdown (landing to kerb, baggage, passport, walk to meeting point)",
+    "reminder to confirm terminal and immigration with airline or official Heathrow site",
+    "option to add a buffer and re-calculate"
+   ],
+   "why_it_ranks": "Matches high-intent queries about when to book an arrivals pickup and gives a user-controlled result rather than a fixed claim, so it earns links and repeat use."
+  },
+  {
+   "name": "How Far in Advance to Book a Heathrow Taxi Planner",
+   "slug": "how-far-in-advance-to-book-heathrow-taxi",
+   "type": "planner",
+   "target_queries": [
+    "how far in advance to book heathrow taxi",
+    "when to book heathrow airport transfer",
+    "how early should i book airport taxi",
+    "last minute heathrow transfer",
+    "best time to book heathrow pickup"
+   ],
+   "inputs": [
+    "travel date and time",
+    "pickup type (arrivals or departures)",
+    "group size and luggage",
+    "flexibility (fixed vs flexible)"
+   ],
+   "outputs": [
+    "recommended booking lead-time band with editable allowances",
+    "checklist of what to confirm at booking",
+    "reminder to check terminal and official Heathrow guidance",
+    "suggested follow-up reminders (not exact dates)"
+   ],
+   "why_it_ranks": "Targets a common planning question with a simple tool, and the editable lead times avoid presenting timings as fact."
+  },
+  {
+   "name": "Heathrow Terminal 2 Tick Sheet",
+   "slug": "heathrow-terminal-2-tick-sheet",
+   "type": "tick_sheet",
+   "target_queries": [
+    "heathrow terminal 2 pickup checklist",
+    "terminal 2 heathrow arrivals tick sheet",
+    "heathrow t2 departure checklist",
+    "terminal 2 meet and greet checklist",
+    "heathrow terminal 2 planner"
+   ],
+   "inputs": [
+    "print or save",
+    "traveller details",
+    "flight details"
+   ],
+   "outputs": [
+    "printable tick sheet",
+    "pre-departure and arrivals checks",
+    "terminal confirmation reminder"
+   ],
+   "why_it_ranks": "Terminal-specific printable content attracts searches from travellers who already know their terminal and want a practical checklist."
+  },
+  {
+   "name": "Heathrow Terminal 3 Tick Sheet",
+   "slug": "heathrow-terminal-3-tick-sheet",
+   "type": "tick_sheet",
+   "target_queries": [
+    "heathrow terminal 3 pickup checklist",
+    "terminal 3 heathrow arrivals tick sheet",
+    "heathrow t3 departure checklist",
+    "terminal 3 meet and greet checklist",
+    "heathrow terminal 3 planner"
+   ],
+   "inputs": [
+    "print or save",
+    "traveller details",
+    "flight details"
+   ],
+   "outputs": [
+    "printable tick sheet",
+    "pre-departure and arrivals checks",
+    "terminal confirmation reminder"
+   ],
+   "why_it_ranks": "Serves terminal-specific queries and complements the existing printable tick sheets with a focused Terminal 3 version."
+  },
+  {
+   "name": "Heathrow Terminal 4 Tick Sheet",
+   "slug": "heathrow-terminal-4-tick-sheet",
+   "type": "tick_sheet",
+   "target_queries": [
+    "heathrow terminal 4 pickup checklist",
+    "terminal 4 heathrow arrivals tick sheet",
+    "heathrow t4 departure checklist",
+    "terminal 4 meet and greet checklist",
+    "heathrow terminal 4 planner"
+   ],
+   "inputs": [
+    "print or save",
+    "traveller details",
+    "flight details"
+   ],
+   "outputs": [
+    "printable tick sheet",
+    "pre-departure and arrivals checks",
+    "terminal confirmation reminder"
+   ],
+   "why_it_ranks": "Captures Terminal 4 searches with a practical printable asset that is easy to link to and share."
+  },
+  {
+   "name": "Heathrow Terminal 5 Tick Sheet",
+   "slug": "heathrow-terminal-5-tick-sheet",
+   "type": "tick_sheet",
+   "target_queries": [
+    "heathrow terminal 5 pickup checklist",
+    "terminal 5 heathrow arrivals tick sheet",
+    "heathrow t5 departure checklist",
+    "terminal 5 meet and greet checklist",
+    "heathrow terminal 5 planner"
+   ],
+   "inputs": [
+    "print or save",
+    "traveller details",
+    "flight details"
+   ],
+   "outputs": [
+    "printable tick sheet",
+    "pre-departure and arrivals checks",
+    "terminal confirmation reminder"
+   ],
+   "why_it_ranks": "Targets Terminal 5, a high-volume terminal, with a checklist format that matches the site's existing tick-sheet audience."
+  },
+  {
+   "name": "Which Heathrow Terminal Planner",
+   "slug": "which-heathrow-terminal-planner",
+   "type": "planner",
+   "target_queries": [
+    "which heathrow terminal",
+    "how to check heathrow terminal",
+    "heathrow terminal checker",
+    "which terminal does my flight use heathrow",
+    "confirm heathrow terminal before booking"
+   ],
+   "inputs": [
+    "airline name",
+    "flight number",
+    "departure or arrival"
+   ],
+   "outputs": [
+    "prompt to confirm terminal with airline or official Heathrow site",
+    "checklist of where to verify terminal",
+    "note that terminals can change"
+   ],
+   "why_it_ranks": "Answers a top-of-funnel question without inventing airline-to-terminal lists, and funnels users to the terminal tick sheets."
+  },
+  {
+   "name": "Heathrow Departure Drop-off Time Planner",
+   "slug": "heathrow-departure-drop-off-time-planner",
+   "type": "planner",
+   "target_queries": [
+    "what time to get to heathrow for departure",
+    "heathrow drop off time planner",
+    "when to leave for heathrow flight",
+    "how early to arrive at heathrow terminal",
+    "heathrow departures taxi timing"
+   ],
+   "inputs": [
+    "flight departure time",
+    "terminal",
+    "check-in and bag drop allowance chosen by the user",
+    "security allowance chosen by the user",
+    "travel time buffer chosen by the user"
+   ],
+   "outputs": [
+    "editable drop-off time window",
+    "breakdown of user-chosen allowances",
+    "reminder to confirm check-in and security guidance with airline or official Heathrow site"
+   ],
+   "why_it_ranks": "Complements the arrivals calculator and targets departure-timing queries with user-controlled allowances rather than fixed claims."
+  },
+  {
+   "name": "Heathrow Arrivals Meet and Greet Planner",
+   "slug": "heathrow-arrivals-meet-and-greet-planner",
+   "type": "planner",
+   "target_queries": [
+    "heathrow meet and greet arrivals",
+    "how meet and greet works at heathrow",
+    "heathrow arrivals meeting point planner",
+    "book heathrow meet and greet pickup",
+    "heathrow arrivals pickup checklist"
+   ],
+   "inputs": [
+    "terminal",
+    "flight number",
+    "hold luggage or cabin only",
+    "group size"
+   ],
+   "outputs": [
+    "meet and greet preparation checklist",
+    "meeting point confirmation reminder",
+    "flight tracking reminder",
+    "editable buffer"
+   ],
+   "why_it_ranks": "Targets meet-and-greet intent and supports the firm's core arrivals service with a practical planning page."
+  },
+  {
+   "name": "Heathrow Group and Luggage Size Planner",
+   "slug": "heathrow-group-luggage-size-planner",
+   "type": "planner",
+   "target_queries": [
+    "heathrow taxi for large group",
+    "heathrow transfer luggage capacity",
+    "how many suitcases fit in a taxi heathrow",
+    "group transfer heathrow airport",
+    "heathrow vehicle size for luggage"
+   ],
+   "inputs": [
+    "number of passengers",
+    "number of large cases",
+    "number of cabin bags",
+    "mobility or child seat needs"
+   ],
+   "outputs": [
+    "suggested vehicle category",
+    "luggage fit checklist",
+    "prompt to confirm exact vehicle with the firm"
+   ],
+   "why_it_ranks": "Extends the existing vehicle size checker into a planning tool for groups and luggage, matching practical pre-booking queries."
+  },
+  {
+   "name": "Heathrow Pre-Booking Confirmation Checklist",
+   "slug": "heathrow-pre-booking-confirmation-checklist",
+   "type": "tick_sheet",
+   "target_queries": [
+    "heathrow taxi booking checklist",
+    "what to confirm when booking airport transfer",
+    "heathrow pickup booking checklist",
+    "airport transfer booking confirmation list",
+    "heathrow taxi pre-booking checks"
+   ],
+   "inputs": [
+    "print or save",
+    "booking details"
+   ],
+   "outputs": [
+    "printable pre-booking checklist",
+    "terminal and flight confirmation prompts",
+    "luggage and group checks"
+   ],
+   "why_it_ranks": "Captures booking-stage queries and gives a shareable checklist that supports conversion."
+  },
+  {
+   "name": "Heathrow Arrivals and Departures Tick Sheet Bundle",
+   "slug": "heathrow-arrivals-departures-tick-sheet-bundle",
+   "type": "tick_sheet",
+   "target_queries": [
+    "heathrow arrivals and departures checklist",
+    "heathrow tick sheets printable",
+    "heathrow transfer planner printable",
+    "heathrow pickup and drop off checklist",
+    "heathrow travel day checklist"
+   ],
+   "inputs": [
+    "print or save",
+    "terminal selection",
+    "traveller details"
+   ],
+   "outputs": [
+    "combined arrivals and departures tick sheet",
+    "terminal confirmation reminder",
+    "luggage and meeting point checks"
+   ],
+   "why_it_ranks": "Creates a single hub page that links to the four terminal tick sheets, improving internal linking and capturing bundle-style searches."
+  }
+ ]
+}
