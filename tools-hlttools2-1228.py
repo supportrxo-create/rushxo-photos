@@ -24,6 +24,13 @@ def sel(id_, opts, default):
 MINS = lambda xs: [(str(x), '%d minutes' % x if x else 'None') for x in xs]
 # ---------------- 1. arrivals pickup time ----------------
 c = C['pickup']
+c['h1'] = 'Heathrow Arrivals Pick Up Time Calculator'
+c['title'] = 'Heathrow Pick Up Time Calculator | Arrivals T2-T5'
+c['meta'] = 'Heathrow arrivals pick up: what time to book your pickup after landing at Terminal 2, 3, 4 or 5. Add your own passport and baggage allowances, then book.'
+c['faqs'] = [['How long after landing should I book my Heathrow pickup?', 'Add your own allowances for leaving the aircraft, passport control, baggage reclaim and the walk to the meeting point to your landing time; the calculator above does the sum. With flight tracking, the driver also follows your actual landing time.'],
+             ['Where is the pick up point at Heathrow Terminal 2, 3, 4 or 5?', 'With meet and greet your driver meets you in the arrivals hall, and the meeting point for your terminal is in your booking confirmation. Layouts can change, so check the official Heathrow site too.'],
+             ['Is there a charge for picking up at Heathrow?', 'Charges for picking up by car are set by Heathrow and can change, so check the official Heathrow site. With a pre-booked pickup you meet your driver in arrivals instead of finding a car park pickup point yourself.'],
+             ['What if my flight to Heathrow is delayed?', 'We track your flight, so give us your flight number when you book and the pickup follows your actual landing time.']] + [f for f in c['faqs'] if 'delayed' not in f[0] and 'early or late' not in f[0]][:4]
 calc = ('<div class="box"><div class="row"><div><label for="pl">Scheduled landing time</label><input id="pl" type="time" value="07:30"></div>'
         '<div><label for="pt">Terminal</label>' + sel('pt', [('2', 'Terminal 2'), ('3', 'Terminal 3'), ('4', 'Terminal 4'), ('5', 'Terminal 5')], '5') + '</div>'
         '<div><label for="ph">Luggage</label>' + sel('ph', [('1', 'Hold luggage to collect'), ('0', 'Cabin bags only')], '1') + '</div></div>'
@@ -43,6 +50,10 @@ body = '<h1>%s</h1><p class="lead">%s</p>%s%s<h2>How it works</h2>%s<h2>Tips</h2
 page('tools/heathrow-pickup-time-calculator/index.html', c['title'] + ' | Heathrow Licensed Taxis', c['meta'], CR + [('Arrivals pickup time', '/tools/heathrow-pickup-time-calculator/')], body, c['faqs'])
 # ---------------- 2. how far ahead to book ----------------
 c = C['advance']
+c['h1'] = 'How Far in Advance to Book a Heathrow Taxi'
+c['title'] = 'How Far in Advance to Book a Heathrow Taxi?'
+c['meta'] = 'How far in advance should you book a taxi to or from Heathrow? Enter your travel date and car size to get a suggested booking date, then book your Heathrow taxi.'
+c['faqs'] = [['How do I book a taxi to Heathrow?', 'Choose your vehicle, enter your pickup address, terminal, date and time in the booking form and your fixed fare is confirmed before you pay. For arrivals, add your flight number so we can track it.']] + c['faqs'][:6]
 vopts = [(v['k'], v['l']) for v in VEH]
 calc = ('<div class="box"><div class="row"><div><label for="ad">Travel date</label><input id="ad" type="date"></div>'
         '<div><label for="aj">Journey</label>' + sel('aj', [('arr', 'Arrivals pickup at Heathrow'), ('dep', 'Drop-off at Heathrow')], 'arr') + '</div>'
@@ -62,6 +73,9 @@ body = '<h1>%s</h1><p class="lead">%s</p>%s%s<h2>How it works</h2>%s<h2>Tips</h2
 page('tools/how-far-in-advance-to-book-heathrow-taxi/index.html', c['title'] + ' | Heathrow Licensed Taxis', c['meta'], CR + [('How far ahead to book', '/tools/how-far-in-advance-to-book-heathrow-taxi/')], body, c['faqs'])
 # ---------------- 3. terminal tick sheets (one page, terminal switch) ----------------
 c = C['terminal']
+c['h1'] = 'Heathrow Terminal 2, 3, 4 & 5 Taxi Tick Sheets'
+c['title'] = 'Heathrow Terminal 2, 3, 4 & 5 Taxi Tick Sheets'
+c['meta'] = 'Printable taxi tick sheet for Heathrow Terminal 2, 3, 4 or 5: checks for your drop-off and arrivals pick up. Choose your terminal, tick and print.'
 def T(s): return e(s).replace('Terminal 2', '<span class="tn">Terminal 2</span>')
 secs = ''
 for si, s in enumerate(c['sections']):
@@ -82,6 +96,9 @@ body = '<h1>%s</h1><p class="lead">%s</p>%s%s%s<h2>How to use it</h2>%s<h2>Tips<
 page('tools/heathrow-terminal-tick-sheets/index.html', c['title'] + ' | Heathrow Licensed Taxis', c['meta'], CR + [('Terminal tick sheets', '/tools/heathrow-terminal-tick-sheets/')], body, c['faqs'])
 # ---------------- 4. nearest airport to attractions ----------------
 c = C['nearest']
+c['h1'] = 'Closest Airport to London Venues & Attractions'
+c['title'] = 'Closest Airport to London Venues & Attractions'
+c['meta'] = 'Which London airport is closest? Road miles and drive time from Heathrow, Gatwick, Stansted, Luton, London City and Southend to 60+ venues and attractions.'
 A = json.load(open('/root/px/attr1228.json', encoding='utf-8'))
 AIRS = ['Heathrow', 'Gatwick', 'Stansted', 'Luton', 'London City', 'Southend']
 # HLT route pages for venues
@@ -114,6 +131,14 @@ gorder = (['London'] if 'London' in grp else []) + sorted(k for k in grp if k !=
 table = ''.join('<details%s><summary><strong>%s</strong> <span class="small">(%d)</span></summary><table><thead><tr><th>Venue or attraction</th><th>Closest airport</th><th class="r">From Heathrow</th></tr></thead><tbody>%s</tbody></table></details>' % (
     ' open' if g == 'London' else '', e(g), len(grp[g]), ''.join('<tr><td>%s</td><td>%s</td><td class="r">%s mi, about %d min</td></tr>' % (
         ('<a href="%s">%s</a>' % (e(r['u']), e(r['n']))) if r['u'] else e(r['n']), e(r['near']), r['a'][0][0], r['a'][0][1]) for r in grp[g])) for g in gorder)
+def nearof(name):
+    for r in rows:
+        if r['n'].lower() == name.lower(): return r
+cl = collections.Counter(r['near'] for r in rows if r['w'].startswith('London'))
+ex = [x for x in (nearof('Wembley Stadium'), nearof('British Museum'), nearof('Windsor Castle'), nearof('Ascot Racecourse'), nearof('The O2')) if x]
+kw = [['Which airport is closest to London?', 'For the London venues in our table, the closest airport by road is most often %s (%d of %d venues). Every venue below shows all six airports, so check the one you are visiting.' % (cl.most_common(1)[0][0], cl.most_common(1)[0][1], sum(cl.values()))]] if cl else []
+for x in ex: kw.append(['What is the closest airport to %s?' % x['n'], 'By road, %s is closest to %s. From Heathrow it is about %s miles, around %d minutes without traffic (OpenStreetMap estimate).' % (x['near'], x['n'], x['a'][0][0], x['a'][0][1])])
+c['faqs'] = kw + c['faqs'][:5]
 body = ('<h1>%s</h1><p class="lead">%s</p>%s%s<h2>How it works</h2>%s<h2>Every venue and attraction</h2><p>Closest London airport by road, and the distance from Heathrow.</p>%s'
         '<h2>Tips for flying in for an event</h2>%s%s<p class="small">Distances and drive times: OpenStreetMap routing, &copy; OpenStreetMap contributors.</p>%s') % (
     e(c['h1']), e(c['intro']), tool, js, ol(c['how_it_works']), table, ul(c['tips']), faq_html(c['faqs']), others('nearest-airport-to-london-attractions/'))

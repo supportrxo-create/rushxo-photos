@@ -138,18 +138,37 @@ order = (['London'] if 'London' in groups else []) + sorted(g for g in groups if
 table = ''.join('<details%s><summary><strong>%s</strong> <span class="small">(%d)</span></summary><table><thead><tr><th>Place</th><th>Miles</th><th class="r">Saloon</th><th class="r">MPV</th><th class="r">Executive</th></tr></thead><tbody>%s</tbody></table></details>' % (
     ' open' if g == 'London' else '', e(g), len(groups[g]), ''.join('<tr><td><a href="%s">%s</a></td><td>%s</td><td class="r">%s</td><td class="r">%s</td><td class="r">%s</td></tr>' % (
         e(d['u']), e(d['n']), d['mi'], ('£%d' % d['p']['saloon']) if d['p'].get('saloon') else '-', ('£%d' % d['p']['mpv']) if d['p'].get('mpv') else '-', ('£%d' % d['p']['exec']) if d['p'].get('exec') else '-') for d in groups[g])) for g in order)
+byname = {d['n'].lower(): d for d in DEST}
+POP = ['Central London', 'Westminster', 'Mayfair', 'Kensington', 'Paddington', "King's Cross", 'St Pancras International', 'Euston', 'Victoria', 'Waterloo', 'London Bridge',
+       'Canary Wharf', 'Greenwich', 'Wembley', 'Wimbledon', 'Richmond', 'Hammersmith', 'Ealing', 'Croydon', 'Watford', 'Windsor', 'Slough', 'Reading', 'Oxford', 'Cambridge',
+       'Brighton', 'Guildford', 'Woking', 'Basingstoke', 'Milton Keynes', 'Bath', 'Bristol', 'Southampton', 'Portsmouth', 'Birmingham', 'Leicester', 'Nottingham', 'Northampton',
+       'Gatwick Airport', 'Stansted Airport', 'Luton Airport', 'London City Airport']
+pop = [byname[x.lower()] for x in POP if x.lower() in byname][:32]
+def fr(d, k): return ('£%d' % d['p'][k]) if d['p'].get(k) else '-'
+poptab = ('<h2>Heathrow taxi fares to popular destinations</h2><p>Taxi fare from Heathrow to the places people search for most, one way, from:</p><table><thead><tr><th>Heathrow to</th><th>Miles</th><th class="r">Saloon</th><th class="r">MPV</th><th class="r">Executive</th></tr></thead><tbody>%s</tbody></table>' % ''.join(
+    '<tr><td><a href="%s">%s</a></td><td>%s</td><td class="r">%s</td><td class="r">%s</td><td class="r">%s</td></tr>' % (e(d['u']), e(d['n']), d['mi'], fr(d, 'saloon'), fr(d, 'mpv'), fr(d, 'exec')) for d in pop)) if pop else ''
+cen = byname.get('central london') or byname.get('westminster') or byname.get('mayfair')
+kwfaq = []
+if cen: kwfaq.append(['What is the taxi fare from Heathrow to central London?', 'Our fixed fare from Heathrow to %s starts from £%d in a saloon and £%s in an MPV, one way, about %s miles by road. Your exact fixed fare is confirmed in the booking form.' % (cen['n'], cen['p']['saloon'], cen['p'].get('mpv', '-'), cen['mi'])])
+kwfaq += [['How much is a taxi to Heathrow?', 'It depends on where you start and the vehicle you need. Type your town or London area into the calculator above to see the fixed fare for every vehicle, or browse the fares by area below.'],
+          ['Is a Heathrow taxi a fixed price?', 'With us, yes. Every journey is pre-booked private hire and the fare is fixed when you book, so it does not change with traffic or the route.'],
+          ['How do I get a Heathrow taxi quote?', 'Use the calculator for the fixed fare by vehicle, then enter your exact pickup address, terminal and time in the booking form to confirm your quote before you pay.'],
+          ['What is the taxi fare to Heathrow Terminal 2, 3, 4 or 5?', 'The fares shown are for Heathrow. Choose Terminal 2, 3, 4 or 5 in the booking form and your exact fixed fare is confirmed there before you pay.'],
+          ['Can you get a taxi from Heathrow Airport?', 'Yes. Heathrow has taxi ranks at its terminals, and you can pre-book private hire like ours: your driver meets you in arrivals and the fare is fixed in advance.']]
+fc['faqs'] = kwfaq + [q for q in fc['faqs'] if not q[0].startswith('How accurate')][:5]
 body = ('<h1>%s</h1><p class="lead">%s</p>%s%s<h2>How it works</h2>%s<h2>What your fixed fare includes</h2>%s'
         '<p class="small">Prices are the same &ldquo;from&rdquo; fares shown on each route page, one way at standard times. Your exact fixed fare is confirmed in the booking form before you pay.</p>'
-        '<h2>All Heathrow fares by area</h2><p>Every place we cover, grouped by county. Open a place for its full route page.</p>%s%s%s') % (
-    e(fc['h1']), e(fc['intro']), calc, js, ol(fc['how_it_works']), ul(fc['whats_included']), table, faq_html(fc['faqs']), others('heathrow-taxi-cost-calculator.html'))
-page('tools/heathrow-taxi-cost-calculator.html', 'Heathrow Taxi Fare Calculator: fixed fares for %d places | Heathrow Licensed Taxis' % len(DEST),
-     'Heathrow taxi fare calculator: one-way fixed fares to and from %d towns and London areas, by vehicle, taken from our route pages. Book the same fare online.' % len(DEST),
+        '%s<h2>Taxi fare to Heathrow Terminal 2, 3, 4 and 5</h2><p>The fares above are for Heathrow Airport. Choose Terminal 2, 3, 4 or 5 in the booking form; your exact fixed fare is confirmed there before you pay. Terminal guides: <a href="/heathrow-terminal-2-taxi/">Terminal 2</a> &middot; <a href="/heathrow-terminal-3-taxi/">Terminal 3</a> &middot; <a href="/heathrow-terminal-4-taxi/">Terminal 4</a> &middot; <a href="/heathrow-terminal-5-taxi/">Terminal 5</a>.</p>'
+        '<h2>All Heathrow taxi fares by area</h2><p>Every place we cover, grouped by county. Open a place for its full route page.</p>%s%s%s') % (
+    e(fc['h1']), e(fc['intro']), calc, js, ol(fc['how_it_works']), ul(fc['whats_included']), poptab, table, faq_html(fc['faqs']), others('heathrow-taxi-cost-calculator.html'))
+page('tools/heathrow-taxi-cost-calculator.html', 'Heathrow Taxi Fare Calculator | Taxi Prices to & from Heathrow',
+     'Heathrow taxi fare calculator: fixed taxi prices to and from Heathrow for %d places, incl. central London, by car size. See your fare, then book.' % len(DEST),
      CR + [('Fare calculator', '/tools/heathrow-taxi-cost-calculator.html')], body, fc['faqs'],
      {"@context": "https://schema.org", "@type": "WebApplication", "name": "Heathrow taxi fare calculator", "applicationCategory": "TravelApplication", "operatingSystem": "Any", "url": DOM + '/tools/heathrow-taxi-cost-calculator.html'})
 # ---------------- 2. leave-time planner ----------------
 lt = C['leave_time_calculator']
 calc = '''<div class="box"><div class="row"><div><label for="lft">Flight departure time</label><input id="lft" type="time" value="10:00"></div>
-<div><label for="lty">Flight type</label><select id="lty"><option value="120">Short-haul (UK and Europe)</option><option value="180">Long-haul</option></select></div>
+<div><label for="lty">Flight type</label><select id="lty"><option value="120">UK domestic</option><option value="120" selected>Europe (short-haul)</option><option value="180">International long-haul (USA, Asia, Middle East)</option></select></div>
 <div><label for="lat">Be at the terminal this long before take-off</label><select id="lat"><option>90</option><option selected>120</option><option>150</option><option>180</option><option>210</option></select></div></div>
 <div class="row"><div><label for="ljt">Journey time to Heathrow (minutes)</label><input id="ljt" type="number" min="5" max="400" value="45"></div>
 <div><label for="lbu">Traffic buffer</label><select id="lbu"><option value="15">15 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></div></div>
@@ -158,10 +177,16 @@ calc = '''<div class="box"><div class="row"><div><label for="lft">Flight departu
 function run(){var t=g('lft').value.split(':');if(t.length<2)return;var dep=(+t[0])*60+(+t[1]),at=+g('lat').value,j=Math.max(0,+g('ljt').value||0),b=+g('lbu').value;
 var arr=dep-at,leave=arr-j-b;g('lout').innerHTML='<p>Be at the terminal by <strong>'+hm(arr)+'</strong>.</p><p>Book your pickup for <strong>'+hm(leave)+'</strong>'+(leave<0?' the day before':'')+'.</p><p class="small">'+at+' minutes before take-off + '+j+' minutes on the road + '+b+' minutes for traffic.</p><a class="btn" href="%s">Book a pickup for this time</a><a class="btn alt" href="/tools/heathrow-taxi-cost-calculator.html">Check the fare</a>'}
 g('lty').addEventListener('change',function(){g('lat').value=g('lty').value;run()});['lft','lat','ljt','lbu'].forEach(function(x){g(x).addEventListener('input',run);g(x).addEventListener('change',run)});run()})();</script>''' % e(BOOK)
+lt['h1'] = 'How Early to Get to Heathrow: Departure Time Calculator'
+lt['faqs'] = [['How early should I get to Heathrow for an international flight?', 'Airlines commonly suggest arriving around three hours before a long-haul international flight, but your airline sets its own check-in and bag drop deadlines, so check them first. Set the long-haul option above and the calculator works back to your pickup time.'],
+              ['How early should I get to Heathrow for a European flight?', 'Many airlines suggest around two hours before a European short-haul flight. Check your airline, then choose Europe above to see when to be picked up.'],
+              ['How early should I get to Heathrow for a domestic flight?', 'Check your airline: domestic flights often have shorter check-in deadlines, but allow time for bag drop and security. Choose UK domestic and adjust the minutes to your airline advice.'],
+              ['How early should I get to Heathrow Terminal 5, 2, 3 or 4?', 'The time you need depends on your airline more than the terminal. Confirm your terminal with your airline or the official Heathrow site, then use the calculator; terminal guides: Terminal 2, 3, 4 and 5 are linked below.'],
+              ['How do I get to Heathrow early in the morning?', 'A pre-booked private hire car collects you at the time you book, however early, with the fare fixed in advance. Work out the pickup time here, then book it.']] + lt['faqs'][:5]
 body = '<h1>%s</h1><p class="lead">%s</p>%s<h2>How it works</h2>%s<h2>Tips for a calm departure</h2>%s%s<p><a href="/blog/how-early-to-leave-for-heathrow/">Read our full guide: how early to leave for Heathrow</a></p>%s' % (
     e(lt['h1']), e(lt['intro']), calc, ol(lt['how_it_works']), ul(lt['tips']), faq_html(lt['faqs']), others('when-to-leave-for-heathrow/'))
-page('tools/when-to-leave-for-heathrow/index.html', 'When to Leave for Heathrow: pickup time calculator | Heathrow Licensed Taxis',
-     'Work out when to leave for Heathrow: enter your flight time, journey time and traffic buffer to get the time to be at the terminal and the pickup time to book.',
+page('tools/when-to-leave-for-heathrow/index.html', 'How Early to Get to Heathrow? Departure Time Calculator',
+     'How early to get to Heathrow for international, European or domestic flights: enter your flight time and journey to get your terminal time and taxi pickup time.',
      CR + [('When to leave for Heathrow', '/tools/when-to-leave-for-heathrow/')], body, lt['faqs'])
 # ---------------- 3. vehicle size checker ----------------
 vs = C['vehicle_selector']
@@ -176,9 +201,12 @@ h+='<div class="cards">';for(var k=0;k<V.length;k++){var ok=V[k].pax>=p&&V[k].ba
 h+='</div>';if(!best)h+='<p><strong>Your group needs two vehicles</strong>, or a larger coach. Tell us the numbers in the booking form and we will split the group.</p>';
 h+='<a class="btn" href="%s">Book this vehicle</a><a class="btn alt" href="/tools/heathrow-taxi-cost-calculator.html">Compare fares by vehicle</a>';g('vout').innerHTML=h}
 ['vp','vl','vc'].forEach(function(x){g(x).addEventListener('input',run)});run()})();</script>''' % (SAFE(json.dumps(VEH)), e(BOOK))
+vs['h1'] = 'Heathrow Taxi Size Checker: How Many Suitcases Fit?'
+vs['faqs'] = [['How many suitcases fit in a taxi to Heathrow?', 'Our standard saloon takes up to %d passengers and %d large cases, an MPV up to %d passengers and %d cases, and the 8 to 9 seater minibus up to %d passengers and %d cases, as typical guidance. Enter your numbers above for the best fit.' % (CAP['saloon'] + CAP['mpv'] + CAP['mini'])],
+              ['What taxi do I need for 6, 7 or 8 passengers to Heathrow?', 'Six passengers usually fit an MPV, seven a Mercedes V-Class and eight the 8 to 9 seater minibus, depending on luggage. The checker shows which vehicles fit your group and bags.']] + vs['faqs'][:5]
 body = '<h1>%s</h1><p class="lead">%s</p>%s<h2>Tips</h2>%s%s%s' % (e(vs['h1']), e(vs['intro']), calc, ul(vs['tips']), faq_html(vs['faqs']), others('heathrow-vehicle-size-checker/'))
-page('tools/heathrow-vehicle-size-checker/index.html', 'Which Car Do I Need for Heathrow? Vehicle size checker | Heathrow Licensed Taxis',
-     'Enter passengers, suitcases and carry-on bags to see which Heathrow taxi fits: saloon, MPV, V-Class or minibus, using the capacities from our fare tables.',
+page('tools/heathrow-vehicle-size-checker/index.html', 'Heathrow Taxi Size Checker: Suitcases & Passengers',
+     'Which Heathrow taxi fits your group? Enter passengers, suitcases and cabin bags to compare saloon, MPV, V-Class and minibus for your Heathrow transfer.',
      CR + [('Vehicle size checker', '/tools/heathrow-vehicle-size-checker/')], body, vs['faqs'])
 # ---------------- 4/5. printable tick sheets ----------------
 def tick(key, d, rel, title, desc, crumb):
