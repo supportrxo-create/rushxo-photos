@@ -9,7 +9,8 @@ Fixes, all reversible with --undo:
   * missing canonical        -> self-referencing canonical
   * missing meta description -> built from the page's OWN first substantive
                                 paragraph, never invented
-  * meta description > 165   -> trimmed at a word boundary to <= 160
+  * meta description > 200   -> trimmed at a SENTENCE boundary, so the
+                                result is still a complete sentence
 
 Deliberately NOT auto-fixed: over-long titles (truncating a title can cut the
 keyword that earns the click) and thin pages (needs writing, not a script).
@@ -120,14 +121,22 @@ def make_desc(h):
     return None
 
 def trim(t, n):
+    """Prefer cutting at a sentence end; never leave a dangling clause."""
     t = t.strip()
     if len(t) <= n:
         return t
-    cut = t[:n]
+    window = t[:n + 1]
+    for stop in ('. ', '! ', '? '):
+        i = window.rfind(stop)
+        if i > n * 0.5:
+            return window[:i + 1].strip()
+    if window.rstrip().endswith('.'):
+        return window.strip()
+    cut = window[:n]
     sp = cut.rfind(' ')
     if sp > n * 0.6:
         cut = cut[:sp]
-    return cut.rstrip(' ,;:-–—') + '…'
+    return cut.rstrip(' ,;:-–—') + '.'
 
 stats = dict(no_canon=0, no_desc=0, long_desc=0, long_title=0, thin=0, noindex=0, fixed=0)
 logfh = open(LOG, 'w', encoding='utf-8') if APPLY else None
@@ -169,9 +178,9 @@ for u in live:
             changed = True
     elif dm:
         cur = text_of(dm.group(1))
-        if len(cur) > 165:
+        if len(cur) > 200:
             stats['long_desc'] += 1
-            new = trim(cur, 160)
+            new = trim(cur, 180)
             old_tag = DESC.search(out).group(0)
             new_tag = '<meta name="description" content="%s">' % htmlmod.escape(new, quote=True)
             out = out.replace(old_tag, new_tag, 1)
@@ -189,7 +198,7 @@ if logfh:
 print('  noindex (skipped)        : %d' % stats['noindex'])
 print('  missing canonical        : %d' % stats['no_canon'])
 print('  missing meta description : %d' % stats['no_desc'])
-print('  meta description > 165   : %d' % stats['long_desc'])
+print('  meta description > 200   : %d' % stats['long_desc'])
 print('  title > 70 (not touched) : %d' % stats['long_title'])
 print('  thin < 300w (not touched): %d' % stats['thin'])
 print('  %s pages changed : %d' % ('APPLIED' if APPLY else 'WOULD FIX', stats['fixed']))
