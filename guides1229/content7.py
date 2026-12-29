@@ -6,7 +6,7 @@ PAGES=[
 
 ('wfc-surrey','wfc','/surrey-executive-chauffeur-transfers/',
 'Surrey Executive Chauffeur Transfers | Woodford Chauffeur Cars',
-'Executive chauffeur service for Cobham, Weybridge, Esher and Virginia Water: Heathrow runs, private aviation pickups, Southampton cruises via the A3 and M3, and 2027 event hire.',
+'Executive chauffeur service for Cobham, Weybridge, Esher and Virginia Water: Heathrow runs, private aviation pickups, Southampton cruises and 2027 event hire.',
 'Executive Chauffeur Transfers Across Surrey',
 [('/kent-luxury-chauffeur-cruise-transfers/','Kent chauffeur transfers'),
  ('/berkshire-bucks-chauffeur-transfers/','Berkshire and Bucks transfers'),
@@ -27,7 +27,7 @@ Royal Ascot runs 15 to 19 June 2027 and Wimbledon, practically next door to the 
 
 ('wfc-herts','wfc','/hertfordshire-chauffeur-airport-transfers/',
 'Hertfordshire Chauffeur Airport Transfers | Woodford Chauffeur Cars',
-'Chauffeur transfers for Radlett, Harpenden, St Albans and Hadley Wood: early Heathrow departures, Luton in minutes, and Southampton cruise runs without the M25 fatigue.',
+'Chauffeur transfers for Radlett, Harpenden, St Albans and Hadley Wood: early Heathrow departures, Luton in minutes, and Southampton cruise runs.',
 'Chauffeur Transfers Across Hertfordshire, Timed to the Minute',
 [('/essex-chauffeur-airport-cruise-transfers/','Essex chauffeur transfers'),
  ('/airport-parking-vs-chauffeur.html','Airport parking vs a chauffeur'),
@@ -48,7 +48,7 @@ A cruise from Southampton is a proper journey from Hertfordshire, most of the M2
 
 ('wfc-berks','wfc','/berkshire-bucks-chauffeur-transfers/',
 'Berkshire and Buckinghamshire Chauffeur Transfers | Woodford Chauffeur Cars',
-'Chauffeur service for Ascot, Windsor, Beaconsfield and Gerrards Cross: Heathrow minutes away, Southampton cruises down the M3, and Royal Ascot 2027 on the doorstep.',
+'Chauffeur service for Ascot, Windsor, Beaconsfield and Gerrards Cross: Heathrow close by, Southampton cruises down the M3, Royal Ascot 2027 on the doorstep.',
 'Chauffeur Transfers Across Berkshire and Bucks',
 [('/surrey-executive-chauffeur-transfers/','Surrey chauffeur transfers'),
  ('/kent-luxury-chauffeur-cruise-transfers/','Kent chauffeur transfers'),
@@ -69,7 +69,7 @@ Royal Ascot is the local fixture, 15 to 19 June 2027, and nothing improves it li
 
 ('wfc-stp','wfc','/st-pancras-eurostar-chauffeur-transfers-london/',
 'St Pancras Eurostar Chauffeur Transfers | Woodford Chauffeur Cars',
-'Arriving at St Pancras on Eurostar? A chauffeur meets you at arrivals with a name board and takes your party and luggage to your hotel, Heathrow or Southampton in one vehicle.',
+'Arriving at St Pancras on Eurostar? A chauffeur meets you at arrivals with a name board and takes your party to your hotel, Heathrow or Southampton in one car.',
 'St Pancras Eurostar Transfers: Met at Arrivals, Driven Door to Door',
 [('/family-airport-transfers-child-seats.html','Family transfers with child seats'),
  ('/kent-luxury-chauffeur-cruise-transfers/','Kent chauffeur transfers'),
