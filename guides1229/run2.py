@@ -8,7 +8,7 @@ S={
 'ban':dict(root='/docker/banburytaxis/site/',url='https://banburytaxis.com',donor='blog/airport-taxi-vs-train-tickets-for-groups/index.html',name='Banbury Taxis',sec='blog',hub='blog/index.html',lab='Blog',bk='/book/',acc='#c9a24a',ink='#15110a',btn='#15110a',soft='#faf6ec',rad='4px',w='860px',cta='Get one fixed price for the whole car from Banbury.'),
 'wfc':dict(root='/var/www/woodfordchauffeurcars.co.uk/',url='https://www.woodfordchauffeurcars.co.uk',donor='blog/uk-eta-visa-guide-visitors.html',name='Woodford Chauffeur Cars',sec='blog',hub='blog/index.html',lab='Blog',bk='/booking/',acc='#d4a259',ink='#16213a',btn='#16213a',soft='#fbf6ee',rad='16px',w='880px',cta='Send your timings and we will confirm the right car.'),
 'rx':dict(root='/var/www/rushxo.co.uk/',url='https://rushxo.co.uk',donor='blog/heathrow-terminal-pickup-guide-for-executives.html',name='Rushxo',sec='blog',hub='blog.html',lab='Blog',bk='/rushxo-booking.html',acc='#c9a84c',ink='#0d1b2a',btn='#0d1b2a',soft='#f5f3ec',rad='10px',w='840px',cta='One car, one driver, one invoice for the whole day.')}
-EXTRA='<style>.nb29w{background:#fff;padding:1px 0}.nb29 ol{margin:0 0 16px;padding-left:24px}.nb29 ol li,.nb29 ul li,.nb29 td,.nb29 strong,.nb29 b,.nb29 label,.nb29 legend,.nb29 span{color:inherit}.nb29 .fst{font-size:13px;padding:12px 0}</style>'
+EXTRA='<style>.nb29w{background:#fff;padding:1px 0}.nb29.nb29i{max-width:none;margin:0;padding:6px 0 10px;font-size:inherit;color:inherit}.nb29.nb29i h2{color:inherit}.nb29 ol{margin:0 0 16px;padding-left:24px}.nb29 ol li,.nb29 ul li,.nb29 td,.nb29 strong,.nb29 b,.nb29 label,.nb29 legend,.nb29 span{color:inherit}.nb29 .fst{font-size:13px;padding:12px 0}</style>'
 def css(c): return gen.css(c).replace('.nb29 .cards','.nb29 .nbc')+EXTRA
 rd=lambda f:open(f,encoding='utf-8').read()
 def meta(s,key,val,attr='content',tag='meta'):
@@ -55,12 +55,11 @@ def build(D):
 def insert_at(k,s,anchor):
     if anchor:
         m=re.search(r'<h[23][^>]*>\s*'+re.escape(anchor),s);assert m,('anchor',anchor)
-        i=s.rfind('</section>',0,m.start())
-        j=s.rfind('<section',0,m.start())
-        # same open section as the anchor: go just before the heading itself
-        return m.start() if j>i and k=='gat' else (i+10)
+        i=s.rfind('</section>',0,m.start());j=s.rfind('<section',0,m.start())
+        # heading inside an open section (or no sections at all): go right before the heading, inline
+        return (m.start(),True) if j>=i else (i+10,False)
     m=re.search(r'<section class="cta-banner"',s);assert m
-    return m.start()
+    return m.start(),False
 if __name__=='__main__':
     GO='--apply' in sys.argv;P=build(lambda k:rd(S[k]['root']+S[k]['donor']));W={};bad=0
     new={x for x in P if x[1][0]=='/'}
@@ -82,9 +81,9 @@ if __name__=='__main__':
     for k,f,an,body in C.I:
         p=S[k]['root']+f;s=W.get(p) or rd(p)
         if '<!--nb29more-->' in s: print('done already',f);continue
-        b=gen.md(body);links(k,f,b);i=insert_at(k,s,an)
-        blk='<!--nb29more-->'+css(S[k])+'<div class="nb29w"><div class="nb29">'+b+'</div></div>'
-        print('improve',k,f[-50:],'| before:',re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',s[i-160:i]))[-38:],'| after:',re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',s[i:i+300]))[:38]);put(p,s[:i]+blk+s[i:])
+        b=gen.md(body);links(k,f,b);i,inl=insert_at(k,s,an)
+        blk='<!--nb29more-->'+css(S[k])+('<div class="nb29 nb29i">' if inl else '<div class="nb29w"><div class="nb29">')+b+('</div>' if inl else '</div></div>')
+        print('improve',k,'inline' if inl else 'section',f[-50:],'| before:',re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',s[i-160:i]))[-38:],'| after:',re.sub(r'\s+',' ',re.sub(r'<[^>]+>',' ',s[i:i+300]))[:38]);put(p,s[:i]+blk+s[i:])
     for k,c in S.items():
         for f,t in [('index.html','Travel guides and tools'),(c['hub'],'New guides and tools')]:
             p=c['root']+f;s=W.get(p) or rd(p)
