@@ -1,6 +1,17 @@
 #!/usr/bin/env python3
 """Banbury: build the missing reverse route pages (X -> Banbury).
 
+PRICING. Banbury's own booking engine (/docker/banburytaxis/booking-data/
+fare-engine.js) is byte-identical to the Gatwick one -- same version string
+2026-09-21h-csz, same output -- and it does NOT reproduce Banbury's published
+fares (engine 163 vs published 176 for Heathrow, 103 vs 118 for Birmingham
+Airport, 78 vs 89 for Oxford). So:
+  * where the twin already publishes a fare, the reverse reuses THAT fare, so
+    the site never shows two different prices for the same journey;
+  * where the twin publishes no fare at all (68 of 74 routes), the engine price
+    is used, computed from the twin's own stated road mileage.
+A page is still skipped rather than guessed if neither route yields a number.
+
 The site has 74 banbury-to-X route pages and only 5 reverses, so every inbound
 query ("heathrow to banbury taxi") has no page. Each new page is built from its
 existing twin and reuses that twin's OWN published fare, distance and duration.
@@ -55,9 +66,48 @@ def pretty(slug):
     name = name.replace('Bicester North Station', 'Bicester North station')
     return name
 
+def engine_prices(mileage):
+    """One node call: slug -> engine fare for the stated mileage."""
+    import subprocess
+    js = '''
+const F=require('/docker/banburytaxis/booking-data/fare-engine.js');
+const m=%s, out={}, when=new Date('2026-07-15T10:00:00');
+for(const k in m){ try{ out[k]=Math.round(F.price('Saloon',m[k],'','',false,when).total); }catch(e){} }
+console.log(JSON.stringify({version:F.version, prices:out}));
+''' % json.dumps(mileage)
+    r = subprocess.run(['node', '-e', js], capture_output=True, text=True, timeout=120)
+    if r.returncode != 0:
+        print('  engine call failed: %s' % r.stderr.strip()[:120])
+        return '', {}
+    d = json.loads(r.stdout)
+    return d['version'], d['prices']
+
+
 forward = sorted(d for d in os.listdir(ROOT)
                  if d.startswith('banbury-to-') and os.path.isdir(os.path.join(ROOT, d))
                  and os.path.exists(os.path.join(ROOT, d, 'index.html')))
+
+# pass 1: read each twin's own stated mileage and published fare (if any)
+facts = {}
+for slug in forward:
+    base0 = re.sub(r'^banbury-to-', '', re.sub(r'-taxi$', '', slug))
+    if os.path.exists(os.path.join(ROOT, '%s-to-banbury-taxi' % base0)):
+        continue
+    t0 = plain(read(os.path.join(ROOT, slug, 'index.html')))
+    mi0 = re.search(r'([0-9]+(?:\.[0-9]+)?)\s*miles', t0)
+    if not mi0:
+        continue
+    # a published fare, but never the Congestion Charge or ULEZ figure
+    pub = None
+    for m0 in re.finditer(r'£\s?([0-9]{2,4})', t0):
+        ctx = t0[max(0, m0.start() - 90):m0.end() + 40].lower()
+        if 'congestion' in ctx or 'ulez' in ctx or 'parking' in ctx:
+            continue
+        pub = m0.group(1); break
+    facts[slug] = {'miles': float(mi0.group(1)), 'pub': pub}
+
+ver, eng = engine_prices({k: v['miles'] for k, v in facts.items()})
+print('engine: %s | priced by engine: %d' % (ver or 'UNAVAILABLE', len(eng)))
 
 made, skipped, dirs = [], [], []
 for slug in forward:
@@ -68,17 +118,21 @@ for slug in forward:
     if os.path.exists(rev_dir):
         continue
 
+    if slug not in facts:
+        skipped.append((rev_slug, 'no road distance stated on twin')); continue
     h = read(os.path.join(ROOT, slug, 'index.html'))
     txt = plain(h)
-
-    fare = re.search(r'£\s?([0-9]{2,4})', txt)
-    miles = re.search(r'([0-9]+(?:\.[0-9]+)?)\s*miles', txt)
     mins = re.search(r'\b([0-9]{2,3})\s*(?:minutes|mins)\b', txt)
-    if not (fare and miles):
-        skipped.append((rev_slug, 'no fare or distance in twin'))
-        continue
-    fare_v, miles_v = fare.group(1), miles.group(1)
     mins_v = mins.group(1) if mins else None
+    miles_v = ('%g' % facts[slug]['miles'])
+
+    # published fare wins, so the reverse never contradicts the live forward page
+    if facts[slug]['pub']:
+        fare_v, src = facts[slug]['pub'], 'published'
+    elif eng.get(slug):
+        fare_v, src = str(eng[slug]), 'engine'
+    else:
+        skipped.append((rev_slug, 'no published fare and engine gave none')); continue
 
     is_air = any(k in base for k in AIRPORTS)
     is_stn = any(k in base for k in STATIONS)
@@ -204,7 +258,7 @@ for slug in forward:
                     % (json.dumps(ld), json.dumps(crumbs)), 1)
 
     page = nh + main + tail
-    made.append((rev_slug, dest, fare_v, miles_v))
+    made.append((rev_slug, dest, fare_v, miles_v, src))
     dirs.append(rev_dir)
     if APPLY:
         os.makedirs(rev_dir, exist_ok=True)
@@ -216,8 +270,10 @@ print('  reverse pages to build: %d' % len(made))
 print('  skipped (no real data): %d' % len(skipped))
 for s, why in skipped[:6]:
     print('      %-44s %s' % (s, why))
-for s, d, f, m in made[:8]:
-    print('      + %-44s £%s, %s mi' % (s, f, m))
+from collections import Counter
+print('  price source: %s' % dict(Counter(x[4] for x in made)))
+for s, d, f, m, src in made[:8]:
+    print('      + %-42s £%-5s %s mi  (%s)' % (s, f, m, src))
 if APPLY:
     json.dump(dirs, open(LOG, 'w'))
     print('  undo log: %s' % LOG)
