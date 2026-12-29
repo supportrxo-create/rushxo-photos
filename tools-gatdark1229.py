@@ -4,8 +4,9 @@
 spans, and to bare text after <br> in the same cards. Undo: /root/px/gatdark1229.jsonl"""
 import re, os, sys, json
 
-ROOT = '/docker/gatwick-airporttaxis/site'
-UNDO = '/root/px/gatdark1229.jsonl'
+import sys as _s
+ROOT = next((a for a in _s.argv[1:] if not a.startswith('--')), '/docker/gatwick-airporttaxis/site')
+UNDO = '/root/px/gatdark1229-' + ROOT.strip('/').replace('/', '_') + '.jsonl'
 APPLY = '--apply' in sys.argv
 
 card_re = re.compile(r'<div style="background:#18202b[^"]*">.*?</div>', re.S)
