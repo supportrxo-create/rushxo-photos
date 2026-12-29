@@ -37,6 +37,7 @@ for dirpath, dirs, files in os.walk(ROOT):
     for fn in files:
         if not fn.endswith('.html'): continue
         fp = os.path.join(dirpath, fn)
+        if re.match(r'^/[a-z]{2}(/|$)', fp[len(ROOT):]): continue  # leave language variants alone
         s = open(fp, encoding='utf-8', errors='ignore').read()
         if 'noindex' in s[:6000]: continue
         mt = t_re.search(s)
