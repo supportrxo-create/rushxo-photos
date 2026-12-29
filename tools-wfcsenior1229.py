@@ -148,11 +148,11 @@ fill.style.width=(n/boxes.length*100)+'%';pct.textContent=n+' of '+boxes.length+
 </script>
 
 <h2>Questions families ask</h2>
-<div class="wfc-faq-vis">%s</div>
+<div class="wfc-faq-vis">__FAQ__</div>
 
 <p><a href="/">Woodford Chauffeur Cars home</a> &middot; <a href="/booking/">Book an assisted transfer</a></p>
 </div>
-""" % faq_html
+""".replace("__FAQ__", faq_html)
 
 page = head + body + ('</main>' if HAS_MAIN else '') + foot
 # ensure wfc-q style exists
