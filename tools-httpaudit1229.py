@@ -98,22 +98,27 @@ def status_map(domain, urls):
         # and each result carries its own url_effective as the key
         with tempfile.NamedTemporaryFile('w', suffix='.curl', delete=False) as fh:
             for u in chunk:
-                fh.write('url = "https://%s%s"\n' % (domain, u))
+                # one output directive PER url: a single -o only applies to the
+                # first url, and the other bodies would land in stdout and
+                # corrupt the parse
+                fh.write('url = "https://%s%s"\noutput = "/dev/null"\n' % (domain, u))
             cfg = fh.name
         try:
-            out = sh('curl -sk -o /dev/null -m 10 --max-redirs 0 '
+            out = sh('curl -sk -m 10 --max-redirs 0 '
                      '--resolve %s:443:127.0.0.1 '
-                     '-w "%%{http_code}\\t%%{url_effective}\\t%%{redirect_url}\\n" -K %s'
+                     '-w "RX\\t%%{http_code}\\t%%{url_effective}\\t%%{redirect_url}\\n" -K %s'
                      % (domain, cfg))
         finally:
             os.unlink(cfg)
         pref = 'https://' + domain
         for line in out.splitlines():
-            f = line.split('\t')
-            if len(f) < 2:
+            if not line.startswith('RX\t'):
                 continue
-            code, eff = f[0].strip(), f[1].strip()
-            red = f[2].strip() if len(f) > 2 else ''
+            f = line.split('\t')
+            if len(f) < 3:
+                continue
+            code, eff = f[1].strip(), f[2].strip()
+            red = f[3].strip() if len(f) > 3 else ''
             if eff.startswith(pref):
                 res[eff[len(pref):] or '/'] = (code, red)
     chunks = [urls[i:i+BATCH] for i in range(0, len(urls), BATCH)]
