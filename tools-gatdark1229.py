@@ -15,9 +15,10 @@ span_re = re.compile(r'<span style="font-size:\.88rem">')
 pages = cards = spans = 0
 undo = open(UNDO, 'w') if APPLY else None
 for dirpath, dirs, files in os.walk(ROOT):
-    if 'index.html' not in files:
+  for fn in files:
+    if not fn.endswith('.html'):
         continue
-    fp = os.path.join(dirpath, 'index.html')
+    fp = os.path.join(dirpath, fn)
     s = open(fp, encoding='utf-8').read()
     orig = s
     n_sp = 0
