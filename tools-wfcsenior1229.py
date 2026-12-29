@@ -31,13 +31,19 @@ if UNDO:
 
 # shell donor: a standard route page with visible FAQ (standard nav/foot)
 donor = None
-for p in sorted(glob.glob(ROOT + '/*/index.html')):
-    h = open(p, encoding='utf-8', errors='replace').read()
-    if 'wfc-faq-vis' in h and '<main' in h and '<footer' in h:
-        donor = (p, h); break
+for pat in (ROOT + '/*/index.html', ROOT + '/*/*/index.html'):
+    for pp in sorted(glob.glob(pat)):
+        h = open(pp, encoding='utf-8', errors='replace').read()
+        if 'wfc-faq-vis' in h and '<footer' in h and ('<main' in h or '<h1' in h):
+            donor = (pp, h); break
+    if donor:
+        break
 assert donor, 'no donor page found'
 dp, dh = donor
 mhead = re.search(r'[\s\S]*?<main[^>]*>', dh)
+HAS_MAIN = bool(mhead)
+if not HAS_MAIN:
+    mhead = re.search(r'[\s\S]*?(?=<h1)', dh)
 mfoot = re.search(r'<footer[\s\S]*$', dh)
 head, foot = mhead.group(0), mfoot.group(0)
 cm = re.search(r'rel="canonical" href="(https?://[^/"]+)', dh)
@@ -149,7 +155,7 @@ fill.style.width=(n/boxes.length*100)+'%';pct.textContent=n+' of '+boxes.length+
 </div>
 """ % faq_html
 
-page = head + body + '</main>' + foot
+page = head + body + ('</main>' if HAS_MAIN else '') + foot
 # ensure wfc-q style exists
 if 'wfc-q' not in head:
     pass
