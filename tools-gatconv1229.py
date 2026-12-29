@@ -48,7 +48,7 @@ BAR = ('<div class="gat-cta-1229" style="position:fixed;bottom:0;left:0;right:0;
        '<a href="tel:+441737301428" style="flex:1;text-align:center;background:#18202b;'
        'color:#fff;padding:12px 6px;border-radius:999px;text-decoration:none;'
        'border:1px solid #2a3648">Call 01737 301428</a></div>'
-       '<style>@media(min-width:768px){.gat-cta-1229{display:none}}'
+       '<style>@media(min-width:768px){.gat-cta-1229{display:none!important}}'
        '@media(max-width:767.9px){body{padding-bottom:70px}}</style>')
 
 pages = swaps = strips = bars = 0
