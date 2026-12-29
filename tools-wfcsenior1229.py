@@ -64,6 +64,10 @@ faq = [
   "Waiting time is free for the first 60 minutes after landing, which covers immigration and baggage reclaim. The driver meets your arrival in the hall with a name board."),
 ]
 
+faq_ents = []
+for q, a in faq:
+    faq_ents.append({"@type": "Question", "name": q,
+                     "acceptedAnswer": {"@type": "Answer", "text": a}})
 schema = json.dumps({"@context": "https://schema.org", "@graph": [
  {"@type": "LimousineBusService", "@id": BASE + "/#senior",
   "name": "Woodford Chauffeur Cars \u2014 Senior & Assisted Chauffeur Service",
@@ -75,9 +79,7 @@ schema = json.dumps({"@context": "https://schema.org", "@graph": [
  {"@type": "BreadcrumbList", "itemListElement": [
    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
    {"@type": "ListItem", "position": 2, "name": "Senior & Assisted Transfers", "item": CANON}]},
- {"@type": "FAQPage", "mainEntity": [
-   {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}}
-   for q, a in faq]}
+ {"@type": "FAQPage", "mainEntity": faq_ents}
 ], ensure_ascii=False)
 head = head.replace('</head>', '<script type="application/ld+json">%s</script></head>' % schema, 1)
 
@@ -105,6 +107,41 @@ body = """
 <li><strong>West End matinees and family lunches.</strong> Door-to-door afternoon and evening hire, so older guests step from the lobby straight into a warm, waiting car.</li>
 </ul>
 
+<h2>Plan the journey: two quick tools</h2>
+<div class="sx-tool"><h3>Which car suits the trip?</h3>
+<p class="sx-muted">Answer three questions and we'll suggest the right Mercedes.</p>
+<label>Passengers <select id="sxp"><option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></label>
+<label>Large cases <select id="sxc"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select></label>
+<label class="sx-chk"><input type="checkbox" id="sxw"> Folding wheelchair or walker coming along</label>
+<p id="sxout" class="sx-out" role="status">Suggested car: <strong>Mercedes S-Class</strong> &mdash; quiet comfort for a couple with light luggage.</p>
+</div>
+<div class="sx-tool"><h3>Assisted travel day checklist</h3>
+<p class="sx-muted">Tick items off as you prepare &mdash; then print it for the hallway table.</p>
+<div id="sxlist">
+<label class="sx-chk"><input type="checkbox"> Passports, tickets or boarding passes in the day bag</label>
+<label class="sx-chk"><input type="checkbox"> Medication and glasses in hand luggage, not the big case</label>
+<label class="sx-chk"><input type="checkbox"> Wheelchair or walker mentioned on the booking</label>
+<label class="sx-chk"><input type="checkbox"> Phone charged, with our number saved</label>
+<label class="sx-chk"><input type="checkbox"> A family member set up for the arrival confirmation</label>
+<label class="sx-chk"><input type="checkbox"> Cases closed and by the front door for the chauffeur</label>
+<label class="sx-chk"><input type="checkbox"> Keys, coat and comfortable shoes for the terminal</label>
+</div>
+<div class="sx-bar"><div id="sxfill"></div></div>
+<p><span id="sxpct">0 of 7 done</span> &nbsp; <button type="button" class="btn" onclick="window.print()">Print checklist</button></p>
+</div>
+<script>
+(function(){
+var p=document.getElementById('sxp'),c=document.getElementById('sxc'),w=document.getElementById('sxw'),o=document.getElementById('sxout');
+function pick(){var np=+p.value,nc=+c.value,wh=w.checked;
+var v=wh||np>3||nc>3;
+o.innerHTML='Suggested car: <strong>'+(v?'Mercedes V-Class':'Mercedes S-Class')+'</strong> &mdash; '+(v?'wide sliding doors, a low step in, and boot room for '+(wh?'the wheelchair or walker plus ':'')+'full-size cases.':'quiet comfort for a couple with light luggage.');}
+[p,c,w].forEach(function(e){e.addEventListener('change',pick)});
+var boxes=document.querySelectorAll('#sxlist input'),fill=document.getElementById('sxfill'),pct=document.getElementById('sxpct');
+boxes.forEach(function(b){b.addEventListener('change',function(){var n=0;boxes.forEach(function(x){if(x.checked)n++});
+fill.style.width=(n/boxes.length*100)+'%';pct.textContent=n+' of '+boxes.length+' done';})});
+})();
+</script>
+
 <h2>Questions families ask</h2>
 <div class="wfc-faq-vis">%s</div>
 
@@ -115,7 +152,18 @@ body = """
 page = head + body + '</main>' + foot
 # ensure wfc-q style exists
 if 'wfc-q' not in head:
-    page = page.replace('</head>', '<style>.wfc-q{border:1px solid rgba(125,125,125,.3);border-radius:8px;margin:.5rem 0;padding:.2rem .8rem}.wfc-q summary{cursor:pointer;font-weight:600;padding:.5rem 0}</style></head>', 1)
+    pass
+page = page.replace('</head>', '<style>.wfc-q{border:1px solid rgba(125,125,125,.3);border-radius:8px;margin:.5rem 0;padding:.2rem .8rem}.wfc-q summary{cursor:pointer;font-weight:600;padding:.5rem 0}'
+    '.sx-tool{border:1px solid rgba(125,125,125,.3);border-radius:14px;padding:1rem 1.1rem;margin:1rem 0}'
+    '.sx-tool label{display:inline-block;margin:.3rem 1rem .3rem 0}'
+    '.sx-tool select{padding:.35rem .5rem;border-radius:8px}'
+    '.sx-chk{display:block!important;padding:.3rem 0;cursor:pointer}'
+    '.sx-muted{opacity:.75;font-size:.95rem}'
+    '.sx-out{border-left:4px solid #16a34a;padding:.5rem .8rem;background:rgba(22,163,74,.07);border-radius:6px}'
+    '.sx-bar{height:10px;border-radius:999px;background:rgba(125,125,125,.25);overflow:hidden;margin:.5rem 0}'
+    '#sxfill{height:100%;width:0;background:#16a34a;transition:width .25s}'
+    '@media print{header,footer,nav,.btn{display:none!important}}'
+    '</style></head>', 1)
 
 print('donor shell:', dp)
 print('canonical:', CANON)
