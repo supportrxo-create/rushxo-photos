@@ -62,6 +62,8 @@ def read(p):
         return ''
 
 LINK_RE = re.compile(r'<a\b[^>]*?href\s*=\s*["\']([^"\'#?]+)', re.I)
+# a usable site-relative path: no whitespace, no quotes, no shell metacharacters
+OK_URL = re.compile(r'^/[A-Za-z0-9._~%!$&()*+,;=:@/-]*$')
 
 def links_in(html, base):
     out = set()
@@ -81,22 +83,39 @@ def links_in(html, base):
                 if stack: stack.pop()
             elif p != '.':
                 stack.append(p)
-        out.add('/'.join(stack) or '/')
+        cand = '/'.join(stack) or '/'
+        if OK_URL.match(cand) and len(cand) < 400:
+            out.add(cand)
     return out
 
 def status_map(domain, urls):
     """HTTP status + redirect target for every url, origin-direct, batched."""
     urls = list(urls)
     res = {}
+    import tempfile
     def run(chunk):
-        args = ' '.join('"https://%s%s"' % (domain, u.replace('"', '%22')) for u in chunk)
-        out = sh('curl -sk -o /dev/null -m 10 --max-redirs 0 '
-                 '--resolve %s:443:127.0.0.1 '
-                 '-w "%%{http_code} %%{redirect_url}\\n" %s' % (domain, args))
-        lines = [l for l in out.splitlines() if l.strip()]
-        for u, line in zip(chunk, lines):
-            p = line.split(None, 1)
-            res[u] = (p[0], p[1].strip() if len(p) > 1 else '')
+        # urls go through a curl config file, so no shell quoting can misalign them,
+        # and each result carries its own url_effective as the key
+        with tempfile.NamedTemporaryFile('w', suffix='.curl', delete=False) as fh:
+            for u in chunk:
+                fh.write('url = "https://%s%s"\n' % (domain, u))
+            cfg = fh.name
+        try:
+            out = sh('curl -sk -o /dev/null -m 10 --max-redirs 0 '
+                     '--resolve %s:443:127.0.0.1 '
+                     '-w "%%{http_code}\\t%%{url_effective}\\t%%{redirect_url}\\n" -K %s'
+                     % (domain, cfg))
+        finally:
+            os.unlink(cfg)
+        pref = 'https://' + domain
+        for line in out.splitlines():
+            f = line.split('\t')
+            if len(f) < 2:
+                continue
+            code, eff = f[0].strip(), f[1].strip()
+            red = f[2].strip() if len(f) > 2 else ''
+            if eff.startswith(pref):
+                res[eff[len(pref):] or '/'] = (code, red)
     chunks = [urls[i:i+BATCH] for i in range(0, len(urls), BATCH)]
     with ThreadPoolExecutor(max_workers=WORKERS) as ex:
         list(ex.map(run, chunks))
