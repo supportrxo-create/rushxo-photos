@@ -19,9 +19,9 @@ UNDO = '--undo' in sys.argv
 
 if UNDO:
     import shutil
-    d = os.path.join(ROOT, SLUG)
-    if os.path.isdir(d):
-        shutil.rmtree(d); print('removed page dir')
+    f = os.path.join(ROOT, SLUG + '.html')
+    if os.path.isfile(f):
+        os.remove(f); print('removed page file')
     n = 0
     for line in open(LOG, encoding='utf-8'):
         r = json.loads(line)
@@ -31,13 +31,10 @@ if UNDO:
 
 # shell donor: a standard route page with visible FAQ (standard nav/foot)
 donor = None
-for pat in (ROOT + '/*/index.html', ROOT + '/*/*/index.html'):
-    for pp in sorted(glob.glob(pat)):
-        h = open(pp, encoding='utf-8', errors='replace').read()
-        if 'wfc-faq-vis' in h and '<footer' in h and ('<main' in h or '<h1' in h):
-            donor = (pp, h); break
-    if donor:
-        break
+for pp in sorted(glob.glob(ROOT + '/*-to-*.html')):
+    h = open(pp, encoding='utf-8', errors='replace').read()
+    if '<footer' in h and ('<main' in h or '<h1' in h) and 'rel="canonical"' in h:
+        donor = (pp, h); break
 assert donor, 'no donor page found'
 dp, dh = donor
 mhead = re.search(r'[\s\S]*?<main[^>]*>', dh)
@@ -46,9 +43,11 @@ if not HAS_MAIN:
     mhead = re.search(r'[\s\S]*?(?=<h1)', dh)
 mfoot = re.search(r'<footer[\s\S]*$', dh)
 head, foot = mhead.group(0), mfoot.group(0)
+cfull = re.search(r'rel="canonical" href="([^"]+)"', dh)
 cm = re.search(r'rel="canonical" href="(https?://[^/"]+)', dh)
 BASE = cm.group(1) if cm else 'https://www.woodfordchauffeurcars.co.uk'
-CANON = BASE + '/' + SLUG + '/'
+EXT = '.html' if (cfull and cfull.group(1).endswith('.html')) else ''
+CANON = BASE + '/' + SLUG + EXT
 
 TITLE = 'Senior &amp; Assisted Chauffeur Transfers | Airport, Cruise Port &amp; Medical Car Service | Woodford Chauffeur Cars'
 DESC = 'Door-to-door assisted chauffeur service across Kent, Essex and London for older travellers. Patient, uniformed drivers in spacious Mercedes V-Class and S-Class cars for cruises, airports and appointments.'
@@ -177,15 +176,13 @@ print('page length:', len(page))
 
 if APPLY:
     logfh = open(LOG, 'w', encoding='utf-8')
-    d = os.path.join(ROOT, SLUG)
-    os.makedirs(d, exist_ok=True)
-    open(os.path.join(d, 'index.html'), 'w', encoding='utf-8').write(page)
+    open(os.path.join(ROOT, SLUG + '.html'), 'w', encoding='utf-8').write(page)
     # homepage link
     hp = os.path.join(ROOT, 'index.html')
     hh = open(hp, encoding='utf-8', errors='replace').read()
     if SLUG not in hh and '<footer' in hh:
         box = ('<div class="wrap" style="margin:1.2rem auto;max-width:900px"><p><strong>Travelling with older parents?</strong> '
-               '<a href="/%s/">Senior &amp; assisted door-to-door transfers</a> &mdash; arm-to-door help, easy step-in V-Class, and the fare fixed when you book.</p></div>' % SLUG)
+               '<a href="/%s.html">Senior &amp; assisted door-to-door transfers</a> &mdash; arm-to-door help, easy step-in V-Class, and the fare fixed when you book.</p></div>' % SLUG)
         logfh.write(json.dumps({'p': hp, 'o': hh}) + '\n'); logfh.flush()
         open(hp, 'w', encoding='utf-8').write(hh.replace('<footer', box + '<footer', 1))
         print('homepage linked')
