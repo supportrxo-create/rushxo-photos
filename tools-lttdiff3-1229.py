@@ -27,8 +27,19 @@ if UNDO:
     print('reverted %d' % n); sys.exit(0)
 
 GUIDE_HEADS = ('A little about ', 'Travelling locally in ',
-               'Common collection spots in ', 'Airport cars from ',
+               'Common collection spots in ', 'Drop-off points at ',
+               'Airport cars from ',
                'Waiting and parking in ', 'Good to know in ')
+
+import re as _re
+HEAD_REWRITES = [
+    (_re.compile(r'<h2([^>]*)>Drop-off points at '), r'<h2\1>Where we can set you down at '),
+    (_re.compile(r'<h2([^>]*)>Best times to travel</h2>'), r'<h2\1>When to set off</h2>'),
+    (_re.compile(r'<h2([^>]*)>Accessibility and stopping rules</h2>'), r'<h2\1>Access, stopping and step-free notes</h2>'),
+    (_re.compile(r'<h2([^>]*)>Luggage and vehicle advice</h2>'), r'<h2\1>Bags, boots and which car to pick</h2>'),
+    (_re.compile(r'<h2([^>]*)>Frequently asked questions</h2>'), r'<h2\1>Your questions answered</h2>'),
+    (_re.compile(r'<h2([^>]*)>More routes from '), r'<h2\1>Other journeys from '),
+]
 
 def rework(h):
     m = re.search(r'<h1[^>]*>Taxi from (.+?) to (.+?)</h1>', h)
@@ -83,6 +94,11 @@ for dp, dn, fn in os.walk(ROOT):
         p = os.path.join(dp, f)
         h = open(p, encoding='utf-8', errors='replace').read()
         out = rework(h)
+        base = out if out else h
+        rew = base
+        for rx, rep in HEAD_REWRITES:
+            rew = rx.sub(rep, rew)
+        out = rew
         if out and out != h:
             done += 1
             if APPLY:
@@ -90,7 +106,7 @@ for dp, dn, fn in os.walk(ROOT):
                 open(p, 'w', encoding='utf-8').write(out)
         else:
             skipped += 1
-print('%s: %d pages reordered, %d left as-is'
+print('%s: %d pages changed (reorder and/or headings), %d left as-is'
       % ('APPLIED' if APPLY else 'DRY RUN', done, skipped))
 if logfh:
     logfh.close()
