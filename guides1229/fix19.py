@@ -27,10 +27,14 @@ def cutcard(s,anchor):
     return s[:start]+s[j:],1
 
 RXS=[re.compile(r'<li><strong>Teams and parties of up to 16:</strong> 16-seater, £\d+</li>'),
+     re.compile(r'<li><strong>Teams, wedding parties and school trips up to 16:</strong> 16-seater, £\d+</li>'),
      re.compile(r'<a href="/fleet/16-seater/">.*?</a>',re.S),
      re.compile(r'<a href="/vehicles/minibus/">.*?</a>',re.S),
      re.compile(r'<li[^>]*>&#10003; Mercedes Sprinter 16-seat[^<]*</li>')]
 REPL=[('a 16-seat minibus, choose','a nine-seat minibus, choose'),
+      ('Saloon, Executive, 8-seater and 16-seater','Saloon, Executive and 9-seater'),
+      ('8 and 16 seaters for events and days out','9-seaters for events and days out'),
+      ('<b>Minibus</b><span>16 passengers</span>','<b>Minibus</b><span>8 passengers</span>'),
       (' or a 16-seater. Fixed price','. Fixed price'),
       (' or a 16-seater',''),
       ('From two passengers to sixteen','From two passengers to eight'),
