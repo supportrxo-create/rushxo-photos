@@ -80,7 +80,7 @@ schema = json.dumps({"@context": "https://schema.org", "@graph": [
    {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
    {"@type": "ListItem", "position": 2, "name": "Senior & Assisted Transfers", "item": CANON}]},
  {"@type": "FAQPage", "mainEntity": faq_ents}
-], ensure_ascii=False)
+]}, ensure_ascii=False)
 head = head.replace('</head>', '<script type="application/ld+json">%s</script></head>' % schema, 1)
 
 faq_html = ''.join('<details class="wfc-q"><summary>%s</summary><p>%s</p></details>' % (q, a) for q, a in faq)
