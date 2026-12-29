@@ -31,12 +31,22 @@ domain, root = SITES[key]
 LOG = '/root/px/hopfix1229-%s.json' % key
 
 if UNDO:
-    if not os.path.exists(LOG):
+    n = 0
+    if os.path.exists(LOG + 'l'):
+        for line in open(LOG + 'l', encoding='utf-8'):
+            try:
+                rec = json.loads(line)
+            except Exception:
+                continue          # a torn last line from a killed run
+            if os.path.exists(rec['p']):
+                open(rec['p'], 'w', encoding='utf-8').write(rec['o']); n += 1
+    elif os.path.exists(LOG):
+        for p, o in json.load(open(LOG)).items():
+            if os.path.exists(p):
+                open(p, 'w', encoding='utf-8').write(o); n += 1
+    else:
         print('no log'); sys.exit(1)
-    for p, o in json.load(open(LOG)).items():
-        if os.path.exists(p):
-            open(p, 'w', encoding='utf-8').write(o)
-    print('reverted'); sys.exit(0)
+    print('reverted %d files' % n); sys.exit(0)
 
 def sh(c):
     return subprocess.run(c, shell=True, capture_output=True, text=True, timeout=600).stdout
@@ -94,26 +104,36 @@ print('targets left alone (dead/loop/external) : %d' % len(unresolved))
 for u in unresolved[:8]:
     print('      %s' % u)
 
-orig, changed, inst = {}, 0, 0
+# one compiled alternation, applied in a single pass per file: 769 sequential
+# str.replace calls over 18k files is what made the first GLT run time out
+changed = inst = 0
+if rewrite:
+    rx = re.compile('href="(' + '|'.join(re.escape(k) for k in
+                    sorted(rewrite, key=len, reverse=True)) + ')"')
+    sub = lambda m: 'href="%s"' % rewrite[m.group(1)]
+else:
+    rx = None
+
+# the undo log is written incrementally, one JSON line per file, so an
+# interrupted run still leaves a usable record of what it changed
+logfh = open(LOG + 'l', 'w', encoding='utf-8') if APPLY else None
 for p in files:
+    if rx is None:
+        break
     try:
         h = open(p, encoding='utf-8', errors='replace').read()
     except Exception:
         continue
-    out, n = h, 0
-    for bad, good in rewrite.items():
-        pat = 'href="%s"' % bad
-        c = out.count(pat)
-        if c:
-            out = out.replace(pat, 'href="%s"' % good)
-            n += c
+    out, n = rx.subn(sub, h)
     if n:
         changed += 1; inst += n
-        orig[p] = h
         if APPLY:
+            logfh.write(json.dumps({'p': p, 'o': h}) + '\n')
+            logfh.flush()
             open(p, 'w', encoding='utf-8').write(out)
+if logfh:
+    logfh.close()
 
 print('%s: %d pages, %d link instances' % ('APPLIED' if APPLY else 'DRY RUN', changed, inst))
 if APPLY:
-    json.dump(orig, open(LOG, 'w'))
-    print('undo log: %s' % LOG)
+    print('undo log: %sl (one json line per file)' % LOG)
