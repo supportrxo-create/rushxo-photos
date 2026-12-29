@@ -57,7 +57,7 @@ AIRPORTY = ('gatwick', 'heathrow', 'luton', 'stansted', 'city-airport', 'southen
 
 def parse_twin(slug):
     h = open(os.path.join(ROOT, slug, 'index.html'), encoding='utf-8', errors='replace').read()
-    m = re.search(r'<h1[^>]*>(.+?) to (.+?) Taxi</h1>', h)
+    m = re.search(r'<h1[^>]*>([^<]+?) to ([^<]+?) Taxi\b', h)
     if not m:
         return None
     a, b = m.group(1).strip(), m.group(2).strip()
