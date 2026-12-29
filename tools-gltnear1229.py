@@ -18,7 +18,7 @@ AIRPORTS = [('Heathrow', 'heathrow'), ('Gatwick', 'gatwick'),
             ('London City', 'london-city')]
 EVENTY = ('stadium', 'arena', 'o2', 'wembley', 'excel', 'court', 'park')
 
-TABLE_ANCHOR = '<table style="width:100%;border-collapse:collapse;font-size:.95em;margin:1em 0">'
+TABLE_RE = re.compile(r'<table[^>]*>')
 DISC = 'Road distances are approximate and vary by route and traffic.</p>'
 EVENT_H2 = '<h2 style="margin-top:0;font-size:1.25em">Event-day pickup tips</h2>'
 
@@ -75,15 +75,21 @@ def fix_charsplit(s):
 def fares_line(venue_slug):
     parts = []
     for name, aslug in AIRPORTS:
-        rp = os.path.join(ROOT, f'{aslug}-to-{venue_slug}-taxi.html')
-        if not os.path.isfile(rp):
+        rp = None
+        for cand in (f'{aslug}-to-{venue_slug}-taxi.html', f'{aslug}-to-{venue_slug}.html',
+                     f'{aslug}-airport-to-{venue_slug}-taxi.html'):
+            cp = os.path.join(ROOT, cand)
+            if os.path.isfile(cp):
+                rp = cp
+                break
+        if rp is None:
             continue
         try:
             m = re.search(r'from \u00a3(\d+)', open(rp, encoding='utf-8').read())
         except Exception:
             continue
         if m:
-            parts.append(f'<a href="/{aslug}-to-{venue_slug}-taxi.html" style="color:#e8b830">'
+            parts.append(f'<a href="/{os.path.basename(rp)}" style="color:#e8b830">'
                          f'{name} from &pound;{m.group(1)}</a>')
     if not parts:
         return ''
@@ -107,22 +113,32 @@ for f in sorted(os.listdir(ROOT)):
     if n:
         did.append('charfix:%d' % n)
         charfix += n
-    if 'gln-cta-1229' not in s and TABLE_ANCHOR in s:
-        s = s.replace(TABLE_ANCHOR, cta_box(venue, any(k in venue_slug for k in EVENTY))
-                      + TABLE_ANCHOR, 1)
-        did.append('cta')
-        boxes += 1
-    if 'gln-fares-1229' not in s and DISC in s:
+    if 'gln-cta-1229' not in s:
+        tm2 = TABLE_RE.search(s)
+        if tm2:
+            s = s[:tm2.start()] + cta_box(venue, any(k in venue_slug for k in EVENTY)) + s[tm2.start():]
+            did.append('cta')
+            boxes += 1
+    if 'gln-fares-1229' not in s:
         fl = fares_line(venue_slug)
         if fl:
-            s = s.replace(DISC, DISC + fl, 1)
-            did.append('fares')
-            fares_n += 1
-    if 'gln-cmp-1229' not in s and EVENT_H2 in s:
-        i = s.index(EVENT_H2)
-        j = s.rfind('<section', 0, i)
-        if j > -1:
-            s = s[:j] + COMPARE + s[j:]
+            if DISC in s:
+                s = s.replace(DISC, DISC + fl, 1)
+                did.append('fares')
+                fares_n += 1
+            elif '</table>' in s:
+                s = s.replace('</table>', '</table>' + fl, 1)
+                did.append('fares')
+                fares_n += 1
+    if 'gln-cmp-1229' not in s:
+        i = s.find(EVENT_H2)
+        if i < 0:
+            wm = re.search(r'<h2[^>]*>What.{0,8}s included', s)
+            i = wm.start() if wm else -1
+        if i > -1:
+            j = s.rfind('<section', 0, i)
+            anchor = j if j > -1 and i - j < 400 else i
+            s = s[:anchor] + COMPARE + s[anchor:]
             did.append('cmp')
             cmps += 1
     if 'gln-bar-1229' not in s and '</body>' in s:
