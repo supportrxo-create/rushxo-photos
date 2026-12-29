@@ -6,7 +6,7 @@ PAGES=[
 
 ('wfc-ea','wfc','/east-anglia-to-heathrow-southampton-chauffeur/',
 'East Anglia to Heathrow and Southampton Chauffeur | Woodford Chauffeur Cars',
-'From Cambridge, Norwich, Ipswich or Bury St Edmunds to Heathrow or a Southampton cruise: why one door-to-door chauffeur beats the night-before hotel and the cross-London drag.',
+'Cambridge, Norwich, Ipswich or Bury St Edmunds to Heathrow or a Southampton cruise: one door-to-door chauffeur instead of the night-before hotel and cross-London drag.',
 'East Anglia to Heathrow or Southampton: Sleep in Your Own Bed',
 [('/essex-chauffeur-airport-cruise-transfers/','Essex chauffeur transfers'),
  ('/london-station-transfers-kings-cross-euston-to-southampton-heathrow/','London station transfers'),
@@ -27,7 +27,7 @@ For Southampton sailings we deliver to your ship's own terminal with the garment
 
 ('wfc-cots','wfc','/oxfordshire-cotswolds-to-heathrow-southampton-chauffeur/',
 'Oxfordshire and Cotswolds to Heathrow and Southampton | Woodford Chauffeur Cars',
-'Chauffeur transfers from Oxford, Henley, Cheltenham, Cirencester and the Cotswolds to Heathrow and Southampton cruise terminals: both directions, one car, no platform changes.',
+'Chauffeur transfers from Oxford, Henley, Cheltenham and the Cotswolds to Heathrow and Southampton cruise terminals: one car, no platform changes.',
 'Oxfordshire and the Cotswolds: Two Journeys, One Car',
 [('/berkshire-bucks-chauffeur-transfers/','Berkshire and Bucks transfers'),
  ('/airport-parking-vs-chauffeur.html','Airport parking vs a chauffeur'),
@@ -48,7 +48,7 @@ Couples heading for a sailing who refuse to start a holiday with a motorway; fam
 
 ('wfc-dorset','wfc','/dorset-hampshire-to-heathrow-gatwick-chauffeur/',
 'Dorset and Hampshire to Heathrow and Gatwick Chauffeur | Woodford Chauffeur Cars',
-'From Bournemouth, Poole, Winchester or Chichester to Heathrow or Gatwick: door-to-terminal chauffeur transfers that beat the Woking change and weekend rail works.',
+'Bournemouth, Poole, Winchester or Chichester to Heathrow or Gatwick: door-to-terminal chauffeur transfers that beat the Woking change and weekend rail works.',
 'Dorset and Hampshire to the Airports, Without the Woking Shuffle',
 [('/blog/dorset-hampshire-to-heathrow-without-changing-trains/','No direct train to Heathrow: the explainer'),
  ('/surrey-executive-chauffeur-transfers/','Surrey chauffeur transfers'),
@@ -69,7 +69,7 @@ Living near Southampton, you will not often need us for the ten-minute hop to a 
 
 ('wfc-woking','wfc','/blog/dorset-hampshire-to-heathrow-without-changing-trains/',
 'Dorset and Hampshire to Heathrow Without Changing Trains | Woodford Chauffeur Cars',
-'There is no direct train from Dorset or Hampshire to Heathrow. What the Woking RailAir change really involves with luggage, and the one-vehicle alternative.',
+'There is no direct train from Dorset or Hampshire to Heathrow. What the Woking change really involves with luggage, and the one-vehicle alternative.',
 'No Direct Train to Heathrow: What South Coast Flyers Discover',
 [('/dorset-hampshire-to-heathrow-gatwick-chauffeur/','Dorset and Hampshire chauffeur transfers'),
  ('/family-airport-transfers-child-seats.html','Family transfers with child seats'),
@@ -90,7 +90,7 @@ Light luggage, a midday flight, no children, no works that weekend: the rail-and
 
 ('wfc-stations','wfc','/london-station-transfers-kings-cross-euston-to-southampton-heathrow/',
 'London Station Transfers: King\u2019s Cross and Euston to Southampton and Heathrow | Woodford Chauffeur Cars',
-'Arriving by train from Scotland or the North? A chauffeur meets you on the concourse at King\u2019s Cross, Euston, St Pancras or Paddington and drives you to Southampton or Heathrow.',
+'Arriving by train from Scotland or the North? A chauffeur meets you on the concourse at King\u2019s Cross, Euston or Paddington and drives you to Southampton or Heathrow.',
 'Met at the Concourse: Station Transfers to Southampton and Heathrow',
 [('/st-pancras-eurostar-chauffeur-transfers-london/','St Pancras Eurostar transfers'),
  ('/east-anglia-to-heathrow-southampton-chauffeur/','East Anglia transfers'),
@@ -115,7 +115,7 @@ Cruise luggage does not belong on the Underground, and boarding days have a dead
 
 ('wfc-intercity','wfc','/uk-intercity-chauffeur-transfers-to-london-heathrow-southampton/',
 'UK Intercity Chauffeur Transfers to London, Heathrow and Southampton | Woodford Chauffeur Cars',
-'Door-to-door chauffeur travel from Birmingham, Manchester, Leeds, Bristol and Cardiff to London hotels, Heathrow and Southampton cruise terminals: one fixed fare for the whole party.',
+'Door-to-door chauffeur travel from Birmingham, Manchester, Leeds, Bristol and Cardiff to London, Heathrow and Southampton: one fixed fare for the whole party.',
 'Intercity by Chauffeur: Your Front Door to London, Heathrow or the Ship',
 [('/london-station-transfers-kings-cross-euston-to-southampton-heathrow/','London station transfers'),
  ('/hertfordshire-chauffeur-airport-transfers/','Hertfordshire transfers'),
