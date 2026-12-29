@@ -41,7 +41,7 @@ The flights and hotels get booked in January; the journey to the airport usually
 
 ('glt-excel','glt','/blog/heathrow-to-excel-exhibition-transfers.html',
 'Heathrow to ExCeL London Transfers for Exhibitors | Get London Transfer',
-'Exhibiting at ExCeL London? Fixed-fare transfers from Heathrow and other airports with room for flight cases, roll-up banners and sample boxes, timed around build-up days.',
+'Exhibiting at ExCeL London? Fixed-fare transfers from Heathrow with room for flight cases, banners and sample boxes, timed around build-up days.',
 'Heathrow to ExCeL: Transfers With Room for the Stand',
 [('/8-seater-minicab-london.html','8-seater minicab in London'),
  ('/mpv-hire-london.html','MPV hire in London'),
