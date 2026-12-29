@@ -37,17 +37,22 @@ def rework(h):
     a, b = m.group(1).strip(), m.group(2).strip()
     if not a or not b or a == b:
         return None
-    mm = re.search(r'<main[\s\S]*?</main>', h)
-    if not mm:
+    ms = re.search(r'<main[\s>]', h)
+    if not ms:
         return None
-    main = mm.group(0)
+    start = ms.start()
+    me = re.search(r'</main>|<footer[\s>]|</body>', h[start:])
+    if not me:
+        return None
+    end = start + me.start()
+    main = h[start:end]
     # h2 chunk boundaries inside main
     pos = [x.start() for x in re.finditer(r'<h2[^>]*>', main)]
     if not pos:
         return None
     chunks = []
     for i, s in enumerate(pos):
-        e = pos[i + 1] if i + 1 < len(pos) else main.rfind('</main>')
+        e = pos[i + 1] if i + 1 < len(pos) else len(main)
         head = re.match(r'<h2[^>]*>([^<]*)', main[s:e]).group(1)
         chunks.append((s, e, head))
     def cluster(place):
@@ -66,7 +71,7 @@ def rework(h):
     new_main = main[:sa] + main[sb:eb] + main[sa:ea] + main[eb:]
     if len(new_main) != len(main):
         return None
-    return h[:mm.start()] + new_main + h[mm.end():]
+    return h[:start] + new_main + h[end:]
 
 logfh = open(LOG, 'w', encoding='utf-8') if APPLY else None
 done = skipped = 0
