@@ -26,7 +26,7 @@ def shuffled(items, key):
 def do_uls(s, path, log):
     changed = False
     for h in H3S:
-        for m in re.finditer(r'<h3>(' + re.escape(h) + r'[^<]*)</h3>', s):
+        for m in re.finditer(r'<h[23]>(' + re.escape(h) + r'[^<]*)</h[23]>', s):
             head = m.group(1)
             # the first <ul>..</ul> after this h3, before the next heading
             tail = s[m.end():]
@@ -52,7 +52,7 @@ def do_uls(s, path, log):
     return s, changed
 
 def do_faq(s, path, log):
-    fm = re.search(r'<h2>Questions about [^<]*</h2>', s)
+    fm = re.search(r'<h2>(?:Questions about [^<]*|Your questions answered)</h2>', s)
     if not fm:
         return s, False
     tail = s[fm.end():]
