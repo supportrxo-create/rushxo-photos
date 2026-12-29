@@ -25,18 +25,36 @@ OWN = {
 BRAND = {LT247: 'Luton Taxi 247', LTT: 'Luton Taxi Transfers'}
 
 def pretty(slug):
-    sp = {'milton-keynes': 'Milton Keynes', 'st-albans': 'St Albans',
+    sp = {'ashford-kent': 'Ashford (Kent)', 'dover-cruise-port': 'Dover Cruise Port',
+          'milton-keynes': 'Milton Keynes', 'st-albans': 'St Albans',
           'tunbridge-wells': 'Tunbridge Wells'}
-    return sp.get(slug, slug.replace('-', ' ').title())
+    if slug in sp:
+        return sp[slug]
+    words = slug.split('-')
+    small = {'of', 'and', 'on', 'the', 'upon'}
+    return ' '.join(w if w in small else w.capitalize() for w in words)
+
+def owned_slug(mid, dests):
+    """mid is the destination part of the slug; owned when it equals a dest
+    or extends it with a suffix (dover -> dover-cruise-port). Airports excluded."""
+    if 'airport' in mid:
+        return False
+    return any(mid == d or mid.startswith(d + '-') for d in dests)
 
 undo = open('/root/px/lutsplit1229.jsonl', 'w') if APPLY else None
 tot = 0
 for root, dests in OWN.items():
     n = 0
-    for dest in dests:
-        dn = pretty(dest)
-        for d, a, b in ((f'luton-to-{dest}-taxi', 'Luton', dn),
-                        (f'{dest}-to-luton-taxi', dn, 'Luton')):
+    pairs = []
+    for d in sorted(os.listdir(root)):
+        m = re.match(r'^luton-to-(.+?)(?:-taxi)?$', d)
+        if m and owned_slug(m.group(1), dests):
+            pairs.append((d, 'Luton', pretty(m.group(1))))
+            continue
+        m = re.match(r'^(.+?)-to-luton(?:-taxi)?$', d)
+        if m and owned_slug(m.group(1), dests):
+            pairs.append((d, pretty(m.group(1)), 'Luton'))
+    for d, a, b in pairs:
             p = os.path.join(root, d, 'index.html')
             if not os.path.isfile(p):
                 continue
