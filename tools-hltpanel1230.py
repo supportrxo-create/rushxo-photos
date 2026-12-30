@@ -15,14 +15,25 @@ def upd(path, fare):
     if not os.path.exists(path): return {"f": path, "skip": "missing"}
     s = io.open(path, encoding="utf-8", errors="surrogateescape").read()
     if "hltgaps1230-page" not in s: return {"f": path, "skip": "not-gap-page"}
-    if "from &#163;" in s or "Fare from \u00a3" in s or "from \u00a3" in s.split("</title>")[0]:
-        return {"f": path, "skip": "has-fare"}
+    tm = re.search(r"<title>(.*?)</title>", s, re.S)
+    if not tm: return {"f": path, "skip": "no-title"}
+    if "Fixed Fare from \u00a3" in tm.group(1): return {"f": path, "skip": "has-fare"}
     orig = s; ch = []
-    s2 = s.replace("| Fixed Fare, 24/7</title>", "| Fixed Fare from \u00a3%d | 24/7</title>" % fare, 1)
+    newtitle = tm.group(1).replace("| Fixed Fare, 24/7", "| Fixed Fare from \u00a3%d | 24/7" % fare)
+    s2 = s.replace("<title>%s</title>" % tm.group(1), "<title>%s</title>" % newtitle, 1)
     if s2 != s: s = s2; ch.append("title")
-    s2 = re.sub(r'(<meta name="description" content=")',
-                lambda m: m.group(1) + ("From \u00a3%d: " % fare), s, count=1)
-    if s2 != s: s = s2; ch.append("meta")
+    dm = re.search(r'<meta name="description" content="([^"]*)"', s)
+    newdesc = ("From \u00a3%d: " % fare) + (dm.group(1) if dm else "")
+    if dm:
+        s2 = s.replace(dm.group(0), '<meta name="description" content="%s"' % newdesc, 1)
+        if s2 != s: s = s2; ch.append("meta")
+    # stale donor twitter tags carried Cambridge text and the Cambridge fare: replace wholesale
+    s2 = re.sub(r'(<meta name="twitter:title" content=")[^"]*(")',
+                lambda m: m.group(1) + newtitle + m.group(2), s, count=1)
+    if s2 != s: s = s2; ch.append("twtitle")
+    s2 = re.sub(r'(<meta name="twitter:description" content=")[^"]*(")',
+                lambda m: m.group(1) + newdesc + m.group(2), s, count=1)
+    if s2 != s: s = s2; ch.append("twdesc")
     s2 = s.replace(OLD_PANEL,
         "Fares start from \u00a3%d for a saloon on this route &mdash; one fixed price for the whole car, "
         "agreed when you book and confirmed in writing, with nothing added on the day." % fare, 1)
