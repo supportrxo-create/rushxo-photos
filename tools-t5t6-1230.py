@@ -75,10 +75,14 @@ for marker, path, headg, sub, data in JOBS:
     s = open(path, encoding='utf-8').read()
     if marker in s:
         print(marker, 'already installed'); continue
-    if '</main>' not in s:
-        print(marker, 'no </main>'); continue
     w = widget(marker, headg, sub, data)
-    s2 = s.replace('</main>', w + '</main>', 1)
+    if '</main>' in s:
+        s2 = s.replace('</main>', w + '</main>', 1)
+    elif '<footer' in s:
+        k = s.find('<footer')
+        s2 = s[:k] + w + s[k:]
+    else:
+        print(marker, 'no anchor'); continue
     print(marker, 'ready |', len(data), 'entries | page', len(s2), 'bytes')
     if APPLY:
         open(path, 'w', encoding='utf-8').write(s2)
