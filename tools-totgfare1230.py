@@ -15,7 +15,7 @@ def quote(pick, drop):
                                  "dropoff": {"address": drop, "country": "GB"},
                                  "date": "2027-01-13", "time": "10:00"}],
                        "passengers": 1, "luggage": 1}).encode()
-    req = urllib.request.Request(API, data=body, headers={"content-type": "application/json"})
+    req = urllib.request.Request(API, data=body, headers={"content-type": "application/json", "user-agent": "Mozilla/5.0 (totg-fare-pass)"})
     try:
         with urllib.request.urlopen(req, timeout=45) as r:
             d = json.loads(r.read().decode())
