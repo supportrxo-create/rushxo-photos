@@ -25,21 +25,21 @@ D = {
  "bedford": ("Bedford", 52.1364, -0.4668),
  "milton-keynes": ("Milton Keynes", 52.0406, -0.7594),
  "wembley": ("Wembley Stadium", 51.5560, -0.2795),
- "paddington-station": ("Paddington Station, London", 51.5154, -0.1755),
+ "paddington": ("Paddington Station, London", 51.5154, -0.1755),
  "islington": ("Islington, London", 51.5362, -0.1030),
- "london-euston": ("London Euston Station", 51.5282, -0.1337),
+ "euston": ("London Euston Station", 51.5282, -0.1337),
  "central-london": ("Charing Cross, Central London", 51.5074, -0.1278),
- "kings-cross-st-pancras": ("King's Cross St Pancras, London", 51.5308, -0.1238),
+ "kings-cross": ("King's Cross St Pancras, London", 51.5308, -0.1238),
  "heathrow": ("Heathrow Airport", 51.4700, -0.4543),
  "stansted": ("Stansted Airport", 51.8860, 0.2389),
  "windsor": ("Windsor", 51.4817, -0.6045),
- "twickenham-stadium": ("Twickenham Stadium", 51.4559, -0.3415),
- "legoland-windsor": ("Legoland Windsor Resort", 51.4627, -0.6490),
+ "twickenham": ("Twickenham Stadium", 51.4559, -0.3415),
+ "legoland": ("Legoland Windsor Resort", 51.4627, -0.6490),
  "excel-london": ("ExCeL London", 51.5081, 0.0294),
  "london-city-airport": ("London City Airport", 51.5048, 0.0495),
  "canary-wharf": ("Canary Wharf, London", 51.5054, -0.0235),
  "reading": ("Reading", 51.4543, -0.9781),
- "london-southend-airport": ("London Southend Airport", 51.5714, 0.6954),
+ "southend-airport": ("London Southend Airport", 51.5714, 0.6954),
  "gatwick": ("Gatwick Airport", 51.1537, -0.1821),
  "birmingham": ("Birmingham", 52.4862, -1.8904),
  "brighton": ("Brighton", 50.8225, -0.1372),
@@ -67,6 +67,15 @@ def main():
         # find this row
         pat = re.compile(r'(<tr><td><a href="/luton-airport-to-%s-taxi/">[^<]*</a></td><td>[^<]*</td><td><b>from \u00a3)(\d+)(</b></td><td>from \u00a3)(\d+)(</td><td>from \u00a3)(\d+)(</td></tr>)' % re.escape(slug))
         m = pat.search(s)
+        if not m:
+            names = {"central-london": "Central London", "heathrow": "Heathrow",
+                     "stansted": "Stansted", "gatwick": "Gatwick",
+                     "london-city-airport": "London City Airport",
+                     "kings-cross": "King's Cross and St Pancras"}
+            nm = names.get(slug)
+            if nm:
+                pat = re.compile(r'(<tr><td>%s</td><td>[^<]*</td><td><b>from \u00a3)(\d+)(</b></td><td>from \u00a3)(\d+)(</td><td>from \u00a3)(\d+)(</td></tr>)' % re.escape(nm))
+                m = pat.search(s)
         if not m:
             missing.append(slug); continue
         sa, mp, ni = quote(label, lat, lng)
