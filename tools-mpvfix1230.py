@@ -26,8 +26,8 @@ def wv(p, s):
     io.open(p, "w", encoding="utf-8", errors="surrogateescape").write(s)
 
 def quote(dropoff):
-    body = json.dumps({"journeys": [{"pickup": LGW, "dropoff": dropoff, "date": "2027-01-13", "time": "10:00"}],
-                       "return": False, "adults": 6, "children": 0, "bags": 5, "childSeats": 0})
+    body = json.dumps({"from": {"text": "Gatwick Airport (LGW), Horley RH6 0NP"}, "to": {"text": dropoff["label"] + ", UK"},
+                       "date": "2027-01-13", "time": "10:00", "pax": 6})
     r = subprocess.run(["docker", "exec", "-i", "gatwick-booking", "node", "-e", JS],
                        input=body.encode(), capture_output=True, timeout=60)
     try: return json.loads(r.stdout.decode().strip() or "{}")
@@ -37,10 +37,12 @@ def gat():
     rows = []
     for label, lat, lng in TOWNS:
         q = quote({"id": "d", "label": label, "lat": lat, "lng": lng})
-        v = {x.get("key"): x.get("fare") for x in q.get("vehicles", []) if x.get("fare")}
-        print("GAT", label, {k: v.get(k) for k in ("saloon", "mpv", "nine")}, q.get("error", ""))
-        if v.get("mpv"):
-            rows.append((label, v.get("mpv"), v.get("nine")))
+        vs = [x for x in q.get("vehicles", []) if x.get("price") and x.get("fits", True)]
+        mpv = next((x["price"] for x in vs if x.get("id") == "mpv"), None)
+        big = min([x["price"] for x in vs if (x.get("seats") or 0) >= 7 and (x.get("seats") or 0) <= 8] or [0]) or None
+        print("GAT", label, q.get("miles"), [(x.get("id"), x.get("seats"), x.get("price")) for x in vs], q.get("error", ""))
+        if mpv:
+            rows.append((label, mpv, big))
     s = rd(GAT)
     if 'id="mpv-fares"' in s or not rows:
         print("GAT skip", "already" if rows else "no fares"); return
