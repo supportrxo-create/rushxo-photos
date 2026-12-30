@@ -47,11 +47,11 @@ def lt247():
 <div style="overflow-x:auto"><table style="width:100%;border-collapse:collapse;min-width:480px">
 <thead><tr style="background:#176b3a;color:#fff"><th style="padding:10px;text-align:left">Luton Airport to</th><th style="padding:10px">Saloon (4)</th><th style="padding:10px">MPV (6)</th><th style="padding:10px">8-seater</th></tr></thead>
 <tbody>""" + tr + """</tbody></table></div>
-<p style="margin:12px 0 0;font-size:.95rem">Eight sharing the 8-seater to Victoria works out at about &#163;%d each &mdash; door to door with the luggage in the back, no transfers at St Pancras.</p>
+<p style="margin:12px 0 0;font-size:.95rem">Eight sharing the 8-seater to Victoria works out at about &#163;""" + str(pp) + """ each &mdash; door to door with the luggage in the back, no transfers at St Pancras.</p>
 <p style="margin:14px 0 0"><a href="/booking.html" style="display:inline-block;background:#176b3a;color:#fff;padding:12px 24px;border-radius:999px;font-weight:700;text-decoration:none">Get your group fare</a>
 <a href="tel:+441234639882" style="display:inline-block;margin-left:10px;padding:12px 24px;border:2px solid #176b3a;border-radius:999px;font-weight:700;text-decoration:none;color:#0e4a26">Call 01234 639882</a></p>
 <style>#l247mpv1230 td{padding:9px 10px;border-bottom:1px solid #cfe5d6;text-align:center}#l247mpv1230 td:first-child{text-align:left}</style>
-</section>""") % pp
+</section>""")
     return insert("/docker/lutontaxi247/html/luton-airport-taxi-prices/index.html", "l247mpv1230", block, ["</main>"])
 
 # ---------------- 2. LTT: arrival timeline strip on the homepage ----------------
