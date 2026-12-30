@@ -20,7 +20,7 @@ def pretty(slug):
 
 routes = []
 for d in sorted(os.listdir(L)):
-    if re.match(r'^[a-z0-9-]+-to-[a-z0-9-]+$', d) and os.path.isfile(os.path.join(L, d, 'index.html')):
+    if re.match(r'^[a-z0-9-]+-to-[a-z0-9-]+$', d) and 'luton' in d             and os.path.isfile(os.path.join(L, d, 'index.html')):
         routes.append(('/' + d + '/', pretty(d)))
 for d in sorted(os.listdir(os.path.join(L, 'routes'))):
     if d != 'index.html' and os.path.isfile(os.path.join(L, 'routes', d, 'index.html')):
@@ -73,8 +73,8 @@ JOBS = [
 
 for marker, path, headg, sub, data in JOBS:
     s = open(path, encoding='utf-8').read()
-    if marker in s:
-        print(marker, 'already installed'); continue
+    if marker in s:  # strip any previous install, then reinsert fresh
+        s = re.sub(r'<section id="' + marker + r'".*?</section>', '', s, flags=re.S)
     w = widget(marker, headg, sub, data)
     if '</main>' in s:
         s2 = s.replace('</main>', w + '</main>', 1)
