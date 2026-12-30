@@ -346,7 +346,7 @@ def wfc():
 <p><strong>Chauffeur:</strong> arrives ahead of time at your door, loads the bags and sets you down at the terminal, with airport drop-off charges handled as your written quote states &mdash; agreed before you travel.</p>
 <p><strong>Taxi:</strong> drops at the terminal zone, with the airport drop-off fee typically added on top of the metered fare at the end of the ride.</p>
 <p>Full comparison in the table above; group of five to eight? See our <a href="/mpv-chauffeur-essex-east-anglia.html">MPV chauffeur service for Essex &amp; East Anglia</a>.</p></section>""")
-        if 'id="wfcbl1230"' in b:
+        if "wfcbl1230" in b and "</aside>" in b:
             b = b.replace("</aside>", "</aside>" + sec, 1)
             bak(bl); wv(bl, b)
             res["best_london_section"] = True
