@@ -10,15 +10,15 @@ import os, sys, re, json, glob
 
 SITE = sys.argv[1]; APPLY = "--apply" in sys.argv
 CFG = {
- "lt247": ("/docker/lutontaxi247/html", "https://lutontaxi247.com", "flat"),
- "ltt":   ("/docker/lutontaxitransfers/html", "https://lutontaxitransfers.co.uk", "flat"),
- "gat":   ("/docker/gatwick-airporttaxis/site", "https://gatwick-airporttaxis.com", "dir"),
- "hlt":   ("/docker/heathrowlicensedtaxis/html", "https://heathrowlicensedtaxis.co.uk", "dir"),
+ "lt247": ("/docker/lutontaxi247/html", "https://lutontaxi247.com", "flat", None),
+ "ltt":   ("/docker/lutontaxitransfers/html", "https://lutontaxitransfers.co.uk", "flat", None),
+ "gat":   ("/docker/gatwick-airporttaxis/site", "https://gatwick-airporttaxis.com", "dir", "gatwick"),
+ "hlt":   ("/docker/heathrowlicensedtaxis/html", "https://heathrowlicensedtaxis.co.uk", "dir", "heathrow"),
 }
-ROOT, DOM, STYLE = CFG[SITE]
+ROOT, DOM, STYLE, HOME = CFG[SITE]
 LOG = f"/root/px/canonfix1230-{SITE}.jsonl"
 SKIP_DIRS = ("booking", "api", "assets", "img", "images", "css", "js", "fonts", "go", "intl")
-STOP = {"taxi","taxis","transfer","transfers","airport","station","international","the","a"}
+STOP = {"taxi","taxis","transfer","transfers","station","international","the","a"}
 
 def pages():
     out = []
@@ -42,6 +42,7 @@ def slug_of(rel):
 
 def normkey(slug):
     s = slug.lower().replace("the-o2-arena", "o2-arena").replace("upon-thames", "")
+    if HOME: s = s.replace(HOME + "-airport", HOME)
     if "-to-" not in s: return None
     a, _, b = s.partition("-to-")
     def n(x):
@@ -88,11 +89,24 @@ for rel, (p, sz) in info.items():
         cur = m.group(1)
         same = canon_norm(cur) == canon_norm(target)
         if not same:
-            # if current points at another real page of same site and page not a dup loser, force self
-            s = s[:m.start(1)] + target + s[m.end(1):]
-            action = "canon-to-winner" if rel in canon_map else "fixed-wrong"
-            fixed_wrong += 1 if rel not in canon_map else 0
-            losers += 1 if rel in canon_map else 0
+            if rel in canon_map:
+                s = s[:m.start(1)] + target + s[m.end(1):]
+                action = "canon-to-winner"; losers += 1
+            else:
+                # deliberate cross-page canonical? leave it if its target exists on this site
+                path = cur.replace(DOM, "").replace("https://www." + DOM.split("//")[1], "").lstrip("/")
+                cand = [os.path.join(ROOT, path.rstrip("/"), "index.html"),
+                        os.path.join(ROOT, path.rstrip("/") + ".html"),
+                        os.path.join(ROOT, path)]
+                if cur.startswith(DOM.split("//")[1], 8) or DOM in cur:
+                    if any(os.path.isfile(c) for c in cand):
+                        action = None  # intentional, keep
+                    else:
+                        s = s[:m.start(1)] + target + s[m.end(1):]
+                        action = "fixed-broken"; fixed_wrong += 1
+                else:
+                    s = s[:m.start(1)] + target + s[m.end(1):]
+                    action = "fixed-offsite"; fixed_wrong += 1
     else:
         i = s.find("</head>")
         if i != -1:
