@@ -116,7 +116,7 @@ def crumbs_ld(title, slug):
         {"@type": "ListItem", "position": 3, "name": title, "item": BASE + "/" + slug}]}, ensure_ascii=False)
 
 def build_main(a_name, b_name, a_is_dart, slug, tag, dist, rel_links):
-    frm, to = (("Dartford", b_name) if a_is_dart else (b_name, "Dartford"))
+    frm, to = a_name, b_name
     title = "%s to %s Taxi" % (frm, to)
     rb = ROUTEBITS[tag]
     if a_is_dart:
@@ -189,7 +189,9 @@ def main():
             fn = ("dartford-to-%s-taxi.html" % slug) if a_is_dart else ("%s-to-dartford-taxi.html" % slug)
             path = os.path.join(ROOT, fn)
             if os.path.exists(path):
-                out.append({"p": fn, "skip": "exists"}); continue
+                prev = io.open(path, encoding="utf-8", errors="surrogateescape").read()
+                if "Dartford to Dartford" not in prev:
+                    out.append({"p": fn, "skip": "exists"}); continue
             rev = ("%s-to-dartford-taxi.html" % slug) if a_is_dart else ("dartford-to-%s-taxi.html" % slug)
             rel = [(rev, ("%s to Dartford taxi" % name) if a_is_dart else ("Dartford to %s taxi" % name)),
                    ("dartford-taxi.html", "Dartford taxi &mdash; all routes")]
