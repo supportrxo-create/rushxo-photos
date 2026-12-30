@@ -64,9 +64,9 @@ def minprice(resp):
     def walk(o):
         nonlocal best, veh
         if isinstance(o, dict):
-            p = o.get("price")
-            if isinstance(p, (int, float)) and p > 0:
-                nm = o.get("name") or o.get("id") or o.get("car") or ""
+            p = o.get("fare", o.get("price"))
+            if isinstance(p, (int, float)) and p > 0 and o.get("fits", True):
+                nm = o.get("name") or o.get("key") or o.get("id") or ""
                 if best is None or p < best: best, veh = p, nm
             for v in o.values(): walk(v)
         elif isinstance(o, list):
@@ -91,7 +91,9 @@ def main():
             if p1 and (rec["h2x"] is None or p1 < rec["h2x"]):
                 rec["h2x"], rec["x2h"], rec["anchor"] = p1, p2, label
                 rec["veh"] = v1
-                if rec["raw_sample"] is None: rec["raw_sample"] = q1
+                try: rec["miles"] = q1["legs"][0]["miles"]
+                except Exception: pass
+                if rec["raw_sample"] is None: rec["raw_sample"] = {"vehicles": q1.get("vehicles")}
             time.sleep(0.3)
         out[slug] = rec
         print(slug, rec["h2x"], rec["x2h"], rec.get("veh"), rec["anchor"], flush=True)
