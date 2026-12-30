@@ -130,7 +130,8 @@ def page(slug, d, forward):
         intro2=intro2, tel=TEL, teltxt=TELTXT, run=d['run'], localh=localh, local=local,
         who=d['who'], rev_href=rev_href, rev_txt=rev_txt, relblock=relblock,
         faqhtml=''.join('<h3>%s</h3><p>%s</p>' % qa for qa in faqs))
-    html = mkhead(t, desc, url) + body + '</main>\n' + ld(h1, url, n, faqs) + tail
+    wrap = '<!--hltgaps1230-page--><div style="max-width:1050px;margin:0 auto;padding:110px 20px 48px">' + body + '</div>'
+    html = mkhead(t, desc, url) + wrap + '</main>\n' + ld(h1, url, n, faqs) + tail
     return url, html
 
 made = []
@@ -139,8 +140,11 @@ for slug, d in D.items():
         dirname = ('heathrow-to-' + slug) if fwd else (slug + '-to-heathrow')
         path = os.path.join(ROOT, dirname, 'index.html')
         if os.path.exists(path):
-            print('SKIP exists', dirname)
-            continue
+            prev = open(path, encoding='utf-8', errors='surrogateescape').read()
+            ours = 'hltgaps1230-page' in prev or 'one fixed price for the whole car, agreed when you book and confirmed in writing' in prev
+            if not ours:
+                print('SKIP exists (not ours)', dirname)
+                continue
         url, html = page(slug, d, fwd)
         if APPLY:
             os.makedirs(os.path.dirname(path), exist_ok=True)
