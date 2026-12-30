@@ -22,9 +22,15 @@ for k, new in pack.items():
     old = g.get(k) or g.get(k + ' ') or g.get(k.rstrip())
     if old and new and old != new:
         pairs.append((old, new))
-        # list sections: pages often use <ul class=...>, so also try inner-content swap
-        if old.startswith('<ul>') and old.endswith('</ul>') and new.startswith('<ul>') and new.endswith('</ul>'):
-            pairs.append((old[4:-5], new[4:-5]))
+        # list sections: pages may wrap, shuffle or sample the bullets, so also
+        # replace item by item
+        if '<li>' in old and '<li>' in new:
+            io_ = re.findall(r'<li>.*?</li>', old, re.S)
+            in_ = re.findall(r'<li>.*?</li>', new, re.S)
+            if len(io_) == len(in_):
+                for a, b in zip(io_, in_):
+                    if a != b:
+                        pairs.append((a, b))
 print('pairs:', len(pairs), flush=True)
 
 files_changed = reps = cites = 0
