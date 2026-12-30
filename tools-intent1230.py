@@ -58,6 +58,7 @@ def main():
             out.append({"slug": p["slug"], "skip": "already has quick-answer"}); print(out[-1]); continue
         ft = fare(p) or "a fixed fare confirmed at booking"
         n, c = s, {}
+        for k in ("title","description","h1"): p[k] = p[k].replace("{FARE}", ft)
         n, c["title"] = re.subn(r"<title>[^<]*</title>", "<title>" + esc(p["title"]) + "</title>", n, 1)
         n, c["desc"] = re.subn(r'(<meta\s+name="description"\s+content=")[^"]*', lambda m: m.group(1) + esc(p["description"]), n, 1)
         n, c["ogt"] = re.subn(r'(<meta\s+property="og:title"\s+content=")[^"]*', lambda m: m.group(1) + esc(p["title"]), n, 1)
