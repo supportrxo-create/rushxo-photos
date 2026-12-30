@@ -140,10 +140,14 @@ def book_page():
         j = s.find("</details>", i) + 10
         s = s[:j] + vis + s[j:]; ch.append("faq-add-visible")
     # JSON-LD: parse the FAQPage block and mirror the changes
-    m = re.search(r'<script type="application/ld\+json">\s*(\{.*?"FAQPage".*?\})\s*</script>', s, re.S)
-    if m:
+    done_ld = False
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        c = m.group(1)
+        if '"FAQPage"' not in c or done_ld: continue
         try:
-            ld = json.loads(m.group(1))
+            st = c.find("{")
+            ld, end = json.JSONDecoder().raw_decode(c[st:])
+            if ld.get("@type") != "FAQPage": continue
             ents = ld.get("mainEntity", [])
             for e in ents:
                 if e.get("name") == "Could the fare change at the end of the journey?":
@@ -151,7 +155,8 @@ def book_page():
             ents += [{"@type": "Question", "name": q[0],
                       "acceptedAnswer": {"@type": "Answer", "text": q[1].replace("&mdash;", "-")}} for q in (q1, q2)]
             ld["mainEntity"] = ents
-            s = s.replace(m.group(1), json.dumps(ld, ensure_ascii=False)); ch.append("faq-ld")
+            s = s.replace(c[st:st+end], json.dumps(ld, ensure_ascii=False), 1)
+            ch.append("faq-ld"); done_ld = True
         except Exception as e:
             ch.append("ld-error:%s" % e)
     # 4. airports + MPV strip before Related guides

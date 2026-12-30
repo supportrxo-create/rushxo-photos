@@ -124,9 +124,18 @@ def build(key):
     inner_old = s[i:j]
     if "<section" in inner_old[10:]: return {"f": cfg["slug"], "skip": "nested-section"}
     s = s[:i] + '<section class="sc"><div class="w">' + body(cfg["name"], rows, cfg) + "</div>" + s[j:]
-    # FAQ LD swap
-    m = re.search(r'<script type="application/ld\+json">\s*(\{.*?"FAQPage".*?\})\s*</script>', s, re.S)
-    if m: s = s.replace(m.group(1), faq_ld(cfg["faqs"]))
+    # FAQ LD swap (raw_decode to find the exact FAQPage object boundaries)
+    for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        c = m.group(1)
+        if '"FAQPage"' not in c: continue
+        try:
+            st = c.find("{")
+            ld, end = json.JSONDecoder().raw_decode(c[st:])
+            if ld.get("@type") == "FAQPage":
+                s = s.replace(c[st:st+end], faq_ld(cfg["faqs"]), 1)
+                break
+        except Exception:
+            pass
     # visible FAQ: append details block before closing of sc? donor FAQ lived inside sc (replaced). Add ours.
     vis = "<h2>Questions about this journey</h2>" + "".join(
         "<details><summary>%s</summary><p>%s</p></details>" % (q, a) for q, a in cfg["faqs"])
