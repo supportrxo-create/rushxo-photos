@@ -166,6 +166,7 @@ def book_page():
                       ("Stansted", "how-much-is-a-taxi-to-stansted.html"),
                       ("Luton", "how-much-is-a-taxi-to-luton.html"),
                       ("London City", "how-much-is-a-taxi-to-london-city.html")]:
+        if not os.path.exists(os.path.join(ROOT, slug)): continue
         links.append('<a href="/%s" style="display:inline-block;padding:8px 16px;border:1.5px solid #0e0c09;border-radius:999px;margin:4px 6px 0 0;text-decoration:none">%s fares</a>' % (slug, lbl))
     strip = ("<section class='alt' id='wfcbk1230'><div class='wrap prose'><h2>Fares by airport</h2>"
       "<p>We cover every London airport &mdash; Heathrow, Gatwick, Stansted, Luton and London City &mdash; "
