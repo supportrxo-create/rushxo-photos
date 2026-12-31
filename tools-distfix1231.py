@@ -29,9 +29,9 @@ for s, o in seen.items():
     lo, hi = int(m.group(1)), int(m.group(2) or m.group(1))
     try: h = hv(o['from'], o['to'])
     except Exception: continue
-    if h < 1.5: continue
+    if h < 6: continue
     fix_ans = OVR.get(s)
-    good_lo, good_hi = h*1.05, h*1.9
+    good_lo, good_hi = h*1.0, h*1.9
     p = D + s + '.html'
     if not os.path.exists(p): continue
     src = open(p).read(); new = src
@@ -49,6 +49,7 @@ for s, o in seen.items():
         ctx = mm.group('pre')
         # must be about this route: mention an endpoint name or route wording right before
         if not (re.search(nm, ctx, re.I) or re.search(ROUTE + r'\W*$', ctx, re.I)): return mm.group(0)
+        if re.search(r'central London|London is|of London', ctx, re.I) and not re.search(r'London', flab + tlab): return mm.group(0)
         # skip "N miles north/south of ..." geography statements
         if re.match(r'\s*(?:north|south|east|west|from the|outside|of central)', mm.group('post'), re.I): return mm.group(0)
         changes.append((n, H.unescape(ctx[-50:])))
