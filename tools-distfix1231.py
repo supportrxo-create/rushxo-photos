@@ -51,7 +51,10 @@ for s, o in seen.items():
         ctx = mm.group('pre')
         if re.search(r'nearest|station|stop|walk', ctx, re.I): return mm.group(0)
         # must be about this route: mention an endpoint name or route wording right before
-        if not (re.search(nm, ctx, re.I) or re.search(ROUTE + r'\W*$', ctx, re.I)): return mm.group(0)
+        both = all(re.search(x, ctx, re.I) for x in [re.escape(flab), re.escape(tlab.replace(' Airport',''))])
+        strong = re.search(r'(road distance|journey of|trip of|route is|drive is|run of|over about|distance is)[^.]{0,25}$', ctx, re.I)
+        faq = re.search(r'"text": "(About|Around|Roughly)\W*$', ctx)
+        if not (both or strong or faq): return mm.group(0)
         if re.search(r'central London|London is|of London', ctx, re.I) and not re.search(r'London', flab + tlab): return mm.group(0)
         # skip "N miles north/south of ..." geography statements
         if re.match(r'\s*(?:north|south|east|west|from the|outside|of central)', mm.group('post'), re.I): return mm.group(0)
