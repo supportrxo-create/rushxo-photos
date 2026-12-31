@@ -41,14 +41,21 @@ footer{background:#0d1117;color:#8a8f98;text-align:center;padding:34px 20px;font
 </ul>
 <div class="note"><strong>Arrive early and travel light.</strong> The riverside fills up from mid-evening on 31 December. Police may close streets or move crowds on when areas are full, so have a back-up spot in mind (St Paul's side streets or further east along the river).</div>
 <h2>The journey home is the real problem</h2>
-<p>Getting there is easy. Getting home is where every New Year's Eve plan falls apart.</p>
-<p>Southeastern has in past years advertised extra late services from Cannon Street into the early hours of New Year's Day &mdash; roughly until 2:30am &mdash; and then the station typically shuts over the New Year break, often with no service from 1 to 3 January. Always check live times before you rely on a train: engineering work over the holiday period changes year to year.</p>
-<p>That combination catches people out every year: the last extra trains leave while the crowds are still celebrating, and anyone left after that discovers the boards are blank and the shutters are down. At that point everyone reaches for a taxi at once, and on-demand apps respond the way they always do at 2am on 1 January &mdash; with surge pricing and long waits.</p>
+<p>Getting there is easy. Getting home is where every New Year's Eve plan falls apart &mdash; and this year it is harder than usual.</p>
+<p>According to Southeastern's engineering notice for the Lewisham signalling upgrade, <strong>Cannon Street, Charing Cross and Waterloo East are all closed from 1 to 3 January 2027</strong>, with London Bridge running only a limited service and most trains diverted to London Victoria. Southeastern has advertised extra late services from Cannon Street into the early hours of New Year's Day &mdash; roughly until 2:30am &mdash; after which the shutters come down for the holiday closure. Always check live times before you rely on any of this: holiday engineering plans can change.</p>
+<p>That combination catches people out every year: the last extra trains leave while the crowds are still celebrating, and anyone left after that discovers the boards are blank. At that point everyone reaches for a taxi at once, and on-demand apps respond the way they always do at 2am on 1 January &mdash; with surge pricing and long waits.</p>
+<h2>If you miss the last train</h2>
+<ul>
+<li><strong>Underground:</strong> tickets are being accepted on the Tube at no extra cost between Victoria, Charing Cross, Embankment, Waterloo, Southwark, London Bridge, Cannon Street, Blackfriars and Elephant &amp; Castle during the closure.</li>
+<li><strong>Replacement buses:</strong> accessible rail replacement buses are advertised on the Woolwich line between London Bridge and Dartford.</li>
+<li><strong>Waterloo mainline:</strong> Waterloo East is shut, but London Waterloo itself keeps South Western Railway services, with extra departures advertised between 01:00 and 04:45 on New Year's Day.</li>
+<li><strong>Victoria:</strong> most diverted Southeastern trains run from London Victoria over the closure, making it the other main rail hub for 1&ndash;3 January.</li>
+</ul>
 <h2>How to not get stranded</h2>
 <ul>
 <li><strong>Pre-book your ride home.</strong> A pre-booked private hire car has a fixed fare agreed when you book &mdash; no surge, no meter, no 2am auction. Book it days ahead for a pickup time after midnight.</li>
 <li><strong>Pick a sensible pickup point.</strong> Streets immediately around the river may be closed after midnight. A pickup a few minutes' walk north or east of Cannon Street is usually faster than fighting for the kerb outside the station.</li>
-<li><strong>Travelling on on New Year's Day?</strong> With the station shut, a pre-booked car is the reliable way to make an early flight. We cover all London airports with flight tracking and meet &amp; greet on return legs.</li>
+<li><strong>Travelling on 1&ndash;3 January?</strong> With Cannon Street, Charing Cross and Waterloo East shut, a pre-booked car is the reliable way to make an early flight. We cover all London airports with flight tracking and meet &amp; greet on return legs.</li>
 </ul>
 <div class="cta"><h2 style="margin:0 0 6px">Book your New Year ride home now</h2>
 <p style="color:#c6cbd4;margin:0 0 4px">Fixed fare agreed at booking &middot; TfL-licensed (11588) &middot; 24/7 &middot; free cancellation up to 24h before</p>
@@ -93,4 +100,23 @@ if URL not in t:
     print("sitemap: added")
 # pending check from before: are the two cannibal hubs still in the sitemap?
 print("cannibals-in-sitemap:", len(re.findall(r"london-airport-transfers\.html|airport-transfers-hub\.html", t)))
+# cities cannibal pair: /cities/cannon-street/ vs /cities/cannon-street-station/
+import glob
+win = R + "/cities/cannon-street-station/index.html"
+lose = R + "/cities/cannon-street/index.html"
+if os.path.isfile(win) and os.path.isfile(lose):
+    WURL = "https://getlondontransfer.co.uk/cities/cannon-street-station/"
+    s2 = open(lose, encoding="utf-8", errors="surrogateescape").read()
+    m = re.search(r'<link rel="canonical" href="([^"]*)"\s*/?>', s2)
+    if m: s2 = s2[:m.start(1)] + WURL + s2[m.end(1):]
+    else: s2 = s2.replace("</head>", '<link rel="canonical" href="' + WURL + '"/></head>', 1)
+    open(lose, "w", encoding="utf-8", errors="surrogateescape").write(s2)
+    t2 = open(sm, encoding="utf-8", errors="surrogateescape").read()
+    t3 = re.sub(r"<url>\s*<loc>https://getlondontransfer\.co\.uk/cities/cannon-street/</loc>.*?</url>\s*", "", t2, flags=re.S)
+    if t3 != t2: open(sm, "w", encoding="utf-8", errors="surrogateescape").write(t3)
+    print("cities cannibal fixed: cannon-street -> cannon-street-station, sitemap:", t3 != t2)
+# scan for other /cities/X vs /cities/X-station pairs
+cities = set(os.path.basename(os.path.dirname(p)) for p in glob.glob(R + "/cities/*/index.html"))
+pairs = [c for c in cities if c + "-station" in cities]
+print("other city/station pairs:", pairs)
 print("DONE")
