@@ -31,6 +31,7 @@ for s, o in seen.items():
     except Exception: continue
     if h < 6: continue
     fix_ans = OVR.get(s)
+    if not fix_ans and hi < h: fix_ans = int(round(h*1.25))
     good_lo, good_hi = h*1.0, h*1.9
     p = D + s + '.html'
     if not os.path.exists(p): continue
@@ -44,9 +45,11 @@ for s, o in seen.items():
     changes = []
     def rep(mm):
         n = int(mm.group('n'))
+        if n < 3: return mm.group(0)
         if good_lo <= n <= good_hi and not fix_ans: return mm.group(0)
         if fix_ans and n == fix_ans: return mm.group(0)
         ctx = mm.group('pre')
+        if re.search(r'nearest|station|stop|walk', ctx, re.I): return mm.group(0)
         # must be about this route: mention an endpoint name or route wording right before
         if not (re.search(nm, ctx, re.I) or re.search(ROUTE + r'\W*$', ctx, re.I)): return mm.group(0)
         if re.search(r'central London|London is|of London', ctx, re.I) and not re.search(r'London', flab + tlab): return mm.group(0)
