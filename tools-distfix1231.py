@@ -59,7 +59,8 @@ for s, o in seen.items():
         # skip "N miles north/south of ..." geography statements
         if re.match(r'\s*(?:north|south|east|west|from the|outside|of central)', mm.group('post'), re.I): return mm.group(0)
         changes.append((n, H.unescape(ctx[-50:])))
-        return mm.group('pre') + tgt_txt + mm.group('mid') + mm.group('post')
+        pre = re.sub(r'\d+(?:\.\d)?\s*(?:to|-|\u2013)\s*$', '', mm.group('pre'))
+        return pre + tgt_txt + mm.group('mid') + mm.group('post')
     pat = re.compile(r'(?P<pre>[^<>.]{0,80}?)\b(?P<n>\d{1,3})(?:\.\d)?(?P<mid>[ -](?:\d+ )?miles?|-mile)(?P<post>[^<>]{0,25})', re.I)
     new = pat.sub(rep, src)
     if fix_ans:
